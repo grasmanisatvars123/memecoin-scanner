@@ -2,12 +2,12 @@
 
 Goal: raise the win rate from ~10% towards 50%. Same coins and signals; each account has different entry/exit rules.
 
-Updated 2026-11-29 23:30 UTC · night ends 05:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-11-29 23:58 UTC · night ends 05:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **A Baseline** | stop -20%, 50% out at +50%, rest 2x, 60-min time stop | **EUR 97.78** (1.507 SOL) | 1 | 0/1 = 0% | 1 |
-| **B Quick scalp** | stop -20%, 100% out at +25%, 30-min time stop | **EUR 97.78** (1.507 SOL) | 1 | 0/1 = 0% | 1 |
+| **A Baseline** | stop -20%, 50% out at +50%, rest 2x, 60-min time stop | **EUR 99.99** (1.541 SOL) | 2 | 1/2 = 50% | 0 |
+| **B Quick scalp** | stop -20%, 100% out at +25%, 30-min time stop | **EUR 100.00** (1.541 SOL) | 2 | 1/2 = 50% | 0 |
 | **C Confirmed** | stop -20%, 100% out at +30%, 30-min time stop, only fully checked coins, 2 green candles + rising volume | **EUR 100.00** (1.541 SOL) | 0 | – | 0 |
 
 All accounts: 10% of balance per trade, max 3 open, fees + slippage included. Entries: DIP40 (35-55% pullback, green candle) and FLOOR (holding floor after a 55-80% nuke).
@@ -16,7 +16,7 @@ All accounts: 10% of balance per trade, max 3 open, fees + slippage included. En
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 23:29 | [fuck](https://trade.padre.gg/trade/solana/4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump) | DIP40 | ok | $89.1k | – | open |
+| 23:29 | [fuck](https://trade.padre.gg/trade/solana/4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump) | DIP40 | ok | $89.1k | 23:39 50% out at +50% @ $133.6k; 23:53 break-even stop @ $89.1k | +22% (+0.0334 SOL) |
 | 22:35 | [RETIRE](https://trade.padre.gg/trade/solana/J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb) | FLOOR | ok | $7.9k | 22:36 stop @ $6.4k | -22% (-0.0336 SOL) |
 
 Lessons: none yet
@@ -25,7 +25,7 @@ Lessons: none yet
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 23:29 | [fuck](https://trade.padre.gg/trade/solana/4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump) | DIP40 | ok | $89.1k | – | open |
+| 23:29 | [fuck](https://trade.padre.gg/trade/solana/4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump) | DIP40 | ok | $89.1k | 23:29 100% out at +25% @ $111.4k | +22% (+0.0335 SOL) |
 | 22:35 | [RETIRE](https://trade.padre.gg/trade/solana/J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb) | FLOOR | ok | $7.9k | 22:36 stop @ $6.4k | -22% (-0.0336 SOL) |
 
 Lessons: none yet
@@ -40,6 +40,7 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Q3329 (final stretch, deep checks failed) – dead pool
-- fuck (migrated, deep checks ok) – DIP40
-- Sigma (final stretch, deep checks failed) – waiting (drawdown 76%)
+- fuck (migrated, deep checks ok) – waiting (drawdown 40%)
+- Sigma (final stretch, deep checks failed) – dead pool
+- claus (final stretch, deep checks failed) – dead pool
+- Hackat (final stretch, deep checks failed) – dead pool

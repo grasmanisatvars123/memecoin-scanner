@@ -1,12 +1,12 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-11-29 23:30 UTC
+updated: 2026-11-29 23:58 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-11-29 23:30 UTC** · checked so far: 22 coins · passed: 5
+Last scan: **2026-11-29 23:58 UTC** · checked so far: 26 coins · passed: 5
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -20,17 +20,17 @@ Last scan: **2026-11-29 23:30 UTC** · checked so far: 22 coins · passed: 5
 
 | Reason | Coins |
 |---|---|
-| already dumped N% from its high in the last N min | 10 |
+| already dumped N% from its high in the last N min | 12 |
 | a holder has N% | 5 |
+| bonded in N min (one-candle bundle launch) | 4 |
+| dev wallet has N+ transactions (serial launcher) | 4 |
 | RugCheck danger: Creator history of rugged tokens | 3 |
 | serial dev (N coins) | 2 |
-| bonded in N min (one-candle bundle launch) | 2 |
 | only N holders | 2 |
-| dev wallet has N+ transactions (serial launcher) | 2 |
+| N wallets bought in the launch block (bundle) | 2 |
 | RugCheck danger: Single holder ownership | 1 |
 | dev holds N% | 1 |
 | top N hold N% | 1 |
-| N wallets bought in the launch block (bundle) | 1 |
 | RugCheck danger: Large Amount of LP Unlocked | 1 |
 | RugCheck danger: Low Liquidity | 1 |
 
