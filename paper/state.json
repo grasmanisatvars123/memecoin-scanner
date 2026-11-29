@@ -13,8 +13,8 @@
    "top10": 26.0849945723353,
    "pool": "AnBuU7jF71seNqcxpFBahkhw3fByrvLYLQeZu1aVVbFZ",
    "dex": "pumpswap",
-   "pool_t": 1795990695.905828,
-   "last_check": "waiting (drawdown 80%)"
+   "pool_t": 1795992888.4806285,
+   "last_check": "waiting (drawdown 83%)"
   },
   "56kweATVXoR9WMkvnxoFVXUwebyTZXutEqCtPkaH3wqV": {
    "name": "4CHN",
@@ -27,7 +27,7 @@
    "top10": 19.5504129054315,
    "pool": "2qSNnCTDBWZmJhK4wDuXWca5E7NtC2ffXYrxJgPS6xgS",
    "dex": "pump-fun",
-   "pool_t": 1795991231.6281114,
+   "pool_t": 1795992583.2481356,
    "last_check": "dead pool"
   },
   "GNXEHT7TWkk9S8eX9migZW37DCCB8QujHLDqYdbqpump": {
@@ -41,7 +41,7 @@
    "top10": 11.661345129578063,
    "pool": "GNRQJRMFkGjyeEHqpTMk9Rov7BsTHCQERBnHLRi6UqBM",
    "dex": "pumpswap",
-   "pool_t": 1795990816.0854,
+   "pool_t": 1795992895.6338623,
    "last_check": "dead pool"
   },
   "Hkrnq7M6N88nERmZifyd1esEcjAjon8oTFqCq43gpump": {
@@ -55,15 +55,44 @@
    ],
    "pool": "4P8Wi2zZkPXbUdy5ZhQVCh6qskiyVkwd6apdeMkRLbda",
    "dex": "pump-fun",
-   "pool_t": 1795991238.7259068,
-   "last_check": "waiting (drawdown 56%)"
+   "pool_t": 1795992606.289296,
+   "last_check": "dead pool"
   }
  },
  "accounts": {
-  "A 10%": {
-   "cash_sol": 1.5408320493066254,
+  "A Baseline": {
+   "cash_sol": 1.5072334668721108,
    "open": [],
-   "closed": [],
+   "closed": [
+    {
+     "ca": "J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb",
+     "name": "RETIRE",
+     "setup": "FLOOR",
+     "deep_ok": true,
+     "deep_fails": [],
+     "entry_ts": 1795991460,
+     "last_ts": 1795991760,
+     "entry_mc": 7946.443249096052,
+     "entry_t": "22:35",
+     "qty": 0.15362095531587056,
+     "cost": 0.15418320493066254,
+     "dex": "pumpswap",
+     "stop_mc": 6357.1545992768415,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.12058462249614792,
+     "exits": [
+      {
+       "t": "22:36",
+       "mc": 6357.1545992768415,
+       "why": "stop",
+       "part": 1.0
+      }
+     ],
+     "pnl_sol": -0.03359858243451462,
+     "pnl_pct": -0.21791337422013105
+    }
+   ],
    "equity_log": [
     [
      "21:32",
@@ -172,145 +201,206 @@
     [
      "22:29",
      1.5408
+    ],
+    [
+     "22:32",
+     1.5408
+    ],
+    [
+     "22:35",
+     1.5403
+    ],
+    [
+     "22:39",
+     1.5072
+    ],
+    [
+     "22:40",
+     1.5072
+    ],
+    [
+     "22:43",
+     1.5072
+    ],
+    [
+     "22:44",
+     1.5072
+    ],
+    [
+     "22:48",
+     1.5072
+    ],
+    [
+     "22:50",
+     1.5072
+    ],
+    [
+     "22:51",
+     1.5072
+    ],
+    [
+     "22:55",
+     1.5072
+    ],
+    [
+     "22:57",
+     1.5072
+    ],
+    [
+     "22:58",
+     1.5072
     ]
    ],
    "learn": {
     "disabled_until": {},
     "require_deep_checks": false,
     "paused_until": 0,
-    "loss_streak": 0,
+    "loss_streak": 1,
     "lessons": []
    }
   },
-  "B 50%": {
-   "cash_sol": 1.5408320493066254,
+  "B Quick scalp": {
+   "cash_sol": 1.5072334668721108,
    "open": [],
-   "closed": [],
+   "closed": [
+    {
+     "ca": "J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb",
+     "name": "RETIRE",
+     "setup": "FLOOR",
+     "deep_ok": true,
+     "deep_fails": [],
+     "entry_ts": 1795991460,
+     "last_ts": 1795991760,
+     "entry_mc": 7946.443249096052,
+     "entry_t": "22:35",
+     "qty": 0.15362095531587056,
+     "cost": 0.15418320493066254,
+     "dex": "pumpswap",
+     "stop_mc": 6357.1545992768415,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.12058462249614792,
+     "exits": [
+      {
+       "t": "22:36",
+       "mc": 6357.1545992768415,
+       "why": "stop",
+       "part": 1.0
+      }
+     ],
+     "pnl_sol": -0.03359858243451462,
+     "pnl_pct": -0.21791337422013105
+    }
+   ],
    "equity_log": [
     [
-     "21:58",
+     "22:32",
      1.5408
     ],
     [
-     "22:00",
-     1.5408
+     "22:35",
+     1.5403
     ],
     [
-     "22:05",
-     1.5408
+     "22:39",
+     1.5072
     ],
     [
-     "22:07",
-     1.5408
+     "22:40",
+     1.5072
     ],
     [
-     "22:10",
-     1.5408
+     "22:43",
+     1.5072
     ],
     [
-     "22:11",
-     1.5408
+     "22:44",
+     1.5072
     ],
     [
-     "22:12",
-     1.5408
+     "22:48",
+     1.5072
     ],
     [
-     "22:15",
-     1.5408
+     "22:50",
+     1.5072
     ],
     [
-     "22:18",
-     1.5408
+     "22:51",
+     1.5072
     ],
     [
-     "22:20",
-     1.5408
+     "22:55",
+     1.5072
     ],
     [
-     "22:21",
-     1.5408
+     "22:57",
+     1.5072
     ],
     [
-     "22:24",
-     1.5408
-    ],
-    [
-     "22:28",
-     1.5408
-    ],
-    [
-     "22:29",
-     1.5408
+     "22:58",
+     1.5072
     ]
    ],
    "learn": {
     "disabled_until": {},
     "require_deep_checks": false,
     "paused_until": 0,
-    "loss_streak": 0,
+    "loss_streak": 1,
     "lessons": []
    }
   },
-  "C 50% strict": {
+  "C Confirmed": {
    "cash_sol": 1.5408320493066254,
    "open": [],
    "closed": [],
    "equity_log": [
     [
-     "21:58",
+     "22:32",
      1.5408
     ],
     [
-     "22:00",
+     "22:35",
      1.5408
     ],
     [
-     "22:05",
+     "22:39",
      1.5408
     ],
     [
-     "22:07",
+     "22:40",
      1.5408
     ],
     [
-     "22:10",
+     "22:43",
      1.5408
     ],
     [
-     "22:11",
+     "22:44",
      1.5408
     ],
     [
-     "22:12",
+     "22:48",
      1.5408
     ],
     [
-     "22:15",
+     "22:50",
      1.5408
     ],
     [
-     "22:18",
+     "22:51",
      1.5408
     ],
     [
-     "22:20",
+     "22:55",
      1.5408
     ],
     [
-     "22:21",
+     "22:57",
      1.5408
     ],
     [
-     "22:24",
-     1.5408
-    ],
-    [
-     "22:28",
-     1.5408
-    ],
-    [
-     "22:29",
+     "22:58",
      1.5408
     ]
    ],
