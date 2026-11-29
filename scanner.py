@@ -53,6 +53,7 @@ RULES = {
     "funding_window_s": 600,
     "fresh_max": 6,                # > 6 of top 15 wallets first used in the last 24 h -> farm
     "launch_bundle_max": 4,
+    "early_buyers_max_pct": 20,    # first ~60 txs: other wallets buying > 20% of supply = snipe/bundle (COALMAS: 42.6%)
     "dumped_max_pct": 50,          # price already 50%+ below its 15-min high = a rug just happened (COALMAS)
     "fast_bond_mc": 25_000,        # reaching ~bonding MC ...
     "fast_bond_min": 3,            # ... within 3 minutes of launch = one-candle bundle launch (COALMAS: 1 min)        # >= 4 other wallets buying in the launch block = bundle (8=D had 5)
@@ -279,7 +280,7 @@ def launch_check(mint):
     - who launched it (the real dev wallet) and how busy that wallet is (serial launcher?)
     - how many different wallets bought in the launch block or the next one (a launch bundle)."""
     sigs, before = [], None
-    for _ in range(8):
+    for _ in range(40):  # COALMAS had 20,000+ txs in its first 2 minutes: read far enough back to reach the launch
         p = {"limit": 1000}
         if before:
             p["before"] = before
@@ -288,29 +289,42 @@ def launch_check(mint):
         if len(r) < 1000:
             break
         before = r[-1]["signature"]
-        time.sleep(0.4)
+        time.sleep(0.3)
     else:
         return {"launch": "not checked (too many trades)"}, []
     if not sigs:
         return {"launch": "not checked"}, []
-    oldest = sorted(sigs, key=lambda x: x["slot"])[:40]
+    oldest = [x for x in sorted(sigs, key=lambda x: x["slot"]) if not x.get("err")][:60]
     s0 = oldest[0]["slot"]
-    signers = []
-    for x in [x for x in oldest if x["slot"] <= s0 + 1 and not x.get("err")]:
-        tx = rpc("getTransaction", [x["signature"], {"encoding": "json", "maxSupportedTransactionVersion": 0}])
-        time.sleep(0.35)
-        if tx:
-            signers.append(tx["transaction"]["message"]["accountKeys"][0])
+    signers, bought = [], {}
+    for x in oldest:
+        tx = rpc("getTransaction", [x["signature"], {"encoding": "jsonParsed", "maxSupportedTransactionVersion": 0}])
+        time.sleep(0.25)
+        if not tx:
+            continue
+        signer = tx["transaction"]["message"]["accountKeys"][0]["pubkey"]
+        if x["slot"] <= s0 + 1:
+            signers.append(signer)
+        pre = sum(float(b["uiTokenAmount"]["uiAmount"] or 0) for b in tx["meta"].get("preTokenBalances") or []
+                  if b.get("mint") == mint and b.get("owner") == signer)
+        post = sum(float(b["uiTokenAmount"]["uiAmount"] or 0) for b in tx["meta"].get("postTokenBalances") or []
+                   if b.get("mint") == mint and b.get("owner") == signer)
+        if post > pre:
+            bought[signer] = bought.get(signer, 0) + (post - pre)
     if not signers:
         return {"launch": "not checked"}, []
     dev = signers[0]
     bundle = len(set(signers[1:]) - {dev})
+    early_pct = sum(v for k, v in bought.items() if k != dev) / 1e9 * 100  # pump.fun supply = 1B
     dev_txs = len(rpc("getSignaturesForAddress", [dev, {"limit": 1000}]) or [])
-    info = {"launch": f"{bundle} wallets in launch block, dev wallet {dev_txs}{'+' if dev_txs >= 1000 else ''} txs",
-            "bundle_wallets": bundle, "dev_txs": dev_txs}
+    info = {"launch": f"{bundle} wallets in launch block, first buyers took {early_pct:.0f}%, dev wallet "
+                      f"{dev_txs}{'+' if dev_txs >= 1000 else ''} txs",
+            "bundle_wallets": bundle, "early_pct": early_pct, "dev_txs": dev_txs}
     fails = []
     if bundle >= RULES["launch_bundle_max"]:
         fails.append(f"{bundle} wallets bought in the launch block (bundle)")
+    if early_pct > RULES["early_buyers_max_pct"]:
+        fails.append(f"first buyers took {early_pct:.0f}% of supply (snipe/bundle)")
     if dev_txs >= 1000:
         fails.append("dev wallet has 1000+ transactions (serial launcher)")
     return info, fails
@@ -409,8 +423,9 @@ def main():
             print("paper error", repr(e), flush=True)
         paper.save(pstate)
         paper.write_note(pstate, fmt)
-        print(f"{now():%H:%M:%S} paper: cash {pstate['cash_sol'] or 0:.3f} SOL, open {len(pstate['open'])}, "
-              f"closed {len(pstate['closed'])}, watching {len(pstate['watch'])}", flush=True)
+        print(f"{now():%H:%M:%S} paper: " + " | ".join(
+            f"{n} {a['cash_sol'] or 0:.3f} SOL cash, {len(a['open'])} open, {len(a['closed'])} closed"
+            for n, a in pstate["accounts"].items()) + f" | watching {len(pstate['watch'])}", flush=True)
     while time.time() < end:
         cyc = time.time()
         try:

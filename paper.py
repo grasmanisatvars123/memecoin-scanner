@@ -1,12 +1,15 @@
 """Overnight PAPER trader. Fake money only: nothing is ever bought, no wallet, no keys.
 
-Start: EUR 100 worth of SOL. Goal: EUR 500 (ok if not reached). It trades the coins the scanner
-finds (passed live-price + RugCheck checks) with Setuh's setups, our risk rules, and learns
-from its own mistakes during the night (see LEARN below). Everything is logged to paper/PAPER.md.
+Three fake accounts trade side by side on the same signals, each starting with EUR 100 of SOL:
+  A 10%          : 10% of balance per trade, max 3 open (our Memecoin Risk Rules)
+  B 50%          : 50% of balance per trade, max 2 open (owner's request, 2026-11-29)
+  C 50% strict   : 50% per trade, only coins that ALSO pass the funding + launch checks
+Goal EUR 500 (ok if not). The coins come from the scanner (passed live-price + RugCheck checks).
+Entries: Setuh's DIP40 and FLOOR on 1-minute candles. Exits: stop -20%, half at +50% then break-even,
+rest at 2x, 60-minute time stop. Each account learns from its own mistakes (see learn()).
 
-Fills are simulated on GeckoTerminal 1-minute candles: buys/sells pay a fee + slippage, a stop that
-is gapped through fills at the candle's open (rugs don't respect stops), and if a candle touches both
-stop and target the stop counts first.
+Fills are simulated on GeckoTerminal 1-minute candles with fees + slippage; a stop that is gapped through
+fills at the candle open (rugs don't respect stops); stop and target in the same candle -> stop first.
 """
 import json, os, time
 from datetime import datetime, timezone
@@ -20,18 +23,13 @@ P = {
     "start_eur": 100.0,
     "goal_eur": 500.0,
     "night_end_utc": os.environ.get("PAPER_END", "2026-11-30T05:00:00"),  # 07:00 Riga
-    "size_pct": 0.10,          # 10% of equity per trade (Memecoin Risk Rules)
-    "max_open": 3,
-    "stop": 0.20,              # -20% (Setuh, Blueprint Day 4)
-    "tp1": 0.50,               # sell half at +50%, then stop -> break-even
-    "tp2": 1.00,               # rest at 2x
-    "time_stop_min": 60,
-    "watch_min": 90,           # watch a coin for entries this long after discovery
-    "fee_curve": 0.0125,       # pump.fun bonding curve fee per side
-    "fee_amm": 0.003,          # PumpSwap fee per side
-    "slip": 0.015,             # slippage per side
-    "prio_sol": 0.0001,        # priority + tip per transaction (our P1 preset)
-    "min_vol_3m": 150,         # $ volume in the last 3 candles, else the pool is too dead to trade
+    "stop": 0.20, "tp1": 0.50, "tp2": 1.00, "time_stop_min": 60, "watch_min": 90,
+    "fee_curve": 0.0125, "fee_amm": 0.003, "slip": 0.015, "prio_sol": 0.0001, "min_vol_3m": 150,
+}
+ACCOUNTS = {
+    "A 10%": {"size_pct": 0.10, "max_open": 3, "strict": False},
+    "B 50%": {"size_pct": 0.50, "max_open": 2, "strict": False},
+    "C 50% strict": {"size_pct": 0.50, "max_open": 2, "strict": True},
 }
 
 
@@ -39,13 +37,27 @@ def now():
     return datetime.now(timezone.utc)
 
 
-def load():
-    if os.path.exists(STATE):
-        return json.load(open(STATE, encoding="utf-8"))
-    return {"cash_sol": None, "start_sol": None, "sol_eur": None, "watch": {}, "open": [], "closed": [],
+def new_account():
+    return {"cash_sol": None, "open": [], "closed": [], "equity_log": [],
             "learn": {"disabled_until": {}, "require_deep_checks": False, "paused_until": 0,
-                      "loss_streak": 0, "lessons": []},
-            "equity_log": []}
+                      "loss_streak": 0, "lessons": []}}
+
+
+def load():
+    s = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
+    if "accounts" not in s:  # first version had one account: it becomes "A 10%"
+        old = {k: s[k] for k in ("cash_sol", "open", "closed", "equity_log", "learn") if k in s}
+        s = {"sol_eur": s.get("sol_eur"), "start_sol": s.get("start_sol"), "watch": s.get("watch", {}),
+             "accounts": {}, "summary_sent": False}
+        if old.get("cash_sol") is not None:
+            s["accounts"]["A 10%"] = {**new_account(), **old}
+    for name in ACCOUNTS:
+        s["accounts"].setdefault(name, new_account())
+    for a in s["accounts"].values():  # trades saved by the first version
+        for t in a["open"] + a["closed"]:
+            t.setdefault("qty", t.get("qty_sol_at_entry", 0))
+            t.setdefault("dex", (t.get("w") or {}).get("dex"))
+    return s
 
 
 def save(s):
@@ -53,28 +65,21 @@ def save(s):
     json.dump(s, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
-def sol_eur(get):
-    d = get("https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=eur,usd")
-    if d and "solana" in d:
-        return float(d["solana"]["eur"]), float(d["solana"]["usd"])
-    return None, None
-
-
-def night_over():
-    return now() >= datetime.fromisoformat(P["night_end_utc"]).replace(tzinfo=timezone.utc)
+def night_end_ts():
+    return datetime.fromisoformat(P["night_end_utc"]).replace(tzinfo=timezone.utc).timestamp()
 
 
 def add_candidate(s, c, info, deep_fails):
     """Called by the scanner for every coin that passed the live-price and RugCheck checks."""
-    if c["ca"] in s["watch"] or any(t["ca"] == c["ca"] for t in s["open"] + s["closed"]):
+    traded = any(t["ca"] == c["ca"] for a in s["accounts"].values() for t in a["open"] + a["closed"])
+    if c["ca"] in s["watch"] or traded:
         return
     s["watch"][c["ca"]] = {"name": c["name"], "stage": c["stage"], "since": time.time(), "mc0": c["mc"],
-                           "deep_ok": not deep_fails, "deep_fails": deep_fails,
-                           "holders": info.get("holders"), "top10": info.get("top10"), "pool": None}
+                           "deep_ok": not deep_fails, "deep_fails": deep_fails, "pool": None}
 
 
-def candles(get, w, ca):
-    """1-minute candles of the coin's most liquid pump.fun / PumpSwap pool, in market cap ($, supply 1B)."""
+def get_candles(get, w, ca):
+    """1-minute candles (as market cap, 1B supply) of the coin's most liquid pump.fun / PumpSwap pool."""
     if not w.get("pool") or time.time() - w.get("pool_t", 0) > 600:
         pools = get(f"https://api.geckoterminal.com/api/v2/networks/solana/tokens/{ca}/pools")
         time.sleep(2.2)
@@ -95,22 +100,15 @@ def candles(get, w, ca):
     return sorted([(r[0], r[1] * 1e9, r[2] * 1e9, r[3] * 1e9, r[4] * 1e9, r[5]) for r in rows])
 
 
-def equity_sol(s, last_mc):
-    eq = s["cash_sol"]
-    for t in s["open"]:
-        eq += t["qty_sol_at_entry"] * t["left"] * (last_mc.get(t["ca"], t["entry_mc"]) / t["entry_mc"])
-    return eq
-
-
 def fee(w):
     return P["fee_amm"] if w.get("dex") == "pumpswap" else P["fee_curve"]
 
 
-def setup_signal(cs, w):
-    """Setuh's entries on closed 1-minute candles. Returns (setup, entry_mc) or (None, reason)."""
+def setup_signal(cs):
+    """Setuh's entries on closed 1-minute candles -> (setup, entry_mc) or (None, reason)."""
     if len(cs) < 6:
         return None, "too few candles"
-    closed = cs[:-1]  # the last candle is still forming
+    closed = cs[:-1]
     hi = max(c[2] for c in closed)
     last, prev = closed[-1], closed[-2]
     close = last[4]
@@ -118,10 +116,8 @@ def setup_signal(cs, w):
         return None, "dead pool"
     d = 1 - close / hi
     green = close > last[1] and close > prev[4]
-    # B: 40-55% pullback from the high on a coin that reached >= $15k, enter on the first green candle
     if hi >= 15_000 and 0.35 <= d <= 0.55 and green:
         return "DIP40", close
-    # A/E: floor after a 55-80% nuke that has held for 6 candles (Day 4 final-stretch floor / migrated consolidation)
     if hi >= 20_000 and 0.55 < d <= 0.80:
         lows = [c[3] for c in closed[-6:]]
         if min(lows) >= min(c[3] for c in closed) * 0.98 and max(c[2] for c in closed[-6:]) <= min(lows) * 1.45 and green:
@@ -129,179 +125,189 @@ def setup_signal(cs, w):
     return None, f"waiting (drawdown {d:.0%})"
 
 
+def eq_sol(a, last_mc):
+    e = a["cash_sol"] or 0
+    for t in a["open"]:
+        e += t["qty"] * t["left"] * (last_mc.get(t["ca"], t["entry_mc"]) / t["entry_mc"])
+    return e
+
+
+def sell(a, t, part, px, why, ts_label):
+    net = t["qty"] * part * (px / t["entry_mc"]) * (1 - (P["fee_amm"] if t["dex"] == "pumpswap" else P["fee_curve"]) - P["slip"]) - P["prio_sol"]
+    a["cash_sol"] += net
+    t["proceeds"] += net
+    t["left"] -= part
+    t["exits"].append({"t": ts_label, "mc": px, "why": why, "part": part})
+
+
 def step(s, get, notify, fmt):
-    """One trading step: manage open trades, then look for new entries. Called every scanner cycle."""
-    if s["cash_sol"] is None:
-        eur, usd = sol_eur(get)
-        if not eur:
+    if s.get("sol_eur") is None:
+        d = get("https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=eur")
+        if not d or "solana" not in d:
             return
-        s["sol_eur"] = eur
-        s["cash_sol"] = s["start_sol"] = P["start_eur"] / eur
-        notify("Paper night started", f"Fake EUR 100 = {s['cash_sol']:.3f} SOL. Goal EUR 500. Nothing real is traded.", "https://github.com", low=True)
-    L = s["learn"]
+        s["sol_eur"] = float(d["solana"]["eur"])
+        s["start_sol"] = P["start_eur"] / s["sol_eur"]
+    for name, a in s["accounts"].items():
+        if a["cash_sol"] is None:
+            a["cash_sol"] = s["start_sol"]
+    if not s.get("started_msg"):
+        s["started_msg"] = True
+        notify("Paper night: 3 accounts", f"A 10% / B 50% / C 50% strict, each fake EUR 100 = {s['start_sol']:.3f} SOL. Goal EUR 500.",
+               "https://github.com/grasmanisatvars123/memecoin-scanner/blob/main/paper/PAPER.md", low=True)
+
+    cache = {}
+
+    def cs_for(ca, w):
+        if ca not in cache:
+            cache[ca] = get_candles(get, w, ca)
+        return cache[ca]
+
     last_mc = {}
-
-    # 1) manage open trades
-    for t in list(s["open"]):
-        w = t["w"]
-        cs = candles(get, w, t["ca"])
-        if not cs:
-            continue
-        last_mc[t["ca"]] = cs[-1][4]
-        for ts, o, h, l, c, v in cs:
-            if ts <= t["last_ts"]:
+    # 1) manage open trades of every account
+    for name, a in s["accounts"].items():
+        for t in list(a["open"]):
+            cs = cs_for(t["ca"], t["w"])
+            if not cs:
                 continue
-            t["last_ts"] = ts
-            exit_px, why, part = None, None, 0
-            if l <= t["stop_mc"]:
-                exit_px, why, part = min(o, t["stop_mc"]), ("gap through stop" if o < t["stop_mc"] * 0.9 else "stop"), t["left"]
-            elif not t["tp1_done"] and h >= t["entry_mc"] * (1 + P["tp1"]):
-                exit_px, why, part = t["entry_mc"] * (1 + P["tp1"]), "take 50% at +50%", t["left"] / 2
-            elif h >= t["entry_mc"] * (1 + P["tp2"]):
-                exit_px, why, part = t["entry_mc"] * (1 + P["tp2"]), "target 2x", t["left"]
-            elif ts - t["entry_ts"] >= P["time_stop_min"] * 60:
-                exit_px, why, part = c, "time stop 60 min", t["left"]
-            if exit_px is None:
-                continue
-            gross = t["qty_sol_at_entry"] * part * (exit_px / t["entry_mc"])
-            net = gross * (1 - fee(w) - P["slip"]) - P["prio_sol"]
-            s["cash_sol"] += net
-            t["proceeds"] += net
-            t["left"] -= part
-            t["exits"].append({"t": f"{datetime.fromtimestamp(ts, timezone.utc):%H:%M}", "mc": exit_px, "why": why, "part": part})
-            if why.startswith("take 50%"):
-                t["tp1_done"] = True
-                t["stop_mc"] = t["entry_mc"]  # stop to break-even
-            if t["left"] <= 1e-9:
-                close_trade(s, t, notify, fmt)
-                break
-        if t in s["open"] and time.time() > datetime.fromisoformat(P["night_end_utc"]).replace(tzinfo=timezone.utc).timestamp():
-            px = last_mc.get(t["ca"], t["entry_mc"])
-            net = t["qty_sol_at_entry"] * t["left"] * (px / t["entry_mc"]) * (1 - fee(w) - P["slip"]) - P["prio_sol"]
-            s["cash_sol"] += net
-            t["proceeds"] += net
-            t["exits"].append({"t": f"{now():%H:%M}", "mc": px, "why": "night over", "part": t["left"]})
-            t["left"] = 0
-            close_trade(s, t, notify, fmt)
+            last_mc[t["ca"]] = cs[-1][4]
+            for ts, o, h, l, c, v in cs:
+                if ts <= t["last_ts"]:
+                    continue
+                t["last_ts"] = ts
+                lab = f"{datetime.fromtimestamp(ts, timezone.utc):%H:%M}"
+                if l <= t["stop_mc"]:
+                    px = min(o, t["stop_mc"])
+                    sell(a, t, t["left"], px, "gap through stop" if o < t["stop_mc"] * 0.9 else "stop", lab)
+                elif not t["tp1_done"] and h >= t["entry_mc"] * (1 + P["tp1"]):
+                    sell(a, t, t["left"] / 2, t["entry_mc"] * (1 + P["tp1"]), "half at +50%", lab)
+                    t["tp1_done"], t["stop_mc"] = True, t["entry_mc"]
+                elif h >= t["entry_mc"] * (1 + P["tp2"]):
+                    sell(a, t, t["left"], t["entry_mc"] * (1 + P["tp2"]), "target 2x", lab)
+                elif ts - t["entry_ts"] >= P["time_stop_min"] * 60:
+                    sell(a, t, t["left"], c, "time stop 60 min", lab)
+                if t["left"] <= 1e-9:
+                    close_trade(s, name, a, t, notify)
+                    break
+            if t in a["open"] and time.time() > night_end_ts():
+                sell(a, t, t["left"], last_mc.get(t["ca"], t["entry_mc"]), "night over", f"{now():%H:%M}")
+                close_trade(s, name, a, t, notify)
 
-    # 2) new entries
-    eq = equity_sol(s, last_mc)
-    if night_over() and not s["open"] and not s.get("summary_sent"):
-        s["summary_sent"] = True
-        closed = s["closed"]
-        wins = sum(1 for x in closed if x["pnl_sol"] > 0)
-        notify(f"Paper night done: EUR {eq * (s['sol_eur'] or 0):.0f}",
-               f"Start EUR 100 -> EUR {eq * (s['sol_eur'] or 0):.0f}. {len(closed)} trades, {wins} wins. "
-               f"Lessons: {len(s['learn']['lessons'])}. Details in paper/PAPER.md.",
-               "https://github.com/grasmanisatvars123/memecoin-scanner/blob/main/paper/PAPER.md")
-    s["equity_log"].append([f"{now():%H:%M}", round(eq, 4)])
-    blocked = night_over() or time.time() < L["paused_until"] or len(s["open"]) >= P["max_open"]
+    # 2) new entries (signals computed once, every account decides with its own rules)
+    night = time.time() > night_end_ts()
     for ca, w in list(s["watch"].items()):
         if time.time() - w["since"] > P["watch_min"] * 60:
             del s["watch"][ca]
             continue
-        if blocked or len(s["open"]) >= P["max_open"]:
+        if night:
             continue
-        if L["require_deep_checks"] and not w["deep_ok"]:
+        wanting = [n for n, a in s["accounts"].items()
+                   if len(a["open"]) < ACCOUNTS[n]["max_open"] and time.time() >= a["learn"]["paused_until"]
+                   and not ((ACCOUNTS[n]["strict"] or a["learn"]["require_deep_checks"]) and not w["deep_ok"])
+                   and not any(t["ca"] == ca for t in a["open"] + a["closed"])]
+        if not wanting:
             continue
-        cs = candles(get, w, ca)
+        cs = cs_for(ca, w)
         if not cs:
             continue
-        setup, px = setup_signal(cs, w)
-        if not setup or time.time() < L["disabled_until"].get(setup, 0):
-            continue
-        size = eq * P["size_pct"]
-        if size > s["cash_sol"]:
+        setup, px = setup_signal(cs)
+        w["last_check"] = px if not setup else setup
+        if not setup:
             continue
         entry = px * (1 + P["slip"])
-        s["cash_sol"] -= size + P["prio_sol"]
-        t = {"ca": ca, "name": w["name"], "setup": setup, "stage": w["stage"], "deep_ok": w["deep_ok"],
-             "deep_fails": w["deep_fails"], "entry_ts": cs[-2][0], "last_ts": cs[-2][0], "entry_mc": entry,
-             "entry_t": f"{now():%H:%M}", "qty_sol_at_entry": size * (1 - fee(w)), "cost": size + P["prio_sol"],
-             "stop_mc": entry * (1 - P["stop"]), "tp1_done": False, "left": 1.0, "proceeds": 0.0, "exits": [], "w": w}
-        s["open"].append(t)
-        del s["watch"][ca]
-        notify(f"Paper BUY {w['name']} ({setup})", f"{size:.3f} SOL at {fmt(entry)} MC. Stop {fmt(t['stop_mc'])}. "
-               f"Deep checks: {'ok' if w['deep_ok'] else '; '.join(w['deep_fails'])[:80]}",
+        for n in wanting:
+            a = s["accounts"][n]
+            if time.time() < a["learn"]["disabled_until"].get(setup, 0):
+                continue
+            size = eq_sol(a, last_mc) * ACCOUNTS[n]["size_pct"]
+            if size + P["prio_sol"] > a["cash_sol"]:
+                size = a["cash_sol"] - P["prio_sol"]
+            if size <= 0.01:
+                continue
+            a["cash_sol"] -= size + P["prio_sol"]
+            t = {"ca": ca, "name": w["name"], "setup": setup, "deep_ok": w["deep_ok"], "deep_fails": w["deep_fails"],
+                 "entry_ts": cs[-2][0], "last_ts": cs[-2][0], "entry_mc": entry, "entry_t": f"{now():%H:%M}",
+                 "qty": size * (1 - fee(w)), "cost": size + P["prio_sol"], "dex": w.get("dex"),
+                 "stop_mc": entry * (1 - P["stop"]), "tp1_done": False, "left": 1.0, "proceeds": 0.0, "exits": [],
+                 "w": {k: w[k] for k in ("name", "pool", "dex", "pool_t") if k in w}}
+            a["open"].append(t)
+        notify(f"Paper BUY {w['name']} ({setup})", f"{fmt(entry)} MC, stop {fmt(entry * (1 - P['stop']))}. Accounts: {', '.join(wanting)}. "
+               f"Deep checks: {'ok' if w['deep_ok'] else '; '.join(w['deep_fails'])[:70]}",
                f"https://trade.padre.gg/trade/solana/{ca}", low=True)
 
+    for name, a in s["accounts"].items():
+        a["equity_log"].append([f"{now():%H:%M}", round(eq_sol(a, last_mc), 4)])
+        a["equity_log"] = a["equity_log"][-400:]
 
-def close_trade(s, t, notify, fmt):
-    s["open"].remove(t)
-    pnl = t["proceeds"] - t["cost"]
-    t["pnl_sol"] = pnl
-    t["pnl_pct"] = pnl / t["cost"]
+    if night and not s.get("summary_sent") and all(not a["open"] for a in s["accounts"].values()):
+        s["summary_sent"] = True
+        eur = s["sol_eur"]
+        parts = [f"{n}: EUR {eq_sol(a, {}) * eur:.0f} ({len(a['closed'])} trades)" for n, a in s["accounts"].items()]
+        notify("Paper night done", " | ".join(parts), "https://github.com/grasmanisatvars123/memecoin-scanner/blob/main/paper/PAPER.md")
+
+
+def close_trade(s, name, a, t, notify):
+    a["open"].remove(t)
+    t["pnl_sol"] = t["proceeds"] - t["cost"]
+    t["pnl_pct"] = t["pnl_sol"] / t["cost"]
     t.pop("w", None)
-    s["closed"].append(t)
-    learn(s, t)
-    eur = s["sol_eur"] or 0
-    eq = s["cash_sol"] + sum(x["cost"] for x in s["open"])
-    notify(f"Paper SELL {t['name']} {t['pnl_pct']:+.0%}", f"{t['setup']}: {' / '.join(e['why'] for e in t['exits'])}. "
-           f"Balance ~EUR {eq * eur:.0f}", f"https://trade.padre.gg/trade/solana/{t['ca']}", low=True)
+    a["closed"].append(t)
+    learn(s, a, t)
+    notify(f"Paper SELL {t['name']} {t['pnl_pct']:+.0%} [{name}]",
+           f"{t['setup']}: {' / '.join(e['why'] for e in t['exits'])}. {name} balance ~EUR {eq_sol(a, {}) * s['sol_eur']:.0f}",
+           f"https://trade.padre.gg/trade/solana/{t['ca']}", low=True)
 
 
-def learn(s, t):
-    """Rules the bot gives itself after mistakes, so it doesn't repeat them tonight."""
-    L = s["learn"]
-    closed = s["closed"]
+def learn(s, a, t):
+    """Rules an account gives itself after mistakes, so it doesn't repeat them tonight."""
+    L = a["learn"]
     if t["pnl_sol"] < 0:
         L["loss_streak"] += 1
     else:
         L["loss_streak"] = 0
-    same = [x for x in closed if x["setup"] == t["setup"]][-3:]
+    same = [x for x in a["closed"] if x["setup"] == t["setup"]][-3:]
     if len(same) == 3 and all(x["pnl_sol"] < 0 for x in same) and time.time() > L["disabled_until"].get(t["setup"], 0):
         L["disabled_until"][t["setup"]] = time.time() + 2 * 3600
-        L["lessons"].append(f"{now():%H:%M} {t['setup']} lost 3 in a row → setup switched off for 2 hours")
-    rugs_unchecked = [x for x in closed if any(e["why"] == "gap through stop" for e in x["exits"]) and not x["deep_ok"]]
-    if len(rugs_unchecked) >= 2 and not L["require_deep_checks"]:
+        L["lessons"].append(f"{now():%H:%M} {t['setup']} lost 3 in a row → switched off for 2 hours")
+    rugs = [x for x in a["closed"] if any(e["why"] == "gap through stop" for e in x["exits"]) and not x["deep_ok"]]
+    if len(rugs) >= 2 and not L["require_deep_checks"]:
         L["require_deep_checks"] = True
-        L["lessons"].append(f"{now():%H:%M} 2 rug gaps on coins that failed the funding/launch check → only trade coins that pass ALL checks from now on")
+        L["lessons"].append(f"{now():%H:%M} 2 rug gaps on coins that failed the funding/launch check → only fully-checked coins from now on")
     if L["loss_streak"] >= 5:
         L["paused_until"] = time.time() + 3600
         L["loss_streak"] = 0
-        L["lessons"].append(f"{now():%H:%M} 5 losses in a row → paused 1 hour (Setuh psychology rule)")
-    start = s["start_sol"]
-    eq = s["cash_sol"] + sum(x["cost"] for x in s["open"])
-    if eq < start * 0.8 and time.time() > L["paused_until"]:
+        L["lessons"].append(f"{now():%H:%M} 5 losses in a row → 1-hour pause")
+    if eq_sol(a, {}) < s["start_sol"] * 0.8 and time.time() > L["paused_until"] and not L.get("cooled"):
+        L["cooled"] = True
         L["paused_until"] = time.time() + 2 * 3600
-        L["lessons"].append(f"{now():%H:%M} balance down 20% → 2-hour cool-off (daily loss limit), then continue")
+        L["lessons"].append(f"{now():%H:%M} balance down 20% → 2-hour cool-off, then continue")
 
 
 def write_note(s, fmt):
-    eur = s["sol_eur"] or 0
-    start = s["start_sol"] or 1
-    eq = s["cash_sol"] + sum(x["cost"] for x in s["open"]) if s["cash_sol"] is not None else start
-    closed = s["closed"]
-    wins = [x for x in closed if x["pnl_sol"] > 0]
-    L = s["learn"]
-    lines = ["# Paper night: EUR 100 → EUR 500? (fake money)", "",
-             f"Updated {now():%Y-%m-%d %H:%M} UTC · night ends {P['night_end_utc'][11:16]} UTC", "",
-             f"**Balance: {eq:.3f} SOL ≈ EUR {eq * eur:.2f}** (start EUR 100 = {start:.3f} SOL) · "
-             f"trades {len(closed)} closed, {len(s['open'])} open · wins {len(wins)}/{len(closed) or 1}", "",
-             "Rules: 10% of balance per trade, max 3 open, stop −20%, half off at +50% then break-even stop, rest at 2x, "
-             "60-min time stop. Fees + slippage included. Entries: DIP40 (35–55% pullback, first green candle) and FLOOR "
-             "(holding floor after a 55–80% nuke).", "",
-             "## Trades", "", "| Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |", "|---|---|---|---|---|---|---|"]
-    for t in reversed(closed + s["open"]):
-        res = f"{t['pnl_pct']:+.0%} ({t['pnl_sol']:+.4f} SOL)" if "pnl_sol" in t else "open"
-        ex = "; ".join(f"{e['t']} {e['why']} @ {fmt(e['mc'])}" for e in t["exits"]) or "–"
-        deep = "ok" if t["deep_ok"] else "failed: " + "; ".join(t["deep_fails"])[:60]
-        lines.append(f"| {t['entry_t']} | [{t['name']}](https://trade.padre.gg/trade/solana/{t['ca']}) | {t['setup']} | {deep} | {fmt(t['entry_mc'])} | {ex} | {res} |")
-    lines += ["", "## What the bot taught itself tonight", ""] + [f"- {x}" for x in L["lessons"]] + (["- nothing yet"] if not L["lessons"] else [])
-    by = {}
-    for x in closed:
-        b = by.setdefault(x["setup"], [0, 0, 0.0])
-        b[0] += 1
-        b[1] += x["pnl_sol"] > 0
-        b[2] += x["pnl_sol"]
-    lines += ["", "## By setup", "", "| Setup | Trades | Wins | P&L SOL |", "|---|---|---|---|"]
-    lines += [f"| {k} | {v[0]} | {v[1]} | {v[2]:+.4f} |" for k, v in by.items()] or ["| – | 0 | 0 | 0 |"]
-    dk = {True: [0, 0.0], False: [0, 0.0]}
-    for x in closed:
-        dk[x["deep_ok"]][0] += 1
-        dk[x["deep_ok"]][1] += x["pnl_sol"]
-    lines += ["", "## Did the funding/launch checks matter?", "",
-              f"- Coins that passed them: {dk[True][0]} trades, {dk[True][1]:+.4f} SOL",
-              f"- Coins that failed them: {dk[False][0]} trades, {dk[False][1]:+.4f} SOL", ""]
+    eur = s.get("sol_eur") or 0
+    start = s.get("start_sol") or 1
+    L = ["# Paper night: EUR 100 → EUR 500? (fake money, 3 accounts)", "",
+         f"Updated {now():%Y-%m-%d %H:%M} UTC · night ends {P['night_end_utc'][11:16]} UTC · start EUR 100 = {start:.3f} SOL each", "",
+         "| Account | Size per trade | Balance | Trades | Wins | Open |", "|---|---|---|---|---|---|"]
+    for n, a in s["accounts"].items():
+        e = eq_sol(a, {}) if a["cash_sol"] is not None else start
+        w = sum(1 for x in a["closed"] if x["pnl_sol"] > 0)
+        L.append(f"| **{n}** | {ACCOUNTS[n]['size_pct']:.0%}{' (only fully checked coins)' if ACCOUNTS[n]['strict'] else ''} | "
+                 f"**EUR {e * eur:.2f}** ({e:.3f} SOL) | {len(a['closed'])} | {w} | {len(a['open'])} |")
+    L += ["", "Rules: stop −20%, half at +50% then break-even, rest at 2x, 60-min time stop, fees + slippage included. "
+          "Entries: DIP40 (35–55% pullback, first green candle), FLOOR (holding floor after a 55–80% nuke).", ""]
+    for n, a in s["accounts"].items():
+        L += [f"## {n}", "", "| Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |", "|---|---|---|---|---|---|---|"]
+        rows = list(reversed(a["closed"] + a["open"]))
+        for t in rows:
+            res = f"{t['pnl_pct']:+.0%} ({t['pnl_sol']:+.4f} SOL)" if "pnl_sol" in t else "open"
+            ex = "; ".join(f"{e['t']} {e['why']} @ {fmt(e['mc'])}" for e in t["exits"]) or "–"
+            deep = "ok" if t["deep_ok"] else "failed: " + "; ".join(t["deep_fails"])[:50]
+            L.append(f"| {t['entry_t']} | [{t['name']}](https://trade.padre.gg/trade/solana/{t['ca']}) | {t['setup']} | {deep} | {fmt(t['entry_mc'])} | {ex} | {res} |")
+        if not rows:
+            L.append("| – | no trades yet | | | | | |")
+        L += ["", "Lessons: " + ("; ".join(a["learn"]["lessons"]) if a["learn"]["lessons"] else "none yet"), ""]
+    L += ["## Watching for entries", ""]
+    L += [f"- {w['name']} ({w['stage']}, deep checks {'ok' if w['deep_ok'] else 'failed'}) – {w.get('last_check', 'not checked yet')}"
+          for w in s["watch"].values()] or ["- nothing right now"]
     os.makedirs(DIR, exist_ok=True)
-    open(NOTE, "w", encoding="utf-8", newline="\n").write("\n".join(lines))
+    open(NOTE, "w", encoding="utf-8", newline="\n").write("\n".join(L) + "\n")
