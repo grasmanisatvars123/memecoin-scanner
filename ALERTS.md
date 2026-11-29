@@ -1,21 +1,28 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-11-29 20:56 UTC
+updated: 2026-11-29 21:56 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-11-29 20:56 UTC** · checked so far: 1 coins · passed: 1
+Last scan: **2026-11-29 21:56 UTC** · checked so far: 7 coins · passed: 4
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 11-29 20:56 | COALMAS | migrated | $29.5k | 696 | 0.0% | 2.0% | 5% | 0% | not checked (too many trades) | cluster 1, fresh 0/13 | … / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/Cnjq8Cz6mH659hbncYXXvQkHA8AFVqD1FTkq4Ckqpump) |
+| 11-29 21:46 | lean | final stretch | $34.5k | 1003 | 0.0% | 1.8% | 12% | 0% | not checked (too many trades) | cluster 3, fresh 0/11 | … / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/GNXEHT7TWkk9S8eX9migZW37DCCB8QujHLDqYdbqpump) |
+| 11-29 21:41 | 4CHN | final stretch | $11.3k | 288 | 0.0% | 3.4% | 20% | 0% | not checked (too many trades) | cluster 1, fresh 2/4 | … / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/56kweATVXoR9WMkvnxoFVXUwebyTZXutEqCtPkaH3wqV) |
+| 11-29 21:33 | RETIRE | final stretch | $17.3k | 467 | 0.0% | 3.5% | 26% | 0% | not checked (too many trades) | cluster 1, fresh 1/1 | -65% / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb) |
+| 11-29 20:56 | COALMAS | migrated | $29.5k | 696 | 0.0% | 2.0% | 5% | 0% | not checked (too many trades) | cluster 1, fresh 0/13 | -92% / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/Cnjq8Cz6mH659hbncYXXvQkHA8AFVqD1FTkq4Ckqpump) |
 
 ## Why coins failed (all scans so far)
 
 | Reason | Coins |
 |---|---|
+| RugCheck danger: Creator history of rugged tokens | 1 |
+| serial dev (N coins) | 1 |
+| bonded in N min (one-candle bundle launch) | 1 |
+| already dumped N% from its high in the last N min | 1 |
 
 Passed coins are also followed in [[Coin Tracker]]. Script: `05 Bot/memecoin_bt/scanner.py`.
 
