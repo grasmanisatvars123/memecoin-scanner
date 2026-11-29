@@ -107,7 +107,17 @@ def get_candles(get, w, ca):
     o = get(f"https://api.geckoterminal.com/api/v2/networks/solana/pools/{w['pool']}/ohlcv/minute?aggregate=1&limit=60&currency=usd")
     time.sleep(2.2)
     rows = (o or {}).get("data", {}).get("attributes", {}).get("ohlcv_list", [])
-    return sorted([(r[0], r[1] * 1e9, r[2] * 1e9, r[3] * 1e9, r[4] * 1e9, r[5]) for r in rows])
+    out = sorted([(r[0], r[1] * 1e9, r[2] * 1e9, r[3] * 1e9, r[4] * 1e9, r[5]) for r in rows])
+    if out:  # keep every candle we saw, so stop-loss variants can be replayed on tonight's real data
+        try:
+            os.makedirs(os.path.join(DIR, "candles"), exist_ok=True)
+            fn = os.path.join(DIR, "candles", f"{ca}.json")
+            old = json.load(open(fn, encoding="utf-8")) if os.path.exists(fn) else {}
+            old.update({str(r[0]): [round(x, 2) for x in r[1:]] for r in out})
+            json.dump(old, open(fn, "w", encoding="utf-8"))
+        except Exception as e:
+            print("candle save error", e, flush=True)
+    return out
 
 
 def fee(w):
