@@ -2,6 +2,7 @@
 # Each run scans for ~28 minutes; a new run starts every 30 minutes. GitHub sometimes starts scheduled
 # runs late or skips one, so short gaps are possible. Runs never overlap (concurrency group).
 # Phone alerts go to the ntfy topic stored in the NTFY_TOPIC secret. Paper only: nothing is ever bought.
+# It also runs the overnight paper trader (paper.py): fake EUR 100, results in paper/PAPER.md.
 name: Memecoin scan
 
 on:
@@ -51,6 +52,8 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           RUN_MINUTES: ${{ inputs.minutes || '28' }}
+          PAPER: "1"                         # overnight paper trading (fake EUR 100), see paper.py
+          PAPER_END: "2026-11-30T05:00:00"   # 07:00 Riga
         run: python scanner.py
 
       - name: Save state and alerts
@@ -58,7 +61,7 @@ jobs:
         run: |
           git config user.name "memecoin-scanner"
           git config user.email "memecoin-scanner@users.noreply.github.com"
-          git add state ALERTS.md || true
+          git add state ALERTS.md paper || true
           git diff --cached --quiet && exit 0
           git commit -q -m "scan $(date -u +%F' '%H:%M)"
           for i in 1 2 3; do

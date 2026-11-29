@@ -18,6 +18,8 @@ What it can NOT see (check these yourself in Terminal before believing an alert)
 Usage: python -I scanner.py [hours=12]
 """
 import json, os, subprocess, sys, time, urllib.request, urllib.error
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import paper  # noqa: E402
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -314,17 +316,19 @@ def launch_check(mint):
     return info, fails
 
 
-def notify(title, text, url):
-    """Phone push via ntfy (if NTFY_TOPIC is set) + a Windows pop-up when running on the PC."""
+def notify(title, text, url, low=False):
+    """Phone push via ntfy (if NTFY_TOPIC is set) + a Windows pop-up when running on the PC.
+    low=True: quiet notification (paper trades at night), no Windows pop-up."""
     if NTFY_TOPIC:
         try:
             req = urllib.request.Request(f"https://ntfy.sh/{NTFY_TOPIC}", data=text.encode("utf-8"),
                                          headers={"Title": title.encode("ascii", "ignore").decode(), "Click": url,
-                                                  "Tags": "rotating_light,coin", "Priority": "high"})
+                                                  "Tags": "chart_with_upwards_trend" if low else "rotating_light,coin",
+                                                  "Priority": "low" if low else "high"})
             urllib.request.urlopen(req, timeout=20).read()
         except Exception as e:
             print("ntfy error", e, flush=True)
-    if os.name == "nt":
+    if os.name == "nt" and not low:
         toast(title, text, url)
 
 
@@ -390,6 +394,23 @@ def main():
     state = json.load(open(SEEN, encoding="utf-8")) if os.path.exists(SEEN) else \
         {"checked_at": {}, "alerts": [], "stats": {"checked": 0, "reasons": {}}}
     end = time.time() + HOURS * 3600
+    PAPER = os.environ.get("PAPER") == "1"
+    pstate = paper.load() if PAPER else None
+    last_p = [0.0]
+
+    def pstep(force=False):
+        """Manage paper trades every ~75 s, also in the middle of a long scan cycle."""
+        if not PAPER or (not force and time.time() - last_p[0] < 75):
+            return
+        last_p[0] = time.time()
+        try:
+            paper.step(pstate, get, notify, fmt)
+        except Exception as e:
+            print("paper error", repr(e), flush=True)
+        paper.save(pstate)
+        paper.write_note(pstate, fmt)
+        print(f"{now():%H:%M:%S} paper: cash {pstate['cash_sol'] or 0:.3f} SOL, open {len(pstate['open'])}, "
+              f"closed {len(pstate['closed'])}, watching {len(pstate['watch'])}", flush=True)
     while time.time() < end:
         cyc = time.time()
         try:
@@ -408,19 +429,30 @@ def main():
                 continue
             if p_info.get("live_mc"):
                 c["mc"] = p_info["live_mc"]
-            if p_fails:
+            # For alerts a coin that already dumped fails. For paper trading a 35-80% pullback IS the setup,
+            # so those still get the safety checks (a -90%+ rug like COALMAS does not).
+            dd = 1 - p_info["live_mc"] / p_info["high_15m"] if p_info.get("high_15m") else 0
+            paper_dip = PAPER and p_fails and all(f.startswith("already dumped") for f in p_fails) and dd <= 0.80
+            if p_fails and not paper_dip:
                 info, fails = {}, p_fails
             else:
                 info, fails = rug_checks(c)
                 time.sleep(2)
-            if info is not None and not fails:
+            rug_ok = info is not None and not fails
+            deep = []
+            if rug_ok:
                 f_info, f_fails = funding_check(info["owners"])
                 info.update(f_info)
-                fails += f_fails
-            if info is not None and not fails:
-                l_info, l_fails = launch_check(c["ca"])
-                info.update(l_info)
-                fails += l_fails
+                deep += f_fails
+                if not f_fails:
+                    l_info, l_fails = launch_check(c["ca"])
+                    info.update(l_info)
+                    deep += l_fails
+            if PAPER and rug_ok:
+                paper.add_candidate(pstate, c, info, deep)
+            if info is not None:
+                fails = (p_fails if paper_dip else []) + fails + deep
+            pstep()
             if fails == ["no RugCheck report"]:
                 continue
             n_new += 1
@@ -453,6 +485,7 @@ def main():
         # forget coins older than a day so the file stays small
         state["checked_at"] = {k: v for k, v in state["checked_at"].items() if time.time() - v < 86400}
         followups(state)
+        pstep(force=True)
         json.dump(state, open(SEEN, "w", encoding="utf-8"), ensure_ascii=False)
         save_watch()
         write_note(state)
@@ -460,7 +493,10 @@ def main():
         left = end - time.time()
         if left <= 0:
             break
-        time.sleep(min(left, max(10, CYCLE - (time.time() - cyc))))
+        wait_until = time.time() + min(left, max(10, CYCLE - (time.time() - cyc)))
+        while time.time() < wait_until:
+            time.sleep(min(30, max(1, wait_until - time.time())))
+            pstep()
 
 
 if __name__ == "__main__":
