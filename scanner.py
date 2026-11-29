@@ -50,7 +50,10 @@ RULES = {
     "funding_cluster_n": 4,        # >= 4 of top 15 first used inside one 10-minute window -> farm
     "funding_window_s": 600,
     "fresh_max": 6,                # > 6 of top 15 wallets first used in the last 24 h -> farm
-    "launch_bundle_max": 4,        # >= 4 other wallets buying in the launch block = bundle (8=D had 5)
+    "launch_bundle_max": 4,
+    "dumped_max_pct": 50,          # price already 50%+ below its 15-min high = a rug just happened (COALMAS)
+    "fast_bond_mc": 25_000,        # reaching ~bonding MC ...
+    "fast_bond_min": 3,            # ... within 3 minutes of launch = one-candle bundle launch (COALMAS: 1 min)        # >= 4 other wallets buying in the launch block = bundle (8=D had 5)
 }
 
 
@@ -164,6 +167,35 @@ def candidates():
                 out[ca] = {"ca": ca, "name": a["name"].split(" / ")[0], "mc": mc, "age": age, "stage": "migrated (trending)"}
     print(f"{now():%H:%M:%S} watching {len(WATCH)} new coins, {len(out)} in range", flush=True)
     return list(out.values())
+
+
+def price_check(c):
+    """Live price from GeckoTerminal 1-minute candles (DexScreener can lag minutes behind a rug).
+    Fails a coin that already dumped, or that went from launch to the bonding curve in a few minutes."""
+    pools = get(f"https://api.geckoterminal.com/api/v2/networks/solana/tokens/{c['ca']}/pools")
+    time.sleep(2.2)
+    candles = []
+    for p in (pools or {}).get("data", [])[:3]:
+        if p["relationships"]["dex"]["data"]["id"] not in ("pump-fun", "pumpswap"):
+            continue
+        o = get(f"https://api.geckoterminal.com/api/v2/networks/solana/pools/{p['attributes']['address']}"
+                f"/ohlcv/minute?aggregate=1&limit=60&currency=usd")
+        time.sleep(2.2)
+        candles += (o or {}).get("data", {}).get("attributes", {}).get("ohlcv_list", [])
+    if not candles:
+        return {}, ["no live price yet"]
+    candles.sort()
+    t_last, close = candles[-1][0], candles[-1][4] * 1e9
+    recent = [x for x in candles if x[0] >= t_last - 15 * 60]
+    hi = max(x[2] for x in recent) * 1e9
+    fails = []
+    if close < hi * (1 - RULES["dumped_max_pct"] / 100):
+        fails.append(f"already dumped {1 - close / hi:.0%} from its high in the last 15 min")
+    first = candles[0][0]
+    over = [x[0] for x in candles if x[2] * 1e9 >= RULES["fast_bond_mc"]]
+    if c["stage"].startswith("migrated") and over and over[0] - first < RULES["fast_bond_min"] * 60:
+        fails.append(f"bonded in {(over[0] - first) / 60:.0f} min (one-candle bundle launch)")
+    return {"live_mc": close, "high_15m": hi}, fails
 
 
 def rug_checks(c):
@@ -371,8 +403,16 @@ def main():
             if c["ca"] in alerted or time.time() - state["checked_at"].get(c["ca"], 0) < 600:
                 continue  # re-check a coin at most every 10 minutes
             state["checked_at"][c["ca"]] = time.time()
-            info, fails = rug_checks(c)
-            time.sleep(2)
+            p_info, p_fails = price_check(c)
+            if p_fails == ["no live price yet"]:
+                continue
+            if p_info.get("live_mc"):
+                c["mc"] = p_info["live_mc"]
+            if p_fails:
+                info, fails = {}, p_fails
+            else:
+                info, fails = rug_checks(c)
+                time.sleep(2)
             if info is not None and not fails:
                 f_info, f_fails = funding_check(info["owners"])
                 info.update(f_info)
