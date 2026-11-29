@@ -1,9 +1,11 @@
 """Overnight PAPER trader. Fake money only: nothing is ever bought, no wallet, no keys.
 
-Three fake accounts trade side by side on the same signals, each starting with EUR 100 of SOL:
-  A 10%          : 10% of balance per trade, max 3 open (our Memecoin Risk Rules)
-  B 50%          : 50% of balance per trade, max 2 open (owner's request, 2026-11-29)
-  C 50% strict   : 50% per trade, only coins that ALSO pass the funding + launch checks
+Three fake accounts (EUR 100 of SOL each, 10% of balance per trade) trade the same signals with different
+rules, to find what raises the WIN RATE (owner's goal 2026-11-29: from ~10% wins to 50%):
+  A Baseline     : stop -20%, half at +50% then break-even, rest at 2x, 60-min time stop
+  B Quick scalp  : stop -20%, everything out at +25%, 30-min time stop (Setuh's quick flips)
+  C Confirmed    : only fully-checked coins, entry needs 2 green candles with rising volume,
+                   out at +30% (break-even stop after +15%), 30-min time stop
 Goal EUR 500 (ok if not). The coins come from the scanner (passed live-price + RugCheck checks).
 Entries: Setuh's DIP40 and FLOOR on 1-minute candles. Exits: stop -20%, half at +50% then break-even,
 rest at 2x, 60-minute time stop. Each account learns from its own mistakes (see learn()).
@@ -27,9 +29,12 @@ P = {
     "fee_curve": 0.0125, "fee_amm": 0.003, "slip": 0.015, "prio_sol": 0.0001, "min_vol_3m": 150,
 }
 ACCOUNTS = {
-    "A 10%": {"size_pct": 0.10, "max_open": 3, "strict": False},
-    "B 50%": {"size_pct": 0.50, "max_open": 2, "strict": False},
-    "C 50% strict": {"size_pct": 0.50, "max_open": 2, "strict": True},
+    "A Baseline": {"size_pct": 0.10, "max_open": 3, "strict": False, "confirm": False,
+                   "stop": 0.20, "tp1": 0.50, "tp1_part": 0.5, "tp2": 1.00, "be_after": None, "time_stop_min": 60},
+    "B Quick scalp": {"size_pct": 0.10, "max_open": 3, "strict": False, "confirm": False,
+                      "stop": 0.20, "tp1": 0.25, "tp1_part": 1.0, "tp2": None, "be_after": None, "time_stop_min": 30},
+    "C Confirmed": {"size_pct": 0.10, "max_open": 3, "strict": True, "confirm": True,
+                    "stop": 0.20, "tp1": 0.30, "tp1_part": 1.0, "tp2": None, "be_after": 0.15, "time_stop_min": 30},
 }
 
 
@@ -45,12 +50,17 @@ def new_account():
 
 def load():
     s = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
-    if "accounts" not in s:  # first version had one account: it becomes "A 10%"
+    if "accounts" not in s:  # first version had one account: it becomes "A Baseline"
         old = {k: s[k] for k in ("cash_sol", "open", "closed", "equity_log", "learn") if k in s}
         s = {"sol_eur": s.get("sol_eur"), "start_sol": s.get("start_sol"), "watch": s.get("watch", {}),
              "accounts": {}, "summary_sent": False}
         if old.get("cash_sol") is not None:
-            s["accounts"]["A 10%"] = {**new_account(), **old}
+            s["accounts"]["A Baseline"] = {**new_account(), **old}
+    if "A 10%" in s["accounts"] and "A Baseline" not in s["accounts"]:
+        s["accounts"]["A Baseline"] = s["accounts"].pop("A 10%")
+    for name in [n for n in s["accounts"] if n not in ACCOUNTS]:
+        if not s["accounts"][name]["open"] and not s["accounts"][name]["closed"]:
+            del s["accounts"][name]  # the 50%-size test accounts (a misunderstanding), never traded
     for name in ACCOUNTS:
         s["accounts"].setdefault(name, new_account())
     for a in s["accounts"].values():  # trades saved by the first version
@@ -104,8 +114,9 @@ def fee(w):
     return P["fee_amm"] if w.get("dex") == "pumpswap" else P["fee_curve"]
 
 
-def setup_signal(cs):
-    """Setuh's entries on closed 1-minute candles -> (setup, entry_mc) or (None, reason)."""
+def setup_signal(cs, confirm=False):
+    """Setuh's entries on closed 1-minute candles -> (setup, entry_mc) or (None, reason).
+    confirm=True also needs the two last candles green with rising volume (fewer knife-catches)."""
     if len(cs) < 6:
         return None, "too few candles"
     closed = cs[:-1]
@@ -116,6 +127,8 @@ def setup_signal(cs):
         return None, "dead pool"
     d = 1 - close / hi
     green = close > last[1] and close > prev[4]
+    if confirm:
+        green = green and prev[4] > prev[1] and last[5] > prev[5]
     if hi >= 15_000 and 0.35 <= d <= 0.55 and green:
         return "DIP40", close
     if hi >= 20_000 and 0.55 < d <= 0.80:
@@ -152,7 +165,7 @@ def step(s, get, notify, fmt):
             a["cash_sol"] = s["start_sol"]
     if not s.get("started_msg"):
         s["started_msg"] = True
-        notify("Paper night: 3 accounts", f"A 10% / B 50% / C 50% strict, each fake EUR 100 = {s['start_sol']:.3f} SOL. Goal EUR 500.",
+        notify("Paper night: 3 accounts", f"Win-rate test: A Baseline / B Quick scalp / C Confirmed, each fake EUR 100 = {s['start_sol']:.3f} SOL.",
                "https://github.com/grasmanisatvars123/memecoin-scanner/blob/main/paper/PAPER.md", low=True)
 
     cache = {}
@@ -175,16 +188,22 @@ def step(s, get, notify, fmt):
                     continue
                 t["last_ts"] = ts
                 lab = f"{datetime.fromtimestamp(ts, timezone.utc):%H:%M}"
+                R = ACCOUNTS.get(name, ACCOUNTS["A Baseline"])
                 if l <= t["stop_mc"]:
                     px = min(o, t["stop_mc"])
-                    sell(a, t, t["left"], px, "gap through stop" if o < t["stop_mc"] * 0.9 else "stop", lab)
-                elif not t["tp1_done"] and h >= t["entry_mc"] * (1 + P["tp1"]):
-                    sell(a, t, t["left"] / 2, t["entry_mc"] * (1 + P["tp1"]), "half at +50%", lab)
+                    why = "gap through stop" if o < t["stop_mc"] * 0.9 else (
+                        "break-even stop" if t["stop_mc"] >= t["entry_mc"] else "stop")
+                    sell(a, t, t["left"], px, why, lab)
+                elif not t["tp1_done"] and h >= t["entry_mc"] * (1 + R["tp1"]):
+                    part = t["left"] * R["tp1_part"]
+                    sell(a, t, part, t["entry_mc"] * (1 + R["tp1"]), f"{R['tp1_part']:.0%} out at +{R['tp1']:.0%}", lab)
                     t["tp1_done"], t["stop_mc"] = True, t["entry_mc"]
-                elif h >= t["entry_mc"] * (1 + P["tp2"]):
-                    sell(a, t, t["left"], t["entry_mc"] * (1 + P["tp2"]), "target 2x", lab)
-                elif ts - t["entry_ts"] >= P["time_stop_min"] * 60:
-                    sell(a, t, t["left"], c, "time stop 60 min", lab)
+                elif R["tp2"] and h >= t["entry_mc"] * (1 + R["tp2"]):
+                    sell(a, t, t["left"], t["entry_mc"] * (1 + R["tp2"]), "target 2x", lab)
+                elif ts - t["entry_ts"] >= R["time_stop_min"] * 60:
+                    sell(a, t, t["left"], c, f"time stop {R['time_stop_min']} min", lab)
+                elif R["be_after"] and h >= t["entry_mc"] * (1 + R["be_after"]) and t["stop_mc"] < t["entry_mc"]:
+                    t["stop_mc"] = t["entry_mc"]  # protect: stop to break-even after +15%
                 if t["left"] <= 1e-9:
                     close_trade(s, name, a, t, notify)
                     break
@@ -209,12 +228,14 @@ def step(s, get, notify, fmt):
         cs = cs_for(ca, w)
         if not cs:
             continue
-        setup, px = setup_signal(cs)
-        w["last_check"] = px if not setup else setup
-        if not setup:
-            continue
-        entry = px * (1 + P["slip"])
+        sig = {False: setup_signal(cs, False), True: setup_signal(cs, True)}
+        w["last_check"] = sig[False][0] or sig[False][1]
+        bought = []
         for n in wanting:
+            setup, px = sig[ACCOUNTS[n]["confirm"]]
+            if not setup:
+                continue
+            entry = px * (1 + P["slip"])
             a = s["accounts"][n]
             if time.time() < a["learn"]["disabled_until"].get(setup, 0):
                 continue
@@ -227,12 +248,15 @@ def step(s, get, notify, fmt):
             t = {"ca": ca, "name": w["name"], "setup": setup, "deep_ok": w["deep_ok"], "deep_fails": w["deep_fails"],
                  "entry_ts": cs[-2][0], "last_ts": cs[-2][0], "entry_mc": entry, "entry_t": f"{now():%H:%M}",
                  "qty": size * (1 - fee(w)), "cost": size + P["prio_sol"], "dex": w.get("dex"),
-                 "stop_mc": entry * (1 - P["stop"]), "tp1_done": False, "left": 1.0, "proceeds": 0.0, "exits": [],
+                 "stop_mc": entry * (1 - ACCOUNTS[n]["stop"]), "tp1_done": False, "left": 1.0, "proceeds": 0.0, "exits": [],
                  "w": {k: w[k] for k in ("name", "pool", "dex", "pool_t") if k in w}}
             a["open"].append(t)
-        notify(f"Paper BUY {w['name']} ({setup})", f"{fmt(entry)} MC, stop {fmt(entry * (1 - P['stop']))}. Accounts: {', '.join(wanting)}. "
-               f"Deep checks: {'ok' if w['deep_ok'] else '; '.join(w['deep_fails'])[:70]}",
-               f"https://trade.padre.gg/trade/solana/{ca}", low=True)
+            bought.append((n, setup, entry))
+        if bought:
+            n0, setup, entry = bought[0]
+            notify(f"Paper BUY {w['name']} ({setup})", f"{fmt(entry)} MC. Accounts: {', '.join(b[0] for b in bought)}. "
+                   f"Deep checks: {'ok' if w['deep_ok'] else '; '.join(w['deep_fails'])[:70]}",
+                   f"https://trade.padre.gg/trade/solana/{ca}", low=True)
 
     for name, a in s["accounts"].items():
         a["equity_log"].append([f"{now():%H:%M}", round(eq_sol(a, last_mc), 4)])
@@ -285,16 +309,22 @@ def learn(s, a, t):
 def write_note(s, fmt):
     eur = s.get("sol_eur") or 0
     start = s.get("start_sol") or 1
-    L = ["# Paper night: EUR 100 → EUR 500? (fake money, 3 accounts)", "",
+    L = ["# Paper night: win-rate test (fake money, 3 accounts × EUR 100)", "",
+         "Goal: raise the win rate from ~10% towards 50%. Same coins and signals; each account has different entry/exit rules.", "",
          f"Updated {now():%Y-%m-%d %H:%M} UTC · night ends {P['night_end_utc'][11:16]} UTC · start EUR 100 = {start:.3f} SOL each", "",
-         "| Account | Size per trade | Balance | Trades | Wins | Open |", "|---|---|---|---|---|---|"]
+         "| Account | Rules | Balance | Trades | Win rate | Open |", "|---|---|---|---|---|---|"]
     for n, a in s["accounts"].items():
         e = eq_sol(a, {}) if a["cash_sol"] is not None else start
         w = sum(1 for x in a["closed"] if x["pnl_sol"] > 0)
-        L.append(f"| **{n}** | {ACCOUNTS[n]['size_pct']:.0%}{' (only fully checked coins)' if ACCOUNTS[n]['strict'] else ''} | "
-                 f"**EUR {e * eur:.2f}** ({e:.3f} SOL) | {len(a['closed'])} | {w} | {len(a['open'])} |")
-    L += ["", "Rules: stop −20%, half at +50% then break-even, rest at 2x, 60-min time stop, fees + slippage included. "
-          "Entries: DIP40 (35–55% pullback, first green candle), FLOOR (holding floor after a 55–80% nuke).", ""]
+        R = ACCOUNTS.get(n, {})
+        rules = (f"stop -{R.get('stop', 0):.0%}, {R.get('tp1_part', 0):.0%} out at +{R.get('tp1', 0):.0%}"
+                 + (", rest 2x" if R.get("tp2") else "") + f", {R.get('time_stop_min')}-min time stop"
+                 + (", only fully checked coins" if R.get("strict") else "")
+                 + (", 2 green candles + rising volume" if R.get("confirm") else ""))
+        wr = f"{w}/{len(a['closed'])} = {w / len(a['closed']):.0%}" if a["closed"] else "–"
+        L.append(f"| **{n}** | {rules} | **EUR {e * eur:.2f}** ({e:.3f} SOL) | {len(a['closed'])} | {wr} | {len(a['open'])} |")
+    L += ["", "All accounts: 10% of balance per trade, max 3 open, fees + slippage included. Entries: DIP40 (35-55% pullback, "
+          "green candle) and FLOOR (holding floor after a 55-80% nuke).", ""]
     for n, a in s["accounts"].items():
         L += [f"## {n}", "", "| Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |", "|---|---|---|---|---|---|---|"]
         rows = list(reversed(a["closed"] + a["open"]))
