@@ -1,0 +1,427 @@
+"""Memecoin scanner: keeps checking new pump.fun coins against our checklist and sends a phone
+notification (ntfy) when one passes. Runs in GitHub Actions (cloud) or on the PC.
+Paper / learning only: it never buys anything and holds no keys or wallets.
+
+Every cycle (~2 min):
+  1. GeckoTerminal: pump.fun coins in the "final stretch" (MC $8k-$70k, < 45 min old)
+     and freshly migrated PumpSwap coins (MC >= $30k, < 3 h old).
+  2. RugCheck report for each candidate: mint/freeze, dev holding, top holders, insiders,
+     the dev's earlier coins.
+  3. Coins that pass step 2 get the slow check: when were the top-15 holders' wallets first used?
+     (Many wallets first used in the same 10 minutes = one person's wallet farm. This caught "House".)
+  4. Pass -> Windows pop-up (click it to open the coin in Terminal), a row in
+     06 Memecoins/Scanner Alerts.md, and the coin is added to the overnight Coin Tracker.
+
+What it can NOT see (check these yourself in Terminal before believing an alert):
+  Terminal's "Bundles %", reused image count, "Bundler" tags in live trades, the community/narrative.
+
+Usage: python -I scanner.py [hours=12]
+"""
+import json, os, subprocess, sys, time, urllib.request, urllib.error
+from datetime import datetime, timezone
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+CLOUD = os.environ.get("GITHUB_ACTIONS") == "true" or os.environ.get("SCANNER_CLOUD") == "1"
+if CLOUD:  # inside the memecoin-scanner repo
+    NOTE = os.path.join(HERE, "ALERTS.md")
+    SEEN = os.path.join(HERE, "state", "seen.json")
+    WATCH_FILE = os.path.join(HERE, "state", "watch.json")
+    TRACK = None
+else:      # inside the Obsidian vault (05 Bot/memecoin_bt)
+    VAULT = os.path.abspath(os.path.join(HERE, "..", ".."))
+    NOTE = os.path.join(VAULT, "06 Memecoins", "Scanner Alerts.md")
+    SEEN = os.path.join(HERE, "scanner_seen.json")
+    WATCH_FILE = os.path.join(HERE, "scanner_watch.json")
+    TRACK = os.path.join(HERE, "tracker_coins.json")
+NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
+HOURS = float(os.environ.get("RUN_MINUTES", 0)) / 60 or (float(sys.argv[1]) if len(sys.argv) > 1 else 12)
+CYCLE = 120
+
+RULES = {
+    "final_mc_min": 8_000, "final_mc_max": 70_000, "final_age_max_min": 45,
+    "mig_mc_min": 30_000, "mig_age_max_min": 180,
+    "dev_max_pct": 5.0,            # Setuh: dev holding <= 5%
+    "holder_max_pct": 4.0,         # Setuh Day 2: no single holder > 4% (pools excluded)
+    "top10_max_pct": 30.0,         # our rule: top 10 <= 30%
+    "insider_max_pct": 10.0,       # insider-flagged top holders together
+    "insider_graph_max": 5,        # RugCheck insider-network wallets
+    "holders_min": 100,
+    "dev_coins_max": 25,           # serial launcher (BEACHHOUSE dev had 708)
+    "funding_cluster_n": 4,        # >= 4 of top 15 first used inside one 10-minute window -> farm
+    "funding_window_s": 600,
+    "fresh_max": 6,                # > 6 of top 15 wallets first used in the last 24 h -> farm
+    "launch_bundle_max": 4,        # >= 4 other wallets buying in the launch block = bundle (8=D had 5)
+}
+
+
+def get(url, tries=4):
+    for k in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 404 or (e.code == 400 and k >= 1):
+                return None  # RugCheck sometimes answers 400 once, then works
+            time.sleep(8 * (k + 1))
+        except Exception:
+            time.sleep(5 * (k + 1))
+    return None
+
+
+def rpc(method, params):
+    body = json.dumps({"jsonrpc": "2.0", "id": 1, "method": method, "params": params}).encode()
+    for k in range(4):
+        try:
+            req = urllib.request.Request("https://api.mainnet-beta.solana.com", data=body,
+                                         headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r).get("result")
+        except Exception:
+            time.sleep(4 * (k + 1))
+    return None
+
+
+def now():
+    return datetime.now(timezone.utc)
+
+
+def age_min(iso):
+    return (now() - datetime.fromisoformat(iso.replace("Z", "+00:00"))).total_seconds() / 60
+
+
+WATCH = {}  # every new pump.fun coin seen in the last 45 min: ca -> (created_iso, name)
+
+
+def load_watch():
+    try:
+        WATCH.update({k: tuple(v) for k, v in json.load(open(WATCH_FILE, encoding="utf-8")).items()})
+    except Exception:
+        pass
+
+
+def save_watch():
+    os.makedirs(os.path.dirname(WATCH_FILE), exist_ok=True)
+    json.dump(WATCH, open(WATCH_FILE, "w", encoding="utf-8"))
+
+
+def followups(state):
+    """What happened to each passed coin 15 min / 1 h / 4 h / 24 h after the alert (paper result)."""
+    for a in state["alerts"]:
+        ts = a.get("ts")
+        if not ts:
+            continue
+        a.setdefault("after", {})
+        for label, mins in (("15m", 15), ("1h", 60), ("4h", 240), ("24h", 1440)):
+            if label in a["after"] or time.time() - ts < mins * 60 or time.time() - ts > mins * 60 + 7200:
+                continue
+            t = get(f"https://api.geckoterminal.com/api/v2/networks/solana/tokens/{a['ca']}")
+            time.sleep(2.2)
+            if t:
+                at = t["data"]["attributes"]
+                mc = at.get("market_cap_usd") or at.get("fdv_usd")
+                if mc:
+                    a["after"][label] = float(mc)
+
+
+def candidates():
+    out = {}
+    # 1) record every new pump.fun launch (~38 per minute; 6 pages cover ~2.5 minutes)
+    for page in range(1, 7):
+        d = get(f"https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page={page}")
+        time.sleep(2.2)
+        for p in (d or {}).get("data", []):
+            if p["relationships"]["dex"]["data"]["id"] != "pump-fun":
+                continue
+            ca = p["relationships"]["base_token"]["data"]["id"].split("_", 1)[1]
+            WATCH.setdefault(ca, (p["attributes"]["pool_created_at"], p["attributes"]["name"].split(" / ")[0]))
+    for ca in [k for k, (created, _) in WATCH.items() if age_min(created) > RULES["final_age_max_min"]]:
+        del WATCH[ca]
+    # 2) market cap of all watched coins via DexScreener (30 per request)
+    cas = list(WATCH)
+    for i in range(0, len(cas), 30):
+        data = get("https://api.dexscreener.com/tokens/v1/solana/" + ",".join(cas[i:i + 30])) or []
+        time.sleep(0.3)
+        for p in data:
+            ca = p["baseToken"]["address"]
+            mc = float(p.get("marketCap") or p.get("fdv") or 0)
+            if ca in WATCH and RULES["final_mc_min"] <= mc <= RULES["final_mc_max"]:
+                created, name = WATCH[ca]
+                stage = "migrated" if p.get("dexId") == "pumpswap" else "final stretch"
+                out[ca] = {"ca": ca, "name": p["baseToken"].get("symbol") or name, "mc": mc, "age": age_min(created), "stage": stage}
+    # 3) freshly migrated coins that are trending
+    for page in (1, 2):
+        d = get(f"https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page={page}")
+        time.sleep(2.2)
+        for p in (d or {}).get("data", []):
+            if p["relationships"]["dex"]["data"]["id"] not in ("pumpswap", "pump-fun"):
+                continue
+            a = p["attributes"]
+            mc = float(a.get("market_cap_usd") or a.get("fdv_usd") or 0)
+            age = age_min(a["pool_created_at"])
+            ca = p["relationships"]["base_token"]["data"]["id"].split("_", 1)[1]
+            if mc >= RULES["mig_mc_min"] and age <= RULES["mig_age_max_min"]:
+                out[ca] = {"ca": ca, "name": a["name"].split(" / ")[0], "mc": mc, "age": age, "stage": "migrated (trending)"}
+    print(f"{now():%H:%M:%S} watching {len(WATCH)} new coins, {len(out)} in range", flush=True)
+    return list(out.values())
+
+
+def rug_checks(c):
+    r = get(f"https://api.rugcheck.xyz/v1/tokens/{c['ca']}/report")
+    if not r:
+        return None, ["no RugCheck report"]
+    if len(r.get("topHolders") or []) < 5 or (r.get("totalHolders") or 0) < 20:
+        return None, ["no RugCheck report"]  # data not ready yet for a brand-new coin: try again in 10 min
+    fails, info = [], {}
+    supply = float((r.get("token") or {}).get("supply") or 0) or 1
+    if r.get("mintAuthority") or (r.get("token") or {}).get("mintAuthority"):
+        fails.append("mint authority not revoked")
+    if r.get("freezeAuthority") or (r.get("token") or {}).get("freezeAuthority"):
+        fails.append("freeze authority not revoked")
+    if r.get("rugged"):
+        fails.append("RugCheck: rugged")
+    for rk in r.get("risks") or []:
+        if rk.get("level") == "danger":
+            fails.append(f"RugCheck danger: {rk.get('name')}")
+    dev = float(r.get("creatorBalance") or 0) / supply * 100
+    info["dev"] = dev
+    if dev > RULES["dev_max_pct"]:
+        fails.append(f"dev holds {dev:.1f}%")
+    pools = set((r.get("knownAccounts") or {}).keys())
+    for m in r.get("markets") or []:
+        pools |= {m.get("pubkey"), m.get("liquidityA"), m.get("liquidityB")}
+    holders = [h for h in (r.get("topHolders") or []) if h.get("owner") not in pools and h.get("address") not in pools]
+    top10 = sum(h.get("pct", 0) for h in holders[:10])
+    biggest = max([h.get("pct", 0) for h in holders] or [0])
+    insiders = sum(h.get("pct", 0) for h in holders if h.get("insider"))
+    info.update(top10=top10, biggest=biggest, insiders=insiders, holders=r.get("totalHolders") or 0,
+                graph=r.get("graphInsidersDetected") or 0, owners=[h.get("owner") for h in holders[:15]])
+    if biggest > RULES["holder_max_pct"]:
+        fails.append(f"a holder has {biggest:.1f}%")
+    if top10 > RULES["top10_max_pct"]:
+        fails.append(f"top 10 hold {top10:.0f}%")
+    if insiders > RULES["insider_max_pct"]:
+        fails.append(f"insiders {insiders:.0f}%")
+    if info["graph"] > RULES["insider_graph_max"]:
+        fails.append(f"{info['graph']} insider-network wallets")
+    if info["holders"] < RULES["holders_min"]:
+        fails.append(f"only {info['holders']} holders")
+    dev_coins = r.get("creatorTokens") or []
+    info["dev_coins"] = len(dev_coins)
+    info["dev_best"] = max([float(t.get("marketCap") or 0) for t in dev_coins] or [0])
+    if len(dev_coins) > RULES["dev_coins_max"]:
+        fails.append(f"serial dev ({len(dev_coins)} coins)")
+    return info, fails
+
+
+def funding_check(owners):
+    firsts = []
+    for o in owners:
+        if not o:
+            continue
+        sigs = rpc("getSignaturesForAddress", [o, {"limit": 1000}]) or []
+        if sigs and len(sigs) < 1000 and sigs[-1].get("blockTime"):
+            firsts.append(sigs[-1]["blockTime"])  # first ever activity = when the wallet was funded
+        time.sleep(0.4)
+    t = time.time()
+    fresh = sum(1 for f in firsts if t - f < 86400)
+    firsts.sort()
+    cluster = 0
+    for i in range(len(firsts)):
+        j = i
+        while j < len(firsts) and firsts[j] - firsts[i] <= RULES["funding_window_s"]:
+            j += 1
+        cluster = max(cluster, j - i)
+    fails = []
+    if cluster >= RULES["funding_cluster_n"]:
+        fails.append(f"{cluster} top wallets first used in the same 10 min (wallet farm)")
+    if fresh > RULES["fresh_max"]:
+        fails.append(f"{fresh} of top 15 wallets are < 24h old")
+    return {"cluster": cluster, "fresh": fresh, "checked": len(firsts)}, fails
+
+
+def launch_check(mint):
+    """Read the coin's first transactions straight from Solana:
+    - who launched it (the real dev wallet) and how busy that wallet is (serial launcher?)
+    - how many different wallets bought in the launch block or the next one (a launch bundle)."""
+    sigs, before = [], None
+    for _ in range(8):
+        p = {"limit": 1000}
+        if before:
+            p["before"] = before
+        r = rpc("getSignaturesForAddress", [mint, p]) or []
+        sigs += r
+        if len(r) < 1000:
+            break
+        before = r[-1]["signature"]
+        time.sleep(0.4)
+    else:
+        return {"launch": "not checked (too many trades)"}, []
+    if not sigs:
+        return {"launch": "not checked"}, []
+    oldest = sorted(sigs, key=lambda x: x["slot"])[:40]
+    s0 = oldest[0]["slot"]
+    signers = []
+    for x in [x for x in oldest if x["slot"] <= s0 + 1 and not x.get("err")]:
+        tx = rpc("getTransaction", [x["signature"], {"encoding": "json", "maxSupportedTransactionVersion": 0}])
+        time.sleep(0.35)
+        if tx:
+            signers.append(tx["transaction"]["message"]["accountKeys"][0])
+    if not signers:
+        return {"launch": "not checked"}, []
+    dev = signers[0]
+    bundle = len(set(signers[1:]) - {dev})
+    dev_txs = len(rpc("getSignaturesForAddress", [dev, {"limit": 1000}]) or [])
+    info = {"launch": f"{bundle} wallets in launch block, dev wallet {dev_txs}{'+' if dev_txs >= 1000 else ''} txs",
+            "bundle_wallets": bundle, "dev_txs": dev_txs}
+    fails = []
+    if bundle >= RULES["launch_bundle_max"]:
+        fails.append(f"{bundle} wallets bought in the launch block (bundle)")
+    if dev_txs >= 1000:
+        fails.append("dev wallet has 1000+ transactions (serial launcher)")
+    return info, fails
+
+
+def notify(title, text, url):
+    """Phone push via ntfy (if NTFY_TOPIC is set) + a Windows pop-up when running on the PC."""
+    if NTFY_TOPIC:
+        try:
+            req = urllib.request.Request(f"https://ntfy.sh/{NTFY_TOPIC}", data=text.encode("utf-8"),
+                                         headers={"Title": title.encode("ascii", "ignore").decode(), "Click": url,
+                                                  "Tags": "rotating_light,coin", "Priority": "high"})
+            urllib.request.urlopen(req, timeout=20).read()
+        except Exception as e:
+            print("ntfy error", e, flush=True)
+    if os.name == "nt":
+        toast(title, text, url)
+
+
+def toast(title, text, url):
+    xml = (f'<toast launch="{url}" activationType="protocol"><visual><binding template="ToastGeneric">'
+           f'<text>{title}</text><text>{text}</text></binding></visual>'
+           f'<audio src="ms-winsoundevent:Notification.Looping.Alarm2"/></toast>').replace("'", "")
+    ps = ("[Windows.UI.Notifications.ToastNotificationManager, Windows.UI.Notifications, ContentType = WindowsRuntime] | Out-Null;"
+          "[Windows.Data.Xml.Dom.XmlDocument, Windows.Data.Xml.Dom.XmlDocument, ContentType = WindowsRuntime] | Out-Null;"
+          "$d = New-Object Windows.Data.Xml.Dom.XmlDocument; $d.LoadXml('" + xml + "');"
+          "[Windows.UI.Notifications.ToastNotificationManager]::CreateToastNotifier("
+          "'{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\\WindowsPowerShell\\v1.0\\powershell.exe')"
+          ".Show([Windows.UI.Notifications.ToastNotification]::new($d))")
+    subprocess.run(["powershell", "-NoProfile", "-Command", ps], capture_output=True, timeout=30)
+
+
+def fmt(x):
+    return f"${x/1e6:.2f}M" if x >= 1e6 else f"${x/1e3:.1f}k"
+
+
+def after(a):
+    out = []
+    for label in ("15m", "1h", "4h", "24h"):
+        v = (a.get("after") or {}).get(label)
+        out.append(f"{v / a['mc'] - 1:+.0%}" if v else "…")
+    return " / ".join(out)
+
+
+def write_note(state):
+    alerts = state["alerts"]
+    stats = state["stats"]
+    lines = ["---", "tags: [memecoin, scanner, paper]", f"updated: {now():%Y-%m-%d %H:%M} UTC", "---",
+             "# Scanner Alerts (paper: nothing is bought)", "",
+             "Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the "
+             "scanner can't see: **Bundles %**, reused image count, \"Bundler\" tags in the live trades, and the community/narrative "
+             "([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.", "",
+             f"Last scan: **{now():%Y-%m-%d %H:%M} UTC** · checked so far: {stats['checked']} coins · passed: {len(alerts)}", "",
+             "| Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |",
+             "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    for a in reversed(alerts):
+        lines.append(f"| {a['t']} | {a['name']} | {a['stage']} | {fmt(a['mc'])} | {a['holders']} | {a['dev']:.1f}% | {a['biggest']:.1f}% | "
+                     f"{a['top10']:.0f}% | {a['insiders']:.0f}% | {a.get('launch','–')} | "
+                     f"cluster {a['cluster']}, fresh {a['fresh']}/{a['checked']} | {after(a)} | [Terminal](https://trade.padre.gg/trade/solana/{a['ca']}) |")
+    if not alerts:
+        lines.append("| – | nothing has passed yet | | | | | | | | | | | |")
+    lines += ["", "## Why coins failed (all scans so far)", "", "| Reason | Coins |", "|---|---|"]
+    for reason, n in sorted(stats["reasons"].items(), key=lambda x: -x[1])[:15]:
+        lines.append(f"| {reason} | {n} |")
+    lines += ["", "Passed coins are also followed in [[Coin Tracker]]. Script: `05 Bot/memecoin_bt/scanner.py`.",
+              "", "Back to [[Memecoin Home]]", ""]
+    with open(NOTE, "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(lines))
+
+
+def reason_key(r):
+    import re
+    return re.sub(r"[\d.]+", "N", r)
+
+
+def main():
+    os.makedirs(os.path.dirname(SEEN), exist_ok=True)
+    load_watch()
+    state = json.load(open(SEEN, encoding="utf-8")) if os.path.exists(SEEN) else \
+        {"checked_at": {}, "alerts": [], "stats": {"checked": 0, "reasons": {}}}
+    end = time.time() + HOURS * 3600
+    while time.time() < end:
+        cyc = time.time()
+        try:
+            cands = candidates()
+        except Exception as e:
+            print("candidates error", e, flush=True)
+            cands = []
+        alerted = {a["ca"] for a in state["alerts"]}
+        n_new = 0
+        for c in cands:
+            if c["ca"] in alerted or time.time() - state["checked_at"].get(c["ca"], 0) < 600:
+                continue  # re-check a coin at most every 10 minutes
+            state["checked_at"][c["ca"]] = time.time()
+            info, fails = rug_checks(c)
+            time.sleep(2)
+            if info is not None and not fails:
+                f_info, f_fails = funding_check(info["owners"])
+                info.update(f_info)
+                fails += f_fails
+            if info is not None and not fails:
+                l_info, l_fails = launch_check(c["ca"])
+                info.update(l_info)
+                fails += l_fails
+            if fails == ["no RugCheck report"]:
+                continue
+            n_new += 1
+            state["stats"]["checked"] += 1
+            for r in fails:
+                k = reason_key(r)
+                state["stats"]["reasons"][k] = state["stats"]["reasons"].get(k, 0) + 1
+            print(f"{now():%H:%M:%S} {c['name'][:18]:18s} {c['stage']:13s} {fmt(c['mc']):>8s} -> "
+                  f"{'PASS' if not fails else 'fail: ' + '; '.join(fails[:3])}", flush=True)
+            if not fails:
+                a = {**{k: v for k, v in info.items() if k != "owners"}, **c, "t": f"{now():%m-%d %H:%M}"}
+                state["alerts"].append(a)
+                a["ts"] = time.time()
+                notify(f"Coin passed: {c['name']} ({fmt(c['mc'])})",
+                      f"{c['stage']} - dev {info['dev']:.1f}%, top10 {info['top10']:.0f}%, {info['holders']} holders, {info.get('launch','')}. "
+                      f"Click to open in Terminal and check Bundles %.",
+                      f"https://trade.padre.gg/trade/solana/{c['ca']}")
+                try:
+                    if not TRACK:
+                        raise StopIteration
+                    coins = json.load(open(TRACK, encoding="utf-8"))
+                    if all(x["ca"] != c["ca"] for x in coins):
+                        coins.append({"name": c["name"], "ca": c["ca"], "verdict": "✅ scanner pass",
+                                      "checked": now().strftime("%Y-%m-%dT%H:%M:%S"), "check_mc": round(c["mc"])})
+                        json.dump(coins, open(TRACK, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+                except StopIteration:
+                    pass
+                except Exception as e:
+                    print("tracker add error", e, flush=True)
+        # forget coins older than a day so the file stays small
+        state["checked_at"] = {k: v for k, v in state["checked_at"].items() if time.time() - v < 86400}
+        followups(state)
+        json.dump(state, open(SEEN, "w", encoding="utf-8"), ensure_ascii=False)
+        save_watch()
+        write_note(state)
+        print(f"{now():%H:%M:%S} cycle: {len(cands)} candidates, {n_new} newly checked, {len(state['alerts'])} alerts total", flush=True)
+        left = end - time.time()
+        if left <= 0:
+            break
+        time.sleep(min(left, max(10, CYCLE - (time.time() - cyc))))
+
+
+if __name__ == "__main__":
+    main()

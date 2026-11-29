@@ -1,0 +1,69 @@
+# Runs the memecoin scanner in the cloud around the clock (the owner's computer can be off).
+# Each run scans for ~28 minutes; a new run starts every 30 minutes. GitHub sometimes starts scheduled
+# runs late or skips one, so short gaps are possible. Runs never overlap (concurrency group).
+# Phone alerts go to the ntfy topic stored in the NTFY_TOPIC secret. Paper only: nothing is ever bought.
+name: Memecoin scan
+
+on:
+  schedule:
+    - cron: "2,32 * * * *"
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "How many minutes to scan"
+        default: "28"
+      test_message:
+        description: "Only send a test notification to the phone"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: memecoin-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test notification
+        if: ${{ inputs.test_message }}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          curl -s -H "Title: Memecoin scanner test" -H "Tags: white_check_mark" \
+            -d "Phone alerts work. You'll get a message like this when a coin passes every check." \
+            "https://ntfy.sh/$NTFY_TOPIC" > /dev/null && echo "sent"
+
+      - name: Scan
+        if: ${{ !inputs.test_message }}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_MINUTES: ${{ inputs.minutes || '28' }}
+        run: python scanner.py
+
+      - name: Save state and alerts
+        if: ${{ always() && !inputs.test_message }}
+        run: |
+          git config user.name "memecoin-scanner"
+          git config user.email "memecoin-scanner@users.noreply.github.com"
+          git add state ALERTS.md || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "scan $(date -u +%F' '%H:%M)"
+          for i in 1 2 3; do
+            git pull -q --rebase -X theirs || git rebase --abort
+            git push -q && exit 0
+            sleep 5
+          done
+          exit 1
