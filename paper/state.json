@@ -2,48 +2,6 @@
  "sol_eur": 64.9,
  "start_sol": 1.5408320493066254,
  "watch": {
-  "J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb": {
-   "name": "RETIRE",
-   "stage": "final stretch",
-   "since": 1795988020.0091932,
-   "mc0": 17327.805628877904,
-   "deep_ok": true,
-   "deep_fails": [],
-   "holders": 467,
-   "top10": 26.0849945723353,
-   "pool": "AnBuU7jF71seNqcxpFBahkhw3fByrvLYLQeZu1aVVbFZ",
-   "dex": "pumpswap",
-   "pool_t": 1795992888.4806285,
-   "last_check": "waiting (drawdown 83%)"
-  },
-  "56kweATVXoR9WMkvnxoFVXUwebyTZXutEqCtPkaH3wqV": {
-   "name": "4CHN",
-   "stage": "final stretch",
-   "since": 1795988485.278722,
-   "mc0": 11292.64218472846,
-   "deep_ok": true,
-   "deep_fails": [],
-   "holders": 288,
-   "top10": 19.5504129054315,
-   "pool": "2qSNnCTDBWZmJhK4wDuXWca5E7NtC2ffXYrxJgPS6xgS",
-   "dex": "pump-fun",
-   "pool_t": 1795992583.2481356,
-   "last_check": "dead pool"
-  },
-  "GNXEHT7TWkk9S8eX9migZW37DCCB8QujHLDqYdbqpump": {
-   "name": "lean",
-   "stage": "final stretch",
-   "since": 1795988801.3627841,
-   "mc0": 34463.146757980954,
-   "deep_ok": true,
-   "deep_fails": [],
-   "holders": 1003,
-   "top10": 11.661345129578063,
-   "pool": "GNRQJRMFkGjyeEHqpTMk9Rov7BsTHCQERBnHLRi6UqBM",
-   "dex": "pumpswap",
-   "pool_t": 1795992895.6338623,
-   "last_check": "dead pool"
-  },
   "Hkrnq7M6N88nERmZifyd1esEcjAjon8oTFqCq43gpump": {
    "name": "Q3329",
    "stage": "final stretch",
@@ -55,14 +13,67 @@
    ],
    "pool": "4P8Wi2zZkPXbUdy5ZhQVCh6qskiyVkwd6apdeMkRLbda",
    "dex": "pump-fun",
-   "pool_t": 1795992606.289296,
+   "pool_t": 1795994787.392261,
    "last_check": "dead pool"
+  },
+  "4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump": {
+   "name": "fuck",
+   "stage": "migrated",
+   "since": 1795993584.68754,
+   "mc0": 56599.30292495054,
+   "deep_ok": true,
+   "deep_fails": [],
+   "pool": "BBULBhUk1LnhhRndzYrDRh4ru1Gqw6hC4XEgGfT1SC5j",
+   "dex": "pumpswap",
+   "pool_t": 1795994967.2912836,
+   "last_check": "DIP40"
+  },
+  "AQYLLoqnGJq866saCpsWLAYaijEidJnWNNNWo6Vypump": {
+   "name": "Sigma",
+   "stage": "final stretch",
+   "since": 1795994307.7216208,
+   "mc0": 6261.132913791787,
+   "deep_ok": false,
+   "deep_fails": [
+    "5 wallets bought in the launch block (bundle)",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": "AbSaU8CocVUoy2rFvppicwhvQZLSZN2bde45hSZN9iSQ",
+   "dex": "pump-fun",
+   "pool_t": 1795994996.0983787,
+   "last_check": "waiting (drawdown 76%)"
   }
  },
  "accounts": {
   "A Baseline": {
-   "cash_sol": 1.5072334668721108,
-   "open": [],
+   "cash_sol": 1.3564101201848997,
+   "open": [
+    {
+     "ca": "4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump",
+     "name": "fuck",
+     "setup": "DIP40",
+     "deep_ok": true,
+     "deep_fails": [],
+     "entry_ts": 1795994820,
+     "last_ts": 1795994820,
+     "entry_mc": 89092.67400487886,
+     "entry_t": "23:29",
+     "qty": 0.15027117664714948,
+     "cost": 0.1508233466872111,
+     "dex": "pumpswap",
+     "stop_mc": 71274.13920390309,
+     "tp1_done": false,
+     "left": 1.0,
+     "proceeds": 0.0,
+     "exits": [],
+     "w": {
+      "name": "fuck",
+      "pool": "BBULBhUk1LnhhRndzYrDRh4ru1Gqw6hC4XEgGfT1SC5j",
+      "dex": "pumpswap",
+      "pool_t": 1795994967.2912836
+     }
+    }
+   ],
    "closed": [
     {
      "ca": "J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb",
@@ -249,6 +260,54 @@
     [
      "22:58",
      1.5072
+    ],
+    [
+     "23:01",
+     1.5072
+    ],
+    [
+     "23:02",
+     1.5072
+    ],
+    [
+     "23:07",
+     1.5072
+    ],
+    [
+     "23:10",
+     1.5072
+    ],
+    [
+     "23:12",
+     1.5072
+    ],
+    [
+     "23:15",
+     1.5072
+    ],
+    [
+     "23:18",
+     1.5072
+    ],
+    [
+     "23:19",
+     1.5072
+    ],
+    [
+     "23:22",
+     1.5072
+    ],
+    [
+     "23:26",
+     1.5072
+    ],
+    [
+     "23:28",
+     1.5072
+    ],
+    [
+     "23:30",
+     1.5067
     ]
    ],
    "learn": {
@@ -260,8 +319,34 @@
    }
   },
   "B Quick scalp": {
-   "cash_sol": 1.5072334668721108,
-   "open": [],
+   "cash_sol": 1.3564101201848997,
+   "open": [
+    {
+     "ca": "4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump",
+     "name": "fuck",
+     "setup": "DIP40",
+     "deep_ok": true,
+     "deep_fails": [],
+     "entry_ts": 1795994820,
+     "last_ts": 1795994820,
+     "entry_mc": 89092.67400487886,
+     "entry_t": "23:29",
+     "qty": 0.15027117664714948,
+     "cost": 0.1508233466872111,
+     "dex": "pumpswap",
+     "stop_mc": 71274.13920390309,
+     "tp1_done": false,
+     "left": 1.0,
+     "proceeds": 0.0,
+     "exits": [],
+     "w": {
+      "name": "fuck",
+      "pool": "BBULBhUk1LnhhRndzYrDRh4ru1Gqw6hC4XEgGfT1SC5j",
+      "dex": "pumpswap",
+      "pool_t": 1795994967.2912836
+     }
+    }
+   ],
    "closed": [
     {
      "ca": "J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb",
@@ -340,6 +425,54 @@
     [
      "22:58",
      1.5072
+    ],
+    [
+     "23:01",
+     1.5072
+    ],
+    [
+     "23:02",
+     1.5072
+    ],
+    [
+     "23:07",
+     1.5072
+    ],
+    [
+     "23:10",
+     1.5072
+    ],
+    [
+     "23:12",
+     1.5072
+    ],
+    [
+     "23:15",
+     1.5072
+    ],
+    [
+     "23:18",
+     1.5072
+    ],
+    [
+     "23:19",
+     1.5072
+    ],
+    [
+     "23:22",
+     1.5072
+    ],
+    [
+     "23:26",
+     1.5072
+    ],
+    [
+     "23:28",
+     1.5072
+    ],
+    [
+     "23:30",
+     1.5067
     ]
    ],
    "learn": {
@@ -401,6 +534,54 @@
     ],
     [
      "22:58",
+     1.5408
+    ],
+    [
+     "23:01",
+     1.5408
+    ],
+    [
+     "23:02",
+     1.5408
+    ],
+    [
+     "23:07",
+     1.5408
+    ],
+    [
+     "23:10",
+     1.5408
+    ],
+    [
+     "23:12",
+     1.5408
+    ],
+    [
+     "23:15",
+     1.5408
+    ],
+    [
+     "23:18",
+     1.5408
+    ],
+    [
+     "23:19",
+     1.5408
+    ],
+    [
+     "23:22",
+     1.5408
+    ],
+    [
+     "23:26",
+     1.5408
+    ],
+    [
+     "23:28",
+     1.5408
+    ],
+    [
+     "23:30",
      1.5408
     ]
    ],

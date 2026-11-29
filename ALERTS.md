@@ -1,15 +1,16 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-11-29 22:58 UTC
+updated: 2026-11-29 23:30 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-11-29 22:58 UTC** · checked so far: 16 coins · passed: 4
+Last scan: **2026-11-29 23:30 UTC** · checked so far: 22 coins · passed: 5
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 11-29 23:07 | fuck | migrated | $56.6k | 1878 | 0.0% | 2.9% | 19% | 0% | not checked (too many trades) | cluster 1, fresh 0/2 | +71% / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump) |
 | 11-29 21:46 | lean | final stretch | $34.5k | 1003 | 0.0% | 1.8% | 12% | 0% | not checked (too many trades) | cluster 3, fresh 0/11 | -96% / -96% / … / … | [Terminal](https://trade.padre.gg/trade/solana/GNXEHT7TWkk9S8eX9migZW37DCCB8QujHLDqYdbqpump) |
 | 11-29 21:41 | 4CHN | final stretch | $11.3k | 288 | 0.0% | 3.4% | 20% | 0% | not checked (too many trades) | cluster 1, fresh 2/4 | -81% / -81% / … / … | [Terminal](https://trade.padre.gg/trade/solana/56kweATVXoR9WMkvnxoFVXUwebyTZXutEqCtPkaH3wqV) |
 | 11-29 21:33 | RETIRE | final stretch | $17.3k | 467 | 0.0% | 3.5% | 26% | 0% | not checked (too many trades) | cluster 1, fresh 1/1 | -65% / -71% / … / … | [Terminal](https://trade.padre.gg/trade/solana/J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb) |
@@ -19,13 +20,19 @@ Last scan: **2026-11-29 22:58 UTC** · checked so far: 16 coins · passed: 4
 
 | Reason | Coins |
 |---|---|
-| already dumped N% from its high in the last N min | 7 |
-| a holder has N% | 3 |
-| RugCheck danger: Creator history of rugged tokens | 2 |
+| already dumped N% from its high in the last N min | 10 |
+| a holder has N% | 5 |
+| RugCheck danger: Creator history of rugged tokens | 3 |
 | serial dev (N coins) | 2 |
 | bonded in N min (one-candle bundle launch) | 2 |
-| only N holders | 1 |
-| dev wallet has N+ transactions (serial launcher) | 1 |
+| only N holders | 2 |
+| dev wallet has N+ transactions (serial launcher) | 2 |
+| RugCheck danger: Single holder ownership | 1 |
+| dev holds N% | 1 |
+| top N hold N% | 1 |
+| N wallets bought in the launch block (bundle) | 1 |
+| RugCheck danger: Large Amount of LP Unlocked | 1 |
+| RugCheck danger: Low Liquidity | 1 |
 
 Passed coins are also followed in [[Coin Tracker]]. Script: `05 Bot/memecoin_bt/scanner.py`.
 
