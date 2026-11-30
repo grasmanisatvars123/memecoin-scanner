@@ -178,17 +178,22 @@ def candidates():
             ca = p["baseToken"]["address"]
             pairs.setdefault(ca, []).append((p.get("dexId"), p.get("pairAddress")))
             mc = float(p.get("marketCap") or p.get("fdv") or 0)
+            if mc >= 30_000:
+                RUNNERS[ca] = {"name": p["baseToken"].get("name") or "", "sym": p["baseToken"].get("symbol") or "",
+                               "mc": mc, "t": time.time()}
             if ca in WATCH and RULES["final_mc_min"] <= mc <= RULES["final_mc_max"]:
                 created, name = WATCH[ca]
                 stage = "migrated" if p.get("dexId") == "pumpswap" else "final stretch"
                 if ca not in out or stage == "migrated":
                     out[ca] = {"ca": ca, "name": p["baseToken"].get("symbol") or name, "mc": mc,
-                               "age": age_min(created), "stage": stage}
+                               "fullname": p["baseToken"].get("name") or "", "age": age_min(created), "stage": stage}
     for ca, c in out.items():
         c["pools"] = pairs.get(ca, [])  # pool addresses: the price check then needs only 1-2 GeckoTerminal calls
     # 3) freshly migrated coins that are trending
+    trending = []
     for page in (1, 2):
         d = get(f"https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page={page}")
+        trending += [x for x in (d or {}).get("data", []) if x["relationships"]["dex"]["data"]["id"] in ("pumpswap", "pump-fun")]
         for p in (d or {}).get("data", []):
             if p["relationships"]["dex"]["data"]["id"] not in ("pumpswap", "pump-fun"):
                 continue
@@ -199,8 +204,64 @@ def candidates():
             if mc >= RULES["mig_mc_min"] and age <= RULES["mig_age_max_min"]:
                 out[ca] = {"ca": ca, "name": a["name"].split(" / ")[0], "mc": mc, "age": age, "stage": "migrated (trending)",
                            "pools": [("pumpswap", a["address"])]}
-    print(f"{now():%H:%M:%S} watching {len(WATCH)} new coins, {len(out)} in range", flush=True)
+    for p in trending:
+        a = p["attributes"]
+        mc = float(a.get("market_cap_usd") or a.get("fdv_usd") or 0)
+        if mc >= 30_000:
+            nm = a["name"].split(" / ")[0]
+            RUNNERS[p["relationships"]["base_token"]["data"]["id"].split("_", 1)[1]] = {"name": nm, "sym": nm, "mc": mc, "t": time.time()}
+    update_meta()
+    print(f"{now():%H:%M:%S} watching {len(WATCH)} new coins, {len(out)} in range, meta: {', '.join(list(META)[:6]) or '-'}",
+          flush=True)
     return list(out.values())
+
+
+RUNNERS = {}  # ca -> {"name", "sym", "mc", "t"}: coins that are running right now ($30k+), for the meta
+META = {}     # word -> list of runner names
+STOP = {"the", "coin", "token", "sol", "solana", "pump", "fun", "inu", "official", "and", "for", "you", "this", "with",
+        "new", "meme", "dog", "cat", "ai", "of", "on", "in", "my", "is", "it", "to", "a"}
+
+
+def words(text):
+    import re
+    return {w for w in re.findall(r"[a-z]{3,}", (text or "").lower()) if w not in STOP}
+
+
+def update_meta():
+    """Today's meta = words shared by several coins that are running ($30k+) in the last 2 hours."""
+    for ca in [k for k, v in RUNNERS.items() if time.time() - v["t"] > 7200]:
+        del RUNNERS[ca]
+    # a meta word = (a) a word that is inside the names of 2+ different running coins ("grok" in GROK and
+    # GROKTIMUS), or (b) the name of a coin running at $1M+ right now (copycats of a big runner ride its meta)
+    runners = list(RUNNERS.values())
+    names = {v["sym"]: (v["name"] + " " + v["sym"]).lower() for v in runners}
+    META.clear()
+    for v in runners:
+        for w in words(v["name"] + " " + v["sym"]):
+            if len(w) < 4:
+                continue
+            syms = sorted({sym for sym, nm in names.items() if w in nm})
+            if len(syms) >= 2 or v["mc"] >= 1_000_000:
+                META[w] = syms
+    lines = ["# Meta right now (pump.fun)", "",
+             f"Updated {now():%Y-%m-%d %H:%M} UTC · from {len(RUNNERS)} coins running at $30k+ in the last 2 hours. "
+             "A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.", "",
+             "| Meta word | Running coins |", "|---|---|"]
+    for w, syms in sorted(META.items(), key=lambda kv: -len(kv[1]))[:25]:
+        lines.append(f"| **{w}** | {', '.join(syms[:8])} |")
+    if not META:
+        lines.append("| – | no shared theme right now |")
+    lines += ["", "## Biggest runners", "", "| Coin | Name | MC |", "|---|---|---|"]
+    for v in sorted(RUNNERS.values(), key=lambda v: -v["mc"])[:15]:
+        lines.append(f"| {v['sym']} | {v['name'][:40]} | {fmt(v['mc'])} |")
+    with open(os.path.join(HERE, "META.md") if CLOUD else os.path.join(os.path.dirname(NOTE), "Meta Now.md"),
+              "w", encoding="utf-8", newline="\n") as fh:
+        fh.write("\n".join(lines) + "\n")
+
+
+def meta_words_for(c):
+    nm = ((c.get("fullname") or "") + " " + (c.get("name") or "")).lower()
+    return sorted(w for w in list(META) if w in nm)
 
 
 def price_check(c):
@@ -568,13 +629,23 @@ def reason_key(r):
     return re.sub(r"[\d.]+", "N", r)
 
 
+# Soft flags = warning signs that cost points but don't block a coin on their own (today's data: WIC +68% and
+# ANIMAL +20% both had a "serial launcher" dev). Everything else is a HARD flag (bundles, insiders, rugs).
+SOFT = ("serial launcher", "serial dev", "ticker already ran", "DEX paid", "same SOL balance", "tracked KOL wallets",
+        "holders")  # "only N holders"
+
+
+def is_soft(f):
+    return any(k in f for k in SOFT)
+
+
 def check_coin(c, PAPER):
     """All checks for one coin (runs in a worker thread; touches no shared state except API limits).
     Order = cheapest / most common fails first, so GeckoTerminal (the scarcest free API) is used only when needed."""
     info, fails = rug_checks(c)  # RugCheck, or Solana directly when RugCheck has no data yet
     if info is None:
         return {"c": c, "skip": True}
-    if fails:  # failed on holders / insiders / authorities: no need to spend GeckoTerminal calls
+    if any(not is_soft(f) for f in fails):  # HARD fail on holders / insiders / authorities: skip GeckoTerminal
         return {"c": c, "info": info, "fails": fails, "rug_ok": False, "deep": [], "feats": {}}
     p_info, p_fails = price_check(c)
     if p_fails == ["no live price yet"]:
@@ -587,19 +658,22 @@ def check_coin(c, PAPER):
     paper_dip = PAPER and p_fails and all(f.startswith("already dumped") for f in p_fails) and dd <= 0.80
     if p_fails and not paper_dip:
         return {"c": c, "info": info, "fails": p_fails, "rug_ok": False, "deep": [], "feats": {}}
-    deep, feats = [], {}
-    f_info, f_fails = funding_check(info["owners"])  # deep checks, cheapest first; stop at the first fail
+    deep, feats = list(fails), {}  # soft flags from RugCheck (few holders, serial dev) carry on
+    f_info, f_fails = funding_check(info["owners"])  # deep checks, cheapest first; stop at the first HARD flag
     info.update(f_info)
     deep += f_fails
-    if not deep:
+    if not any(not is_soft(x) for x in deep):
         feats, s_fails = setuh_checks(c, info)
         deep += s_fails
-    if not deep:
+    if not any(not is_soft(x) for x in deep):
         l_info, l_fails = launch_check(c["ca"], c["mc"])
         info.update(l_info)
         deep += l_fails
     fails = (p_fails if paper_dip else []) + deep
-    return {"c": c, "info": info, "fails": fails, "rug_ok": True, "deep": deep, "feats": feats}
+    hard = [x for x in fails if not is_soft(x)]
+    soft = [x for x in fails if is_soft(x)]
+    return {"c": c, "info": info, "fails": fails, "rug_ok": True, "deep": deep, "feats": feats,
+            "hard": hard, "soft": soft}
 
 
 LEARN_NOTE = os.path.join(HERE, "LEARN.md") if CLOUD else os.path.join(os.path.dirname(NOTE), "Scanner Learning.md")
@@ -699,8 +773,14 @@ def main():
             state["checked_at"][c["ca"]] = time.time() - 480  # data not ready yet: try again in ~2 min
             return
         info, fails, rug_ok, deep, feats = r["info"], r["fails"], r["rug_ok"], r["deep"], r["feats"]
+        hard = r.get("hard", [x for x in fails if not is_soft(x)])
+        soft = r.get("soft", [x for x in fails if is_soft(x)])
+        c["in_meta"] = meta_words_for(c)
+        feats = {**feats, "in_meta": bool(c["in_meta"]), "soft_n": len(soft)}
+        # "good enough" tier: no hard flag and at most 1 soft flag
+        tier_fails = hard + (soft if len(soft) > 1 else [])
         if PAPER and rug_ok:
-            paper.add_candidate(pstate, c, info, deep, notify, fmt)
+            paper.add_candidate(pstate, c, info, tier_fails, notify, fmt, hard_fails=hard)
         record_coin(state, c, info or {}, feats, fails, rug_ok)
         counter[0] += 1
         state["stats"]["checked"] += 1
@@ -708,14 +788,17 @@ def main():
             k = reason_key(fr)
             state["stats"]["reasons"][k] = state["stats"]["reasons"].get(k, 0) + 1
         print(f"{now():%H:%M:%S} {c['name'][:18]:18s} {c['stage']:13s} {fmt(c['mc']):>8s} -> "
-              f"{'PASS' if not fails else 'fail: ' + '; '.join(fails[:3])}", flush=True)
-        if not fails:
+              f"{('PASS' + (' (1 soft: ' + soft[0] + ')' if soft else '')) if rug_ok and not tier_fails else 'fail: ' + '; '.join(fails[:3])}"
+              f"{' META ' + ','.join(c['in_meta']) if c['in_meta'] else ''}", flush=True)
+        if rug_ok and not tier_fails:
             a = {**{k: v for k, v in info.items() if k not in ("owners", "first_sig", "early_buyers", "holder_pcts")},
-                 **c, "t": f"{now():%m-%d %H:%M}", "ts": time.time()}
+                 **c, "t": f"{now():%m-%d %H:%M}", "ts": time.time(), "soft": soft}
             state["alerts"].append(a)
-            notify(f"Coin passed: {c['name']} ({fmt(c['mc'])})",
-                   f"{c['stage']} - dev {info.get('dev', 0):.1f}%, top10 {info.get('top10', 0):.0f}%, "
-                   f"{info.get('launch', '')}. Click to open in Terminal and check the community.",
+            notify(f"Coin passed: {c['name']} ({fmt(c['mc'])}){' META' if c['in_meta'] else ''}",
+                   f"{c['stage']} - no bundle/rug flags"
+                   + (f", 1 warning: {soft[0]}" if soft else "")
+                   + (f", meta: {', '.join(c['in_meta'][:3])}" if c["in_meta"] else "")
+                   + f". {info.get('launch', '')}. Click to open in Terminal and check the community.",
                    f"https://trade.padre.gg/trade/solana/{c['ca']}")
 
     def save_all():

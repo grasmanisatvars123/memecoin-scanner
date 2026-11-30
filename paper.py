@@ -33,9 +33,13 @@ ACCOUNTS = {  # 2026-11-30: owner wants MANY trades to learn which coins are goo
     "A All checks, buy now": {"size_pct": 0.05, "max_open": 10, "mode": "now", "strict": True, "confirm": False, **EXITS},
     "B RugCheck only, buy now": {"size_pct": 0.05, "max_open": 10, "mode": "now", "strict": False, "confirm": False, **EXITS},
     "C Dip entries": {"size_pct": 0.05, "max_open": 10, "mode": "dip", "strict": False, "confirm": False, **EXITS},
-    # owner, 2026-11-30: "an account with more on the line each trade", like Setuh's 0.5-1 SOL buys
-    "D Setuh size (0.5 SOL)": {"size_pct": None, "size_sol": 0.5, "max_open": 3, "mode": "now", "strict": False,
-                               "confirm": False, **EXITS},
+    # owner, 2026-11-30: "an account with more on the line each trade", like Setuh's 0.5-1 SOL buys.
+    # The first D bought everything and lost 27% on bundled coins, so now it only buys coins with NO hard flag.
+    "D Setuh size, safe coins (0.5 SOL)": {"size_pct": None, "size_sol": 0.5, "max_open": 3, "mode": "now",
+                                           "strict": False, "no_hard": True, "confirm": False, **EXITS},
+    # owner, 2026-11-30: "see the meta, see what's trading": coins with no hard flag whose name fits today's meta
+    "E Meta riders": {"size_pct": 0.05, "max_open": 10, "mode": "now", "strict": False, "no_hard": True,
+                      "need_meta": True, "confirm": False, **EXITS},
 }
 
 
@@ -107,7 +111,18 @@ def open_trade(s, n, ca, w, setup, px, entry_ts, last_mc=None):
     return t
 
 
-def add_candidate(s, c, info, deep_fails, notify=None, fmt=None):
+def allowed(R, deep_fails, hard_fails, c):
+    """strict = no hard flag and at most 1 soft flag; no_hard = no hard flag; need_meta = name fits today's meta."""
+    if R["strict"] and deep_fails:
+        return False
+    if R.get("no_hard") and hard_fails:
+        return False
+    if R.get("need_meta") and not c.get("in_meta"):
+        return False
+    return True
+
+
+def add_candidate(s, c, info, deep_fails, notify=None, fmt=None, hard_fails=None):
     """Called by the scanner for every coin that passed the live-price and RugCheck checks.
     'buy now' accounts enter right away; dip accounts put the coin on the watchlist."""
     if c["ca"] in s["watch"]:
@@ -117,12 +132,13 @@ def add_candidate(s, c, info, deep_fails, notify=None, fmt=None):
          "dex": "pumpswap" if c["stage"].startswith("migrated") else "pump-fun"}
     bought = []
     for n, R in ACCOUNTS.items():
-        if R["mode"] == "now" and not (R["strict"] and deep_fails) and not night_over_ts():
+        if R["mode"] == "now" and allowed(R, deep_fails, hard_fails or [], c) and not night_over_ts():
             if open_trade(s, n, c["ca"], w, "BUY NOW", c["mc"], int(time.time())):
                 bought.append(n)
     if bought and notify:
         notify(f"Paper BUY {c['name']} (at check)", f"{fmt(c['mc'])} MC. Accounts: {', '.join(bought)}. "
-               f"Checks: {'all passed' if not deep_fails else '; '.join(deep_fails)[:70]}",
+               f"Checks: {'all passed' if not deep_fails else '; '.join(deep_fails)[:70]}"
+               + (f". META: {', '.join(c['in_meta'][:3])}" if c.get("in_meta") else ""),
                f"https://trade.padre.gg/trade/solana/{c['ca']}", low=True)
     s["watch"][c["ca"]] = w
 
@@ -369,10 +385,14 @@ def write_note(s, fmt):
         R = ACCOUNTS.get(n, {})
         rules = ((f"{R['size_sol']} SOL per trade, " if R.get("size_sol") else f"{R.get('size_pct', 0):.0%} per trade, ")
                  + {"now": "buys at the check", "dip": "waits for DIP40 / FLOOR"}.get(R.get("mode"), "")
-                 + (", only coins passing ALL checks" if R.get("strict") else ", basic checks only"))
+                 + (", only coins with no hard flag and max 1 soft flag" if R.get("strict")
+                    else ", only coins with no hard flag" + (" that fit the meta" if R.get("need_meta") else "")
+                    if R.get("no_hard") else ", basic checks only"))
         wr = f"{w}/{len(a['closed'])} = {w / len(a['closed']):.0%}" if a["closed"] else "–"
         L.append(f"| **{n}** | {rules} | **EUR {e * eur:.2f}** ({e:.3f} SOL) | {len(a['closed'])} | {wr} | {len(a['open'])} |")
-    L += ["", "A, B, C: 5% of balance per trade, up to 10 open. D: a fixed 0.5 SOL per trade (Setuh-size), up to 3 open. "
+    L += ["", "A, B, C, E: 5% of balance per trade, up to 10 open. D: a fixed 0.5 SOL per trade (Setuh-size), up to 3 open. "
+          "Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL "
+          "balance, KOL wallets, few holders. "
           "Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).", ""]
     for n, a in s["accounts"].items():
         L += [f"## {n}", "", "| Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |", "|---|---|---|---|---|---|---|"]
