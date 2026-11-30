@@ -416,10 +416,10 @@ def launch_check(mint, mc=0):
             break
         before = r[-1]["signature"]
         time.sleep(0.3)
-    else:
-        return {"launch": "not checked (too many trades)"}, []
+    else:  # big migrated coin: 40k+ trades, the launch is out of reach of the free RPC
+        return {"launch": "not checked (too many trades)"}, ["bundle not checked (too many trades)"]
     if not sigs:
-        return {"launch": "not checked"}, []
+        return {"launch": "not checked"}, ["bundle check could not run (Solana RPC busy): retry later"]
     oldest = [x for x in sorted(sigs, key=lambda x: x["slot"]) if not x.get("err")][:60]
     s0 = oldest[0]["slot"]
     signers, bought = [], {}
@@ -438,7 +438,7 @@ def launch_check(mint, mc=0):
         if post > pre:
             bought[signer] = bought.get(signer, 0) + (post - pre)
     if not signers:
-        return {"launch": "not checked"}, []
+        return {"launch": "not checked"}, ["bundle check could not run (Solana RPC busy): retry later"]
     dev = signers[0]
     bundle = len(set(signers[1:]) - {dev})
     early_pct = sum(v for k, v in bought.items() if k != dev) / 1e9 * 100  # pump.fun supply = 1B
@@ -632,11 +632,11 @@ def reason_key(r):
 # Soft flags = warning signs that cost points but don't block a coin on their own (today's data: WIC +68% and
 # ANIMAL +20% both had a "serial launcher" dev). Everything else is a HARD flag (bundles, insiders, rugs).
 SOFT = ("serial launcher", "serial dev", "ticker already ran", "DEX paid", "same SOL balance", "tracked KOL wallets",
-        "holders")  # "only N holders"
+        "bundle not checked (too many trades)")
 
 
 def is_soft(f):
-    return any(k in f for k in SOFT)
+    return any(k in f for k in SOFT) or (f.startswith("only ") and f.endswith(" holders"))
 
 
 def check_coin(c, PAPER):
@@ -669,6 +669,17 @@ def check_coin(c, PAPER):
         l_info, l_fails = launch_check(c["ca"], c["mc"])
         info.update(l_info)
         deep += l_fails
+    if not any(not is_soft(x) for x in deep):
+        # Toffee 2026-11-30: price check at $5.0k, deep checks took 4 min, real price at the buy was $3.3k
+        # (-66% from its high). The paper trade "bought" at $5.0k and was stopped out at once.
+        mc_start = c["mc"]
+        f_info, f_fails = price_check(c)
+        if f_info.get("live_mc"):
+            c["mc"] = f_info["live_mc"]
+            info["mc_at_start"] = mc_start
+            if c["mc"] < mc_start * 0.8:
+                deep.append(f"fell {1 - c['mc'] / mc_start:.0%} while being checked")
+        deep += [x for x in f_fails if x != "no live price yet" and x not in p_fails]
     fails = (p_fails if paper_dip else []) + deep
     hard = [x for x in fails if not is_soft(x)]
     soft = [x for x in fails if is_soft(x)]
@@ -769,7 +780,8 @@ def main():
     def handle(r):
         """Process one finished coin check (main thread only: touches state, paper, notifications)."""
         c = r["c"]
-        if r.get("skip") or r["fails"] == ["no RugCheck report"]:
+        rpc_busy = [x for x in r.get("hard") or [] if x.startswith("bundle check could not run")]
+        if r.get("skip") or r["fails"] == ["no RugCheck report"] or (rpc_busy and rpc_busy == r.get("hard")):
             state["checked_at"][c["ca"]] = time.time() - 480  # data not ready yet: try again in ~2 min
             return
         info, fails, rug_ok, deep, feats = r["info"], r["fails"], r["rug_ok"], r["deep"], r["feats"]
