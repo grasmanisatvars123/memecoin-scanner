@@ -2,38 +2,6 @@
  "sol_eur": 64.9,
  "start_sol": 1.5408320493066254,
  "watch": {
-  "Ecx1r7kCw4f9dXjoFk54CYBzdq55TLEpjRCQ5kHdpump": {
-   "name": "STASHED",
-   "stage": "final stretch",
-   "since": 1796024886.4546947,
-   "mc0": 3628.3739105124923,
-   "deep_ok": true,
-   "deep_fails": [],
-   "pool": null
-  },
-  "AAg9Ph99N2Fhkm3vKX8i55KpHr3P52Xjhcyj9Yrcpump": {
-   "name": "TOWER",
-   "stage": "final stretch",
-   "since": 1796025400.9316485,
-   "mc0": 13049.999644219846,
-   "deep_ok": false,
-   "deep_fails": [
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": null
-  },
-  "8yiEG7y7o9CxTPjKX3quC1ZRWpFRJcNXVwpKdbzApump": {
-   "name": "PNC",
-   "stage": "final stretch",
-   "since": 1796026077.8133094,
-   "mc0": 10772.85884309769,
-   "deep_ok": false,
-   "deep_fails": [
-    "6 wallets bought in the launch block (bundle)",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": null
-  },
   "7eQXCZPsvo28NW7XpRLQh3aPTEpWPkTtXLUEQL6Fpump": {
    "name": "LIZO",
    "stage": "final stretch",
@@ -137,6 +105,54 @@
     "dev wallet has 1000+ transactions (serial launcher)"
    ],
    "pool": null
+  },
+  "7HgtGKeEvpXqVStnN45yDop7XX2YaeLXgJPTWZqrpump": {
+   "name": "Anvil",
+   "stage": "final stretch",
+   "since": 1796030318.5947871,
+   "mc0": 8807.647498003535,
+   "deep_ok": false,
+   "deep_fails": [
+    "5 wallets bought in the launch block (bundle)",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null
+  },
+  "2WgRwwdTm3jGGdZebknTNuCgi4jHJzK1QUyuojhwpump": {
+   "name": "BID",
+   "stage": "final stretch",
+   "since": 1796030461.631631,
+   "mc0": 7378.748581078592,
+   "deep_ok": false,
+   "deep_fails": [
+    "4 wallets bought in the launch block (bundle)",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null
+  },
+  "GfvXgw7WNgkN1urgySGwc4azgtaxrbzqRCu8WJin3uH3": {
+   "name": "RIKU",
+   "stage": "final stretch",
+   "since": 1796030780.4814274,
+   "mc0": 13098.082087939632,
+   "deep_ok": false,
+   "deep_fails": [
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null
+  },
+  "FjxKD8HBoDeKB3p4ALnY8TuKDYiB8nhKuhH68uXFpump": {
+   "name": "PEACE",
+   "stage": "final stretch",
+   "since": 1796031512.9627585,
+   "mc0": 9746.89531637614,
+   "deep_ok": false,
+   "deep_fails": [
+    "8 wallets bought in the launch block (bundle)",
+    "first buyers took 26% of supply (snipe/bundle)",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null
   }
  },
  "accounts": {
@@ -208,66 +224,6 @@
     }
    ],
    "equity_log": [
-    [
-     "21:32",
-     1.5408
-    ],
-    [
-     "21:35",
-     1.5408
-    ],
-    [
-     "21:35",
-     1.5408
-    ],
-    [
-     "21:38",
-     1.5408
-    ],
-    [
-     "21:38",
-     1.5408
-    ],
-    [
-     "21:41",
-     1.5408
-    ],
-    [
-     "21:41",
-     1.5408
-    ],
-    [
-     "21:45",
-     1.5408
-    ],
-    [
-     "21:46",
-     1.5408
-    ],
-    [
-     "21:47",
-     1.5408
-    ],
-    [
-     "21:50",
-     1.5408
-    ],
-    [
-     "21:54",
-     1.5408
-    ],
-    [
-     "21:55",
-     1.5408
-    ],
-    [
-     "21:58",
-     1.5408
-    ],
-    [
-     "22:00",
-     1.5408
-    ],
     [
      "22:05",
      1.5408
@@ -1802,6 +1758,70 @@
     ],
     [
      "09:10",
+     1.5407
+    ],
+    [
+     "09:13",
+     1.5407
+    ],
+    [
+     "09:14",
+     1.5407
+    ],
+    [
+     "09:16",
+     1.5407
+    ],
+    [
+     "09:18",
+     1.5407
+    ],
+    [
+     "09:21",
+     1.5407
+    ],
+    [
+     "09:21",
+     1.5407
+    ],
+    [
+     "09:23",
+     1.5407
+    ],
+    [
+     "09:26",
+     1.5407
+    ],
+    [
+     "09:26",
+     1.5407
+    ],
+    [
+     "09:30",
+     1.5407
+    ],
+    [
+     "09:31",
+     1.5407
+    ],
+    [
+     "09:33",
+     1.5407
+    ],
+    [
+     "09:33",
+     1.5407
+    ],
+    [
+     "09:35",
+     1.5407
+    ],
+    [
+     "09:38",
+     1.5407
+    ],
+    [
+     "09:38",
      1.5407
     ]
    ],
@@ -3362,6 +3382,70 @@
     [
      "09:10",
      1.5408
+    ],
+    [
+     "09:13",
+     1.5408
+    ],
+    [
+     "09:14",
+     1.5408
+    ],
+    [
+     "09:16",
+     1.5408
+    ],
+    [
+     "09:18",
+     1.5408
+    ],
+    [
+     "09:21",
+     1.5408
+    ],
+    [
+     "09:21",
+     1.5408
+    ],
+    [
+     "09:23",
+     1.5408
+    ],
+    [
+     "09:26",
+     1.5408
+    ],
+    [
+     "09:26",
+     1.5408
+    ],
+    [
+     "09:30",
+     1.5408
+    ],
+    [
+     "09:31",
+     1.5408
+    ],
+    [
+     "09:33",
+     1.5408
+    ],
+    [
+     "09:33",
+     1.5408
+    ],
+    [
+     "09:35",
+     1.5408
+    ],
+    [
+     "09:38",
+     1.5408
+    ],
+    [
+     "09:38",
+     1.5408
     ]
    ],
    "learn": {
@@ -4863,6 +4947,70 @@
     ],
     [
      "09:10",
+     1.5408
+    ],
+    [
+     "09:13",
+     1.5408
+    ],
+    [
+     "09:14",
+     1.5408
+    ],
+    [
+     "09:16",
+     1.5408
+    ],
+    [
+     "09:18",
+     1.5408
+    ],
+    [
+     "09:21",
+     1.5408
+    ],
+    [
+     "09:21",
+     1.5408
+    ],
+    [
+     "09:23",
+     1.5408
+    ],
+    [
+     "09:26",
+     1.5408
+    ],
+    [
+     "09:26",
+     1.5408
+    ],
+    [
+     "09:30",
+     1.5408
+    ],
+    [
+     "09:31",
+     1.5408
+    ],
+    [
+     "09:33",
+     1.5408
+    ],
+    [
+     "09:33",
+     1.5408
+    ],
+    [
+     "09:35",
+     1.5408
+    ],
+    [
+     "09:38",
+     1.5408
+    ],
+    [
+     "09:38",
      1.5408
     ]
    ],
