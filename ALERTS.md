@@ -1,12 +1,12 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-11-30 17:25 UTC
+updated: 2026-11-30 18:01 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-11-30 17:25 UTC** · checked so far: 313 coins · passed: 12
+Last scan: **2026-11-30 18:01 UTC** · checked so far: 322 coins · passed: 12
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -27,16 +27,16 @@ Last scan: **2026-11-30 17:25 UTC** · checked so far: 313 coins · passed: 12
 
 | Reason | Coins |
 |---|---|
-| already dumped N% from its high in the last N min | 100 |
-| dev wallet has N+ transactions (serial launcher) | 74 |
-| bonded in N min (one-candle bundle launch) | 68 |
-| a holder has N% | 67 |
+| already dumped N% from its high in the last N min | 103 |
+| dev wallet has N+ transactions (serial launcher) | 76 |
+| bonded in N min (one-candle bundle launch) | 72 |
+| a holder has N% | 68 |
 | N wallets bought in the launch block (bundle) | 44 |
-| top N hold N% | 41 |
+| top N hold N% | 42 |
 | first buyers took N% of supply (snipe/bundle) | 26 |
+| N insider-network wallets | 24 |
 | dev holds N% | 22 |
-| N insider-network wallets | 22 |
-| only N holders | 20 |
+| only N holders | 21 |
 | RugCheck danger: Single holder ownership | 13 |
 | RugCheck danger: Creator history of rugged tokens | 7 |
 | RugCheck danger: Low Liquidity | 7 |
