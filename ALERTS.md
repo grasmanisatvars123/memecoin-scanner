@@ -1,12 +1,12 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-11-30 05:29 UTC
+updated: 2026-11-30 06:00 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-11-30 05:29 UTC** · checked so far: 89 coins · passed: 6
+Last scan: **2026-11-30 06:00 UTC** · checked so far: 101 coins · passed: 6
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -21,21 +21,21 @@ Last scan: **2026-11-30 05:29 UTC** · checked so far: 89 coins · passed: 6
 
 | Reason | Coins |
 |---|---|
-| already dumped N% from its high in the last N min | 34 |
-| bonded in N min (one-candle bundle launch) | 23 |
-| a holder has N% | 18 |
-| top N hold N% | 11 |
-| dev wallet has N+ transactions (serial launcher) | 9 |
-| only N holders | 6 |
-| N wallets bought in the launch block (bundle) | 6 |
-| RugCheck danger: Single holder ownership | 4 |
+| already dumped N% from its high in the last N min | 36 |
+| bonded in N min (one-candle bundle launch) | 24 |
+| a holder has N% | 22 |
+| dev wallet has N+ transactions (serial launcher) | 14 |
+| top N hold N% | 14 |
+| N wallets bought in the launch block (bundle) | 9 |
+| only N holders | 7 |
+| RugCheck danger: Single holder ownership | 6 |
 | dev holds N% | 4 |
+| first buyers took N% of supply (snipe/bundle) | 4 |
 | N insider-network wallets | 4 |
 | RugCheck danger: Creator history of rugged tokens | 3 |
+| RugCheck danger: Low Liquidity | 3 |
+| RugCheck danger: Top N holders high ownership | 3 |
 | serial dev (N coins) | 2 |
-| RugCheck danger: Low Liquidity | 2 |
-| RugCheck danger: Large Amount of LP Unlocked | 1 |
-| first buyers took N% of supply (snipe/bundle) | 1 |
 
 Passed coins are also followed in [[Coin Tracker]]. Script: `05 Bot/memecoin_bt/scanner.py`.
 
