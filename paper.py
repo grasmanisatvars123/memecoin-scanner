@@ -33,6 +33,9 @@ ACCOUNTS = {  # 2026-11-30: owner wants MANY trades to learn which coins are goo
     "A All checks, buy now": {"size_pct": 0.05, "max_open": 10, "mode": "now", "strict": True, "confirm": False, **EXITS},
     "B RugCheck only, buy now": {"size_pct": 0.05, "max_open": 10, "mode": "now", "strict": False, "confirm": False, **EXITS},
     "C Dip entries": {"size_pct": 0.05, "max_open": 10, "mode": "dip", "strict": False, "confirm": False, **EXITS},
+    # owner, 2026-11-30: "an account with more on the line each trade", like Setuh's 0.5-1 SOL buys
+    "D Setuh size (0.5 SOL)": {"size_pct": None, "size_sol": 0.5, "max_open": 3, "mode": "now", "strict": False,
+                               "confirm": False, **EXITS},
 }
 
 
@@ -89,7 +92,7 @@ def open_trade(s, n, ca, w, setup, px, entry_ts, last_mc=None):
         return None
     if any(t["ca"] == ca for t in a["open"] + a["closed"]):
         return None
-    size = eq_sol(a, last_mc or {}) * R["size_pct"]
+    size = R.get("size_sol") or eq_sol(a, last_mc or {}) * R["size_pct"]
     size = min(size, a["cash_sol"] - P["prio_sol"])
     if size <= 0.005:
         return None
@@ -285,7 +288,7 @@ def step(s, get, notify, fmt):
             a = s["accounts"][n]
             if time.time() < a["learn"]["disabled_until"].get(setup, 0):
                 continue
-            size = eq_sol(a, last_mc) * ACCOUNTS[n]["size_pct"]
+            size = ACCOUNTS[n].get("size_sol") or eq_sol(a, last_mc) * ACCOUNTS[n]["size_pct"]
             if size + P["prio_sol"] > a["cash_sol"]:
                 size = a["cash_sol"] - P["prio_sol"]
             if size <= 0.01:
@@ -364,12 +367,13 @@ def write_note(s, fmt):
         e = eq_sol(a, {}) if a["cash_sol"] is not None else start
         w = sum(1 for x in a["closed"] if x["pnl_sol"] > 0)
         R = ACCOUNTS.get(n, {})
-        rules = ({"now": "buys at the check", "dip": "waits for DIP40 / FLOOR"}.get(R.get("mode"), "")
+        rules = ((f"{R['size_sol']} SOL per trade, " if R.get("size_sol") else f"{R.get('size_pct', 0):.0%} per trade, ")
+                 + {"now": "buys at the check", "dip": "waits for DIP40 / FLOOR"}.get(R.get("mode"), "")
                  + (", only coins passing ALL checks" if R.get("strict") else ", basic checks only"))
         wr = f"{w}/{len(a['closed'])} = {w / len(a['closed']):.0%}" if a["closed"] else "–"
         L.append(f"| **{n}** | {rules} | **EUR {e * eur:.2f}** ({e:.3f} SOL) | {len(a['closed'])} | {wr} | {len(a['open'])} |")
-    L += ["", "All accounts: 10% of balance per trade, max 3 open, fees + slippage included. Entries: DIP40 (35-55% pullback, "
-          "green candle) and FLOOR (holding floor after a 55-80% nuke).", ""]
+    L += ["", "A, B, C: 5% of balance per trade, up to 10 open. D: a fixed 0.5 SOL per trade (Setuh-size), up to 3 open. "
+          "Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).", ""]
     for n, a in s["accounts"].items():
         L += [f"## {n}", "", "| Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |", "|---|---|---|---|---|---|---|"]
         rows = list(reversed(a["closed"] + a["open"]))
