@@ -765,6 +765,9 @@ def main():
     pstep(force=True)
     save_all()
     print(f"{now():%H:%M:%S} run done: {counter[0]} coins checked", flush=True)
+    # Don't wait for still-running coin checks (a launch trace can take minutes): everything is saved already,
+    # so exit now and let the next run start on time.
+    os._exit(0)
 
 if __name__ == "__main__":
     main()
