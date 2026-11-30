@@ -1,17 +1,17 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-11-30 15:46 UTC
+updated: 2026-11-30 16:24 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-11-30 15:46 UTC** · checked so far: 296 coins · passed: 12
+Last scan: **2026-11-30 16:24 UTC** · checked so far: 301 coins · passed: 12
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 11-30 12:50 | FMP | final stretch | $8.4k | 207 | 0.0% | 2.7% | 16% | 0% | not checked | cluster 1, fresh 1/2 | -62% / -63% / … / … | [Terminal](https://trade.padre.gg/trade/solana/ESYeVdeiWJiBmbud5gU8NNeMeX5rhUmtTXGGuYoyTcoq) |
-| 11-30 11:47 | PEPO | migrated | $46.4k | 784 | 0.0% | 3.1% | 22% | 0% | not checked (too many trades) | cluster 1, fresh 0/1 | -70% / -84% / … / … | [Terminal](https://trade.padre.gg/trade/solana/77zVw8p1F8mBXuTyotwP1JJ3FjgYHhySuZ49BKQfpump) |
+| 11-30 11:47 | PEPO | migrated | $46.4k | 784 | 0.0% | 3.1% | 22% | 0% | not checked (too many trades) | cluster 1, fresh 0/1 | -70% / -84% / -95% / … | [Terminal](https://trade.padre.gg/trade/solana/77zVw8p1F8mBXuTyotwP1JJ3FjgYHhySuZ49BKQfpump) |
 | 11-30 10:11 | BRRR | final stretch | $9.5k | 375 | 0.0% | 3.5% | 23% | 0% | not checked | cluster 1, fresh 0/4 | -50% / -53% / -77% / … | [Terminal](https://trade.padre.gg/trade/solana/4J37TUQeMUud4RamtzJ9M7pdBThDbGW5Ai1vCdEf5JcN) |
 | 11-30 08:49 | FortPad | final stretch | $9.8k | 160 | 0.0% | 3.8% | 24% | 0% | 1 wallets in launch block, first buyers took 14%, dev wallet 6 txs | cluster 2, fresh 0/6 | -39% / -77% / -77% / … | [Terminal](https://trade.padre.gg/trade/solana/3g6czK6Y5pKVCzoSNjhLcQGSXpZPzMRwmQF7cTUDpump) |
 | 11-30 07:05 | cyber | final stretch | $15.5k | 466 | 0.0% | 3.4% | 22% | 0% | not checked (too many trades) | cluster 1, fresh 0/2 | -72% / -85% / -85% / … | [Terminal](https://trade.padre.gg/trade/solana/QPohpL69CLgy93jZk6y18cdqrz24itrun8UhuyRpump) |
@@ -27,13 +27,13 @@ Last scan: **2026-11-30 15:46 UTC** · checked so far: 296 coins · passed: 12
 
 | Reason | Coins |
 |---|---|
-| already dumped N% from its high in the last N min | 92 |
-| dev wallet has N+ transactions (serial launcher) | 69 |
-| a holder has N% | 65 |
-| bonded in N min (one-candle bundle launch) | 64 |
+| already dumped N% from its high in the last N min | 95 |
+| dev wallet has N+ transactions (serial launcher) | 70 |
+| a holder has N% | 66 |
+| bonded in N min (one-candle bundle launch) | 65 |
 | N wallets bought in the launch block (bundle) | 44 |
-| top N hold N% | 39 |
-| first buyers took N% of supply (snipe/bundle) | 25 |
+| top N hold N% | 40 |
+| first buyers took N% of supply (snipe/bundle) | 26 |
 | dev holds N% | 22 |
 | N insider-network wallets | 20 |
 | only N holders | 19 |
