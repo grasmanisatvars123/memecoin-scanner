@@ -2,7 +2,7 @@
 
 Goal: raise the win rate from ~10% towards 50%. Same coins and signals; each account has different entry/exit rules.
 
-Updated 2026-11-30 07:33 UTC · night ends 05:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-11-30 08:08 UTC · night ends 05:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -40,10 +40,13 @@ Lessons: none yet
 
 ## Watching for entries
 
-- AUZQ9V7TOHUOO (final stretch, deep checks failed) – not checked yet
 - cyber (final stretch, deep checks failed) – not checked yet
 - DOGE2 (final stretch, deep checks failed) – not checked yet
 - TITS (final stretch, deep checks ok) – not checked yet
 - afk (final stretch, deep checks failed) – not checked yet
 - afk (final stretch, deep checks failed) – not checked yet
 - Pokémon (final stretch, deep checks failed) – not checked yet
+- ACTX (final stretch, deep checks failed) – not checked yet
+- STASHED (final stretch, deep checks ok) – not checked yet
+- TOWER (final stretch, deep checks failed) – not checked yet
+- PNC (final stretch, deep checks failed) – not checked yet
