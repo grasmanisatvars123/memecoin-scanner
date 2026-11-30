@@ -2,7 +2,7 @@
 
 Goal: raise the win rate from ~10% towards 50%. Same coins and signals; each account has different entry/exit rules.
 
-Updated 2026-11-29 23:58 UTC · night ends 05:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-11-30 00:36 UTC · night ends 05:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -40,7 +40,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- fuck (migrated, deep checks ok) – waiting (drawdown 40%)
 - Sigma (final stretch, deep checks failed) – dead pool
 - claus (final stretch, deep checks failed) – dead pool
 - Hackat (final stretch, deep checks failed) – dead pool
