@@ -2,37 +2,6 @@
  "sol_eur": 64.9,
  "start_sol": 1.5408320493066254,
  "watch": {
-  "4Ei1dRTEWSVmS2FA1mCUXQC77mnwTDYPCZ9edtEjpump": {
-   "name": "Strawbaby",
-   "stage": "final stretch",
-   "since": 1796068237.4652822,
-   "mc0": 18132.35142369138,
-   "deep_ok": false,
-   "deep_fails": [
-    "5 wallets bought in the launch block (bundle)",
-    "first buyers took 26% of supply (snipe/bundle)",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": "BPrQUKsk4Y2ccVYEqmMoepESPuf6dqrgot6bLMDE19oF",
-   "dex": "pump-fun",
-   "pool_t": 1796068336.9874947,
-   "last_check": "DIP40"
-  },
-  "A5sAyUzrUj57ugfzarbj4M9DpeGzbPfvFwF8zy24pump": {
-   "name": "BC",
-   "stage": "final stretch",
-   "since": 1796068474.222206,
-   "mc0": 5167.73991043854,
-   "deep_ok": false,
-   "deep_fails": [
-    "3 tracked KOL wallets in it (Idontpaytaxes, PattyIce, Tally)",
-    "ticker already ran 2x before (not OG)"
-   ],
-   "pool": "3dUZsJDDZBTWgHiY4Xx6WXfSWSTQjemjWhFd4BPXDAa6",
-   "dex": "pump-fun",
-   "last_check": "waiting (drawdown 87%)",
-   "pool_t": 1796073344.503969
-  },
   "61dxQzG3Ghk3bRCsxs17FW3aYCVfhwTKK1ehXwdWVV5T": {
    "name": "Toffee",
    "stage": "final stretch",
@@ -43,7 +12,7 @@
    "pool": "2bKEu4egtyQC5S4da6TEjzdH2u4nbvzfdbLCBGmoFWLV",
    "dex": "pump-fun",
    "last_check": "waiting (drawdown 74%)",
-   "pool_t": 1796073365.787621
+   "pool_t": 1796074906.0866747
   },
   "D4arhKPx8DcS8LA6GPSmCp1tJ3rMMkinvah3KH6spump": {
    "name": "DREAM",
@@ -56,8 +25,8 @@
    ],
    "pool": "HL86F7iMrCDoU8ZtB5fJiLfsoGb3jjk2saLekwNAdffs",
    "dex": "pump-fun",
-   "last_check": "waiting (drawdown 27%)",
-   "pool_t": 1796073403.0318637
+   "last_check": "waiting (drawdown 34%)",
+   "pool_t": 1796074934.7992253
   },
   "E3JXtcuNF2Pd2UVgfYMZqJo78v72v5PsKyvaUHt9pump": {
    "name": "FullBall",
@@ -71,7 +40,7 @@
    "pool": "8dadr43smjFaoQxvHKjvxxmj6yoPY3G7xkr7zWK8EBiP",
    "dex": "pump-fun",
    "last_check": "dead pool",
-   "pool_t": 1796073272.280085
+   "pool_t": 1796074687.7132304
   },
   "EnvgNkJwKFY2FGXsQmyA9RHYdUynAseJRRqnBT3Mpump": {
    "name": "Pineapple",
@@ -83,10 +52,10 @@
     "only 21 holders",
     "dev wallet has 1000+ transactions (serial launcher)"
    ],
-   "pool": "E9h8Qq66syrMV4omA8nNsM4aSdWcQZuSer5vqH2XNc8P",
-   "dex": "pump-fun",
-   "last_check": "waiting (drawdown 13%)",
-   "pool_t": 1796073293.6201901
+   "pool": "73JE2AjLcatZhgjw1AT19Lj7GcRHPUz6EjsjUA5McSZb",
+   "dex": "pumpswap",
+   "last_check": "waiting (drawdown 64%)",
+   "pool_t": 1796074708.7600627
   },
   "45Q9Tbe6wu9atJrY8F1FVj14yugQHXtptFVH711eXvkx": {
    "name": "WINSTON",
@@ -99,9 +68,10 @@
     "ticker already ran 2x before (not OG)",
     "dev wallet has 1000+ transactions (serial launcher)"
    ],
-   "pool": null,
+   "pool": "7VWBAwsv1qmvR4FdUfjeQQFNA34BezrQvv4MhgknCVew",
    "dex": "pump-fun",
-   "last_check": "waiting (drawdown 41%)"
+   "last_check": "dead pool",
+   "pool_t": 1796075205.210329
   },
   "F76mgk1MbnktPcZPgEC7D7dDiZVfnMrqp75ypiVypump": {
    "name": "HUSSMAS",
@@ -600,6 +570,38 @@
     [
      "21:17",
      1.5113
+    ],
+    [
+     "21:21",
+     1.5113
+    ],
+    [
+     "21:26",
+     1.5113
+    ],
+    [
+     "21:30",
+     1.5113
+    ],
+    [
+     "21:34",
+     1.5113
+    ],
+    [
+     "21:38",
+     1.5113
+    ],
+    [
+     "21:42",
+     1.5113
+    ],
+    [
+     "21:46",
+     1.5113
+    ],
+    [
+     "21:48",
+     1.5113
     ]
    ],
    "learn": {
@@ -638,7 +640,7 @@
       "name": "HUSSMAS",
       "pool": "DGu4FFSkcqTjgZPdk7axgrkbcih5Ncfevx8aNBZbAiah",
       "dex": "pump-fun",
-      "pool_t": 1796073211.7908087
+      "pool_t": 1796074637.6191154
      }
     }
    ],
@@ -1675,6 +1677,38 @@
     [
      "21:17",
      1.4266
+    ],
+    [
+     "21:21",
+     1.4266
+    ],
+    [
+     "21:26",
+     1.4266
+    ],
+    [
+     "21:30",
+     1.4266
+    ],
+    [
+     "21:34",
+     1.4266
+    ],
+    [
+     "21:38",
+     1.4266
+    ],
+    [
+     "21:42",
+     1.4266
+    ],
+    [
+     "21:46",
+     1.4266
+    ],
+    [
+     "21:48",
+     1.4266
     ]
    ],
    "learn": {
@@ -2237,6 +2271,38 @@
     [
      "21:17",
      1.5107
+    ],
+    [
+     "21:21",
+     1.5107
+    ],
+    [
+     "21:26",
+     1.5107
+    ],
+    [
+     "21:30",
+     1.5107
+    ],
+    [
+     "21:34",
+     1.5107
+    ],
+    [
+     "21:38",
+     1.5107
+    ],
+    [
+     "21:42",
+     1.5107
+    ],
+    [
+     "21:46",
+     1.5107
+    ],
+    [
+     "21:48",
+     1.5107
     ]
    ],
    "learn": {
@@ -2357,6 +2423,38 @@
     [
      "21:17",
      1.6604
+    ],
+    [
+     "21:21",
+     1.6604
+    ],
+    [
+     "21:26",
+     1.6604
+    ],
+    [
+     "21:30",
+     1.6604
+    ],
+    [
+     "21:34",
+     1.6604
+    ],
+    [
+     "21:38",
+     1.6604
+    ],
+    [
+     "21:42",
+     1.6604
+    ],
+    [
+     "21:46",
+     1.6604
+    ],
+    [
+     "21:48",
+     1.6604
     ]
    ],
    "learn": {
@@ -2406,6 +2504,38 @@
     ],
     [
      "21:17",
+     1.5408
+    ],
+    [
+     "21:21",
+     1.5408
+    ],
+    [
+     "21:26",
+     1.5408
+    ],
+    [
+     "21:30",
+     1.5408
+    ],
+    [
+     "21:34",
+     1.5408
+    ],
+    [
+     "21:38",
+     1.5408
+    ],
+    [
+     "21:42",
+     1.5408
+    ],
+    [
+     "21:46",
+     1.5408
+    ],
+    [
+     "21:48",
      1.5408
     ]
    ],
