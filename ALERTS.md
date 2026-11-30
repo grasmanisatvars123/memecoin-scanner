@@ -1,12 +1,12 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-11-30 12:15 UTC
+updated: 2026-11-30 12:46 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-11-30 12:15 UTC** · checked so far: 225 coins · passed: 11
+Last scan: **2026-11-30 12:46 UTC** · checked so far: 239 coins · passed: 11
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -26,18 +26,18 @@ Last scan: **2026-11-30 12:15 UTC** · checked so far: 225 coins · passed: 11
 
 | Reason | Coins |
 |---|---|
-| already dumped N% from its high in the last N min | 72 |
-| dev wallet has N+ transactions (serial launcher) | 56 |
-| a holder has N% | 50 |
-| bonded in N min (one-candle bundle launch) | 43 |
-| N wallets bought in the launch block (bundle) | 36 |
-| top N hold N% | 31 |
+| already dumped N% from its high in the last N min | 75 |
+| dev wallet has N+ transactions (serial launcher) | 59 |
+| a holder has N% | 52 |
+| bonded in N min (one-candle bundle launch) | 48 |
+| N wallets bought in the launch block (bundle) | 37 |
+| top N hold N% | 32 |
+| dev holds N% | 20 |
 | first buyers took N% of supply (snipe/bundle) | 20 |
-| dev holds N% | 19 |
-| only N holders | 13 |
-| N insider-network wallets | 10 |
+| only N holders | 14 |
+| N insider-network wallets | 12 |
 | RugCheck danger: Single holder ownership | 9 |
-| RugCheck danger: Low Liquidity | 5 |
+| RugCheck danger: Low Liquidity | 6 |
 | RugCheck danger: Creator history of rugged tokens | 4 |
 | RugCheck danger: Top N holders high ownership | 4 |
 | serial dev (N coins) | 2 |
