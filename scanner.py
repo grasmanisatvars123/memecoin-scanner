@@ -120,6 +120,7 @@ def age_min(iso):
 
 
 WATCH = {}  # every new pump.fun coin seen in the last 45 min: ca -> (created_iso, name)
+LAST_FIND = 0.0
 
 
 def load_watch():
@@ -156,7 +157,10 @@ def followups(state):
 def candidates():
     out = {}
     # 1) record every new pump.fun launch (~38 per minute; 6 pages cover ~2.5 minutes)
-    for page in range(1, 7):
+    global LAST_FIND
+    pages = max(2, min(6, int((time.time() - LAST_FIND) / 30) + 1))
+    LAST_FIND = time.time()
+    for page in range(1, pages + 1):
         d = get(f"https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page={page}")
         for p in (d or {}).get("data", []):
             if p["relationships"]["dex"]["data"]["id"] != "pump-fun":
@@ -565,36 +569,37 @@ def reason_key(r):
 
 
 def check_coin(c, PAPER):
-    """All checks for one coin (runs in a worker thread; touches no shared state except API limits)."""
+    """All checks for one coin (runs in a worker thread; touches no shared state except API limits).
+    Order = cheapest / most common fails first, so GeckoTerminal (the scarcest free API) is used only when needed."""
+    info, fails = rug_checks(c)  # RugCheck, or Solana directly when RugCheck has no data yet
+    if info is None:
+        return {"c": c, "skip": True}
+    if fails:  # failed on holders / insiders / authorities: no need to spend GeckoTerminal calls
+        return {"c": c, "info": info, "fails": fails, "rug_ok": False, "deep": [], "feats": {}}
     p_info, p_fails = price_check(c)
     if p_fails == ["no live price yet"]:
         return {"c": c, "skip": True}
     if p_info.get("live_mc"):
         c["mc"] = p_info["live_mc"]
     # For alerts a coin that already dumped fails. For paper trading a 35-80% pullback IS the setup,
-    # so those still get the safety checks (a -90%+ rug like COALMAS does not).
+    # so those still count as safe candidates (a -90%+ rug like COALMAS does not).
     dd = 1 - p_info["live_mc"] / p_info["high_15m"] if p_info.get("high_15m") else 0
     paper_dip = PAPER and p_fails and all(f.startswith("already dumped") for f in p_fails) and dd <= 0.80
     if p_fails and not paper_dip:
-        info, fails = {}, p_fails
-    else:
-        info, fails = rug_checks(c)
-    rug_ok = info is not None and not fails
+        return {"c": c, "info": info, "fails": p_fails, "rug_ok": False, "deep": [], "feats": {}}
     deep, feats = [], {}
-    if rug_ok:  # deep checks, cheapest first; stop at the first fail (a bad coin doesn't need the slow launch trace)
-        f_info, f_fails = funding_check(info["owners"])
-        info.update(f_info)
-        deep += f_fails
-        if not deep:
-            feats, s_fails = setuh_checks(c, info)
-            deep += s_fails
-        if not deep:
-            l_info, l_fails = launch_check(c["ca"], c["mc"])
-            info.update(l_info)
-            deep += l_fails
-    if info is not None:
-        fails = (p_fails if paper_dip else []) + fails + deep
-    return {"c": c, "info": info, "fails": fails, "rug_ok": rug_ok, "deep": deep, "feats": feats}
+    f_info, f_fails = funding_check(info["owners"])  # deep checks, cheapest first; stop at the first fail
+    info.update(f_info)
+    deep += f_fails
+    if not deep:
+        feats, s_fails = setuh_checks(c, info)
+        deep += s_fails
+    if not deep:
+        l_info, l_fails = launch_check(c["ca"], c["mc"])
+        info.update(l_info)
+        deep += l_fails
+    fails = (p_fails if paper_dip else []) + deep
+    return {"c": c, "info": info, "fails": fails, "rug_ok": True, "deep": deep, "feats": feats}
 
 
 LEARN_NOTE = os.path.join(HERE, "LEARN.md") if CLOUD else os.path.join(os.path.dirname(NOTE), "Scanner Learning.md")
@@ -611,7 +616,7 @@ def record_coin(state, c, info, feats, fails, rug_ok):
                       "fails": [reason_key(f) for f in fails], **keep, **feats, "after": {}}
 
 
-def track_outcomes(state, budget=6):
+def track_outcomes(state, budget=3):
     """What every checked coin did 15 min / 1 h / 4 h after we checked it (a few GeckoTerminal calls per cycle)."""
     coins = state.get("coins", {})
     for ca in [k for k, v in coins.items() if time.time() - v["ts"] > 3 * 86400]:
@@ -626,7 +631,6 @@ def track_outcomes(state, budget=6):
                 v["after"][label] = None  # missed the window
                 continue
             t = get(f"https://api.geckoterminal.com/api/v2/networks/solana/tokens/{ca}")
-            time.sleep(2.2)
             budget -= 1
             at = (t or {}).get("data", {}).get("attributes", {})
             mc = at.get("market_cap_usd") or at.get("fdv_usd")
