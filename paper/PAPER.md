@@ -2,7 +2,7 @@
 
 Goal: raise the win rate from ~10% towards 50%. Same coins and signals; each account has different entry/exit rules.
 
-Updated 2026-11-30 09:38 UTC · night ends 05:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-11-30 10:11 UTC · night ends 05:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -40,10 +40,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- LIZO (final stretch, deep checks failed) – not checked yet
-- DOG (final stretch, deep checks failed) – not checked yet
-- Dropmas (final stretch, deep checks failed) – not checked yet
-- goon (final stretch, deep checks failed) – not checked yet
 - FortPad (final stretch, deep checks ok) – not checked yet
 - hey (final stretch, deep checks failed) – not checked yet
 - Omochi (final stretch, deep checks failed) – not checked yet
@@ -53,3 +49,7 @@ Lessons: none yet
 - BID (final stretch, deep checks failed) – not checked yet
 - RIKU (final stretch, deep checks failed) – not checked yet
 - PEACE (final stretch, deep checks failed) – not checked yet
+- NAILONG (final stretch, deep checks failed) – not checked yet
+- RIFTPAD (final stretch, deep checks failed) – not checked yet
+- hold (final stretch, deep checks failed) – not checked yet
+- BRRR (final stretch, deep checks ok) – not checked yet
