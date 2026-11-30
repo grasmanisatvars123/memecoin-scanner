@@ -1,17 +1,17 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-11-30 01:45 UTC
+updated: 2026-11-30 02:18 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-11-30 01:45 UTC** · checked so far: 35 coins · passed: 5
+Last scan: **2026-11-30 02:18 UTC** · checked so far: 38 coins · passed: 5
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 11-29 23:07 | fuck | migrated | $56.6k | 1878 | 0.0% | 2.9% | 19% | 0% | not checked (too many trades) | cluster 1, fresh 0/2 | +71% / +82% / … / … | [Terminal](https://trade.padre.gg/trade/solana/4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump) |
-| 11-29 21:46 | lean | final stretch | $34.5k | 1003 | 0.0% | 1.8% | 12% | 0% | not checked (too many trades) | cluster 3, fresh 0/11 | -96% / -96% / … / … | [Terminal](https://trade.padre.gg/trade/solana/GNXEHT7TWkk9S8eX9migZW37DCCB8QujHLDqYdbqpump) |
+| 11-29 21:46 | lean | final stretch | $34.5k | 1003 | 0.0% | 1.8% | 12% | 0% | not checked (too many trades) | cluster 3, fresh 0/11 | -96% / -96% / -96% / … | [Terminal](https://trade.padre.gg/trade/solana/GNXEHT7TWkk9S8eX9migZW37DCCB8QujHLDqYdbqpump) |
 | 11-29 21:41 | 4CHN | final stretch | $11.3k | 288 | 0.0% | 3.4% | 20% | 0% | not checked (too many trades) | cluster 1, fresh 2/4 | -81% / -81% / -81% / … | [Terminal](https://trade.padre.gg/trade/solana/56kweATVXoR9WMkvnxoFVXUwebyTZXutEqCtPkaH3wqV) |
 | 11-29 21:33 | RETIRE | final stretch | $17.3k | 467 | 0.0% | 3.5% | 26% | 0% | not checked (too many trades) | cluster 1, fresh 1/1 | -65% / -71% / -73% / … | [Terminal](https://trade.padre.gg/trade/solana/J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb) |
 | 11-29 20:56 | COALMAS | migrated | $29.5k | 696 | 0.0% | 2.0% | 5% | 0% | not checked (too many trades) | cluster 1, fresh 0/13 | -92% / -95% / -95% / … | [Terminal](https://trade.padre.gg/trade/solana/Cnjq8Cz6mH659hbncYXXvQkHA8AFVqD1FTkq4Ckqpump) |
@@ -20,8 +20,8 @@ Last scan: **2026-11-30 01:45 UTC** · checked so far: 35 coins · passed: 5
 
 | Reason | Coins |
 |---|---|
-| already dumped N% from its high in the last N min | 17 |
-| bonded in N min (one-candle bundle launch) | 9 |
+| already dumped N% from its high in the last N min | 20 |
+| bonded in N min (one-candle bundle launch) | 10 |
 | a holder has N% | 5 |
 | dev wallet has N+ transactions (serial launcher) | 4 |
 | RugCheck danger: Creator history of rugged tokens | 3 |

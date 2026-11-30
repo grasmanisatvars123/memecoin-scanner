@@ -2,7 +2,7 @@
 
 Goal: raise the win rate from ~10% towards 50%. Same coins and signals; each account has different entry/exit rules.
 
-Updated 2026-11-30 01:45 UTC · night ends 05:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-11-30 02:18 UTC · night ends 05:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
