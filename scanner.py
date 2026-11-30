@@ -17,7 +17,8 @@ What it can NOT see (check these yourself in Terminal before believing an alert)
 
 Usage: python -I scanner.py [hours=12]
 """
-import json, os, subprocess, sys, time, urllib.parse, urllib.request, urllib.error
+import json, os, subprocess, sys, threading, time, urllib.parse, urllib.request, urllib.error
+from concurrent.futures import ThreadPoolExecutor, wait
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import paper  # noqa: E402
 from datetime import datetime, timezone
@@ -37,11 +38,12 @@ else:      # inside the Obsidian vault (05 Bot/memecoin_bt)
     TRACK = os.path.join(HERE, "tracker_coins.json")
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
 HOURS = float(os.environ.get("RUN_MINUTES", 0)) / 60 or (float(sys.argv[1]) if len(sys.argv) > 1 else 12)
-CYCLE = 120
+CYCLE = 60
+WORKERS = 4  # coins checked in parallel
 
 RULES = {
-    "final_mc_min": 8_000, "final_mc_max": 70_000, "final_age_max_min": 45,
-    "mig_mc_min": 30_000, "mig_age_max_min": 180,
+    "final_mc_min": 5_000, "final_mc_max": 150_000, "final_age_max_min": 120,   # widened 2026-11-30
+    "mig_mc_min": 20_000, "mig_age_max_min": 360,
     "dev_max_pct": 5.0,            # Setuh: dev holding <= 5%
     "holder_max_pct": 4.0,         # Setuh Day 2: no single holder > 4% (pools excluded)
     "top10_max_pct": 30.0,         # our rule: top 10 <= 30%
@@ -60,8 +62,26 @@ RULES = {
 }
 
 
+# Minimum seconds between two calls to the same free API (all threads together), so we don't get blocked.
+LIMITS = {"api.geckoterminal.com": 2.1, "api.rugcheck.xyz": 1.0, "api.dexscreener.com": 0.22,
+          "api.mainnet-beta.solana.com": 0.11, "api.coingecko.com": 3.0}
+_last_call, _lim_lock = {}, threading.Lock()
+
+
+def throttle(url):
+    host = urllib.parse.urlparse(url).netloc
+    gap = LIMITS.get(host, 0)
+    if not gap:
+        return
+    with _lim_lock:
+        t = max(time.time(), _last_call.get(host, 0) + gap)
+        _last_call[host] = t
+    time.sleep(max(0, t - time.time()))
+
+
 def get(url, tries=4):
     for k in range(tries):
+        throttle(url)
         try:
             req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "Mozilla/5.0"})
             with urllib.request.urlopen(req, timeout=30) as r:
@@ -78,6 +98,7 @@ def get(url, tries=4):
 def rpc(method, params):
     body = json.dumps({"jsonrpc": "2.0", "id": 1, "method": method, "params": params}).encode()
     for k in range(4):
+        throttle("https://api.mainnet-beta.solana.com")
         try:
             req = urllib.request.Request("https://api.mainnet-beta.solana.com", data=body,
                                          headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"})
@@ -135,7 +156,6 @@ def candidates():
     # 1) record every new pump.fun launch (~38 per minute; 6 pages cover ~2.5 minutes)
     for page in range(1, 7):
         d = get(f"https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page={page}")
-        time.sleep(2.2)
         for p in (d or {}).get("data", []):
             if p["relationships"]["dex"]["data"]["id"] != "pump-fun":
                 continue
@@ -145,20 +165,24 @@ def candidates():
         del WATCH[ca]
     # 2) market cap of all watched coins via DexScreener (30 per request)
     cas = list(WATCH)
+    pairs = {}
     for i in range(0, len(cas), 30):
         data = get("https://api.dexscreener.com/tokens/v1/solana/" + ",".join(cas[i:i + 30])) or []
-        time.sleep(0.3)
         for p in data:
             ca = p["baseToken"]["address"]
+            pairs.setdefault(ca, []).append((p.get("dexId"), p.get("pairAddress")))
             mc = float(p.get("marketCap") or p.get("fdv") or 0)
             if ca in WATCH and RULES["final_mc_min"] <= mc <= RULES["final_mc_max"]:
                 created, name = WATCH[ca]
                 stage = "migrated" if p.get("dexId") == "pumpswap" else "final stretch"
-                out[ca] = {"ca": ca, "name": p["baseToken"].get("symbol") or name, "mc": mc, "age": age_min(created), "stage": stage}
+                if ca not in out or stage == "migrated":
+                    out[ca] = {"ca": ca, "name": p["baseToken"].get("symbol") or name, "mc": mc,
+                               "age": age_min(created), "stage": stage}
+    for ca, c in out.items():
+        c["pools"] = pairs.get(ca, [])  # pool addresses: the price check then needs only 1-2 GeckoTerminal calls
     # 3) freshly migrated coins that are trending
     for page in (1, 2):
         d = get(f"https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page={page}")
-        time.sleep(2.2)
         for p in (d or {}).get("data", []):
             if p["relationships"]["dex"]["data"]["id"] not in ("pumpswap", "pump-fun"):
                 continue
@@ -167,7 +191,8 @@ def candidates():
             age = age_min(a["pool_created_at"])
             ca = p["relationships"]["base_token"]["data"]["id"].split("_", 1)[1]
             if mc >= RULES["mig_mc_min"] and age <= RULES["mig_age_max_min"]:
-                out[ca] = {"ca": ca, "name": a["name"].split(" / ")[0], "mc": mc, "age": age, "stage": "migrated (trending)"}
+                out[ca] = {"ca": ca, "name": a["name"].split(" / ")[0], "mc": mc, "age": age, "stage": "migrated (trending)",
+                           "pools": [("pumpswap", a["address"])]}
     print(f"{now():%H:%M:%S} watching {len(WATCH)} new coins, {len(out)} in range", flush=True)
     return list(out.values())
 
@@ -175,15 +200,15 @@ def candidates():
 def price_check(c):
     """Live price from GeckoTerminal 1-minute candles (DexScreener can lag minutes behind a rug).
     Fails a coin that already dumped, or that went from launch to the bonding curve in a few minutes."""
-    pools = get(f"https://api.geckoterminal.com/api/v2/networks/solana/tokens/{c['ca']}/pools")
-    time.sleep(2.2)
+    addrs = [a for d, a in c.get("pools") or [] if d in ("pumpfun", "pumpswap", "pump-fun") and a][:2]
+    if not addrs:  # unknown pools: ask GeckoTerminal (1 extra call)
+        pools = get(f"https://api.geckoterminal.com/api/v2/networks/solana/tokens/{c['ca']}/pools")
+        addrs = [p["attributes"]["address"] for p in (pools or {}).get("data", [])[:3]
+                 if p["relationships"]["dex"]["data"]["id"] in ("pump-fun", "pumpswap")][:2]
     candles = []
-    for p in (pools or {}).get("data", [])[:3]:
-        if p["relationships"]["dex"]["data"]["id"] not in ("pump-fun", "pumpswap"):
-            continue
-        o = get(f"https://api.geckoterminal.com/api/v2/networks/solana/pools/{p['attributes']['address']}"
+    for addr in addrs:
+        o = get(f"https://api.geckoterminal.com/api/v2/networks/solana/pools/{addr}"
                 f"/ohlcv/minute?aggregate=1&limit=60&currency=usd")
-        time.sleep(2.2)
         candles += (o or {}).get("data", {}).get("attributes", {}).get("ohlcv_list", [])
     if not candles:
         return {}, ["no live price yet"]
@@ -201,12 +226,44 @@ def price_check(c):
     return {"live_mc": close, "high_15m": hi}, fails
 
 
+def rpc_holder_checks(c):
+    """Fallback when RugCheck has no data yet: read mint/freeze authority and the top 20 holders straight
+    from Solana. (No insider data and no holder count this way.)"""
+    acc = rpc("getAccountInfo", [c["ca"], {"encoding": "jsonParsed"}]) or {}
+    parsed = (((acc.get("value") or {}).get("data") or {}).get("parsed") or {}).get("info") or {}
+    if not parsed:
+        return None, ["no RugCheck report"]
+    supply = float(parsed.get("supply") or 0) / 10 ** int(parsed.get("decimals") or 6) or 1e9
+    fails, info = [], {"source": "solana rpc", "dev": 0.0, "insiders": 0.0, "graph": 0, "holders": None,
+                       "dev_coins": 0, "dev_best": 0}
+    if parsed.get("mintAuthority"):
+        fails.append("mint authority not revoked")
+    if parsed.get("freezeAuthority"):
+        fails.append("freeze authority not revoked")
+    big = (rpc("getTokenLargestAccounts", [c["ca"]]) or {}).get("value") or []
+    if len(big) < 5:
+        return None, ["no RugCheck report"]
+    accs = (rpc("getMultipleAccounts", [[b["address"] for b in big], {"encoding": "jsonParsed"}]) or {}).get("value") or []
+    owners = [(((a or {}).get("data") or {}).get("parsed") or {}).get("info", {}).get("owner") for a in accs]
+    pools = {addr for _, addr in c.get("pools") or []}
+    rows = [(o, float(b.get("uiAmount") or 0) / supply * 100) for o, b in zip(owners, big)]
+    rows = [r for r in rows if r[0] not in pools]
+    if rows and rows[0][1] > 15 and not pools & set(owners):
+        rows = rows[1:]  # the biggest account of a young coin is the bonding curve / pool itself
+    pcts = [p for _, p in rows]
+    info.update(top10=sum(pcts[:10]), biggest=max(pcts or [0]), owners=[o for o, _ in rows[:15]],
+                holder_pcts=[round(p, 2) for p in pcts[:10]])
+    if info["biggest"] > RULES["holder_max_pct"]:
+        fails.append(f"a holder has {info['biggest']:.1f}%")
+    if info["top10"] > RULES["top10_max_pct"]:
+        fails.append(f"top 10 hold {info['top10']:.0f}%")
+    return info, fails
+
+
 def rug_checks(c):
     r = get(f"https://api.rugcheck.xyz/v1/tokens/{c['ca']}/report")
-    if not r:
-        return None, ["no RugCheck report"]
-    if len(r.get("topHolders") or []) < 5 or (r.get("totalHolders") or 0) < 20:
-        return None, ["no RugCheck report"]  # data not ready yet for a brand-new coin: try again in 10 min
+    if not r or len(r.get("topHolders") or []) < 5 or (r.get("totalHolders") or 0) < 20:
+        return rpc_holder_checks(c)  # RugCheck has no data yet for a brand-new coin: read Solana directly
     fails, info = [], {}
     supply = float((r.get("token") or {}).get("supply") or 0) or 1
     if r.get("mintAuthority") or (r.get("token") or {}).get("mintAuthority"):
@@ -488,6 +545,37 @@ def reason_key(r):
     return re.sub(r"[\d.]+", "N", r)
 
 
+def check_coin(c, PAPER):
+    """All checks for one coin (runs in a worker thread; touches no shared state except API limits)."""
+    p_info, p_fails = price_check(c)
+    if p_fails == ["no live price yet"]:
+        return {"c": c, "skip": True}
+    if p_info.get("live_mc"):
+        c["mc"] = p_info["live_mc"]
+    # For alerts a coin that already dumped fails. For paper trading a 35-80% pullback IS the setup,
+    # so those still get the safety checks (a -90%+ rug like COALMAS does not).
+    dd = 1 - p_info["live_mc"] / p_info["high_15m"] if p_info.get("high_15m") else 0
+    paper_dip = PAPER and p_fails and all(f.startswith("already dumped") for f in p_fails) and dd <= 0.80
+    if p_fails and not paper_dip:
+        info, fails = {}, p_fails
+    else:
+        info, fails = rug_checks(c)
+    rug_ok = info is not None and not fails
+    deep, feats = [], {}
+    if rug_ok:  # run ALL deep checks, so every coin gets a full set of data to learn from
+        f_info, f_fails = funding_check(info["owners"])
+        info.update(f_info)
+        deep += f_fails
+        l_info, l_fails = launch_check(c["ca"])
+        info.update(l_info)
+        deep += l_fails
+        feats, s_fails = setuh_checks(c, info)
+        deep += s_fails
+    if info is not None:
+        fails = (p_fails if paper_dip else []) + fails + deep
+    return {"c": c, "info": info, "fails": fails, "rug_ok": rug_ok, "deep": deep, "feats": feats}
+
+
 LEARN_NOTE = os.path.join(HERE, "LEARN.md") if CLOUD else os.path.join(os.path.dirname(NOTE), "Scanner Learning.md")
 
 
@@ -502,7 +590,7 @@ def record_coin(state, c, info, feats, fails, rug_ok):
                       "fails": [reason_key(f) for f in fails], **keep, **feats, "after": {}}
 
 
-def track_outcomes(state, budget=10):
+def track_outcomes(state, budget=6):
     """What every checked coin did 15 min / 1 h / 4 h after we checked it (a few GeckoTerminal calls per cycle)."""
     coins = state.get("coins", {})
     for ca in [k for k, v in coins.items() if time.time() - v["ts"] > 3 * 86400]:
@@ -588,50 +676,35 @@ def main():
             cands = []
         alerted = {a["ca"] for a in state["alerts"]}
         n_new = 0
-        for c in cands:
-            if c["ca"] in alerted or time.time() - state["checked_at"].get(c["ca"], 0) < 600:
-                continue  # re-check a coin at most every 10 minutes
+        todo = sorted([c for c in cands
+                       if c["ca"] not in alerted and time.time() - state["checked_at"].get(c["ca"], 0) >= 600],
+                      key=lambda c: ((c.get("age") or 0) < 5, c.get("age") or 0))[:WORKERS * 3]  # 5+ min old first: data is ready
+        for c in todo:
             state["checked_at"][c["ca"]] = time.time()
-            p_info, p_fails = price_check(c)
-            if p_fails == ["no live price yet"]:
+        results = []
+        with ThreadPoolExecutor(max_workers=WORKERS) as ex:
+            pending = {ex.submit(check_coin, c, PAPER) for c in todo}
+            while pending:
+                done, pending = wait(pending, timeout=20)
+                pstep()
+                for fu in done:
+                    try:
+                        results.append(fu.result())
+                    except Exception as e:
+                        print("check error", repr(e), flush=True)
+        for r in results:
+            c = r["c"]
+            if r.get("skip") or r["fails"] == ["no RugCheck report"]:
+                state["checked_at"][c["ca"]] = time.time() - 480  # data not ready yet: try again in ~2 min
                 continue
-            if p_info.get("live_mc"):
-                c["mc"] = p_info["live_mc"]
-            # For alerts a coin that already dumped fails. For paper trading a 35-80% pullback IS the setup,
-            # so those still get the safety checks (a -90%+ rug like COALMAS does not).
-            dd = 1 - p_info["live_mc"] / p_info["high_15m"] if p_info.get("high_15m") else 0
-            paper_dip = PAPER and p_fails and all(f.startswith("already dumped") for f in p_fails) and dd <= 0.80
-            if p_fails and not paper_dip:
-                info, fails = {}, p_fails
-            else:
-                info, fails = rug_checks(c)
-                time.sleep(2)
-            rug_ok = info is not None and not fails
-            deep, feats = [], {}
-            if rug_ok:  # run ALL deep checks, so every coin gets a full set of data to learn from
-                f_info, f_fails = funding_check(info["owners"])
-                info.update(f_info)
-                deep += f_fails
-                pstep()
-                l_info, l_fails = launch_check(c["ca"])
-                info.update(l_info)
-                deep += l_fails
-                pstep()
-                feats, s_fails = setuh_checks(c, info)
-                deep += s_fails
+            info, fails, rug_ok, deep, feats = r["info"], r["fails"], r["rug_ok"], r["deep"], r["feats"]
             if PAPER and rug_ok:
                 paper.add_candidate(pstate, c, info, deep, notify, fmt)
-            if info is not None:
-                fails = (p_fails if paper_dip else []) + fails + deep
-            if fails != ["no RugCheck report"]:
-                record_coin(state, c, info or {}, feats, fails, rug_ok)
-            pstep()
-            if fails == ["no RugCheck report"]:
-                continue
+            record_coin(state, c, info or {}, feats, fails, rug_ok)
             n_new += 1
             state["stats"]["checked"] += 1
-            for r in fails:
-                k = reason_key(r)
+            for fr in fails:
+                k = reason_key(fr)
                 state["stats"]["reasons"][k] = state["stats"]["reasons"].get(k, 0) + 1
             print(f"{now():%H:%M:%S} {c['name'][:18]:18s} {c['stage']:13s} {fmt(c['mc']):>8s} -> "
                   f"{'PASS' if not fails else 'fail: ' + '; '.join(fails[:3])}", flush=True)
