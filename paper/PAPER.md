@@ -2,13 +2,13 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-11-30 23:19 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-11-30 23:49 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
 | **A All checks, buy now** | 5% per trade, buys at the check, only coins with no hard flag and max 1 soft flag | **EUR 98.08** (1.511 SOL) | 1 | 0/1 = 0% | 0 |
 | **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 87.48** (1.348 SOL) | 23 | 6/23 = 26% | 2 |
-| **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 96.90** (1.493 SOL) | 4 | 0/4 = 0% | 1 |
+| **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 100.25** (1.545 SOL) | 5 | 1/5 = 20% | 0 |
 | **D Setuh size, safe coins (0.5 SOL)** | 0.5 SOL per trade, buys at the check, only coins with no hard flag | **EUR 121.65** (1.874 SOL) | 1 | 1/1 = 100% | 1 |
 | **E Meta riders** | 5% per trade, buys at the check, only coins with no hard flag that fit the meta | **EUR 100.00** (1.541 SOL) | 0 | – | 0 |
 
@@ -58,7 +58,7 @@ Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 23:17 | [Archive ](https://trade.padre.gg/trade/solana/7p3PwAaLg61szQfu3s4SepduVFXFAPNLjWXpUZzFpump) | DIP40 | failed: 9 wallets bought in the launch block (bundle); fir | $10.3k | – | open |
+| 23:17 | [Archive ](https://trade.padre.gg/trade/solana/7p3PwAaLg61szQfu3s4SepduVFXFAPNLjWXpUZzFpump) | DIP40 | failed: 9 wallets bought in the launch block (bundle); fir | $10.3k | 23:27 50% out at +50% @ $15.4k; 23:34 target 2x @ $20.6k | +68% (+0.0505 SOL) |
 | 22:18 | [Pineapple](https://trade.padre.gg/trade/solana/EnvgNkJwKFY2FGXsQmyA9RHYdUynAseJRRqnBT3Mpump) | FLOOR | failed: only 21 holders; dev wallet has 1000+ transactions | $11.6k | 22:22 stop @ $9.3k | -22% (-0.0166 SOL) |
 | 20:00 | [Strawbaby](https://trade.padre.gg/trade/solana/4Ei1dRTEWSVmS2FA1mCUXQC77mnwTDYPCZ9edtEjpump) | DIP40 | failed: 5 wallets bought in the launch block (bundle); fir | $17.1k | 20:00 break-even stop @ $17.1k | -4% (-0.0032 SOL) |
 | 19:37 | [MOG](https://trade.padre.gg/trade/solana/BCt5kFF4kWBwBJq8gQwuHbKExBfWvqsoHn8mzCYcpump) | DIP40 | failed: ticker already ran 2x before (not OG) | $8.4k | 19:38 break-even stop @ $7.8k | -12% (-0.0089 SOL) |
@@ -89,11 +89,10 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Jessy (final stretch, deep checks failed) – waiting (drawdown 38%)
-- Bounty (final stretch, deep checks failed) – waiting (drawdown 45%)
-- chat (final stretch, deep checks failed) – dead pool
 - Archive  (final stretch, deep checks failed) – DIP40
-- Brat (final stretch, deep checks failed) – waiting (drawdown 28%)
-- PQC (final stretch, deep checks failed) – waiting (drawdown 85%)
+- Brat (final stretch, deep checks failed) – waiting (drawdown 29%)
+- PQC (final stretch, deep checks failed) – dead pool
 - Advent (final stretch, deep checks failed) – dead pool
 - NVIDIA (final stretch, deep checks failed) – waiting (drawdown 69%)
+- PQC (final stretch, deep checks failed) – dead pool
+- FOLD (final stretch, deep checks failed) – waiting (drawdown 27%)
