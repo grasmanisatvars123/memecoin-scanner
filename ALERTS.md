@@ -1,12 +1,12 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-11-30 08:08 UTC
+updated: 2026-11-30 08:36 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-11-30 08:08 UTC** · checked so far: 146 coins · passed: 8
+Last scan: **2026-11-30 08:36 UTC** · checked so far: 157 coins · passed: 8
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -23,20 +23,20 @@ Last scan: **2026-11-30 08:08 UTC** · checked so far: 146 coins · passed: 8
 
 | Reason | Coins |
 |---|---|
-| already dumped N% from its high in the last N min | 53 |
-| a holder has N% | 31 |
-| bonded in N min (one-candle bundle launch) | 29 |
-| dev wallet has N+ transactions (serial launcher) | 29 |
-| N wallets bought in the launch block (bundle) | 20 |
-| top N hold N% | 19 |
-| only N holders | 9 |
+| already dumped N% from its high in the last N min | 59 |
+| a holder has N% | 34 |
+| dev wallet has N+ transactions (serial launcher) | 33 |
+| bonded in N min (one-candle bundle launch) | 30 |
+| top N hold N% | 22 |
+| N wallets bought in the launch block (bundle) | 22 |
+| only N holders | 11 |
+| RugCheck danger: Single holder ownership | 9 |
+| first buyers took N% of supply (snipe/bundle) | 9 |
 | dev holds N% | 8 |
-| first buyers took N% of supply (snipe/bundle) | 8 |
-| RugCheck danger: Single holder ownership | 7 |
 | N insider-network wallets | 6 |
 | RugCheck danger: Low Liquidity | 5 |
 | RugCheck danger: Creator history of rugged tokens | 4 |
-| RugCheck danger: Top N holders high ownership | 3 |
+| RugCheck danger: Top N holders high ownership | 4 |
 | serial dev (N coins) | 2 |
 
 Passed coins are also followed in [[Coin Tracker]]. Script: `05 Bot/memecoin_bt/scanner.py`.
