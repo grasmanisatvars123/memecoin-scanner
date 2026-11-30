@@ -2,36 +2,6 @@
  "sol_eur": 64.9,
  "start_sol": 1.5408320493066254,
  "watch": {
-  "GGzVw3jEZPiyeNDfkCa3rjKm2zU4AXSdifFTcrANYBka": {
-   "name": "chris",
-   "stage": "final stretch",
-   "since": 1796057510.49784,
-   "mc0": 5065.5599776577565,
-   "deep_ok": false,
-   "deep_fails": [
-    "dev wallet has 1000+ transactions (serial launcher)",
-    "DEX paid early / at a low market cap"
-   ],
-   "pool": "83DP24c2KU499E5yZ38x6hmPPnXgpnr2j8oUM1n8awmd",
-   "dex": "pump-fun",
-   "last_check": "dead pool",
-   "pool_t": 1796061091.5872855
-  },
-  "5HGD1W7Z5kShfbdCwuzxwaYz2eBAyKp9A5L8LxNHnU3Z": {
-   "name": "SI",
-   "stage": "final stretch",
-   "since": 1796058034.2510667,
-   "mc0": 3314.783522937835,
-   "deep_ok": false,
-   "deep_fails": [
-    "dev wallet has 1000+ transactions (serial launcher)",
-    "ticker already ran 6x before (not OG)"
-   ],
-   "pool": "BF1XikfEq8RtPasQ92zYw6GavK2383dMPTTdKAo9XeUG",
-   "dex": "pump-fun",
-   "last_check": "dead pool",
-   "pool_t": 1796061535.683522
-  },
   "SUjkdMrMuWBDymt5K58sqRBQzdxmnHdJQmsnQwa52ZR": {
    "name": "WIC",
    "stage": "final stretch",
@@ -43,8 +13,8 @@
    ],
    "pool": "DusNRJDn4CoMZLZ4kbj7rPYYN6QJihWpjuj1PUVwGnX5",
    "dex": "pump-fun",
-   "last_check": "waiting (drawdown 67%)",
-   "pool_t": 1796061556.569848
+   "last_check": "waiting (drawdown 69%)",
+   "pool_t": 1796063549.2658803
   },
   "AYDbu4oEVpw4m4anwHaK4ybdzC9cnb9tznsKiZkN23QU": {
    "name": "PQC",
@@ -57,8 +27,8 @@
    ],
    "pool": "56BNJgsAfLXdoHzQhSgepjE2PBQxZPbGzkqr9evwDLoF",
    "dex": "pumpswap",
-   "last_check": "waiting (drawdown 90%)",
-   "pool_t": 1796061585.449497
+   "last_check": "dead pool",
+   "pool_t": 1796063563.32379
   },
   "ALm6Zj57W6MTQB3DzcdkFD1rdRVHsp7vDfAY7Xs7WwNu": {
    "name": "McFlurry",
@@ -71,8 +41,8 @@
    ],
    "pool": "BKFSHGA1rvv9fK2YoELzyT7V2ro5jneKFokRyxUJtxp3",
    "dex": "pump-fun",
-   "last_check": "waiting (drawdown 61%)",
-   "pool_t": 1796061606.3440838
+   "last_check": "dead pool",
+   "pool_t": 1796063603.5387485
   },
   "GjnkTkki55i5cYrMT1g6u525n8Fm8sevMpNj9rC11Dn6": {
    "name": "ANIMAL",
@@ -85,8 +55,51 @@
    ],
    "pool": "7QAvtYNBYRqkPqGe4NJbq1Cyxzpyhgmcu8VRb2jipqdb",
    "dex": "pump-fun",
-   "last_check": "waiting (drawdown 82%)",
-   "pool_t": 1796061687.6991286
+   "last_check": "dead pool",
+   "pool_t": 1796063129.9692202
+  },
+  "CmfpcXKdJfKrHo7ZsyjHz9x4V8iwwiiw7vANqFyupump": {
+   "name": "Antisocial",
+   "stage": "final stretch",
+   "since": 1796062378.587578,
+   "mc0": 13830.151650573793,
+   "deep_ok": false,
+   "deep_fails": [
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": "DMwnY7BmVEmBMDWU4dZqxYPRTetUmjGfHufx8q3qD1G8",
+   "dex": "pump-fun",
+   "last_check": "dead pool",
+   "pool_t": 1796063636.721378
+  },
+  "CcXQjeAmnBuiGJBaWwvUeEb64NuPnkH9thuHWR2YefHA": {
+   "name": "FAIRHOUSE",
+   "stage": "final stretch",
+   "since": 1796062588.425177,
+   "mc0": 10261.259456172533,
+   "deep_ok": false,
+   "deep_fails": [
+    "first buyers took 21% of supply (snipe/bundle)",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": "3wfJZZ2eHtbK9zic81xtE9C9tX1MzGheB4n4pFTNx3xg",
+   "dex": "pump-fun",
+   "last_check": "dead pool",
+   "pool_t": 1796063153.34555
+  },
+  "3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump": {
+   "name": "Alon",
+   "stage": "final stretch",
+   "since": 1796063319.0836072,
+   "mc0": 17203.55453343533,
+   "deep_ok": false,
+   "deep_fails": [
+    "ticker already ran 8x before (not OG)"
+   ],
+   "pool": "3usopnzGkbByyWpm2QdtGtzDL8oYUrksNgKGZa8HzMoK",
+   "dex": "pumpswap",
+   "last_check": "too few candles",
+   "pool_t": 1796063755.1089034
   }
  },
  "accounts": {
@@ -338,6 +351,42 @@
     [
      "18:01",
      1.5408
+    ],
+    [
+     "18:06",
+     1.5408
+    ],
+    [
+     "18:10",
+     1.5408
+    ],
+    [
+     "18:14",
+     1.5408
+    ],
+    [
+     "18:18",
+     1.5408
+    ],
+    [
+     "18:22",
+     1.5408
+    ],
+    [
+     "18:26",
+     1.5408
+    ],
+    [
+     "18:30",
+     1.5408
+    ],
+    [
+     "18:34",
+     1.5408
+    ],
+    [
+     "18:35",
+     1.5408
     ]
    ],
    "learn": {
@@ -349,7 +398,7 @@
    }
   },
   "B RugCheck only, buy now": {
-   "cash_sol": 1.5385511990319367,
+   "cash_sol": 1.4564957684839055,
    "open": [],
    "closed": [
     {
@@ -581,6 +630,97 @@
      ],
      "pnl_sol": 0.015576231241782243,
      "pnl_pct": 0.19639439524449562
+    },
+    {
+     "ca": "CmfpcXKdJfKrHo7ZsyjHz9x4V8iwwiiw7vANqFyupump",
+     "name": "Antisocial",
+     "setup": "BUY NOW",
+     "deep_ok": false,
+     "deep_fails": [
+      "dev wallet has 1000+ transactions (serial launcher)"
+     ],
+     "entry_ts": 1796062378,
+     "last_ts": 1796062440,
+     "entry_mc": 14037.603925332398,
+     "entry_t": "18:12",
+     "qty": 0.07596596545220188,
+     "cost": 0.07702755995159684,
+     "dex": "pump-fun",
+     "stop_mc": 14037.603925332398,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.07377690140226634,
+     "exits": [
+      {
+       "t": "18:14",
+       "mc": 14037.603925332398,
+       "why": "break-even stop",
+       "part": 1.0
+      }
+     ],
+     "pnl_sol": -0.0032506585493305012,
+     "pnl_pct": -0.042201240067492395
+    },
+    {
+     "ca": "CcXQjeAmnBuiGJBaWwvUeEb64NuPnkH9thuHWR2YefHA",
+     "name": "FAIRHOUSE",
+     "setup": "BUY NOW",
+     "deep_ok": false,
+     "deep_fails": [
+      "first buyers took 21% of supply (snipe/bundle)",
+      "dev wallet has 1000+ transactions (serial launcher)"
+     ],
+     "entry_ts": 1796062588,
+     "last_ts": 1796062620,
+     "entry_mc": 10415.178348015119,
+     "entry_t": "18:16",
+     "qty": 0.07591354922379426,
+     "cost": 0.07697448022662709,
+     "dex": "pump-fun",
+     "stop_mc": 8332.142678412096,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.015445190380614513,
+     "exits": [
+      {
+       "t": "18:17",
+       "mc": 2193.0768454964546,
+       "why": "gap through stop",
+       "part": 1.0
+      }
+     ],
+     "pnl_sol": -0.06152928984601258,
+     "pnl_pct": -0.7993466102643237
+    },
+    {
+     "ca": "3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump",
+     "name": "Alon",
+     "setup": "BUY NOW",
+     "deep_ok": false,
+     "deep_fails": [
+      "ticker already ran 8x before (not OG)"
+     ],
+     "entry_ts": 1796063319,
+     "last_ts": 1796063340,
+     "entry_mc": 17461.60785143686,
+     "entry_t": "18:28",
+     "qty": 0.07276745550018182,
+     "cost": 0.0737885625318297,
+     "dex": "pump-fun",
+     "stop_mc": 13969.286281149489,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.056513080379141455,
+     "exits": [
+      {
+       "t": "18:29",
+       "mc": 13969.286281149489,
+       "why": "stop",
+       "part": 1.0
+      }
+     ],
+     "pnl_sol": -0.01727548215268824,
+     "pnl_pct": -0.23412140797886158
     }
    ],
    "equity_log": [
@@ -827,14 +967,55 @@
     [
      "18:01",
      1.5386
+    ],
+    [
+     "18:06",
+     1.5386
+    ],
+    [
+     "18:10",
+     1.5386
+    ],
+    [
+     "18:14",
+     1.559
+    ],
+    [
+     "18:18",
+     1.4743
+    ],
+    [
+     "18:22",
+     1.4738
+    ],
+    [
+     "18:26",
+     1.4738
+    ],
+    [
+     "18:30",
+     1.4632
+    ],
+    [
+     "18:34",
+     1.4565
+    ],
+    [
+     "18:35",
+     1.4565
     ]
    ],
    "learn": {
-    "disabled_until": {},
-    "require_deep_checks": false,
+    "disabled_until": {
+     "BUY NOW": 1796070738.0300255
+    },
+    "require_deep_checks": true,
     "paused_until": 0,
-    "loss_streak": 0,
-    "lessons": []
+    "loss_streak": 3,
+    "lessons": [
+     "18:20 2 rug gaps on coins that failed the funding/launch check → only fully-checked coins from now on",
+     "18:32 BUY NOW lost 3 in a row → switched off for 2 hours"
+    ]
    }
   },
   "C Dip entries": {
@@ -1115,6 +1296,42 @@
     ],
     [
      "18:01",
+     1.5228
+    ],
+    [
+     "18:06",
+     1.5228
+    ],
+    [
+     "18:10",
+     1.5228
+    ],
+    [
+     "18:14",
+     1.5228
+    ],
+    [
+     "18:18",
+     1.5228
+    ],
+    [
+     "18:22",
+     1.5228
+    ],
+    [
+     "18:26",
+     1.5228
+    ],
+    [
+     "18:30",
+     1.5228
+    ],
+    [
+     "18:34",
+     1.5228
+    ],
+    [
+     "18:35",
      1.5228
     ]
    ],
