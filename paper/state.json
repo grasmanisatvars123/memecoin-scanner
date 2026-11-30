@@ -13,8 +13,8 @@
    ],
    "pool": "H8sECFLJPSqi7UFrLQWuEaXnvgzxeWmGGErYBHS33CfK",
    "dex": "pump-fun",
-   "pool_t": 1796056137.1691823,
-   "last_check": "dead pool"
+   "pool_t": 1796056792.2565274,
+   "last_check": "waiting (drawdown 71%)"
   },
   "AsekkatByw9SiskdHkyqHC7WNJhy6ftmubMW35ixpump": {
    "name": "BRIAN",
@@ -28,8 +28,8 @@
    ],
    "pool": "GRTHgsz9sT46aBVyS7NaAunpMNQrnyjZTrvwRCRUKiAb",
    "dex": "pump-fun",
-   "pool_t": 1796056142.1059384,
-   "last_check": "waiting (drawdown 81%)"
+   "pool_t": 1796056821.081511,
+   "last_check": "waiting (drawdown 77%)"
   },
   "9dgNQckE1NiJSXVogsFGYLHR96F32AawTYbtyQL4pump": {
    "name": "Advent",
@@ -42,7 +42,7 @@
    ],
    "pool": "Eno6yoEYcA9GnjjH7qnAnFbsQHMmpwPssQ4kK48paJRr",
    "dex": "pump-fun",
-   "pool_t": 1796056147.2618043,
+   "pool_t": 1796056761.1982,
    "last_check": "dead pool"
   },
   "476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump": {
@@ -160,6 +160,26 @@
     [
      "16:33",
      1.5408
+    ],
+    [
+     "16:37",
+     1.5408
+    ],
+    [
+     "16:39",
+     1.5408
+    ],
+    [
+     "16:40",
+     1.5408
+    ],
+    [
+     "16:41",
+     1.5408
+    ],
+    [
+     "16:45",
+     1.5408
     ]
    ],
    "learn": {
@@ -171,7 +191,7 @@
    }
   },
   "B RugCheck only, buy now": {
-   "cash_sol": 1.4636904468412941,
+   "cash_sol": 1.5190802629044682,
    "open": [
     {
      "ca": "476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump",
@@ -182,22 +202,29 @@
       "ticker already ran 2x before (not OG)"
      ],
      "entry_ts": 1796056212,
-     "last_ts": 1796056320,
+     "last_ts": 1796056980,
      "entry_mc": 13221.223919505235,
      "entry_t": "16:30",
      "qty": 0.07607858243451464,
      "cost": 0.07714160246533128,
      "dex": "pump-fun",
      "stop_mc": 13221.223919505235,
-     "tp1_done": false,
-     "left": 1.0,
-     "proceeds": 0.0,
-     "exits": [],
+     "tp1_done": true,
+     "left": 0.5,
+     "proceeds": 0.055389816063174106,
+     "exits": [
+      {
+       "t": "16:34",
+       "mc": 19831.83587925785,
+       "why": "50% out at +50%",
+       "part": 0.5
+      }
+     ],
      "w": {
       "name": "Nothing",
       "pool": "NfwGS9YW6P69rPULZa8HWF1f1BQzhJA9faAKkCGuYQ9",
       "dex": "pump-fun",
-      "pool_t": 1796056215.4489012
+      "pool_t": 1796056854.3184566
      }
     }
    ],
@@ -298,6 +325,26 @@
     [
      "16:33",
      1.5613
+    ],
+    [
+     "16:37",
+     1.5841
+    ],
+    [
+     "16:39",
+     1.5794
+    ],
+    [
+     "16:40",
+     1.5794
+    ],
+    [
+     "16:41",
+     1.5798
+    ],
+    [
+     "16:45",
+     1.5871
     ]
    ],
    "learn": {
@@ -438,6 +485,26 @@
     ],
     [
      "16:33",
+     1.5228
+    ],
+    [
+     "16:37",
+     1.5228
+    ],
+    [
+     "16:39",
+     1.5228
+    ],
+    [
+     "16:40",
+     1.5228
+    ],
+    [
+     "16:41",
+     1.5228
+    ],
+    [
+     "16:45",
      1.5228
     ]
    ],
