@@ -264,6 +264,78 @@ def meta_words_for(c):
     return sorted(w for w in list(META) if w in nm)
 
 
+DASH = os.path.join(HERE, "docs", "dashboard.json")
+LAST_PUSH = [0.0]
+
+
+def write_dashboard(state, pstate):
+    """Everything the phone dashboard shows, in one small JSON file (docs/dashboard.json).
+    In the cloud it is pushed to GitHub every ~5 min; the page reads it from raw.githubusercontent.com."""
+    eur = (pstate or {}).get("sol_eur") or 0
+    accounts = []
+    for n, a in ((pstate or {}).get("accounts") or {}).items():
+        R = paper.ACCOUNTS.get(n, {})
+        live = {t["ca"]: t.get("now_mc", t["entry_mc"]) for t in a["open"]}
+        e = paper.eq_sol(a, live) if a["cash_sol"] is not None else (pstate.get("start_sol") or 0)
+        closed = a["closed"]
+        accounts.append({
+            "name": n, "eur": round(e * eur, 2), "sol": round(e, 4),
+            "rules": ("0.5 SOL" if R.get("size_sol") else "5%") + " · " + (
+                "dip entries" if R.get("mode") == "dip" else "no hard flag, max 1 soft" if R.get("strict")
+                else "no hard flag + meta" if R.get("need_meta") else "no hard flag" if R.get("no_hard")
+                else "basic checks"),
+            "trades": len(closed), "wins": sum(1 for t in closed if t["pnl_sol"] > 0),
+            "pnl_sol": round(sum(t["pnl_sol"] for t in closed), 4),
+            "open": [{"name": t["name"], "ca": t["ca"], "entry_t": t["entry_t"], "entry_mc": t["entry_mc"],
+                      "now_mc": t.get("now_mc", t["entry_mc"]), "left": t["left"], "tp1_done": t["tp1_done"],
+                      "stop_mc": t["stop_mc"]} for t in a["open"]],
+        })
+    trades = []
+    for n, a in ((pstate or {}).get("accounts") or {}).items():
+        for t in a["closed"]:
+            trades.append({"acct": n.split(" ")[0], "name": t["name"], "ca": t["ca"], "entry_t": t["entry_t"],
+                           "ts": t.get("last_ts") or t["entry_ts"], "entry_mc": t["entry_mc"],
+                           "pct": round(t["pnl_pct"] * 100, 1), "sol": round(t["pnl_sol"], 4),
+                           "why": " / ".join(e["why"] for e in t["exits"]),
+                           "flags": "; ".join(t.get("deep_fails") or [])[:90]})
+    trades.sort(key=lambda x: -x["ts"])
+    alerts = [{"t": a.get("t"), "name": a.get("name"), "ca": a.get("ca"), "mc": a.get("mc"), "stage": a.get("stage"),
+               "soft": a.get("soft") or [], "after": a.get("after") or {}} for a in state.get("alerts", [])[-15:]][::-1]
+    reasons = sorted((state.get("stats") or {}).get("reasons", {}).items(), key=lambda kv: -kv[1])[:8]
+    d = {"updated": time.time(), "sol_eur": eur, "start_eur": 100,
+         "stats": {"checked": (state.get("stats") or {}).get("checked", 0), "alerts": len(state.get("alerts", [])),
+                   "watching": len(WATCH), "reasons": reasons},
+         "accounts": accounts, "trades": trades[:40], "feed": state.get("feed", [])[-60:][::-1], "alerts": alerts,
+         "meta": [{"word": w, "coins": syms[:6]} for w, syms in sorted(META.items(), key=lambda kv: -len(kv[1]))[:12]],
+         "runners": [{"sym": v["sym"], "mc": v["mc"]} for v in sorted(RUNNERS.values(), key=lambda v: -v["mc"])[:10]]}
+    os.makedirs(os.path.dirname(DASH), exist_ok=True)
+    with open(DASH, "w", encoding="utf-8", newline="\n") as fh:
+        json.dump(d, fh, ensure_ascii=False, separators=(",", ":"))
+    if os.environ.get("GITHUB_ACTIONS") == "true" and time.time() - LAST_PUSH[0] > 290:
+        LAST_PUSH[0] = time.time()
+        push_dashboard()
+
+
+def push_dashboard():
+    """Mid-run push of docs/dashboard.json only (the full save still happens at the end of the run)."""
+    import subprocess
+
+    def git(*a):
+        return subprocess.run(["git", *a], cwd=HERE, capture_output=True, text=True, timeout=60)
+    try:
+        git("config", "user.name", "memecoin-scanner")
+        git("config", "user.email", "memecoin-scanner@users.noreply.github.com")
+        git("add", "docs/dashboard.json")
+        if git("diff", "--cached", "--quiet").returncode == 0:
+            return
+        git("commit", "-q", "-m", f"live {now():%H:%M}", "--", "docs/dashboard.json")
+        if git("push", "-q").returncode != 0:
+            git("pull", "-q", "--rebase", "--autostash", "-X", "theirs")
+            git("push", "-q")
+    except Exception as e:
+        print("dashboard push error", repr(e), flush=True)
+
+
 def price_check(c):
     """Live price from GeckoTerminal 1-minute candles (DexScreener can lag minutes behind a rug).
     Fails a coin that already dumped, or that went from launch to the bonding curve in a few minutes."""
@@ -480,12 +552,12 @@ def notify(title, text, url, low=False):
         try:
             req = urllib.request.Request(f"https://ntfy.sh/{NTFY_TOPIC}", data=text.encode("utf-8"),
                                          headers={"Title": title.encode("ascii", "ignore").decode(), "Click": url,
-                                                  "Tags": "chart_with_upwards_trend" if low else "rotating_light,coin",
-                                                  "Priority": "low" if low else "high"})
+                                                  "Tags": {"trade": "moneybag", True: "chart_with_upwards_trend"}.get(low, "rotating_light,coin"),
+                                                  "Priority": {"trade": "default", True: "low"}.get(low, "high")})
             urllib.request.urlopen(req, timeout=20).read()
         except Exception as e:
             print("ntfy error", e, flush=True)
-    if os.name == "nt" and not low:
+    if os.name == "nt" and low is False:
         toast(title, text, url)
 
 
@@ -802,6 +874,11 @@ def main():
         print(f"{now():%H:%M:%S} {c['name'][:18]:18s} {c['stage']:13s} {fmt(c['mc']):>8s} -> "
               f"{('PASS' + (' (1 soft: ' + soft[0] + ')' if soft else '')) if rug_ok and not tier_fails else 'fail: ' + '; '.join(fails[:3])}"
               f"{' META ' + ','.join(c['in_meta']) if c['in_meta'] else ''}", flush=True)
+        feed = state.setdefault("feed", [])
+        feed.append({"ts": time.time(), "ca": c["ca"], "name": c["name"], "stage": c["stage"], "mc": c["mc"],
+                     "verdict": "pass" if rug_ok and not tier_fails else "fail",
+                     "hard": hard[:3], "soft": soft[:3], "meta": c["in_meta"][:3]})
+        del feed[:-150]
         if rug_ok and not tier_fails:
             a = {**{k: v for k, v in info.items() if k not in ("owners", "first_sig", "early_buyers", "holder_pcts")},
                  **c, "t": f"{now():%m-%d %H:%M}", "ts": time.time(), "soft": soft}
@@ -814,6 +891,10 @@ def main():
                    f"https://trade.padre.gg/trade/solana/{c['ca']}")
 
     def save_all():
+        try:
+            write_dashboard(state, pstate if PAPER else None)
+        except Exception as e:
+            print("dashboard error", repr(e), flush=True)
         state["checked_at"] = {k: v for k, v in state["checked_at"].items() if time.time() - v < 86400}
         json.dump(state, open(SEEN, "w", encoding="utf-8"), ensure_ascii=False)
         save_watch()

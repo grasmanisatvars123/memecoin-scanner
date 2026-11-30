@@ -139,7 +139,7 @@ def add_candidate(s, c, info, deep_fails, notify=None, fmt=None, hard_fails=None
         notify(f"Paper BUY {c['name']} (at check)", f"{fmt(c['mc'])} MC. Accounts: {', '.join(bought)}. "
                f"Checks: {'all passed' if not deep_fails else '; '.join(deep_fails)[:70]}"
                + (f". META: {', '.join(c['in_meta'][:3])}" if c.get("in_meta") else ""),
-               f"https://trade.padre.gg/trade/solana/{c['ca']}", low=True)
+               f"https://trade.padre.gg/trade/solana/{c['ca']}", low="trade")
     s["watch"][c["ca"]] = w
 
 
@@ -248,6 +248,7 @@ def step(s, get, notify, fmt):
             if not cs:
                 continue
             last_mc[t["ca"]] = cs[-1][4]
+            t["now_mc"] = cs[-1][4]
             for ts, o, h, l, c, v in cs:
                 if ts <= t["last_ts"]:
                     continue
@@ -321,7 +322,7 @@ def step(s, get, notify, fmt):
             n0, setup, entry = bought[0]
             notify(f"Paper BUY {w['name']} ({setup})", f"{fmt(entry)} MC. Accounts: {', '.join(b[0] for b in bought)}. "
                    f"Deep checks: {'ok' if w['deep_ok'] else '; '.join(w['deep_fails'])[:70]}",
-                   f"https://trade.padre.gg/trade/solana/{ca}", low=True)
+                   f"https://trade.padre.gg/trade/solana/{ca}", low="trade")
 
     for name, a in s["accounts"].items():
         a["equity_log"].append([f"{now():%H:%M}", round(eq_sol(a, last_mc), 4)])
@@ -343,7 +344,7 @@ def close_trade(s, name, a, t, notify):
     learn(s, a, t)
     notify(f"Paper SELL {t['name']} {t['pnl_pct']:+.0%} [{name}]",
            f"{t['setup']}: {' / '.join(e['why'] for e in t['exits'])}. {name} balance ~EUR {eq_sol(a, {}) * s['sol_eur']:.0f}",
-           f"https://trade.padre.gg/trade/solana/{t['ca']}", low=True)
+           f"https://trade.padre.gg/trade/solana/{t['ca']}", low="trade")
 
 
 def learn(s, a, t):

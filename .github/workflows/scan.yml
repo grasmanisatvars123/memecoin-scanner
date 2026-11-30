@@ -62,7 +62,7 @@ jobs:
         run: |
           git config user.name "memecoin-scanner"
           git config user.email "memecoin-scanner@users.noreply.github.com"
-          git add state ALERTS.md LEARN.md META.md paper || true
+          git add state ALERTS.md LEARN.md META.md paper docs || true
           git diff --cached --quiet && exit 0
           git commit -q -m "scan $(date -u +%F' '%H:%M)"
           for i in 1 2 3; do

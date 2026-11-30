@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Memecoin Bot</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Memecoin Bot">
+<meta name="theme-color" content="#10131c">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one phone-width column; summary (accounts) first, then open trades, trade log, live checks, meta. */
+:root{
+  --bg:#10131c; --panel:#181c28; --line:#262b3b; --fg:#e8e9ef; --dim:#8d93a8;
+  --gold:#f2b84b; --up:#3ccf8e; --down:#ff6b6b; --warn:#f2b84b;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:Inter,system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 var(--body);
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:max(24px,env(safe-area-inset-bottom,0px))}
+.wrap{max-width:640px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:12px;padding-block:12px}
+.logo{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffd98a,var(--gold) 60%,#b07b1e);
+  display:grid;place-items:center;font:700 14px var(--display);color:#3a2705;flex:none}
+h1{font:700 18px var(--display);margin:0;letter-spacing:.2px}
+.status{margin-left:auto;font:12px var(--mono);color:var(--dim);display:flex;align-items:center;gap:6px;text-align:right}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--up);box-shadow:0 0 0 3px #3ccf8e33;flex:none}
+.dot.stale{background:var(--warn);box-shadow:0 0 0 3px #f2b84b33}
+.dot.dead{background:var(--down);box-shadow:0 0 0 3px #ff6b6b33}
+nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+nav a{flex:none;color:var(--dim);text-decoration:none;font:500 13px var(--body);padding:5px 11px;border:1px solid var(--line);border-radius:99px}
+nav a:active{color:var(--fg)}
+section{padding-top:22px}
+h2{font:700 13px var(--display);text-transform:uppercase;letter-spacing:1.2px;color:var(--dim);margin:0 0 10px;
+  display:flex;justify-content:space-between;align-items:baseline}
+h2 small{font:400 12px var(--mono);letter-spacing:0;text-transform:none}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.up{color:var(--up)} .down{color:var(--down)} .dim{color:var(--dim)}
+.total{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:12px;font-size:13px;color:var(--dim)}
+.total b{display:block;font:600 20px var(--mono);color:var(--fg)}
+.acct{display:grid;grid-template-columns:28px 1fr auto;gap:2px 10px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
+.acct:first-of-type{border-top:0}
+.letter{grid-row:span 2;width:28px;height:28px;border-radius:7px;background:var(--panel);border:1px solid var(--line);
+  display:grid;place-items:center;font:700 14px var(--display);color:var(--gold)}
+.acct .nm{font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.acct .bal{font:600 16px var(--mono);text-align:right}
+.acct .sub{font-size:12.5px;color:var(--dim);min-width:0}
+.acct .chg{font:12.5px var(--mono);text-align:right}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px 14px}
+.row{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 0;border-top:1px solid var(--line);min-width:0}
+.row:first-child{border-top:0}
+.row .t{font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .t a{color:inherit;text-decoration:none}
+.row .t a:after{content:" ↗";color:var(--dim);font-weight:400;font-size:12px}
+.row .r{font:600 14px var(--mono);text-align:right}
+.row .d{grid-column:1/-1;font-size:12.5px;color:var(--dim);overflow-wrap:anywhere}
+.chip{display:inline-block;font:600 10.5px var(--body);letter-spacing:.5px;text-transform:uppercase;padding:1px 6px;border-radius:4px;
+  margin-right:5px;vertical-align:1px}
+.c-pass{background:#3ccf8e22;color:var(--up)} .c-fail{background:#ff6b6b1c;color:var(--down)}
+.c-soft{background:#f2b84b22;color:var(--warn)} .c-meta{background:#8f7bff26;color:#b3a6ff} .c-acct{background:#ffffff12;color:var(--fg)}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:5px}
+.bar i{display:block;height:100%;background:var(--down);opacity:.75}
+.empty{color:var(--dim);font-size:13px;padding:14px 0}
+.meta{display:flex;flex-wrap:wrap;gap:6px}
+.meta span{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:5px 9px;font-size:13px}
+.meta span b{color:#b3a6ff;font-weight:600}
+.note{font-size:12px;color:var(--dim);margin-top:26px;line-height:1.5}
+.err{background:#ff6b6b1c;color:var(--down);border-radius:10px;padding:10px 12px;font-size:13px;margin-top:14px}
+@media (prefers-reduced-motion:no-preference){.dot{animation:pulse 2s infinite}@keyframes pulse{50%{opacity:.45}}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="logo" aria-hidden="true">M</div>
+    <h1>Memecoin Bot</h1>
+    <div class="status"><span id="ago">loading…</span><span class="dot" id="dot"></span></div>
+  </div>
+  <div class="wrap"><nav>
+    <a href="#accounts">Accounts</a><a href="#open">Open</a><a href="#trades">Trades</a>
+    <a href="#checks">Live checks</a><a href="#alerts">Alerts</a><a href="#meta">Meta</a><a href="#why">Why coins fail</a>
+  </nav></div>
+</header>
+<main class="wrap">
+  <div id="error" class="err" hidden></div>
+
+  <section id="accounts">
+    <h2>Paper accounts <small>fake money · start €100 each</small></h2>
+    <div class="total" id="total"></div>
+    <div class="card" id="acctList"><div class="empty">Loading…</div></div>
+  </section>
+
+  <section id="open">
+    <h2>Open trades <small id="openN"></small></h2>
+    <div class="card" id="openList"></div>
+  </section>
+
+  <section id="trades">
+    <h2>Closed trades <small id="tradesN"></small></h2>
+    <div class="card" id="tradeList"></div>
+  </section>
+
+  <section id="checks">
+    <h2>Live coin checks <small id="checksN"></small></h2>
+    <div class="card" id="feedList"></div>
+  </section>
+
+  <section id="alerts">
+    <h2>Alerts <small>passed the checks · not a buy signal</small></h2>
+    <div class="card" id="alertList"></div>
+  </section>
+
+  <section id="meta">
+    <h2>Meta right now <small>coins running at $30k+</small></h2>
+    <div class="meta" id="metaList"></div>
+    <div class="card" id="runnerList" style="margin-top:10px"></div>
+  </section>
+
+  <section id="why">
+    <h2>Why coins fail <small>all checks so far</small></h2>
+    <div class="card" id="whyList"></div>
+  </section>
+
+  <p class="note">Paper trading only: no real money, no wallet. The bot runs in the cloud and updates this page about every 5 minutes; the page refreshes itself every minute. Exits: stop −20% (break-even after +10%), half at +50%, rest at 2x, 60-min time stop. Fees and slippage included. Tap a coin to open it in Terminal.</p>
+</main>
+
+<script>
+const SRC = ["https://raw.githubusercontent.com/grasmanisatvars123/memecoin-scanner/main/docs/dashboard.json", "dashboard.json"];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const okCa = ca => /^[1-9A-HJ-NP-Za-km-z]{32,48}$/.test(ca || "");
+const link = (name, ca) => okCa(ca) ? `<a href="https://trade.padre.gg/trade/solana/${ca}" target="_blank" rel="noopener">${esc(name)}</a>` : esc(name);
+const mc = v => { v = +v || 0; return v >= 1e6 ? "$" + (v/1e6).toFixed(2) + "M" : "$" + (v/1e3).toFixed(1) + "k"; };
+const pct = (v, d = 0) => (v > 0 ? "+" : "") + v.toFixed(d) + "%";
+const cls = v => v > 0 ? "up" : v < 0 ? "down" : "dim";
+const hm = ts => new Date(ts * 1000).toLocaleTimeString([], {hour: "2-digit", minute: "2-digit"});
+const ago = ts => { const m = Math.round((Date.now()/1000 - ts) / 60); return m < 1 ? "just now" : m < 60 ? m + " min ago" : Math.floor(m/60) + " h " + (m%60) + " min ago"; };
+const empty = t => `<div class="empty">${t}</div>`;
+let last = null;
+
+async function load() {
+  let data = null, err = null;
+  for (const u of SRC) {
+    try {
+      const r = await fetch(u + (u.startsWith("http") ? "?t=" + Math.floor(Date.now() / 60000) : ""), {cache: "no-store"});
+      if (r.ok) { data = await r.json(); break; }
+      err = "HTTP " + r.status;
+    } catch (e) { err = e.message; }
+  }
+  if (!data) {
+    $("error").hidden = false;
+    $("error").textContent = "Could not load the bot's data (" + err + "). Showing the last data this page got.";
+    return;
+  }
+  $("error").hidden = true;
+  last = data;
+  render(data);
+}
+
+function render(d) {
+  const age = Date.now() / 1000 - d.updated;
+  $("ago").textContent = "updated " + ago(d.updated);
+  $("dot").className = "dot" + (age > 3600 ? " dead" : age > 900 ? " stale" : "");
+
+  // accounts
+  const accts = d.accounts || [];
+  const sum = accts.reduce((s, a) => s + a.eur, 0), start = (d.start_eur || 100) * accts.length;
+  const nT = accts.reduce((s, a) => s + a.trades, 0), nW = accts.reduce((s, a) => s + a.wins, 0);
+  $("total").innerHTML = `<div>All accounts<b class="${cls(sum - start)}">€${sum.toFixed(2)}</b></div>
+    <div>Profit / loss<b class="${cls(sum - start)}">${(sum - start >= 0 ? "+" : "−")}€${Math.abs(sum - start).toFixed(2)}</b></div>
+    <div>Win rate<b>${nT ? Math.round(nW / nT * 100) + "%" : "–"}</b><span class="num">${nW}/${nT} trades</span></div>`;
+  $("acctList").innerHTML = accts.map(a => {
+    const ch = a.eur - (d.start_eur || 100);
+    const [letter, ...rest] = a.name.split(" ");
+    return `<div class="acct"><div class="letter">${esc(letter)}</div>
+      <div class="nm">${esc(rest.join(" "))}</div><div class="bal">€${a.eur.toFixed(2)}</div>
+      <div class="sub">${esc(a.rules)} · ${a.trades ? `${a.wins}/${a.trades} won` : "no trades yet"}${a.open.length ? ` · ${a.open.length} open` : ""}</div>
+      <div class="chg ${cls(ch)}">${pct(ch / (d.start_eur || 100) * 100, 1)}</div></div>`;
+  }).join("") || empty("No accounts yet.");
+
+  // open trades
+  const open = accts.flatMap(a => a.open.map(t => ({...t, acct: a.name.split(" ")[0]})));
+  $("openN").textContent = open.length ? open.length + " open" : "";
+  $("openList").innerHTML = open.map(t => {
+    const p = (t.now_mc / t.entry_mc - 1) * 100;
+    return `<div class="row"><div class="t"><span class="chip c-acct">${esc(t.acct)}</span>${link(t.name, t.ca)}</div>
+      <div class="r ${cls(p)}">${pct(p)}</div>
+      <div class="d num">in ${esc(t.entry_t)} at ${mc(t.entry_mc)} → now ${mc(t.now_mc)} · stop ${mc(t.stop_mc)}${t.tp1_done ? " · half sold at +50%" : ""}</div></div>`;
+  }).join("") || empty("No open trades right now.");
+
+  // closed trades
+  const tr = d.trades || [];
+  const w = tr.filter(t => t.sol > 0).length;
+  $("tradesN").textContent = tr.length ? `last ${tr.length} · ${w} won` : "";
+  $("tradeList").innerHTML = tr.map(t => `<div class="row">
+      <div class="t"><span class="chip c-acct">${esc(t.acct)}</span>${link(t.name, t.ca)}</div>
+      <div class="r ${cls(t.pct)}">${pct(t.pct)}</div>
+      <div class="d"><span class="num">${esc(t.entry_t)} · ${mc(t.entry_mc)} · ${t.sol > 0 ? "+" : ""}${t.sol.toFixed(3)} SOL</span> · ${esc(t.why)}${t.flags ? `<br>flags: ${esc(t.flags)}` : ""}</div></div>`
+  ).join("") || empty("No closed trades yet.");
+
+  // live checks
+  const feed = d.feed || [];
+  $("checksN").textContent = `${(d.stats || {}).checked || 0} checked in total`;
+  $("feedList").innerHTML = feed.map(f => {
+    const chip = f.verdict === "pass" ? `<span class="chip c-pass">pass</span>` : `<span class="chip c-fail">fail</span>`;
+    const why = f.verdict === "pass"
+      ? (f.soft.length ? "1 warning: " + f.soft[0] : "no red flags found")
+      : (f.hard.length ? f.hard.join("; ") : "2+ warnings: " + f.soft.join("; "));
+    return `<div class="row"><div class="t">${chip}${f.meta.length ? `<span class="chip c-meta">meta</span>` : ""}${link(f.name, f.ca)}</div>
+      <div class="r dim">${mc(f.mc)}</div>
+      <div class="d"><span class="num">${hm(f.ts)}</span> · ${esc(f.stage)} · ${esc(why)}${f.meta.length ? " · meta: " + esc(f.meta.join(", ")) : ""}</div></div>`;
+  }).join("") || empty("The first checks show up after the bot's next update.");
+
+  // alerts
+  $("alertList").innerHTML = (d.alerts || []).map(a => {
+    const after = ["15m", "1h", "4h"].map(k => {
+      const v = (a.after || {})[k];
+      if (!v || !a.mc) return `<span class="dim">${k} …</span>`;
+      const p = (v / a.mc - 1) * 100;
+      return `<span class="${cls(p)}">${k} ${pct(p)}</span>`;
+    }).join(" · ");
+    return `<div class="row"><div class="t">${link(a.name, a.ca)}</div><div class="r dim">${mc(a.mc)}</div>
+      <div class="d"><span class="num">${esc(a.t)} · ${after}</span>${(a.soft || []).length ? " · warning: " + esc(a.soft[0]) : ""}</div></div>`;
+  }).join("") || empty("No alerts yet.");
+
+  // meta
+  $("metaList").innerHTML = (d.meta || []).map(m => `<span><b>${esc(m.word)}</b> <span class="dim">${esc(m.coins.join(", "))}</span></span>`).join("")
+    || `<span class="dim">No shared theme right now.</span>`;
+  $("runnerList").innerHTML = (d.runners || []).map(r => `<div class="row"><div class="t">${esc(r.sym)}</div><div class="r">${mc(r.mc)}</div></div>`).join("")
+    || empty("No runners found yet.");
+
+  // why coins fail
+  const rs = (d.stats || {}).reasons || [];
+  const top = rs.length ? rs[0][1] : 1;
+  $("whyList").innerHTML = rs.map(([k, n]) => `<div class="row"><div class="t" style="white-space:normal;font-weight:500">${esc(k.replace(/\bN\b/g, "X"))}</div>
+      <div class="r dim">${n}</div><div class="d"><div class="bar"><i style="width:${(n / top * 100).toFixed(0)}%"></i></div></div></div>`).join("")
+    || empty("No data yet.");
+}
+
+load();
+setInterval(load, 60000);
+setInterval(() => { if (last) { $("ago").textContent = "updated " + ago(last.updated); } }, 15000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+</script>
+</body>
+</html>
