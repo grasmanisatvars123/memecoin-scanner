@@ -581,15 +581,17 @@ def check_coin(c, PAPER):
         info, fails = rug_checks(c)
     rug_ok = info is not None and not fails
     deep, feats = [], {}
-    if rug_ok:  # run ALL deep checks, so every coin gets a full set of data to learn from
+    if rug_ok:  # deep checks, cheapest first; stop at the first fail (a bad coin doesn't need the slow launch trace)
         f_info, f_fails = funding_check(info["owners"])
         info.update(f_info)
         deep += f_fails
-        l_info, l_fails = launch_check(c["ca"], c["mc"])
-        info.update(l_info)
-        deep += l_fails
-        feats, s_fails = setuh_checks(c, info)
-        deep += s_fails
+        if not deep:
+            feats, s_fails = setuh_checks(c, info)
+            deep += s_fails
+        if not deep:
+            l_info, l_fails = launch_check(c["ca"], c["mc"])
+            info.update(l_info)
+            deep += l_fails
     if info is not None:
         fails = (p_fails if paper_dip else []) + fails + deep
     return {"c": c, "info": info, "fails": fails, "rug_ok": rug_ok, "deep": deep, "feats": feats}
@@ -686,86 +688,79 @@ def main():
         print(f"{now():%H:%M:%S} paper: " + " | ".join(
             f"{n} {a['cash_sol'] or 0:.3f} SOL cash, {len(a['open'])} open, {len(a['closed'])} closed"
             for n, a in pstate["accounts"].items()) + f" | watching {len(pstate['watch'])}", flush=True)
-    while time.time() < end:
-        cyc = time.time()
-        try:
-            cands = candidates()
-        except Exception as e:
-            print("candidates error", e, flush=True)
-            cands = []
-        alerted = {a["ca"] for a in state["alerts"]}
-        n_new = 0
-        todo = sorted([c for c in cands
-                       if c["ca"] not in alerted and time.time() - state["checked_at"].get(c["ca"], 0) >= 600],
-                      key=lambda c: ((c.get("age") or 0) < 5, c.get("age") or 0))[:WORKERS * 3]  # 5+ min old first: data is ready
-        for c in todo:
-            state["checked_at"][c["ca"]] = time.time()
-        results = []
-        with ThreadPoolExecutor(max_workers=WORKERS) as ex:
-            pending = {ex.submit(check_coin, c, PAPER) for c in todo}
-            while pending:
-                done, pending = wait(pending, timeout=20)
-                pstep()
-                for fu in done:
-                    try:
-                        results.append(fu.result())
-                    except Exception as e:
-                        print("check error", repr(e), flush=True)
-        for r in results:
-            c = r["c"]
-            if r.get("skip") or r["fails"] == ["no RugCheck report"]:
-                state["checked_at"][c["ca"]] = time.time() - 480  # data not ready yet: try again in ~2 min
-                continue
-            info, fails, rug_ok, deep, feats = r["info"], r["fails"], r["rug_ok"], r["deep"], r["feats"]
-            if PAPER and rug_ok:
-                paper.add_candidate(pstate, c, info, deep, notify, fmt)
-            record_coin(state, c, info or {}, feats, fails, rug_ok)
-            n_new += 1
-            state["stats"]["checked"] += 1
-            for fr in fails:
-                k = reason_key(fr)
-                state["stats"]["reasons"][k] = state["stats"]["reasons"].get(k, 0) + 1
-            print(f"{now():%H:%M:%S} {c['name'][:18]:18s} {c['stage']:13s} {fmt(c['mc']):>8s} -> "
-                  f"{'PASS' if not fails else 'fail: ' + '; '.join(fails[:3])}", flush=True)
-            if not fails:
-                a = {**{k: v for k, v in info.items() if k not in ("owners", "first_sig", "early_buyers", "holder_pcts")},
-                     **c, "t": f"{now():%m-%d %H:%M}"}
-                state["alerts"].append(a)
-                a["ts"] = time.time()
-                notify(f"Coin passed: {c['name']} ({fmt(c['mc'])})",
-                      f"{c['stage']} - dev {info['dev']:.1f}%, top10 {info['top10']:.0f}%, {info['holders']} holders, {info.get('launch','')}. "
-                      f"Click to open in Terminal and check Bundles %.",
-                      f"https://trade.padre.gg/trade/solana/{c['ca']}")
-                try:
-                    if not TRACK:
-                        raise StopIteration
-                    coins = json.load(open(TRACK, encoding="utf-8"))
-                    if all(x["ca"] != c["ca"] for x in coins):
-                        coins.append({"name": c["name"], "ca": c["ca"], "verdict": "✅ scanner pass",
-                                      "checked": now().strftime("%Y-%m-%dT%H:%M:%S"), "check_mc": round(c["mc"])})
-                        json.dump(coins, open(TRACK, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-                except StopIteration:
-                    pass
-                except Exception as e:
-                    print("tracker add error", e, flush=True)
-        # forget coins older than a day so the file stays small
+    def handle(r):
+        """Process one finished coin check (main thread only: touches state, paper, notifications)."""
+        c = r["c"]
+        if r.get("skip") or r["fails"] == ["no RugCheck report"]:
+            state["checked_at"][c["ca"]] = time.time() - 480  # data not ready yet: try again in ~2 min
+            return
+        info, fails, rug_ok, deep, feats = r["info"], r["fails"], r["rug_ok"], r["deep"], r["feats"]
+        if PAPER and rug_ok:
+            paper.add_candidate(pstate, c, info, deep, notify, fmt)
+        record_coin(state, c, info or {}, feats, fails, rug_ok)
+        counter[0] += 1
+        state["stats"]["checked"] += 1
+        for fr in fails:
+            k = reason_key(fr)
+            state["stats"]["reasons"][k] = state["stats"]["reasons"].get(k, 0) + 1
+        print(f"{now():%H:%M:%S} {c['name'][:18]:18s} {c['stage']:13s} {fmt(c['mc']):>8s} -> "
+              f"{'PASS' if not fails else 'fail: ' + '; '.join(fails[:3])}", flush=True)
+        if not fails:
+            a = {**{k: v for k, v in info.items() if k not in ("owners", "first_sig", "early_buyers", "holder_pcts")},
+                 **c, "t": f"{now():%m-%d %H:%M}", "ts": time.time()}
+            state["alerts"].append(a)
+            notify(f"Coin passed: {c['name']} ({fmt(c['mc'])})",
+                   f"{c['stage']} - dev {info.get('dev', 0):.1f}%, top10 {info.get('top10', 0):.0f}%, "
+                   f"{info.get('launch', '')}. Click to open in Terminal and check the community.",
+                   f"https://trade.padre.gg/trade/solana/{c['ca']}")
+
+    def save_all():
         state["checked_at"] = {k: v for k, v in state["checked_at"].items() if time.time() - v < 86400}
-        followups(state)
-        track_outcomes(state)
-        write_learn(state)
-        pstep(force=True)
         json.dump(state, open(SEEN, "w", encoding="utf-8"), ensure_ascii=False)
         save_watch()
         write_note(state)
-        print(f"{now():%H:%M:%S} cycle: {len(cands)} candidates, {n_new} newly checked, {len(state['alerts'])} alerts total", flush=True)
-        left = end - time.time()
-        if left <= 0:
-            break
-        wait_until = time.time() + min(left, max(10, CYCLE - (time.time() - cyc)))
-        while time.time() < wait_until:
-            time.sleep(min(30, max(1, wait_until - time.time())))
-            pstep()
 
+    # A non-stop pipeline: new coins are looked for every CYCLE seconds while WORKERS threads check coins;
+    # each result is handled the moment it is ready, so one slow coin never holds up the others.
+    ex = ThreadPoolExecutor(max_workers=WORKERS)
+    in_flight, counter, next_find = {}, [0], 0.0
+    while time.time() < end:
+        if time.time() >= next_find:
+            next_find = time.time() + CYCLE
+            try:
+                cands = candidates()
+            except Exception as e:
+                print("candidates error", e, flush=True)
+                cands = []
+            alerted = {a["ca"] for a in state["alerts"]}
+            busy = set(in_flight.values())
+            todo = sorted([c for c in cands if c["ca"] not in alerted and c["ca"] not in busy
+                           and time.time() - state["checked_at"].get(c["ca"], 0) >= 600],
+                          key=lambda c: ((c.get("age") or 0) < 5, c.get("age") or 0))  # 5+ min old first: data ready
+            for c in todo[:max(0, WORKERS * 2 - len(in_flight))]:
+                state["checked_at"][c["ca"]] = time.time()
+                in_flight[ex.submit(check_coin, c, PAPER)] = c["ca"]
+            followups(state)
+            track_outcomes(state)
+            write_learn(state)
+            save_all()
+            print(f"{now():%H:%M:%S} cycle: {len(cands)} in range, {len(in_flight)} being checked, "
+                  f"{counter[0]} checked this run, {len(state['alerts'])} alerts total", flush=True)
+        if in_flight:
+            done, _ = wait(list(in_flight), timeout=10)
+            for fu in done:
+                in_flight.pop(fu, None)
+                try:
+                    handle(fu.result())
+                except Exception as e:
+                    print("check error", repr(e), flush=True)
+        else:
+            time.sleep(5)
+        pstep()
+    ex.shutdown(wait=False, cancel_futures=True)
+    pstep(force=True)
+    save_all()
+    print(f"{now():%H:%M:%S} run done: {counter[0]} coins checked", flush=True)
 
 if __name__ == "__main__":
     main()
