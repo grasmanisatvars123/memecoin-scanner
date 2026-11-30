@@ -1,12 +1,12 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-11-30 17:18 UTC
+updated: 2026-11-30 17:25 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-11-30 17:18 UTC** · checked so far: 311 coins · passed: 12
+Last scan: **2026-11-30 17:25 UTC** · checked so far: 313 coins · passed: 12
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -28,8 +28,8 @@ Last scan: **2026-11-30 17:18 UTC** · checked so far: 311 coins · passed: 12
 | Reason | Coins |
 |---|---|
 | already dumped N% from its high in the last N min | 100 |
-| dev wallet has N+ transactions (serial launcher) | 73 |
-| bonded in N min (one-candle bundle launch) | 67 |
+| dev wallet has N+ transactions (serial launcher) | 74 |
+| bonded in N min (one-candle bundle launch) | 68 |
 | a holder has N% | 67 |
 | N wallets bought in the launch block (bundle) | 44 |
 | top N hold N% | 41 |

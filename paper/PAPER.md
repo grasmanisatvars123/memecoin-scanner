@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-11-30 17:18 UTC · night ends 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-11-30 17:25 UTC · night ends 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -47,4 +47,4 @@ Lessons: none yet
 - Nothing (final stretch, deep checks failed) – DIP40
 - chris (final stretch, deep checks failed) – dead pool
 - SI (final stretch, deep checks failed) – dead pool
-- WIC (final stretch, deep checks failed) – waiting (drawdown 59%)
+- WIC (final stretch, deep checks failed) – waiting (drawdown 49%)

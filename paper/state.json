@@ -28,7 +28,7 @@
    "pool": "83DP24c2KU499E5yZ38x6hmPPnXgpnr2j8oUM1n8awmd",
    "dex": "pump-fun",
    "last_check": "dead pool",
-   "pool_t": 1796058665.0071342
+   "pool_t": 1796059288.2696846
   },
   "5HGD1W7Z5kShfbdCwuzxwaYz2eBAyKp9A5L8LxNHnU3Z": {
    "name": "SI",
@@ -43,7 +43,7 @@
    "pool": "BF1XikfEq8RtPasQ92zYw6GavK2383dMPTTdKAo9XeUG",
    "dex": "pump-fun",
    "last_check": "dead pool",
-   "pool_t": 1796058701.9907286
+   "pool_t": 1796059396.403944
   },
   "SUjkdMrMuWBDymt5K58sqRBQzdxmnHdJQmsnQwa52ZR": {
    "name": "WIC",
@@ -56,7 +56,7 @@
    ],
    "pool": null,
    "dex": "pump-fun",
-   "last_check": "waiting (drawdown 59%)"
+   "last_check": "waiting (drawdown 49%)"
   }
  },
  "accounts": {
@@ -252,6 +252,22 @@
     [
      "17:18",
      1.5408
+    ],
+    [
+     "17:21",
+     1.5408
+    ],
+    [
+     "17:23",
+     1.5408
+    ],
+    [
+     "17:24",
+     1.5408
+    ],
+    [
+     "17:25",
+     1.5408
     ]
    ],
    "learn": {
@@ -274,13 +290,13 @@
       "dev wallet has 1000+ transactions (serial launcher)"
      ],
      "entry_ts": 1796058557,
-     "last_ts": 1796058960,
+     "last_ts": 1796059380,
      "entry_mc": 5337.820488908306,
      "entry_t": "17:09",
      "qty": 0.07576511107896611,
      "cost": 0.07682416311794037,
      "dex": "pump-fun",
-     "stop_mc": 4270.256391126645,
+     "stop_mc": 5337.820488908306,
      "tp1_done": false,
      "left": 1.0,
      "proceeds": 0.0,
@@ -289,7 +305,7 @@
       "name": "WIC",
       "pool": "DusNRJDn4CoMZLZ4kbj7rPYYN6QJihWpjuj1PUVwGnX5",
       "dex": "pump-fun",
-      "pool_t": 1796058641.7187238
+      "pool_t": 1796059263.8007696
      }
     }
    ],
@@ -581,6 +597,22 @@
     [
      "17:18",
      1.5283
+    ],
+    [
+     "17:21",
+     1.5463
+    ],
+    [
+     "17:23",
+     1.5467
+    ],
+    [
+     "17:24",
+     1.5591
+    ],
+    [
+     "17:25",
+     1.5591
     ]
    ],
    "learn": {
@@ -813,6 +845,22 @@
     ],
     [
      "17:18",
+     1.5228
+    ],
+    [
+     "17:21",
+     1.5228
+    ],
+    [
+     "17:23",
+     1.5228
+    ],
+    [
+     "17:24",
+     1.5228
+    ],
+    [
+     "17:25",
      1.5228
     ]
    ],
