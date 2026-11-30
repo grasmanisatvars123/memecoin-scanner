@@ -1,36 +1,36 @@
 # Meta right now (pump.fun)
 
-Updated 2026-11-30 21:44 UTC · from 38 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-11-30 22:15 UTC · from 43 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **fortnite** | FORTNITE2, Fortnite2, INFINITE |
-| **winston** | WINSTON, Winston |
+| **fortnite** | FORTNITE2, Fortnite2 |
+| **slopaganda** | SLOPAGANDA, Slopaganda |
+| **groktimus** | GROKTIMUS |
 | **pumpchan** | PUMPCHAN |
 | **wojak** | WOJAK |
+| **ansem** | ANSEM |
 | **mihao** | mihao |
 | **cate** | CATE |
-| **ansem** | ANSEM |
 | **karenbench** | KarenBench |
 | **cbucks** | CBUCKS |
-| **baton** | baton |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| PUMPCHAN | PUMPCHAN | $22.92M |
-| ANSEM | ANSEM | $16.82M |
-| CATE | CATE | $16.79M |
-| CBUCKS | CBUCKS | $6.05M |
-| baton | baton | $4.50M |
-| mihao | mihao | $4.43M |
-| KarenBench | KarenBench | $3.58M |
-| JOB | JOB | $2.01M |
-| WOJAK | WOJAK | $1.14M |
+| PUMPCHAN | PUMPCHAN | $22.94M |
+| ANSEM | ANSEM | $16.92M |
+| CATE | CATE | $16.82M |
+| CBUCKS | CBUCKS | $5.94M |
+| mihao | mihao | $4.57M |
+| KarenBench | KarenBench | $4.26M |
+| JOB | JOB | $2.06M |
+| GROKTIMUS | GROKTIMUS | $1.20M |
+| WOJAK | WOJAK | $1.15M |
 | 67 | 67 | $1.01M |
-| GROKTIMUS | GROKTIMUS | $977.2k |
-| DCTY | DCTY | $730.3k |
-| DOPE | DOPE | $708.5k |
-| MoonBoy | MoonBoy | $662.9k |
-| JIMMY | JIMMY | $464.9k |
+| DCTY | DCTY | $755.6k |
+| DOPE | DOPE | $717.3k |
+| MoonBoy | MoonBoy | $654.9k |
+| WINSTON | WINSTON | $487.1k |
+| JIMMY | JIMMY | $472.6k |
