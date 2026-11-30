@@ -2,7 +2,7 @@
 
 Goal: raise the win rate from ~10% towards 50%. Same coins and signals; each account has different entry/exit rules.
 
-Updated 2026-11-30 06:00 UTC · night ends 05:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-11-30 06:30 UTC · night ends 05:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -40,8 +40,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BIB (final stretch, deep checks failed) – waiting (drawdown 63%)
-- mas (final stretch, deep checks failed) – waiting (drawdown 5%)
 - DEBT (final stretch, deep checks failed) – not checked yet
 - PDOG (final stretch, deep checks ok) – not checked yet
 - Hopium (final stretch, deep checks failed) – not checked yet

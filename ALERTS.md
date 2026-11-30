@@ -1,16 +1,16 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-11-30 06:00 UTC
+updated: 2026-11-30 06:30 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-11-30 06:00 UTC** · checked so far: 101 coins · passed: 6
+Last scan: **2026-11-30 06:30 UTC** · checked so far: 113 coins · passed: 6
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 11-30 05:11 | PDOG | final stretch | $16.4k | 296 | 0.0% | 3.8% | 22% | 0% | not checked | cluster 0, fresh 0/0 | -77% / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/517S1kVsfgsJba8dWUXiMaP36yd8BZgdmHra8sVzpump) |
+| 11-30 05:11 | PDOG | final stretch | $16.4k | 296 | 0.0% | 3.8% | 22% | 0% | not checked | cluster 0, fresh 0/0 | -77% / -78% / … / … | [Terminal](https://trade.padre.gg/trade/solana/517S1kVsfgsJba8dWUXiMaP36yd8BZgdmHra8sVzpump) |
 | 11-29 23:07 | fuck | migrated | $56.6k | 1878 | 0.0% | 2.9% | 19% | 0% | not checked (too many trades) | cluster 1, fresh 0/2 | +71% / +82% / +191% / … | [Terminal](https://trade.padre.gg/trade/solana/4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump) |
 | 11-29 21:46 | lean | final stretch | $34.5k | 1003 | 0.0% | 1.8% | 12% | 0% | not checked (too many trades) | cluster 3, fresh 0/11 | -96% / -96% / -96% / … | [Terminal](https://trade.padre.gg/trade/solana/GNXEHT7TWkk9S8eX9migZW37DCCB8QujHLDqYdbqpump) |
 | 11-29 21:41 | 4CHN | final stretch | $11.3k | 288 | 0.0% | 3.4% | 20% | 0% | not checked (too many trades) | cluster 1, fresh 2/4 | -81% / -81% / -81% / … | [Terminal](https://trade.padre.gg/trade/solana/56kweATVXoR9WMkvnxoFVXUwebyTZXutEqCtPkaH3wqV) |
@@ -21,19 +21,19 @@ Last scan: **2026-11-30 06:00 UTC** · checked so far: 101 coins · passed: 6
 
 | Reason | Coins |
 |---|---|
-| already dumped N% from its high in the last N min | 36 |
-| bonded in N min (one-candle bundle launch) | 24 |
-| a holder has N% | 22 |
-| dev wallet has N+ transactions (serial launcher) | 14 |
-| top N hold N% | 14 |
-| N wallets bought in the launch block (bundle) | 9 |
-| only N holders | 7 |
-| RugCheck danger: Single holder ownership | 6 |
-| dev holds N% | 4 |
-| first buyers took N% of supply (snipe/bundle) | 4 |
-| N insider-network wallets | 4 |
+| already dumped N% from its high in the last N min | 42 |
+| bonded in N min (one-candle bundle launch) | 25 |
+| a holder has N% | 24 |
+| dev wallet has N+ transactions (serial launcher) | 17 |
+| top N hold N% | 16 |
+| N wallets bought in the launch block (bundle) | 12 |
+| only N holders | 8 |
+| RugCheck danger: Single holder ownership | 7 |
+| first buyers took N% of supply (snipe/bundle) | 7 |
+| dev holds N% | 5 |
+| N insider-network wallets | 5 |
+| RugCheck danger: Low Liquidity | 4 |
 | RugCheck danger: Creator history of rugged tokens | 3 |
-| RugCheck danger: Low Liquidity | 3 |
 | RugCheck danger: Top N holders high ownership | 3 |
 | serial dev (N coins) | 2 |
 
