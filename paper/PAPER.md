@@ -2,13 +2,13 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-11-30 19:03 UTC · night ends 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-11-30 19:39 UTC · night ends 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
 | **A All checks, buy now** | 5% per trade, buys at the check, only coins passing ALL checks | **EUR 100.00** (1.541 SOL) | 0 | – | 0 |
 | **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 90.63** (1.396 SOL) | 12 | 3/12 = 25% | 0 |
-| **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 98.83** (1.523 SOL) | 1 | 0/1 = 0% | 0 |
+| **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 98.76** (1.522 SOL) | 1 | 0/1 = 0% | 1 |
 | **D Setuh size (0.5 SOL)** | 0.5 SOL per trade, buys at the check, basic checks only | **EUR 73.40** (1.131 SOL) | 2 | 0/2 = 0% | 0 |
 
 A, B, C: 5% of balance per trade, up to 10 open. D: a fixed 0.5 SOL per trade (Setuh-size), up to 3 open. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
@@ -44,6 +44,7 @@ Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 19:37 | [MOG](https://trade.padre.gg/trade/solana/BCt5kFF4kWBwBJq8gQwuHbKExBfWvqsoHn8mzCYcpump) | DIP40 | failed: ticker already ran 2x before (not OG) | $8.4k | – | open |
 | 16:30 | [Nothing](https://trade.padre.gg/trade/solana/476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump) | DIP40 | failed: ticker already ran 2x before (not OG) | $13.2k | 16:30 stop @ $10.6k | -23% (-0.0181 SOL) |
 
 Lessons: none yet
@@ -62,12 +63,11 @@ Lessons: 18:51 balance down 20% → 2-hour cool-off, then continue
 
 ## Watching for entries
 
-- PQC (final stretch, deep checks failed) – dead pool
-- McFlurry (final stretch, deep checks failed) – dead pool
-- ANIMAL (final stretch, deep checks failed) – dead pool
 - Antisocial (final stretch, deep checks failed) – waiting (drawdown 89%)
 - FAIRHOUSE (final stretch, deep checks failed) – dead pool
-- Alon (final stretch, deep checks failed) – waiting (drawdown 94%)
+- Alon (final stretch, deep checks failed) – waiting (drawdown 87%)
 - Shilled (final stretch, deep checks failed) – dead pool
 - FORTPAD (final stretch, deep checks failed) – dead pool
-- Matilda (final stretch, deep checks failed) – waiting (drawdown 2%)
+- Matilda (final stretch, deep checks failed) – waiting (drawdown 22%)
+- BALTHAZAR (final stretch, deep checks failed) – dead pool
+- MOG (final stretch, deep checks failed) – DIP40
