@@ -13,7 +13,7 @@
    ],
    "pool": "H8sECFLJPSqi7UFrLQWuEaXnvgzxeWmGGErYBHS33CfK",
    "dex": "pump-fun",
-   "pool_t": 1796055396.9649472,
+   "pool_t": 1796056137.1691823,
    "last_check": "dead pool"
   },
   "AsekkatByw9SiskdHkyqHC7WNJhy6ftmubMW35ixpump": {
@@ -28,8 +28,8 @@
    ],
    "pool": "GRTHgsz9sT46aBVyS7NaAunpMNQrnyjZTrvwRCRUKiAb",
    "dex": "pump-fun",
-   "pool_t": 1796055417.661743,
-   "last_check": "waiting (drawdown 66%)"
+   "pool_t": 1796056142.1059384,
+   "last_check": "waiting (drawdown 81%)"
   },
   "9dgNQckE1NiJSXVogsFGYLHR96F32AawTYbtyQL4pump": {
    "name": "Advent",
@@ -42,8 +42,21 @@
    ],
    "pool": "Eno6yoEYcA9GnjjH7qnAnFbsQHMmpwPssQ4kK48paJRr",
    "dex": "pump-fun",
-   "pool_t": 1796055439.4503932,
+   "pool_t": 1796056147.2618043,
    "last_check": "dead pool"
+  },
+  "476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump": {
+   "name": "Nothing",
+   "stage": "final stretch",
+   "since": 1796056212.7433836,
+   "mc0": 13025.836373896786,
+   "deep_ok": false,
+   "deep_fails": [
+    "ticker already ran 2x before (not OG)"
+   ],
+   "pool": null,
+   "dex": "pump-fun",
+   "last_check": "DIP40"
   }
  },
  "accounts": {
@@ -131,6 +144,22 @@
     [
      "16:24",
      1.5408
+    ],
+    [
+     "16:29",
+     1.5408
+    ],
+    [
+     "16:30",
+     1.5408
+    ],
+    [
+     "16:32",
+     1.5408
+    ],
+    [
+     "16:33",
+     1.5408
     ]
    ],
    "learn": {
@@ -142,8 +171,36 @@
    }
   },
   "B RugCheck only, buy now": {
-   "cash_sol": 1.5408320493066254,
-   "open": [],
+   "cash_sol": 1.4636904468412941,
+   "open": [
+    {
+     "ca": "476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump",
+     "name": "Nothing",
+     "setup": "BUY NOW",
+     "deep_ok": false,
+     "deep_fails": [
+      "ticker already ran 2x before (not OG)"
+     ],
+     "entry_ts": 1796056212,
+     "last_ts": 1796056320,
+     "entry_mc": 13221.223919505235,
+     "entry_t": "16:30",
+     "qty": 0.07607858243451464,
+     "cost": 0.07714160246533128,
+     "dex": "pump-fun",
+     "stop_mc": 13221.223919505235,
+     "tp1_done": false,
+     "left": 1.0,
+     "proceeds": 0.0,
+     "exits": [],
+     "w": {
+      "name": "Nothing",
+      "pool": "NfwGS9YW6P69rPULZa8HWF1f1BQzhJA9faAKkCGuYQ9",
+      "dex": "pump-fun",
+      "pool_t": 1796056215.4489012
+     }
+    }
+   ],
    "closed": [],
    "equity_log": [
     [
@@ -225,6 +282,22 @@
     [
      "16:24",
      1.5408
+    ],
+    [
+     "16:29",
+     1.5408
+    ],
+    [
+     "16:30",
+     1.5369
+    ],
+    [
+     "16:32",
+     1.5473
+    ],
+    [
+     "16:33",
+     1.5613
     ]
    ],
    "learn": {
@@ -236,9 +309,40 @@
    }
   },
   "C Dip entries": {
-   "cash_sol": 1.5408320493066254,
+   "cash_sol": 1.5227795839753464,
    "open": [],
-   "closed": [],
+   "closed": [
+    {
+     "ca": "476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump",
+     "name": "Nothing",
+     "setup": "DIP40",
+     "deep_ok": false,
+     "deep_fails": [
+      "ticker already ran 2x before (not OG)"
+     ],
+     "entry_ts": 1796056140,
+     "last_ts": 1796056200,
+     "entry_mc": 13205.88522934205,
+     "entry_t": "16:30",
+     "qty": 0.07607858243451464,
+     "cost": 0.07714160246533128,
+     "dex": "pump-fun",
+     "stop_mc": 10564.70818347364,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.05908913713405239,
+     "exits": [
+      {
+       "t": "16:30",
+       "mc": 10564.70818347364,
+       "why": "stop",
+       "part": 1.0
+      }
+     ],
+     "pnl_sol": -0.01805246533127889,
+     "pnl_pct": -0.23401724561519147
+    }
+   ],
    "equity_log": [
     [
      "15:55",
@@ -319,13 +423,29 @@
     [
      "16:24",
      1.5408
+    ],
+    [
+     "16:29",
+     1.5408
+    ],
+    [
+     "16:30",
+     1.537
+    ],
+    [
+     "16:32",
+     1.5228
+    ],
+    [
+     "16:33",
+     1.5228
     ]
    ],
    "learn": {
     "disabled_until": {},
     "require_deep_checks": false,
     "paused_until": 0,
-    "loss_streak": 0,
+    "loss_streak": 1,
     "lessons": []
    }
   }

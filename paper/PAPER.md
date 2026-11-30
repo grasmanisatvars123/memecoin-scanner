@@ -2,13 +2,13 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-11-30 16:24 UTC · night ends 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-11-30 16:33 UTC · night ends 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
 | **A All checks, buy now** | buys at the check, only coins passing ALL checks | **EUR 100.00** (1.541 SOL) | 0 | – | 0 |
-| **B RugCheck only, buy now** | buys at the check, basic checks only | **EUR 100.00** (1.541 SOL) | 0 | – | 0 |
-| **C Dip entries** | waits for DIP40 / FLOOR, basic checks only | **EUR 100.00** (1.541 SOL) | 0 | – | 0 |
+| **B RugCheck only, buy now** | buys at the check, basic checks only | **EUR 99.93** (1.540 SOL) | 0 | – | 1 |
+| **C Dip entries** | waits for DIP40 / FLOOR, basic checks only | **EUR 98.83** (1.523 SOL) | 1 | 0/1 = 0% | 0 |
 
 All accounts: 10% of balance per trade, max 3 open, fees + slippage included. Entries: DIP40 (35-55% pullback, green candle) and FLOOR (holding floor after a 55-80% nuke).
 
@@ -24,7 +24,7 @@ Lessons: none yet
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| – | no trades yet | | | | | |
+| 16:30 | [Nothing](https://trade.padre.gg/trade/solana/476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump) | BUY NOW | failed: ticker already ran 2x before (not OG) | $13.2k | – | open |
 
 Lessons: none yet
 
@@ -32,7 +32,7 @@ Lessons: none yet
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| – | no trades yet | | | | | |
+| 16:30 | [Nothing](https://trade.padre.gg/trade/solana/476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump) | DIP40 | failed: ticker already ran 2x before (not OG) | $13.2k | 16:30 stop @ $10.6k | -23% (-0.0181 SOL) |
 
 Lessons: none yet
 
@@ -42,5 +42,6 @@ Lessons: none yet
 ## Watching for entries
 
 - PONK (final stretch, deep checks failed) – dead pool
-- BRIAN (final stretch, deep checks failed) – waiting (drawdown 66%)
+- BRIAN (final stretch, deep checks failed) – waiting (drawdown 81%)
 - Advent (final stretch, deep checks failed) – dead pool
+- Nothing (final stretch, deep checks failed) – DIP40
