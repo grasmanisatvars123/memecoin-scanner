@@ -2,7 +2,7 @@
 
 Goal: raise the win rate from ~10% towards 50%. Same coins and signals; each account has different entry/exit rules.
 
-Updated 2026-11-30 11:43 UTC · night ends 05:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-11-30 12:15 UTC · night ends 05:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -40,11 +40,9 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ACTII (final stretch, deep checks failed) – not checked yet
-- SHILLR (final stretch, deep checks failed) – not checked yet
-- LIFE (final stretch, deep checks failed) – not checked yet
 - DOXXCAT (final stretch, deep checks failed) – not checked yet
 - LIMINAL (final stretch, deep checks failed) – not checked yet
 - ARA (final stretch, deep checks failed) – not checked yet
 - PEPO (final stretch, deep checks failed) – not checked yet
 - Gelato (final stretch, deep checks failed) – not checked yet
+- Lie (final stretch, deep checks failed) – not checked yet
