@@ -1,12 +1,12 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-11-30 22:19 UTC
+updated: 2026-11-30 22:48 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-11-30 22:19 UTC** · checked so far: 410 coins · passed: 13
+Last scan: **2026-11-30 22:48 UTC** · checked so far: 421 coins · passed: 13
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -29,17 +29,17 @@ Last scan: **2026-11-30 22:19 UTC** · checked so far: 410 coins · passed: 13
 | Reason | Coins |
 |---|---|
 | already dumped N% from its high in the last N min | 112 |
-| a holder has N% | 96 |
-| dev wallet has N+ transactions (serial launcher) | 92 |
-| bonded in N min (one-candle bundle launch) | 82 |
+| a holder has N% | 97 |
+| dev wallet has N+ transactions (serial launcher) | 94 |
+| bonded in N min (one-candle bundle launch) | 85 |
 | top N hold N% | 64 |
-| N wallets bought in the launch block (bundle) | 49 |
-| only N holders | 43 |
-| N insider-network wallets | 41 |
-| dev holds N% | 40 |
-| first buyers took N% of supply (snipe/bundle) | 32 |
-| RugCheck danger: Single holder ownership | 16 |
-| RugCheck danger: Creator history of rugged tokens | 13 |
+| N wallets bought in the launch block (bundle) | 51 |
+| N insider-network wallets | 46 |
+| only N holders | 45 |
+| dev holds N% | 41 |
+| first buyers took N% of supply (snipe/bundle) | 34 |
+| RugCheck danger: Single holder ownership | 17 |
+| RugCheck danger: Creator history of rugged tokens | 14 |
 | ticker already ran Nx before (not OG) | 12 |
 | RugCheck danger: Low Liquidity | 11 |
 | RugCheck danger: Top N holders high ownership | 9 |
