@@ -65,7 +65,7 @@ RULES = {
 
 
 # Minimum seconds between two calls to the same free API (all threads together), so we don't get blocked.
-LIMITS = {"api.geckoterminal.com": 6.2, "api.rugcheck.xyz": 1.0, "api.dexscreener.com": 0.22,
+LIMITS = {"solana-rpc.publicnode.com": 0.15, "api.geckoterminal.com": 6.2, "api.rugcheck.xyz": 1.0, "api.dexscreener.com": 0.22,
           "api.mainnet-beta.solana.com": 0.11, "api.coingecko.com": 3.0}
 _last_call, _lim_lock = {}, threading.Lock()
 
@@ -89,7 +89,10 @@ def throttle(url):
 
 def api_report():
     out = " | ".join(f"{h} {v[0]} calls, wait {v[1] / max(1, v[0]):.0f}s avg, {v[2]} errors" for h, v in sorted(API_STATS.items()))
+    if RPC_ERR:
+        out += " || solana errors: " + ", ".join(f"{k} x{n}" for k, n in sorted(RPC_ERR.items(), key=lambda kv: -kv[1]))
     API_STATS.clear()
+    RPC_ERR.clear()
     return out
 
 
@@ -116,18 +119,27 @@ def get(url, tries=4):
     return None
 
 
-def rpc(method, params):
+RPCS = ["https://api.mainnet-beta.solana.com", "https://solana-rpc.publicnode.com"]  # both free, no key
+RPC_ERR = {}  # "method code" -> count since the last cycle print (to learn which calls get blocked)
+
+
+def rpc(method, params, tries=4):
+    """Solana JSON-RPC. A failed call is retried on the other free endpoint, so one rate limit doesn't stall a check."""
     body = json.dumps({"jsonrpc": "2.0", "id": 1, "method": method, "params": params}).encode()
-    for k in range(4):
-        throttle("https://api.mainnet-beta.solana.com")
+    for k in range(tries):
+        url = RPCS[k % len(RPCS)]
+        throttle(url)
         try:
-            req = urllib.request.Request("https://api.mainnet-beta.solana.com", data=body,
+            req = urllib.request.Request(url, data=body,
                                          headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"})
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.load(r).get("result")
-        except Exception:
+        except Exception as e:
             API_STATS.setdefault("solana", [0, 0.0, 0])[2] += 1
-            time.sleep(4 * (k + 1))
+            key = f"{method} {getattr(e, 'code', type(e).__name__)}"
+            RPC_ERR[key] = RPC_ERR.get(key, 0) + 1
+            if k + 1 < tries:
+                time.sleep(2 * (k + 1))
     return None
 
 
@@ -417,7 +429,8 @@ def rpc_holder_checks(c):
         fails.append("mint authority not revoked")
     if parsed.get("freezeAuthority"):
         fails.append("freeze authority not revoked")
-    big = (rpc("getTokenLargestAccounts", [c["ca"]]) or {}).get("value") or []
+    # both free RPCs block this method most of the time (2026-11-30: ~all 429/403): one try, no retry storm
+    big = (rpc("getTokenLargestAccounts", [c["ca"]], tries=2) or {}).get("value") or []
     if len(big) < 5:
         return None, ["no RugCheck report"]
     accs = (rpc("getMultipleAccounts", [[b["address"] for b in big], {"encoding": "jsonParsed"}]) or {}).get("value") or []
@@ -900,6 +913,9 @@ def main():
         c = r["c"]
         rpc_busy = [x for x in r.get("hard") or [] if x.startswith("bundle check could not run")]
         if r.get("skip") or r["fails"] == ["no RugCheck report"] or (rpc_busy and rpc_busy == r.get("hard")):
+            why = "no live price yet" if r.get("skip") and "info" not in r else (
+                "no holder data yet" if r.get("skip") or r["fails"] == ["no RugCheck report"] else "bundle check RPC busy")
+            skips[why] = skips.get(why, 0) + 1
             state["checked_at"][c["ca"]] = time.time() - 480  # data not ready yet: try again in ~2 min
             return
         info, fails, rug_ok, deep, feats = r["info"], r["fails"], r["rug_ok"], r["deep"], r["feats"]
@@ -950,7 +966,16 @@ def main():
     # A non-stop pipeline: new coins are looked for every CYCLE seconds while WORKERS threads check coins;
     # each result is handled the moment it is ready, so one slow coin never holds up the others.
     ex = ThreadPoolExecutor(max_workers=WORKERS)
-    in_flight, counter, next_find = {}, [0], 0.0
+    in_flight, counter, next_find, queue, skips = {}, [0], 0.0, [], {}
+
+    def top_up():
+        """Give free workers the next coins right away (most checks end in 1-2 s on a hard flag)."""
+        while queue and len(in_flight) < WORKERS * 2:
+            c = queue.pop(0)
+            if c["ca"] in in_flight.values() or time.time() - state["checked_at"].get(c["ca"], 0) < 600:
+                continue
+            state["checked_at"][c["ca"]] = time.time()
+            in_flight[ex.submit(check_coin, c, PAPER)] = c["ca"]
     while time.time() < end:
         if time.time() >= next_find:
             next_find = time.time() + CYCLE
@@ -964,9 +989,8 @@ def main():
             todo = sorted([c for c in cands if c["ca"] not in alerted and c["ca"] not in busy
                            and time.time() - state["checked_at"].get(c["ca"], 0) >= 600],
                           key=lambda c: ((c.get("age") or 0) < 5, c.get("age") or 0))  # 5+ min old first: data ready
-            for c in todo[:max(0, WORKERS * 2 - len(in_flight))]:
-                state["checked_at"][c["ca"]] = time.time()
-                in_flight[ex.submit(check_coin, c, PAPER)] = c["ca"]
+            queue[:] = todo
+            top_up()
             followups(state)
             track_outcomes(state)
             write_learn(state)
@@ -974,6 +998,9 @@ def main():
             print(f"{now():%H:%M:%S} cycle: {len(cands)} in range, {len(in_flight)} being checked, "
                   f"{counter[0]} checked this run, {len(state['alerts'])} alerts total", flush=True)
             print(f"{now():%H:%M:%S} api: {api_report()}", flush=True)
+            if skips:
+                print(f"{now():%H:%M:%S} not ready yet (retry in 2 min): " + ", ".join(f"{k} x{n}" for k, n in skips.items()), flush=True)
+                skips.clear()
         if in_flight:
             done, _ = wait(list(in_flight), timeout=10)
             for fu in done:
@@ -982,6 +1009,7 @@ def main():
                     handle(fu.result())
                 except Exception as e:
                     print("check error", repr(e), flush=True)
+            top_up()
         else:
             time.sleep(5)
         pstep()
