@@ -55,7 +55,9 @@ RULES = {
     "funding_window_s": 600,
     "fresh_max": 6,                # > 6 of top 15 wallets first used in the last 24 h -> farm
     "launch_bundle_max": 4,
-    "early_buyers_max_pct": 20,    # first ~60 txs: other wallets buying > 20% of supply = snipe/bundle (COALMAS: 42.6%)
+    "early_buyers_max_pct": 20,
+    "bundle_held_max_pct": 10,     # first/launch buyers still holding > 10% = live bundle (Setuh 100x video: ~10% ok at high MC)
+    "bundle_held_max_pct_low": 5,  # ... > 5% when the coin is under $20k    # first ~60 txs: other wallets buying > 20% of supply = snipe/bundle (COALMAS: 42.6%)
     "dumped_max_pct": 50,          # price already 50%+ below its 15-min high = a rug just happened (COALMAS)
     "fast_bond_mc": 25_000,        # reaching ~bonding MC ...
     "fast_bond_min": 3,            # ... within 3 minutes of launch = one-candle bundle launch (COALMAS: 1 min)        # >= 4 other wallets buying in the launch block = bundle (8=D had 5)
@@ -334,7 +336,7 @@ def funding_check(owners):
     return {"cluster": cluster, "fresh": fresh, "checked": len(firsts), "first_sig": first_sig}, fails
 
 
-def launch_check(mint):
+def launch_check(mint, mc=0):
     """Read the coin's first transactions straight from Solana:
     - who launched it (the real dev wallet) and how busy that wallet is (serial launcher?)
     - how many different wallets bought in the launch block or the next one (a launch bundle)."""
@@ -376,10 +378,27 @@ def launch_check(mint):
     bundle = len(set(signers[1:]) - {dev})
     early_pct = sum(v for k, v in bought.items() if k != dev) / 1e9 * 100  # pump.fun supply = 1B
     dev_txs = len(rpc("getSignaturesForAddress", [dev, {"limit": 1000}]) or [])
-    info = {"launch": f"{bundle} wallets in launch block, first buyers took {early_pct:.0f}%, dev wallet "
-                      f"{dev_txs}{'+' if dev_txs >= 1000 else ''} txs",
-            "bundle_wallets": bundle, "early_pct": early_pct, "dev_txs": dev_txs, "early_buyers": list(bought)}
+    # How much do the launch/first buyers (and the dev) STILL hold right now? = Terminal's "Bundles %".
+    # A bundle that already sold is history; a bundle still sitting on supply can dump on you any second.
+    held, dev_now = 0.0, 0.0
+    for w in sorted(bought, key=lambda k: -bought[k])[:15] + ([dev] if dev not in bought else []):
+        r = rpc("getTokenAccountsByOwner", [w, {"mint": mint}, {"encoding": "jsonParsed"}]) or {}
+        amt = sum(float(((a.get("account") or {}).get("data") or {}).get("parsed", {}).get("info", {})
+                        .get("tokenAmount", {}).get("uiAmount") or 0) for a in r.get("value") or [])
+        if w == dev:
+            dev_now = amt / 1e9 * 100
+        else:
+            held += amt / 1e9 * 100
+    info = {"launch": f"{bundle} wallets in launch block, first buyers took {early_pct:.0f}% and still hold "
+                      f"{held:.1f}%, dev holds {dev_now:.1f}%, dev wallet {dev_txs}{'+' if dev_txs >= 1000 else ''} txs",
+            "bundle_wallets": bundle, "early_pct": early_pct, "bundle_held_pct": held, "dev_now_pct": dev_now,
+            "dev_txs": dev_txs, "early_buyers": list(bought)}
     fails = []
+    held_max = RULES["bundle_held_max_pct_low"] if 0 < mc < 20_000 else RULES["bundle_held_max_pct"]
+    if held > held_max:
+        fails.append(f"bundle/first-buyer wallets still hold {held:.0f}% (Terminal 'Bundles %')")
+    if dev_now > RULES["dev_max_pct"]:
+        fails.append(f"dev wallet still holds {dev_now:.1f}%")
     if bundle >= RULES["launch_bundle_max"]:
         fails.append(f"{bundle} wallets bought in the launch block (bundle)")
     if early_pct > RULES["early_buyers_max_pct"]:
@@ -566,7 +585,7 @@ def check_coin(c, PAPER):
         f_info, f_fails = funding_check(info["owners"])
         info.update(f_info)
         deep += f_fails
-        l_info, l_fails = launch_check(c["ca"])
+        l_info, l_fails = launch_check(c["ca"], c["mc"])
         info.update(l_info)
         deep += l_fails
         feats, s_fails = setuh_checks(c, info)
