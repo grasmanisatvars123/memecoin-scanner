@@ -1,15 +1,16 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-11-30 08:36 UTC
+updated: 2026-11-30 09:10 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-11-30 08:36 UTC** · checked so far: 157 coins · passed: 8
+Last scan: **2026-11-30 09:10 UTC** · checked so far: 170 coins · passed: 9
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 11-30 08:49 | FortPad | final stretch | $9.8k | 160 | 0.0% | 3.8% | 24% | 0% | 1 wallets in launch block, first buyers took 14%, dev wallet 6 txs | cluster 2, fresh 0/6 | -39% / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/3g6czK6Y5pKVCzoSNjhLcQGSXpZPzMRwmQF7cTUDpump) |
 | 11-30 07:05 | cyber | final stretch | $15.5k | 466 | 0.0% | 3.4% | 22% | 0% | not checked (too many trades) | cluster 1, fresh 0/2 | -72% / -85% / … / … | [Terminal](https://trade.padre.gg/trade/solana/QPohpL69CLgy93jZk6y18cdqrz24itrun8UhuyRpump) |
 | 11-30 07:01 | TITS | final stretch | $14.0k | 155 | 0.0% | 3.1% | 17% | 0% | not checked | cluster 1, fresh 1/4 | -54% / -67% / … / … | [Terminal](https://trade.padre.gg/trade/solana/8jD5ZCYtFUFgq8KfXr5kbgkPHQxuJkFuvUiDhCh6pump) |
 | 11-30 05:11 | PDOG | final stretch | $16.4k | 296 | 0.0% | 3.8% | 22% | 0% | not checked | cluster 0, fresh 0/0 | -77% / -78% / … / … | [Terminal](https://trade.padre.gg/trade/solana/517S1kVsfgsJba8dWUXiMaP36yd8BZgdmHra8sVzpump) |
@@ -23,16 +24,16 @@ Last scan: **2026-11-30 08:36 UTC** · checked so far: 157 coins · passed: 8
 
 | Reason | Coins |
 |---|---|
-| already dumped N% from its high in the last N min | 59 |
-| a holder has N% | 34 |
-| dev wallet has N+ transactions (serial launcher) | 33 |
-| bonded in N min (one-candle bundle launch) | 30 |
-| top N hold N% | 22 |
-| N wallets bought in the launch block (bundle) | 22 |
+| already dumped N% from its high in the last N min | 61 |
+| a holder has N% | 39 |
+| dev wallet has N+ transactions (serial launcher) | 37 |
+| bonded in N min (one-candle bundle launch) | 32 |
+| top N hold N% | 27 |
+| N wallets bought in the launch block (bundle) | 24 |
+| dev holds N% | 12 |
 | only N holders | 11 |
+| first buyers took N% of supply (snipe/bundle) | 11 |
 | RugCheck danger: Single holder ownership | 9 |
-| first buyers took N% of supply (snipe/bundle) | 9 |
-| dev holds N% | 8 |
 | N insider-network wallets | 6 |
 | RugCheck danger: Low Liquidity | 5 |
 | RugCheck danger: Creator history of rugged tokens | 4 |
