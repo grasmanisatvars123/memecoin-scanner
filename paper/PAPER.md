@@ -2,13 +2,13 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-11-30 19:39 UTC · night ends 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-11-30 20:12 UTC · night ends 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
 | **A All checks, buy now** | 5% per trade, buys at the check, only coins passing ALL checks | **EUR 100.00** (1.541 SOL) | 0 | – | 0 |
-| **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 90.63** (1.396 SOL) | 12 | 3/12 = 25% | 0 |
-| **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 98.76** (1.522 SOL) | 1 | 0/1 = 0% | 1 |
+| **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 91.52** (1.410 SOL) | 13 | 4/13 = 31% | 0 |
+| **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 98.04** (1.511 SOL) | 3 | 0/3 = 0% | 0 |
 | **D Setuh size (0.5 SOL)** | 0.5 SOL per trade, buys at the check, basic checks only | **EUR 73.40** (1.131 SOL) | 2 | 0/2 = 0% | 0 |
 
 A, B, C: 5% of balance per trade, up to 10 open. D: a fixed 0.5 SOL per trade (Setuh-size), up to 3 open. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
@@ -25,6 +25,7 @@ Lessons: none yet
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 19:54 | [BC](https://trade.padre.gg/trade/solana/A5sAyUzrUj57ugfzarbj4M9DpeGzbPfvFwF8zy24pump) | BUY NOW | failed: 3 tracked KOL wallets in it (Idontpaytaxes, PattyI | $5.2k | 19:55 50% out at +50% @ $7.9k; 19:56 break-even stop @ $5.2k | +20% (+0.0137 SOL) |
 | 18:46 | [FORTPAD](https://trade.padre.gg/trade/solana/6pa4rrbMg7DwnzCWZVi2QNkCf1eDwxjWaB84E74ypump) | BUY NOW | failed: 4 wallets bought in the launch block (bundle); fir | $7.2k | 18:47 stop @ $5.7k | -23% (-0.0171 SOL) |
 | 18:41 | [Shilled](https://trade.padre.gg/trade/solana/9bMDDWZiF7VWEBxiwjaZiCLFhfH5RGQ2B5N2W47Ppump) | BUY NOW | failed: dev wallet has 1000+ transactions (serial launcher | $11.2k | 18:42 gap through stop @ $4.8k | -59% (-0.0430 SOL) |
 | 18:28 | [Alon](https://trade.padre.gg/trade/solana/3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump) | BUY NOW | failed: ticker already ran 8x before (not OG) | $17.5k | 18:29 stop @ $14.0k | -23% (-0.0173 SOL) |
@@ -44,10 +45,11 @@ Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 19:37 | [MOG](https://trade.padre.gg/trade/solana/BCt5kFF4kWBwBJq8gQwuHbKExBfWvqsoHn8mzCYcpump) | DIP40 | failed: ticker already ran 2x before (not OG) | $8.4k | – | open |
+| 20:00 | [Strawbaby](https://trade.padre.gg/trade/solana/4Ei1dRTEWSVmS2FA1mCUXQC77mnwTDYPCZ9edtEjpump) | DIP40 | failed: 5 wallets bought in the launch block (bundle); fir | $17.1k | 20:00 break-even stop @ $17.1k | -4% (-0.0032 SOL) |
+| 19:37 | [MOG](https://trade.padre.gg/trade/solana/BCt5kFF4kWBwBJq8gQwuHbKExBfWvqsoHn8mzCYcpump) | DIP40 | failed: ticker already ran 2x before (not OG) | $8.4k | 19:38 break-even stop @ $7.8k | -12% (-0.0089 SOL) |
 | 16:30 | [Nothing](https://trade.padre.gg/trade/solana/476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump) | DIP40 | failed: ticker already ran 2x before (not OG) | $13.2k | 16:30 stop @ $10.6k | -23% (-0.0181 SOL) |
 
-Lessons: none yet
+Lessons: 20:03 DIP40 lost 3 in a row → switched off for 2 hours
 
 ## D Setuh size (0.5 SOL)
 
@@ -63,11 +65,10 @@ Lessons: 18:51 balance down 20% → 2-hour cool-off, then continue
 
 ## Watching for entries
 
-- Antisocial (final stretch, deep checks failed) – waiting (drawdown 89%)
-- FAIRHOUSE (final stretch, deep checks failed) – dead pool
-- Alon (final stretch, deep checks failed) – waiting (drawdown 87%)
 - Shilled (final stretch, deep checks failed) – dead pool
 - FORTPAD (final stretch, deep checks failed) – dead pool
-- Matilda (final stretch, deep checks failed) – waiting (drawdown 22%)
+- Matilda (final stretch, deep checks failed) – dead pool
 - BALTHAZAR (final stretch, deep checks failed) – dead pool
 - MOG (final stretch, deep checks failed) – DIP40
+- Strawbaby (final stretch, deep checks failed) – DIP40
+- BC (final stretch, deep checks failed) – waiting (drawdown 90%)
