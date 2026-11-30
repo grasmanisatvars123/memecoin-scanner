@@ -54,7 +54,7 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           RUN_MINUTES: ${{ inputs.minutes || '28' }}
           PAPER: "1"                         # overnight paper trading (fake EUR 100), see paper.py
-          PAPER_END: "2026-11-30T05:00:00"   # 07:00 Riga
+          PAPER_END: "2026-12-14T00:00:00"   # learning mode: trade around the clock (owner, 2026-11-30)
         run: python scanner.py
 
       - name: Save state and alerts

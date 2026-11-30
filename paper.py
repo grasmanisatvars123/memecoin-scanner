@@ -28,13 +28,11 @@ P = {
     "stop": 0.20, "tp1": 0.50, "tp2": 1.00, "time_stop_min": 60, "watch_min": 90,
     "fee_curve": 0.0125, "fee_amm": 0.003, "slip": 0.015, "prio_sol": 0.0001, "min_vol_3m": 150,
 }
-ACCOUNTS = {
-    "A Baseline": {"size_pct": 0.10, "max_open": 3, "strict": False, "confirm": False,
-                   "stop": 0.20, "tp1": 0.50, "tp1_part": 0.5, "tp2": 1.00, "be_after": None, "time_stop_min": 60},
-    "B Quick scalp": {"size_pct": 0.10, "max_open": 3, "strict": False, "confirm": False,
-                      "stop": 0.20, "tp1": 0.25, "tp1_part": 1.0, "tp2": None, "be_after": None, "time_stop_min": 30},
-    "C Confirmed": {"size_pct": 0.10, "max_open": 3, "strict": True, "confirm": True,
-                    "stop": 0.20, "tp1": 0.30, "tp1_part": 1.0, "tp2": None, "be_after": 0.15, "time_stop_min": 30},
+EXITS = {"stop": 0.20, "tp1": 0.50, "tp1_part": 0.5, "tp2": 1.00, "be_after": 0.10, "time_stop_min": 60}
+ACCOUNTS = {  # 2026-11-30: owner wants MANY trades to learn which coins are good (fake money)
+    "A All checks, buy now": {"size_pct": 0.05, "max_open": 10, "mode": "now", "strict": True, "confirm": False, **EXITS},
+    "B RugCheck only, buy now": {"size_pct": 0.05, "max_open": 10, "mode": "now", "strict": False, "confirm": False, **EXITS},
+    "C Dip entries": {"size_pct": 0.05, "max_open": 10, "mode": "dip", "strict": False, "confirm": False, **EXITS},
 }
 
 
@@ -59,8 +57,9 @@ def load():
     if "A 10%" in s["accounts"] and "A Baseline" not in s["accounts"]:
         s["accounts"]["A Baseline"] = s["accounts"].pop("A 10%")
     for name in [n for n in s["accounts"] if n not in ACCOUNTS]:
-        if not s["accounts"][name]["open"] and not s["accounts"][name]["closed"]:
-            del s["accounts"][name]  # the 50%-size test accounts (a misunderstanding), never traded
+        old = s["accounts"].pop(name)  # earlier tests are kept in "archive" (shown at the bottom of PAPER.md)
+        if old["open"] or old["closed"]:
+            s.setdefault("archive", {})[name] = old
     for name in ACCOUNTS:
         s["accounts"].setdefault(name, new_account())
     for a in s["accounts"].values():  # trades saved by the first version
@@ -75,17 +74,54 @@ def save(s):
     json.dump(s, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def night_over_ts():
+    return time.time() > night_end_ts()
+
+
 def night_end_ts():
     return datetime.fromisoformat(P["night_end_utc"]).replace(tzinfo=timezone.utc).timestamp()
 
 
-def add_candidate(s, c, info, deep_fails):
-    """Called by the scanner for every coin that passed the live-price and RugCheck checks."""
-    traded = any(t["ca"] == c["ca"] for a in s["accounts"].values() for t in a["open"] + a["closed"])
-    if c["ca"] in s["watch"] or traded:
+def open_trade(s, n, ca, w, setup, px, entry_ts, last_mc=None):
+    a = s["accounts"][n]
+    R = ACCOUNTS[n]
+    if len(a["open"]) >= R["max_open"] or time.time() < a["learn"]["paused_until"] or a["cash_sol"] is None:
+        return None
+    if any(t["ca"] == ca for t in a["open"] + a["closed"]):
+        return None
+    size = eq_sol(a, last_mc or {}) * R["size_pct"]
+    size = min(size, a["cash_sol"] - P["prio_sol"])
+    if size <= 0.005:
+        return None
+    entry = px * (1 + P["slip"])
+    a["cash_sol"] -= size + P["prio_sol"]
+    t = {"ca": ca, "name": w["name"], "setup": setup, "deep_ok": w["deep_ok"], "deep_fails": w["deep_fails"],
+         "entry_ts": entry_ts, "last_ts": entry_ts, "entry_mc": entry, "entry_t": f"{now():%H:%M}",
+         "qty": size * (1 - fee(w)), "cost": size + P["prio_sol"], "dex": w.get("dex"),
+         "stop_mc": entry * (1 - R["stop"]), "tp1_done": False, "left": 1.0, "proceeds": 0.0, "exits": [],
+         "w": {k: w[k] for k in ("name", "pool", "dex", "pool_t") if k in w}}
+    a["open"].append(t)
+    return t
+
+
+def add_candidate(s, c, info, deep_fails, notify=None, fmt=None):
+    """Called by the scanner for every coin that passed the live-price and RugCheck checks.
+    'buy now' accounts enter right away; dip accounts put the coin on the watchlist."""
+    if c["ca"] in s["watch"]:
         return
-    s["watch"][c["ca"]] = {"name": c["name"], "stage": c["stage"], "since": time.time(), "mc0": c["mc"],
-                           "deep_ok": not deep_fails, "deep_fails": deep_fails, "pool": None}
+    w = {"name": c["name"], "stage": c["stage"], "since": time.time(), "mc0": c["mc"],
+         "deep_ok": not deep_fails, "deep_fails": deep_fails, "pool": None,
+         "dex": "pumpswap" if c["stage"].startswith("migrated") else "pump-fun"}
+    bought = []
+    for n, R in ACCOUNTS.items():
+        if R["mode"] == "now" and not (R["strict"] and deep_fails) and not night_over_ts():
+            if open_trade(s, n, c["ca"], w, "BUY NOW", c["mc"], int(time.time())):
+                bought.append(n)
+    if bought and notify:
+        notify(f"Paper BUY {c['name']} (at check)", f"{fmt(c['mc'])} MC. Accounts: {', '.join(bought)}. "
+               f"Checks: {'all passed' if not deep_fails else '; '.join(deep_fails)[:70]}",
+               f"https://trade.padre.gg/trade/solana/{c['ca']}", low=True)
+    s["watch"][c["ca"]] = w
 
 
 def get_candles(get, w, ca):
@@ -198,7 +234,7 @@ def step(s, get, notify, fmt):
                     continue
                 t["last_ts"] = ts
                 lab = f"{datetime.fromtimestamp(ts, timezone.utc):%H:%M}"
-                R = ACCOUNTS.get(name, ACCOUNTS["A Baseline"])
+                R = ACCOUNTS.get(name, {**EXITS})
                 if l <= t["stop_mc"]:
                     px = min(o, t["stop_mc"])
                     why = "gap through stop" if o < t["stop_mc"] * 0.9 else (
@@ -230,7 +266,7 @@ def step(s, get, notify, fmt):
         if night:
             continue
         wanting = [n for n, a in s["accounts"].items()
-                   if len(a["open"]) < ACCOUNTS[n]["max_open"] and time.time() >= a["learn"]["paused_until"]
+                   if ACCOUNTS[n]["mode"] == "dip" and len(a["open"]) < ACCOUNTS[n]["max_open"] and time.time() >= a["learn"]["paused_until"]
                    and not ((ACCOUNTS[n]["strict"] or a["learn"]["require_deep_checks"]) and not w["deep_ok"])
                    and not any(t["ca"] == ca for t in a["open"] + a["closed"])]
         if not wanting:
@@ -319,18 +355,17 @@ def learn(s, a, t):
 def write_note(s, fmt):
     eur = s.get("sol_eur") or 0
     start = s.get("start_sol") or 1
-    L = ["# Paper night: win-rate test (fake money, 3 accounts × EUR 100)", "",
-         "Goal: raise the win rate from ~10% towards 50%. Same coins and signals; each account has different entry/exit rules.", "",
+    L = ["# Paper trading: learning which coins are good (fake money, 3 accounts × EUR 100)", "",
+         "Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, "
+         "up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.", "",
          f"Updated {now():%Y-%m-%d %H:%M} UTC · night ends {P['night_end_utc'][11:16]} UTC · start EUR 100 = {start:.3f} SOL each", "",
          "| Account | Rules | Balance | Trades | Win rate | Open |", "|---|---|---|---|---|---|"]
     for n, a in s["accounts"].items():
         e = eq_sol(a, {}) if a["cash_sol"] is not None else start
         w = sum(1 for x in a["closed"] if x["pnl_sol"] > 0)
         R = ACCOUNTS.get(n, {})
-        rules = (f"stop -{R.get('stop', 0):.0%}, {R.get('tp1_part', 0):.0%} out at +{R.get('tp1', 0):.0%}"
-                 + (", rest 2x" if R.get("tp2") else "") + f", {R.get('time_stop_min')}-min time stop"
-                 + (", only fully checked coins" if R.get("strict") else "")
-                 + (", 2 green candles + rising volume" if R.get("confirm") else ""))
+        rules = ({"now": "buys at the check", "dip": "waits for DIP40 / FLOOR"}.get(R.get("mode"), "")
+                 + (", only coins passing ALL checks" if R.get("strict") else ", basic checks only"))
         wr = f"{w}/{len(a['closed'])} = {w / len(a['closed']):.0%}" if a["closed"] else "–"
         L.append(f"| **{n}** | {rules} | **EUR {e * eur:.2f}** ({e:.3f} SOL) | {len(a['closed'])} | {wr} | {len(a['open'])} |")
     L += ["", "All accounts: 10% of balance per trade, max 3 open, fees + slippage included. Entries: DIP40 (35-55% pullback, "
@@ -346,7 +381,10 @@ def write_note(s, fmt):
         if not rows:
             L.append("| – | no trades yet | | | | | |")
         L += ["", "Lessons: " + ("; ".join(a["learn"]["lessons"]) if a["learn"]["lessons"] else "none yet"), ""]
-    L += ["## Watching for entries", ""]
+    for n, a in (s.get("archive") or {}).items():
+        w = sum(1 for x in a["closed"] if x["pnl_sol"] > 0)
+        L.append(f"- Earlier test **{n}**: {len(a['closed'])} trades, {w} wins, balance {eq_sol(a, {}):.3f} SOL")
+    L += ["", "## Watching for entries", ""]
     L += [f"- {w['name']} ({w['stage']}, deep checks {'ok' if w['deep_ok'] else 'failed'}) – {w.get('last_check', 'not checked yet')}"
           for w in s["watch"].values()] or ["- nothing right now"]
     os.makedirs(DIR, exist_ok=True)

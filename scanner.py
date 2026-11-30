@@ -17,7 +17,7 @@ What it can NOT see (check these yourself in Terminal before believing an alert)
 
 Usage: python -I scanner.py [hours=12]
 """
-import json, os, subprocess, sys, time, urllib.request, urllib.error
+import json, os, subprocess, sys, time, urllib.parse, urllib.request, urllib.error
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import paper  # noqa: E402
 from datetime import datetime, timezone
@@ -230,7 +230,8 @@ def rug_checks(c):
     biggest = max([h.get("pct", 0) for h in holders] or [0])
     insiders = sum(h.get("pct", 0) for h in holders if h.get("insider"))
     info.update(top10=top10, biggest=biggest, insiders=insiders, holders=r.get("totalHolders") or 0,
-                graph=r.get("graphInsidersDetected") or 0, owners=[h.get("owner") for h in holders[:15]])
+                graph=r.get("graphInsidersDetected") or 0, owners=[h.get("owner") for h in holders[:15]],
+                holder_pcts=[round(h.get("pct", 0), 2) for h in holders[:10]])
     if biggest > RULES["holder_max_pct"]:
         fails.append(f"a holder has {biggest:.1f}%")
     if top10 > RULES["top10_max_pct"]:
@@ -250,13 +251,14 @@ def rug_checks(c):
 
 
 def funding_check(owners):
-    firsts = []
+    firsts, first_sig = [], {}
     for o in owners:
         if not o:
             continue
         sigs = rpc("getSignaturesForAddress", [o, {"limit": 1000}]) or []
         if sigs and len(sigs) < 1000 and sigs[-1].get("blockTime"):
             firsts.append(sigs[-1]["blockTime"])  # first ever activity = when the wallet was funded
+            first_sig[o] = sigs[-1]["signature"]
         time.sleep(0.4)
     t = time.time()
     fresh = sum(1 for f in firsts if t - f < 86400)
@@ -272,7 +274,7 @@ def funding_check(owners):
         fails.append(f"{cluster} top wallets first used in the same 10 min (wallet farm)")
     if fresh > RULES["fresh_max"]:
         fails.append(f"{fresh} of top 15 wallets are < 24h old")
-    return {"cluster": cluster, "fresh": fresh, "checked": len(firsts)}, fails
+    return {"cluster": cluster, "fresh": fresh, "checked": len(firsts), "first_sig": first_sig}, fails
 
 
 def launch_check(mint):
@@ -319,7 +321,7 @@ def launch_check(mint):
     dev_txs = len(rpc("getSignaturesForAddress", [dev, {"limit": 1000}]) or [])
     info = {"launch": f"{bundle} wallets in launch block, first buyers took {early_pct:.0f}%, dev wallet "
                       f"{dev_txs}{'+' if dev_txs >= 1000 else ''} txs",
-            "bundle_wallets": bundle, "early_pct": early_pct, "dev_txs": dev_txs}
+            "bundle_wallets": bundle, "early_pct": early_pct, "dev_txs": dev_txs, "early_buyers": list(bought)}
     fails = []
     if bundle >= RULES["launch_bundle_max"]:
         fails.append(f"{bundle} wallets bought in the launch block (bundle)")
@@ -344,6 +346,90 @@ def notify(title, text, url, low=False):
             print("ntfy error", e, flush=True)
     if os.name == "nt" and not low:
         toast(title, text, url)
+
+
+KOL = {}
+try:
+    KOL = json.load(open(os.path.join(HERE, "kol_wallets.json"), encoding="utf-8"))  # the owner's 55 Kolscan wallets
+except Exception:
+    pass
+DEX_PAID_HISTORY = {}
+
+
+def setuh_checks(c, info):
+    """More of Setuh's checks (Blueprint Day 2/3, Everything guide) that can be read from public data.
+    Returns (features, fails)."""
+    f, fails = {}, []
+    owners = [o for o in info.get("owners", [])[:10] if o]
+    # 1) several top holders holding exactly the same % (Day 2: 2.5, 2.5, 2.5, 2.5 = bundle)
+    pcts = [x for x in info.get("holder_pcts", []) if x >= 0.3]
+    same_pct = max([pcts.count(x) for x in pcts] or [0])
+    f["same_pct"] = same_pct
+    if same_pct >= 3:
+        fails.append(f"{same_pct} top holders hold exactly the same %")
+    # 2) top holders with (almost) the same SOL balance (Day 2: 0.1, 0.1, 0.1 = bundle)
+    if owners:
+        r = rpc("getMultipleAccounts", [owners, {"encoding": "base64"}]) or {}
+        bals = [(a or {}).get("lamports", 0) / 1e9 for a in (r.get("value") or [])]
+        bals = [b for b in bals if b > 0.05]
+        same_sol = 0
+        for b in bals:
+            same_sol = max(same_sol, sum(1 for x in bals if abs(x - b) <= 0.03 * b))
+        f["same_sol"] = same_sol
+        if same_sol >= 4:
+            fails.append(f"{same_sol} top holders have the same SOL balance")
+    # 3) same funder = Setuh's bubble-map cluster (several top wallets got their first SOL from one wallet)
+    funders = {}
+    for o, sig in list((info.get("first_sig") or {}).items())[:10]:
+        tx = rpc("getTransaction", [sig, {"encoding": "json", "maxSupportedTransactionVersion": 0}])
+        time.sleep(0.25)
+        if tx:
+            fd = tx["transaction"]["message"]["accountKeys"][0]
+            if fd != o:
+                funders.setdefault(fd, []).append(o)
+    same_funder = 0
+    for fd, ws in funders.items():
+        if len(ws) >= 3:
+            busy = len(rpc("getSignaturesForAddress", [fd, {"limit": 1000}]) or [])
+            if busy < 1000:  # a busy wallet (1000+ txs) is usually an exchange paying out many people
+                same_funder = max(same_funder, len(ws))
+    f["same_funder"] = same_funder
+    if same_funder >= 3:
+        fails.append(f"{same_funder} top holders funded by the same wallet (cluster)")
+    # 4) the owner's tracked Kolscan wallets in the coin (Day 3: 2-3+ tracked wallets = skip)
+    kols = sorted({KOL[w] for w in set(info.get("owners", [])) | set(info.get("early_buyers", [])) if w in KOL})
+    f["kols"] = kols
+    if len(kols) >= 3:
+        fails.append(f"{len(kols)} tracked KOL wallets in it ({', '.join(kols[:3])})")
+    # 5) DEX paid at a low market cap (Everything guide: paid at $15-30k = someone holds a lot)
+    o = get(f"https://api.dexscreener.com/orders/v1/solana/{c['ca']}") or {}
+    paid = [x for x in o.get("orders") or [] if x.get("type") == "tokenProfile" and x.get("status") == "approved"]
+    f["dex_paid"] = bool(paid)
+    if paid:
+        launch_ts = time.time() - float(c.get("age") or 0) * 60
+        paid_after = (paid[0].get("paymentTimestamp", 0) / 1000 - launch_ts) / 60
+        f["dex_paid_after_min"] = round(paid_after, 1)
+        DEX_PAID_HISTORY.setdefault(c["ca"], c["mc"])
+        if DEX_PAID_HISTORY[c["ca"]] < 30_000 or (c.get("age") and paid_after < 10):
+            fails.append("DEX paid early / at a low market cap")
+    # 6) ticker already ran before = not OG (Day 3 / Full Course)
+    sym = (c.get("name") or "").strip()
+    reruns = 0
+    if sym:
+        d = get(f"https://api.dexscreener.com/latest/dex/search?q={urllib.parse.quote(sym)}") or {}
+        for p in d.get("pairs") or []:
+            if (p.get("chainId") == "solana" and p["baseToken"]["symbol"].lower() == sym.lower()
+                    and p["baseToken"]["address"] != c["ca"] and float(p.get("fdv") or 0) >= 50_000
+                    and (p.get("pairCreatedAt") or 0) / 1000 < time.time() - 7200):
+                reruns += 1
+    f["reruns"] = reruns
+    if reruns >= 2:
+        fails.append(f"ticker already ran {reruns}x before (not OG)")
+    # 7) has X / community / website links (Setuh trades community coins) - recorded, not a fail
+    t = get(f"https://api.dexscreener.com/tokens/v1/solana/{c['ca']}") or []
+    inf = (t[0] if t else {}).get("info") or {}
+    f["socials"] = len(inf.get("socials") or []) + len(inf.get("websites") or [])
+    return f, fails
 
 
 def toast(title, text, url):
@@ -402,6 +488,73 @@ def reason_key(r):
     return re.sub(r"[\d.]+", "N", r)
 
 
+LEARN_NOTE = os.path.join(HERE, "LEARN.md") if CLOUD else os.path.join(os.path.dirname(NOTE), "Scanner Learning.md")
+
+
+def record_coin(state, c, info, feats, fails, rug_ok):
+    """Remember every checked coin with its check results, so we can later see which checks predicted a rug."""
+    coins = state.setdefault("coins", {})
+    if c["ca"] in coins:
+        return
+    keep = {k: info.get(k) for k in ("dev", "top10", "biggest", "insiders", "holders", "cluster", "fresh",
+                                      "bundle_wallets", "early_pct", "dev_txs") if info.get(k) is not None}
+    coins[c["ca"]] = {"name": c["name"], "ts": time.time(), "mc": c["mc"], "stage": c["stage"], "rug_ok": rug_ok,
+                      "fails": [reason_key(f) for f in fails], **keep, **feats, "after": {}}
+
+
+def track_outcomes(state, budget=10):
+    """What every checked coin did 15 min / 1 h / 4 h after we checked it (a few GeckoTerminal calls per cycle)."""
+    coins = state.get("coins", {})
+    for ca in [k for k, v in coins.items() if time.time() - v["ts"] > 3 * 86400]:
+        del coins[ca]
+    for ca, v in sorted(coins.items(), key=lambda kv: kv[1]["ts"]):
+        if budget <= 0:
+            break
+        for label, mins in (("15m", 15), ("1h", 60), ("4h", 240)):
+            if label in v["after"] or time.time() - v["ts"] < mins * 60:
+                continue
+            if time.time() - v["ts"] > mins * 60 + 5400:
+                v["after"][label] = None  # missed the window
+                continue
+            t = get(f"https://api.geckoterminal.com/api/v2/networks/solana/tokens/{ca}")
+            time.sleep(2.2)
+            budget -= 1
+            at = (t or {}).get("data", {}).get("attributes", {})
+            mc = at.get("market_cap_usd") or at.get("fdv_usd")
+            v["after"][label] = float(mc) if mc else None
+            break
+
+
+def write_learn(state):
+    """Which checks actually predicted a rug? Rug = market cap 1 h after the check is < 30% of the check MC."""
+    rows = [v for v in state.get("coins", {}).values() if v["after"].get("1h") is not None]
+    for v in rows:
+        r = v["after"]["1h"] / v["mc"] if v["mc"] else 1
+        v["_rug"] = r < 0.30
+        v["_up"] = r > 1.20
+    L = ["# Scanner learning: which checks predict a rug?", "",
+         f"Updated {now():%Y-%m-%d %H:%M} UTC · coins with a 1-hour result: **{len(rows)}** · "
+         "rug = market cap 1 h later < 30% of the check MC · up = > +20% after 1 h", ""]
+    if rows:
+        n_rug = sum(v["_rug"] for v in rows)
+        L.append(f"Overall: **{n_rug}/{len(rows)} rugged ({n_rug / len(rows):.0%})**, {sum(v['_up'] for v in rows)} went up > 20%.")
+        clean = [v for v in rows if not v["fails"]]
+        if clean:
+            L.append(f"Coins that passed **every** check: {len(clean)}, rugged {sum(v['_rug'] for v in clean)}, "
+                     f"up > 20%: {sum(v['_up'] for v in clean)}.")
+        L += ["", "| Failed check | Coins | Rugged | Up > 20% |", "|---|---|---|---|"]
+        reasons = {}
+        for v in rows:
+            for f in set(v["fails"]):
+                reasons.setdefault(f, []).append(v)
+        for f, vs in sorted(reasons.items(), key=lambda kv: -len(kv[1])):
+            L.append(f"| {f} | {len(vs)} | {sum(x['_rug'] for x in vs)} ({sum(x['_rug'] for x in vs) / len(vs):.0%}) | "
+                     f"{sum(x['_up'] for x in vs)} |")
+        L += ["", "A check is useful when coins that FAIL it rug much more often than coins that pass everything."]
+    with open(LEARN_NOTE, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write("\n".join(L) + "\n")
+
+
 def main():
     os.makedirs(os.path.dirname(SEEN), exist_ok=True)
     load_watch()
@@ -454,19 +607,24 @@ def main():
                 info, fails = rug_checks(c)
                 time.sleep(2)
             rug_ok = info is not None and not fails
-            deep = []
-            if rug_ok:
+            deep, feats = [], {}
+            if rug_ok:  # run ALL deep checks, so every coin gets a full set of data to learn from
                 f_info, f_fails = funding_check(info["owners"])
                 info.update(f_info)
                 deep += f_fails
-                if not f_fails:
-                    l_info, l_fails = launch_check(c["ca"])
-                    info.update(l_info)
-                    deep += l_fails
+                pstep()
+                l_info, l_fails = launch_check(c["ca"])
+                info.update(l_info)
+                deep += l_fails
+                pstep()
+                feats, s_fails = setuh_checks(c, info)
+                deep += s_fails
             if PAPER and rug_ok:
-                paper.add_candidate(pstate, c, info, deep)
+                paper.add_candidate(pstate, c, info, deep, notify, fmt)
             if info is not None:
                 fails = (p_fails if paper_dip else []) + fails + deep
+            if fails != ["no RugCheck report"]:
+                record_coin(state, c, info or {}, feats, fails, rug_ok)
             pstep()
             if fails == ["no RugCheck report"]:
                 continue
@@ -478,7 +636,8 @@ def main():
             print(f"{now():%H:%M:%S} {c['name'][:18]:18s} {c['stage']:13s} {fmt(c['mc']):>8s} -> "
                   f"{'PASS' if not fails else 'fail: ' + '; '.join(fails[:3])}", flush=True)
             if not fails:
-                a = {**{k: v for k, v in info.items() if k != "owners"}, **c, "t": f"{now():%m-%d %H:%M}"}
+                a = {**{k: v for k, v in info.items() if k not in ("owners", "first_sig", "early_buyers", "holder_pcts")},
+                     **c, "t": f"{now():%m-%d %H:%M}"}
                 state["alerts"].append(a)
                 a["ts"] = time.time()
                 notify(f"Coin passed: {c['name']} ({fmt(c['mc'])})",
@@ -500,6 +659,8 @@ def main():
         # forget coins older than a day so the file stays small
         state["checked_at"] = {k: v for k, v in state["checked_at"].items() if time.time() - v < 86400}
         followups(state)
+        track_outcomes(state)
+        write_learn(state)
         pstep(force=True)
         json.dump(state, open(SEEN, "w", encoding="utf-8"), ensure_ascii=False)
         save_watch()
