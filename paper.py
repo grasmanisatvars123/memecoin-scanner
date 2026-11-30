@@ -147,7 +147,6 @@ def get_candles(get, w, ca):
     """1-minute candles (as market cap, 1B supply) of the coin's most liquid pump.fun / PumpSwap pool."""
     if not w.get("pool") or time.time() - w.get("pool_t", 0) > 600:
         pools = get(f"https://api.geckoterminal.com/api/v2/networks/solana/tokens/{ca}/pools")
-        time.sleep(2.2)
         best = None
         for p in (pools or {}).get("data", []):
             dex = p["relationships"]["dex"]["data"]["id"]
@@ -160,7 +159,6 @@ def get_candles(get, w, ca):
     if not w.get("pool"):
         return []
     o = get(f"https://api.geckoterminal.com/api/v2/networks/solana/pools/{w['pool']}/ohlcv/minute?aggregate=1&limit=60&currency=usd")
-    time.sleep(2.2)
     rows = (o or {}).get("data", {}).get("attributes", {}).get("ohlcv_list", [])
     out = sorted([(r[0], r[1] * 1e9, r[2] * 1e9, r[3] * 1e9, r[4] * 1e9, r[5]) for r in rows])
     if out:  # keep every candle we saw, so stop-loss variants can be replayed on tonight's real data
@@ -289,8 +287,9 @@ def step(s, get, notify, fmt):
                    if ACCOUNTS[n]["mode"] == "dip" and len(a["open"]) < ACCOUNTS[n]["max_open"] and time.time() >= a["learn"]["paused_until"]
                    and not ((ACCOUNTS[n]["strict"] or a["learn"]["require_deep_checks"]) and not w["deep_ok"])
                    and not any(t["ca"] == ca for t in a["open"] + a["closed"])]
-        if not wanting:
+        if not wanting or time.time() - w.get("cs_t", 0) < 300:
             continue
+        w["cs_t"] = time.time()
         cs = cs_for(ca, w)
         if not cs:
             continue
@@ -378,7 +377,7 @@ def write_note(s, fmt):
     L = ["# Paper trading: learning which coins are good (fake money, 3 accounts × EUR 100)", "",
          "Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, "
          "up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.", "",
-         f"Updated {now():%Y-%m-%d %H:%M} UTC · night ends {P['night_end_utc'][11:16]} UTC · start EUR 100 = {start:.3f} SOL each", "",
+         f"Updated {now():%Y-%m-%d %H:%M} UTC · paper test runs until {P['night_end_utc'][:16].replace('T', ' ')} UTC · start EUR 100 = {start:.3f} SOL each", "",
          "| Account | Rules | Balance | Trades | Win rate | Open |", "|---|---|---|---|---|---|"]
     for n, a in s["accounts"].items():
         e = eq_sol(a, {}) if a["cash_sol"] is not None else start

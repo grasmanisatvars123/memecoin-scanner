@@ -65,20 +65,32 @@ RULES = {
 
 
 # Minimum seconds between two calls to the same free API (all threads together), so we don't get blocked.
-LIMITS = {"api.geckoterminal.com": 2.1, "api.rugcheck.xyz": 1.0, "api.dexscreener.com": 0.22,
+LIMITS = {"api.geckoterminal.com": 6.2, "api.rugcheck.xyz": 1.0, "api.dexscreener.com": 0.22,
           "api.mainnet-beta.solana.com": 0.11, "api.coingecko.com": 3.0}
 _last_call, _lim_lock = {}, threading.Lock()
+
+
+API_STATS = {}  # host -> [calls, seconds waited in the queue, errors] since the last cycle print
 
 
 def throttle(url):
     host = urllib.parse.urlparse(url).netloc
     gap = LIMITS.get(host, 0)
+    st = API_STATS.setdefault(host.split(".")[-2] if host.count(".") else host, [0, 0.0, 0])
+    st[0] += 1
     if not gap:
         return
     with _lim_lock:
         t = max(time.time(), _last_call.get(host, 0) + gap)
         _last_call[host] = t
+    st[1] += max(0, t - time.time())
     time.sleep(max(0, t - time.time()))
+
+
+def api_report():
+    out = " | ".join(f"{h} {v[0]} calls, wait {v[1] / max(1, v[0]):.0f}s avg, {v[2]} errors" for h, v in sorted(API_STATS.items()))
+    API_STATS.clear()
+    return out
 
 
 def get(url, tries=4):
@@ -89,8 +101,15 @@ def get(url, tries=4):
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
+            h = urllib.parse.urlparse(url).netloc
+            API_STATS.setdefault(h.split(".")[-2], [0, 0.0, 0])[2] += 1
             if e.code == 404 or (e.code == 400 and k >= 1):
                 return None  # RugCheck sometimes answers 400 once, then works
+            if e.code == 429:  # rate limited: back off, and don't burn more of the budget on retries
+                time.sleep(20)
+                if k >= 1:
+                    return None
+                continue
             time.sleep(8 * (k + 1))
         except Exception:
             time.sleep(5 * (k + 1))
@@ -107,6 +126,7 @@ def rpc(method, params):
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.load(r).get("result")
         except Exception:
+            API_STATS.setdefault("solana", [0, 0.0, 0])[2] += 1
             time.sleep(4 * (k + 1))
     return None
 
@@ -121,6 +141,7 @@ def age_min(iso):
 
 WATCH = {}  # every new pump.fun coin seen in the last 45 min: ca -> (created_iso, name)
 LAST_FIND = 0.0
+LAST_TREND = [0.0]
 
 
 def load_watch():
@@ -135,8 +156,26 @@ def save_watch():
     json.dump(WATCH, open(WATCH_FILE, "w", encoding="utf-8"))
 
 
+def ds_mc(cas):
+    """Market cap per coin from DexScreener, 30 coins per call. Prefers the PumpSwap pair after migration
+    (the old bonding-curve pair keeps its last price and once showed $29.6k for a coin at $1.4k)."""
+    out = {}
+    cas = list(dict.fromkeys(cas))
+    for i in range(0, len(cas), 30):
+        for p in get("https://api.dexscreener.com/tokens/v1/solana/" + ",".join(cas[i:i + 30])) or []:
+            ca = p["baseToken"]["address"]
+            mc = float(p.get("marketCap") or p.get("fdv") or 0)
+            if not mc:
+                continue
+            rank = (p.get("dexId") == "pumpswap", float((p.get("liquidity") or {}).get("usd") or 0))
+            if ca not in out or rank > out[ca][1]:
+                out[ca] = (mc, rank)
+    return {ca: v[0] for ca, v in out.items()}
+
+
 def followups(state):
     """What happened to each passed coin 15 min / 1 h / 4 h / 24 h after the alert (paper result)."""
+    due = []
     for a in state["alerts"]:
         ts = a.get("ts")
         if not ts:
@@ -145,20 +184,18 @@ def followups(state):
         for label, mins in (("15m", 15), ("1h", 60), ("4h", 240), ("24h", 1440)):
             if label in a["after"] or time.time() - ts < mins * 60 or time.time() - ts > mins * 60 + 7200:
                 continue
-            t = get(f"https://api.geckoterminal.com/api/v2/networks/solana/tokens/{a['ca']}")
-            time.sleep(2.2)
-            if t:
-                at = t["data"]["attributes"]
-                mc = at.get("market_cap_usd") or at.get("fdv_usd")
-                if mc:
-                    a["after"][label] = float(mc)
+            due.append((a, label))
+    mcs = ds_mc([a["ca"] for a, _ in due]) if due else {}
+    for a, label in due:
+        if mcs.get(a["ca"]):
+            a["after"][label] = mcs[a["ca"]]
 
 
 def candidates():
     out = {}
     # 1) record every new pump.fun launch (~38 per minute; 6 pages cover ~2.5 minutes)
     global LAST_FIND
-    pages = max(2, min(6, int((time.time() - LAST_FIND) / 30) + 1))
+    pages = max(1, min(3, int((time.time() - LAST_FIND) / 40) + 1))
     LAST_FIND = time.time()
     for page in range(1, pages + 1):
         d = get(f"https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page={page}")
@@ -191,7 +228,8 @@ def candidates():
         c["pools"] = pairs.get(ca, [])  # pool addresses: the price check then needs only 1-2 GeckoTerminal calls
     # 3) freshly migrated coins that are trending
     trending = []
-    for page in (1, 2):
+    for page in ((1,) if time.time() - LAST_TREND[0] > 300 else ()):
+        LAST_TREND[0] = time.time()
         d = get(f"https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page={page}")
         trending += [x for x in (d or {}).get("data", []) if x["relationships"]["dex"]["data"]["id"] in ("pumpswap", "pump-fun")]
         for p in (d or {}).get("data", []):
@@ -712,6 +750,13 @@ def is_soft(f):
 
 
 def check_coin(c, PAPER):
+    t0 = time.time()
+    r = _check_coin(c, PAPER)
+    r["secs"] = round(time.time() - t0)
+    return r
+
+
+def _check_coin(c, PAPER):
     """All checks for one coin (runs in a worker thread; touches no shared state except API limits).
     Order = cheapest / most common fails first, so GeckoTerminal (the scarcest free API) is used only when needed."""
     info, fails = rug_checks(c)  # RugCheck, or Solana directly when RugCheck has no data yet
@@ -745,13 +790,15 @@ def check_coin(c, PAPER):
         # Toffee 2026-11-30: price check at $5.0k, deep checks took 4 min, real price at the buy was $3.3k
         # (-66% from its high). The paper trade "bought" at $5.0k and was stopped out at once.
         mc_start = c["mc"]
-        f_info, f_fails = price_check(c)
-        if f_info.get("live_mc"):
-            c["mc"] = f_info["live_mc"]
+        fresh = ds_mc([c["ca"]]).get(c["ca"])
+        if fresh:
+            c["mc"] = fresh
             info["mc_at_start"] = mc_start
-            if c["mc"] < mc_start * 0.8:
-                deep.append(f"fell {1 - c['mc'] / mc_start:.0%} while being checked")
-        deep += [x for x in f_fails if x != "no live price yet" and x not in p_fails]
+            if fresh < mc_start * 0.8:
+                deep.append(f"fell {1 - fresh / mc_start:.0%} while being checked")
+            hi = p_info.get("high_15m") or 0
+            if hi and fresh < hi * (1 - RULES["dumped_max_pct"] / 100) and not p_fails:
+                deep.append(f"already dumped {1 - fresh / hi:.0%} from its high in the last 15 min")
     fails = (p_fails if paper_dip else []) + deep
     hard = [x for x in fails if not is_soft(x)]
     soft = [x for x in fails if is_soft(x)]
@@ -773,26 +820,25 @@ def record_coin(state, c, info, feats, fails, rug_ok):
                       "fails": [reason_key(f) for f in fails], **keep, **feats, "after": {}}
 
 
-def track_outcomes(state, budget=3):
-    """What every checked coin did 15 min / 1 h / 4 h after we checked it (a few GeckoTerminal calls per cycle)."""
+def track_outcomes(state, budget=None):
+    """What EVERY checked coin did 15 min / 1 h / 4 h after we checked it (DexScreener, 30 coins per call).
+    Before 2026-11-30 this used 3 GeckoTerminal calls per cycle, so most coins missed their window."""
     coins = state.get("coins", {})
     for ca in [k for k, v in coins.items() if time.time() - v["ts"] > 3 * 86400]:
         del coins[ca]
-    for ca, v in sorted(coins.items(), key=lambda kv: kv[1]["ts"]):
-        if budget <= 0:
-            break
+    due = []
+    for ca, v in coins.items():
         for label, mins in (("15m", 15), ("1h", 60), ("4h", 240)):
             if label in v["after"] or time.time() - v["ts"] < mins * 60:
                 continue
             if time.time() - v["ts"] > mins * 60 + 5400:
                 v["after"][label] = None  # missed the window
                 continue
-            t = get(f"https://api.geckoterminal.com/api/v2/networks/solana/tokens/{ca}")
-            budget -= 1
-            at = (t or {}).get("data", {}).get("attributes", {})
-            mc = at.get("market_cap_usd") or at.get("fdv_usd")
-            v["after"][label] = float(mc) if mc else None
+            due.append((ca, label))
             break
+    mcs = ds_mc([ca for ca, _ in due]) if due else {}
+    for ca, label in due:
+        coins[ca]["after"][label] = mcs.get(ca)
 
 
 def write_learn(state):
@@ -837,7 +883,7 @@ def main():
 
     def pstep(force=False):
         """Manage paper trades every ~75 s, also in the middle of a long scan cycle."""
-        if not PAPER or (not force and time.time() - last_p[0] < 75):
+        if not PAPER or (not force and time.time() - last_p[0] < 150):  # stops replay every 1-min candle, so 150 s loses nothing
             return
         last_p[0] = time.time()
         try:
@@ -871,11 +917,12 @@ def main():
         for fr in fails:
             k = reason_key(fr)
             state["stats"]["reasons"][k] = state["stats"]["reasons"].get(k, 0) + 1
-        print(f"{now():%H:%M:%S} {c['name'][:18]:18s} {c['stage']:13s} {fmt(c['mc']):>8s} -> "
+        print(f"{now():%H:%M:%S} {c['name'][:18]:18s} {c['stage']:13s} {fmt(c['mc']):>8s} {r.get('secs', '?'):>4}s -> "
               f"{('PASS' + (' (1 soft: ' + soft[0] + ')' if soft else '')) if rug_ok and not tier_fails else 'fail: ' + '; '.join(fails[:3])}"
               f"{' META ' + ','.join(c['in_meta']) if c['in_meta'] else ''}", flush=True)
         feed = state.setdefault("feed", [])
         feed.append({"ts": time.time(), "ca": c["ca"], "name": c["name"], "stage": c["stage"], "mc": c["mc"],
+                     "secs": r.get("secs"),
                      "verdict": "pass" if rug_ok and not tier_fails else "fail",
                      "hard": hard[:3], "soft": soft[:3], "meta": c["in_meta"][:3]})
         del feed[:-150]
@@ -926,6 +973,7 @@ def main():
             save_all()
             print(f"{now():%H:%M:%S} cycle: {len(cands)} in range, {len(in_flight)} being checked, "
                   f"{counter[0]} checked this run, {len(state['alerts'])} alerts total", flush=True)
+            print(f"{now():%H:%M:%S} api: {api_report()}", flush=True)
         if in_flight:
             done, _ = wait(list(in_flight), timeout=10)
             for fu in done:
