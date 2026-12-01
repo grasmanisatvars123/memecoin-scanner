@@ -1,16 +1,16 @@
 # Scanner learning: which checks predict a rug?
 
-Updated 2026-12-01 16:32 UTC · coins with a 1-hour result: **329** · rug = market cap 1 h later < 30% of the check MC · up = > +20% after 1 h
+Updated 2026-12-01 17:02 UTC · coins with a 1-hour result: **331** · rug = market cap 1 h later < 30% of the check MC · up = > +20% after 1 h
 
-Overall: **157/329 rugged (48%)**, 27 went up > 20%.
+Overall: **158/331 rugged (48%)**, 27 went up > 20%.
 Coins that passed **every** check: 2, rugged 1, up > 20%: 0.
 
 | Failed check | Coins | Rugged | Up > 20% |
 |---|---|---|---|
-| dev wallet has N+ transactions (serial launcher) | 110 | 32 (29%) | 7 |
+| dev wallet has N+ transactions (serial launcher) | 111 | 32 (29%) | 7 |
 | only N holders | 103 | 30 (29%) | 12 |
-| a holder has N% | 92 | 52 (57%) | 9 |
-| N wallets bought in the launch block (bundle) | 62 | 21 (34%) | 2 |
+| a holder has N% | 93 | 53 (57%) | 9 |
+| N wallets bought in the launch block (bundle) | 63 | 21 (33%) | 2 |
 | top N hold N% | 56 | 38 (68%) | 7 |
 | dev holds N% | 45 | 26 (58%) | 3 |
 | first buyers took N% of supply (snipe/bundle) | 41 | 13 (32%) | 3 |
