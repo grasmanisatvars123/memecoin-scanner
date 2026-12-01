@@ -2,13 +2,13 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-01 02:52 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-01 03:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **A All checks, buy now** | 5% per trade, buys at the check, only coins with no hard flag and max 1 soft flag | **EUR 95.28** (1.468 SOL) | 3 | 0/3 = 0% | 0 |
+| **A All checks, buy now** | 5% per trade, buys at the check, only coins with no hard flag and max 1 soft flag | **EUR 94.16** (1.451 SOL) | 4 | 0/4 = 0% | 0 |
 | **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 76.02** (1.171 SOL) | 31 | 6/31 = 19% | 2 |
-| **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 97.84** (1.508 SOL) | 7 | 1/7 = 14% | 1 |
+| **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 96.76** (1.491 SOL) | 8 | 1/8 = 12% | 0 |
 | **D Setuh size, safe coins (0.5 SOL)** | 0.5 SOL per trade, buys at the check, only coins with no hard flag | **EUR 79.61** (1.227 SOL) | 4 | 1/4 = 25% | 1 |
 | **E Meta riders** | 5% per trade, buys at the check, only coins with no hard flag that fit the meta | **EUR 100.00** (1.541 SOL) | 0 | – | 0 |
 
@@ -18,6 +18,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: a fixed 0.5 SOL per trade
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 03:03 | [Called](https://trade.padre.gg/trade/solana/DqQBcqpc4EdviXD1CkdjjVD9LTsq7f2JRudHh4Thpump) | BUY NOW | ok | $9.0k | 03:04 stop @ $7.2k | -23% (-0.0172 SOL) |
 | 01:07 | [hold](https://trade.padre.gg/trade/solana/GLZHEBXcN7gzLcCE3zpEfr7jYUpDchhoMoa1fypPpump) | BUY NOW | ok | $15.4k | 01:08 stop @ $12.3k | -23% (-0.0174 SOL) |
 | 00:59 | [MONKEYS](https://trade.padre.gg/trade/solana/4qV9A898Qmg25JPCFGDepLXpLfWuu6KZmXHK1zgHpump) | BUY NOW | ok | $9.1k | 01:00 gap through stop @ $6.2k | -34% (-0.0258 SOL) |
 | 20:25 | [Toffee](https://trade.padre.gg/trade/solana/61dxQzG3Ghk3bRCsxs17FW3aYCVfhwTKK1ehXwdWVV5T) | BUY NOW | ok | $5.1k | 20:26 gap through stop @ $3.3k | -38% (-0.0295 SOL) |
@@ -68,7 +69,7 @@ Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 02:51 | [Pepe](https://trade.padre.gg/trade/solana/HcmKjHJPBkiv7wsUh7UGXUMHduVsmz5SaGuoWTPhpump) | FLOOR | failed: 7 wallets bought in the launch block (bundle); fir | $5.7k | – | open |
+| 02:51 | [Pepe](https://trade.padre.gg/trade/solana/HcmKjHJPBkiv7wsUh7UGXUMHduVsmz5SaGuoWTPhpump) | FLOOR | failed: 7 wallets bought in the launch block (bundle); fir | $5.7k | 02:55 stop @ $4.5k | -23% (-0.0177 SOL) |
 | 02:11 | [der](https://trade.padre.gg/trade/solana/EhjFw3uP8jiB3iG8v8gdPDPDbRqp8HFPP38qsn1opump) | DIP40 | failed: 6 wallets bought in the launch block (bundle); fir | $13.1k | 02:15 stop @ $10.5k | -23% (-0.0179 SOL) |
 | 01:10 | [hold](https://trade.padre.gg/trade/solana/GLZHEBXcN7gzLcCE3zpEfr7jYUpDchhoMoa1fypPpump) | DIP40 | ok | $12.6k | 01:09 stop @ $10.1k | -23% (-0.0181 SOL) |
 | 23:17 | [Archive ](https://trade.padre.gg/trade/solana/7p3PwAaLg61szQfu3s4SepduVFXFAPNLjWXpUZzFpump) | DIP40 | failed: 9 wallets bought in the launch block (bundle); fir | $10.3k | 23:27 50% out at +50% @ $15.4k; 23:34 target 2x @ $20.6k | +68% (+0.0505 SOL) |
@@ -105,15 +106,12 @@ Lessons: none yet
 
 ## Watching for entries
 
-- USDT (final stretch, deep checks failed) – waiting (drawdown 81%)
-- NYAN (final stretch, deep checks failed) – dead pool
-- quanty (final stretch, deep checks failed) – dead pool
-- ST (final stretch, deep checks failed) – dead pool
-- MONKEPAD (final stretch, deep checks failed) – dead pool
-- NVIDIA (final stretch, deep checks failed) – dead pool
 - der (final stretch, deep checks failed) – DIP40
-- WLFI (final stretch, deep checks failed) – waiting (drawdown 36%)
+- WLFI (final stretch, deep checks failed) – waiting (drawdown 21%)
 - Pepe (final stretch, deep checks failed) – FLOOR
-- TRUNKS (final stretch, deep checks failed) – dead pool
-- Mogger (final stretch, deep checks failed) – waiting (drawdown 39%)
-- Nailong (final stretch, deep checks failed) – waiting (drawdown 18%)
+- TRUNKS (final stretch, deep checks failed) – waiting (drawdown 79%)
+- Mogger (final stretch, deep checks failed) – dead pool
+- Nailong (final stretch, deep checks failed) – waiting (drawdown 95%)
+- Called (final stretch, deep checks ok) – waiting (drawdown 26%)
+- RSA-2048 (final stretch, deep checks failed) – waiting (drawdown 37%)
+- MEGAJAW (final stretch, deep checks failed) – dead pool
