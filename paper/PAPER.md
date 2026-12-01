@@ -2,13 +2,13 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-01 15:03 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-01 15:37 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
 | **A All checks, buy now** | 5% per trade, buys at the check, only coins with no hard flag and max 1 soft flag | **EUR 86.59** (1.334 SOL) | 9 | 0/9 = 0% | 0 |
 | **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 45.21** (0.697 SOL) | 68 | 11/68 = 16% | 0 |
-| **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 92.36** (1.423 SOL) | 14 | 2/14 = 14% | 0 |
+| **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 91.28** (1.406 SOL) | 15 | 2/15 = 13% | 0 |
 | **E Meta riders** | 5% per trade, buys at the check, only coins with no hard flag that fit the meta | **EUR 100.68** (1.551 SOL) | 1 | 1/1 = 100% | 0 |
 | **D Bigger size, safe coins (15%)** | 15% per trade, buys at the check, only coins with no hard flag | **EUR 100.00** (1.541 SOL) | 0 | – | 0 |
 
@@ -109,6 +109,7 @@ Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 15:21 | [pDOGE](https://trade.padre.gg/trade/solana/C8LRCRwsdyvRk4L18gcsYRPMZcCL6G98dkCCCNGNpump) | DIP40 | failed: already dumped 77% from its high in the last 15 mi | $19.2k | 15:23 stop @ $15.4k | -23% (-0.0167 SOL) |
 | 12:00 | [Diego](https://trade.padre.gg/trade/solana/5yyUY1rnhkp78Yefu26z7FDrmHXY6D9NKcn494vEpump) | FLOOR | ok | $19.8k | 12:02 50% out at +50% @ $29.7k; 12:24 break-even stop @ $19.8k | +22% (+0.0155 SOL) |
 | 10:55 | [Complain](https://trade.padre.gg/trade/solana/GochX7d6AqNz7kSejtEYEcrSpCjM9kck9wYWFoFFoKSr) | DIP40 | failed: 7 wallets bought in the launch block (bundle); fir | $8.6k | 10:56 stop @ $6.9k | -23% (-0.0167 SOL) |
 | 09:26 | [Haruka ](https://trade.padre.gg/trade/solana/DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump) | FLOOR | failed: 9 wallets bought in the launch block (bundle); fir | $15.3k | 09:36 stop @ $12.2k | -22% (-0.0158 SOL) |
@@ -124,7 +125,7 @@ Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only
 | 19:37 | [MOG](https://trade.padre.gg/trade/solana/BCt5kFF4kWBwBJq8gQwuHbKExBfWvqsoHn8mzCYcpump) | DIP40 | failed: ticker already ran 2x before (not OG) | $8.4k | 19:38 break-even stop @ $7.8k | -12% (-0.0089 SOL) |
 | 16:30 | [Nothing](https://trade.padre.gg/trade/solana/476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump) | DIP40 | failed: ticker already ran 2x before (not OG) | $13.2k | 16:30 stop @ $10.6k | -23% (-0.0181 SOL) |
 
-Lessons: 20:03 DIP40 lost 3 in a row → switched off for 2 hours; 04:12 DIP40 lost 3 in a row → switched off for 2 hours; 05:21 FLOOR lost 3 in a row → switched off for 2 hours; 05:21 5 losses in a row → 1-hour pause; 08:30 DIP40 lost 3 in a row → switched off for 2 hours; 09:36 FLOOR lost 3 in a row → switched off for 2 hours; 11:00 DIP40 lost 3 in a row → switched off for 2 hours
+Lessons: 20:03 DIP40 lost 3 in a row → switched off for 2 hours; 04:12 DIP40 lost 3 in a row → switched off for 2 hours; 05:21 FLOOR lost 3 in a row → switched off for 2 hours; 05:21 5 losses in a row → 1-hour pause; 08:30 DIP40 lost 3 in a row → switched off for 2 hours; 09:36 FLOOR lost 3 in a row → switched off for 2 hours; 11:00 DIP40 lost 3 in a row → switched off for 2 hours; 15:25 DIP40 lost 3 in a row → switched off for 2 hours
 
 ## E Meta riders
 
@@ -149,17 +150,17 @@ Lessons: none yet
 
 ## Watching for entries
 
-- INUMAS (final stretch, deep checks ok) – dead pool
-- Complain coin (final stretch, deep checks failed) – dead pool
-- TRENCH (final stretch, deep checks failed) – dead pool
-- ACTQ (final stretch, deep checks failed) – dead pool
-- EGG (final stretch, deep checks failed) – waiting (drawdown 69%)
-- UP (final stretch, deep checks failed) – dead pool
+- UP (final stretch, deep checks failed) – waiting (drawdown 69%)
 - PFP (final stretch, deep checks failed) – dead pool
-- pDOGE (final stretch, deep checks failed) – waiting (drawdown 57%)
+- pDOGE (final stretch, deep checks failed) – DIP40
 - PAWS (final stretch, deep checks failed) – waiting (drawdown 73%)
 - FO (final stretch, deep checks failed) – dead pool
 - Glibs (final stretch, deep checks failed) – dead pool
-- tumbleweed (final stretch, deep checks failed) – waiting (drawdown 49%)
-- ZERO (final stretch, deep checks failed) – waiting (drawdown 35%)
+- tumbleweed (final stretch, deep checks failed) – waiting (drawdown 72%)
+- ZERO (final stretch, deep checks failed) – dead pool
 - pillcat (final stretch, deep checks failed) – waiting (drawdown 72%)
+- PATRÍCIA (final stretch, deep checks failed) – waiting (drawdown 45%)
+- KLANK (final stretch, deep checks failed) – waiting (drawdown 77%)
+- abcdefg (final stretch, deep checks failed) – waiting (drawdown 28%)
+- Larry (final stretch, deep checks failed) – waiting (drawdown 87%)
+- Putin (final stretch, deep checks failed) – waiting (drawdown 66%)
