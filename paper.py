@@ -61,6 +61,13 @@ ACCOUNTS = {  # 2026-11-30: owner wants MANY trades to learn which coins are goo
                                 "confirm": False, "need_swap": True, "any_check": True, "no_learn": True, **EXITS,
                                 "stop": 0.20, "tp1": None, "tp2": None, "be_after": None, "trail": 0.10,
                                 "trail_arm": 0.10, "time_stop_min": 60},
+    # 2026-12-02 pump.fun socials test (248 coins): on PumpSwap, coins whose metadata links their OWN X profile made
+    # +14.8% per trade (n=27; +11% earlier coins, +25% later ones), coins linking only a tweet +0.7% (n=54). Small
+    # sample: J tests H's rule on those coins only.
+    "J Migrated + own X profile": {"size_pct": 0.05, "max_open": 10, "mode": "now", "strict": False, "confirm": False,
+                                   "need_swap": True, "any_check": True, "no_learn": True, "need_x_profile": True,
+                                   **EXITS, "stop": 0.20, "tp1": None, "tp2": None, "be_after": None, "trail": 0.10,
+                                   "trail_arm": 0.10, "time_stop_min": 90},
     "G Wait 10 min entries": {"size_pct": 0.05, "max_open": 10, "mode": "confirm", "entry": "WAIT10", "strict": False,
                               "confirm": False, **EXITS, "stop": 0.12, "tp1": None, "tp2": None, "be_after": None,
                               "trail": 0.10, "trail_arm": 0.10},
@@ -170,6 +177,8 @@ def add_candidate(s, c, info, deep_fails, notify=None, fmt=None, hard_fails=None
         if not rug_ok and not R.get("any_check"):
             continue
         if R.get("need_swap") and not c["stage"].startswith("migrated"):
+            continue
+        if R.get("need_x_profile") and c.get("x_kind") != "profile":
             continue
         if R["mode"] == "now" and allowed(R, deep_fails, hard_fails or [], c) and not night_over_ts():
             if open_trade(s, n, c["ca"], w, "BUY NOW", c["mc"], int(time.time())):
@@ -526,6 +535,7 @@ def write_note(s, fmt):
                     "confirm": {"BREAKOUT": "waits for a volume breakout", "WAIT10": "buys only if still up 10 min after the check"}
                     .get(R.get("entry"), "")}.get(R.get("mode"), "")
                  + (f", stop -{R['stop']:.0%} then trail {R['trail']:.0%} once +{R['trail_arm']:.0%}" if R.get("trail") else "")
+                 + (", only coins whose pump.fun metadata links their own X profile" if R.get("need_x_profile") else "")
                  + (", migrated (PumpSwap) coins only, whatever the checks say" if R.get("need_swap") else
                     ", only coins with no hard flag and max 1 soft flag" if R.get("strict")
                     else ", only coins with no hard flag" + (" that fit the meta" if R.get("need_meta") else "")
