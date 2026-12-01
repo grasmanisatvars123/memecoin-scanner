@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-01 11:23 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-01 11:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -149,14 +149,14 @@ Lessons: none yet
 
 ## Watching for entries
 
-- LAMB (final stretch, deep checks failed) – dead pool
-- BOUNCER (final stretch, deep checks failed) – waiting (drawdown 27%)
-- Complain (final stretch, deep checks failed) – DIP40
-- Mochi (final stretch, deep checks failed) – waiting (drawdown 26%)
-- Upcember (final stretch, deep checks failed) – dead pool
-- ミロ (final stretch, deep checks failed) – waiting (drawdown 47%)
+- ミロ (final stretch, deep checks failed) – waiting (drawdown 19%)
 - Archer (final stretch, deep checks failed) – dead pool
-- KYBER (final stretch, deep checks failed) – waiting (drawdown 70%)
 - KYBER (final stretch, deep checks failed) – dead pool
-- Diego (final stretch, deep checks ok) – waiting (drawdown 28%)
-- GENX (final stretch, deep checks failed) – DIP40
+- KYBER (final stretch, deep checks failed) – dead pool
+- Diego (final stretch, deep checks ok) – DIP40
+- GENX (final stretch, deep checks failed) – waiting (drawdown 77%)
+- Bibi (final stretch, deep checks failed) – dead pool
+- Bibi (final stretch, deep checks failed) – dead pool
+- TWEET (final stretch, deep checks failed) – waiting (drawdown 43%)
+- Patrick (final stretch, deep checks failed) – dead pool
+- STUMP (final stretch, deep checks failed) – waiting (drawdown 74%)
