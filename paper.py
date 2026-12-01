@@ -34,9 +34,10 @@ ACCOUNTS = {  # 2026-11-30: owner wants MANY trades to learn which coins are goo
     "B RugCheck only, buy now": {"size_pct": 0.05, "max_open": 10, "mode": "now", "strict": False, "confirm": False, **EXITS},
     "C Dip entries": {"size_pct": 0.05, "max_open": 10, "mode": "dip", "strict": False, "confirm": False, **EXITS},
     # owner, 2026-11-30: "an account with more on the line each trade", like Setuh's 0.5-1 SOL buys.
-    # The first D bought everything and lost 27% on bundled coins, so now it only buys coins with NO hard flag.
-    "D Setuh size, safe coins (0.5 SOL)": {"size_pct": None, "size_sol": 0.5, "max_open": 3, "mode": "now",
-                                           "strict": False, "no_hard": True, "confirm": False, **EXITS},
+    # 2026-12-01: the fixed 0.5 SOL version lost EUR 121 -> 40 on two rugs that gapped through the stop,
+    # so the bigger size is now 15% of the balance (two -75% gaps cost ~22%, not ~50%). Still no hard flags.
+    "D Bigger size, safe coins (15%)": {"size_pct": 0.15, "max_open": 3, "mode": "now",
+                                        "strict": False, "no_hard": True, "confirm": False, **EXITS},
     # owner, 2026-11-30: "see the meta, see what's trading": coins with no hard flag whose name fits today's meta
     "E Meta riders": {"size_pct": 0.05, "max_open": 10, "mode": "now", "strict": False, "no_hard": True,
                       "need_meta": True, "confirm": False, **EXITS},
@@ -65,6 +66,13 @@ def load():
         s["accounts"]["A Baseline"] = s["accounts"].pop("A 10%")
     for name in [n for n in s["accounts"] if n not in ACCOUNTS]:
         old = s["accounts"].pop(name)  # earlier tests are kept in "archive" (shown at the bottom of PAPER.md)
+        for t in list(old["open"]):  # close what was still open at the last known price, so the archive balance is real
+            sell(old, t, t["left"], t.get("now_mc") or t["entry_mc"], "account archived", f"{now():%H:%M}")
+            old["open"].remove(t)
+            t["pnl_sol"] = t["proceeds"] - t["cost"]
+            t["pnl_pct"] = t["pnl_sol"] / t["cost"]
+            t.pop("w", None)
+            old["closed"].append(t)
         if old["open"] or old["closed"]:
             s.setdefault("archive", {})[name] = old
     for name in ACCOUNTS:
@@ -243,10 +251,9 @@ def step(s, get, notify, fmt):
     for name, a in s["accounts"].items():
         for t in list(a["open"]):
             cs = cs_for(t["ca"], t["w"])
-            if not cs:
-                continue
-            last_mc[t["ca"]] = cs[-1][4]
-            t["now_mc"] = cs[-1][4]
+            if cs:  # no candles = nobody traded (dead pool) or the API was busy: the time stop below still applies
+                last_mc[t["ca"]] = cs[-1][4]
+                t["now_mc"] = cs[-1][4]
             for ts, o, h, l, c, v in cs:
                 if ts <= t["last_ts"]:
                     continue
@@ -271,6 +278,11 @@ def step(s, get, notify, fmt):
                 if t["left"] <= 1e-9:
                     close_trade(s, name, a, t, notify)
                     break
+            R = ACCOUNTS.get(name, {**EXITS})
+            if t in a["open"] and time.time() - t["entry_ts"] >= R["time_stop_min"] * 60 + 300:
+                px = t.get("now_mc") or t["entry_mc"]
+                sell(a, t, t["left"], px, f"time stop {R['time_stop_min']} min (no trades since)", f"{now():%H:%M}")
+                close_trade(s, name, a, t, notify)
             if t in a["open"] and time.time() > night_end_ts():
                 sell(a, t, t["left"], last_mc.get(t["ca"], t["entry_mc"]), "night over", f"{now():%H:%M}")
                 close_trade(s, name, a, t, notify)
@@ -390,7 +402,7 @@ def write_note(s, fmt):
                     if R.get("no_hard") else ", basic checks only"))
         wr = f"{w}/{len(a['closed'])} = {w / len(a['closed']):.0%}" if a["closed"] else "–"
         L.append(f"| **{n}** | {rules} | **EUR {e * eur:.2f}** ({e:.3f} SOL) | {len(a['closed'])} | {wr} | {len(a['open'])} |")
-    L += ["", "A, B, C, E: 5% of balance per trade, up to 10 open. D: a fixed 0.5 SOL per trade (Setuh-size), up to 3 open. "
+    L += ["", "A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). "
           "Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL "
           "balance, KOL wallets, few holders. "
           "Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).", ""]

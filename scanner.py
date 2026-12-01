@@ -330,7 +330,7 @@ def write_dashboard(state, pstate):
         closed = a["closed"]
         accounts.append({
             "name": n, "eur": round(e * eur, 2), "sol": round(e, 4),
-            "rules": ("0.5 SOL" if R.get("size_sol") else "5%") + " · " + (
+            "rules": (f"{R['size_sol']} SOL" if R.get("size_sol") else f"{R.get('size_pct') or 0:.0%}") + " · " + (
                 "dip entries" if R.get("mode") == "dip" else "no hard flag, max 1 soft" if R.get("strict")
                 else "no hard flag + meta" if R.get("need_meta") else "no hard flag" if R.get("no_hard")
                 else "basic checks"),
@@ -926,7 +926,12 @@ def main():
         # "good enough" tier: no hard flag and at most 1 soft flag
         tier_fails = hard + (soft if len(soft) > 1 else [])
         if PAPER and rug_ok:
-            paper.add_candidate(pstate, c, info, tier_fails, notify, fmt, hard_fails=hard)
+            pc = c
+            if not (info or {}).get("mc_at_start"):
+                fresh = ds_mc([c["ca"]]).get(c["ca"])
+                if fresh:
+                    pc = {**c, "mc": fresh}
+            paper.add_candidate(pstate, pc, info, tier_fails, notify, fmt, hard_fails=hard)
         record_coin(state, c, info or {}, feats, fails, rug_ok)
         counter[0] += 1
         state["stats"]["checked"] += 1
