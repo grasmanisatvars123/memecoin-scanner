@@ -1,16 +1,17 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-12-01 13:29 UTC
+updated: 2026-12-01 13:59 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-12-01 13:29 UTC** · checked so far: 780 coins · passed: 22
+Last scan: **2026-12-01 13:59 UTC** · checked so far: 799 coins · passed: 23
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 12-01 13:24 | BAG | final stretch | $22.5k | 338 | 0.0% | 3.7% | 28% | 0% | 3 wallets in launch block, first buyers took 7% and still hold 0.3%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 1/2 | … / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/7Xo33SoCHnG1WZqq95HA11z3w8p1y9NqTn6S237bD7Fj) |
+| 12-01 13:45 | INUMAS | final stretch | $15.5k | 128 | 0.0% | 3.3% | 20% | 0% | 0 wallets in launch block, first buyers took 4% and still hold 1.3%, dev holds 0.0%, dev wallet 11 txs | cluster 1, fresh 4/12 | … / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/CJgMKV9N5Uajtdb67tSKF4KemUUQAqYeF6kbk8EUpump) |
+| 12-01 13:24 | BAG | final stretch | $22.5k | 338 | 0.0% | 3.7% | 28% | 0% | 3 wallets in launch block, first buyers took 7% and still hold 0.3%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 1/2 | -90% / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/7Xo33SoCHnG1WZqq95HA11z3w8p1y9NqTn6S237bD7Fj) |
 | 12-01 11:02 | Diego | final stretch | $16.0k | 503 | 0.0% | 3.3% | 20% | 0% | 2 wallets in launch block, first buyers took 16% and still hold 0.0%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 2/5 | +155% / +43% / … / … | [Terminal](https://trade.padre.gg/trade/solana/5yyUY1rnhkp78Yefu26z7FDrmHXY6D9NKcn494vEpump) |
 | 12-01 10:53 | KYBER | final stretch | $6.4k | 137 | 0.0% | 3.0% | 14% | 0% | 1 wallets in launch block, first buyers took 2% and still hold 0.0%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 1/5 | -43% / -48% / … / … | [Terminal](https://trade.padre.gg/trade/solana/FMAkuirXkPL7LWQSyErfg3kYKsJmLrVT9btfqzkFbifV) |
 | 12-01 08:35 | ebti | final stretch | $6.9k | 47 | 0.0% | 3.1% | 24% | 0% | 2 wallets in launch block, first buyers took 3% and still hold 1.4%, dev holds 0.0%, dev wallet 8 txs | cluster 1, fresh 0/5 | -19% / +69% / -58% / … | [Terminal](https://trade.padre.gg/trade/solana/D9vgT3GsTTt8LekCzbid9SrPjbYXonysCnYgpbq4pump) |
@@ -37,19 +38,19 @@ Last scan: **2026-12-01 13:29 UTC** · checked so far: 780 coins · passed: 22
 
 | Reason | Coins |
 |---|---|
-| a holder has N% | 215 |
-| dev wallet has N+ transactions (serial launcher) | 207 |
-| already dumped N% from its high in the last N min | 143 |
-| only N holders | 138 |
-| bonded in N min (one-candle bundle launch) | 128 |
-| N wallets bought in the launch block (bundle) | 122 |
-| top N hold N% | 117 |
-| N insider-network wallets | 99 |
-| dev holds N% | 82 |
-| first buyers took N% of supply (snipe/bundle) | 82 |
-| RugCheck danger: Single holder ownership | 38 |
-| ticker already ran Nx before (not OG) | 36 |
-| RugCheck danger: Creator history of rugged tokens | 25 |
+| a holder has N% | 224 |
+| dev wallet has N+ transactions (serial launcher) | 208 |
+| already dumped N% from its high in the last N min | 144 |
+| only N holders | 141 |
+| bonded in N min (one-candle bundle launch) | 129 |
+| top N hold N% | 124 |
+| N wallets bought in the launch block (bundle) | 123 |
+| N insider-network wallets | 103 |
+| dev holds N% | 84 |
+| first buyers took N% of supply (snipe/bundle) | 83 |
+| RugCheck danger: Single holder ownership | 40 |
+| ticker already ran Nx before (not OG) | 37 |
+| RugCheck danger: Creator history of rugged tokens | 28 |
 | RugCheck danger: Low Liquidity | 25 |
 | DEX paid early / at a low market cap | 25 |
 
