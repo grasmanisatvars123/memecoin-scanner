@@ -2,71 +2,6 @@
  "sol_eur": 64.9,
  "start_sol": 1.5408320493066254,
  "watch": {
-  "FnuK3vBYupiK7nEL4Hix7TCrtDDyUrzciPQdsYnNpump": {
-   "name": "Yuki",
-   "stage": "final stretch",
-   "since": 1796114876.090548,
-   "mc0": 10481.918219431936,
-   "deep_ok": false,
-   "deep_fails": [
-    "5 wallets bought in the launch block (bundle)",
-    "first buyers took 28% of supply (snipe/bundle)",
-    "4 top holders have the same SOL balance",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": "3SJ2ZW1rerZrNeTbuVbnQ3Pv6K4MA4Gxwu5GvHqtYDZx",
-   "dex": "pump-fun",
-   "cs_t": 1796120008.6333408,
-   "pool_t": 1796119552.3570724,
-   "last_check": "dead pool"
-  },
-  "CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump": {
-   "name": "snowfall",
-   "stage": "final stretch",
-   "since": 1796115944.5968714,
-   "mc0": 7516.197214451944,
-   "deep_ok": false,
-   "deep_fails": [
-    "5 wallets bought in the launch block (bundle)",
-    "first buyers took 44% of supply (snipe/bundle)"
-   ],
-   "pool": "JARMoDPUDzLQ22eXcv5TZ9kvfugjPKR2tfM25aTMeFYR",
-   "dex": "pumpswap",
-   "cs_t": 1796120014.5625606,
-   "pool_t": 1796120020.6576195,
-   "last_check": "FLOOR"
-  },
-  "AfN9tn7bnJi7FguR6eVfNVCqhdjB93ee4W11fHa3pump": {
-   "name": "YE",
-   "stage": "final stretch",
-   "since": 1796116516.6231513,
-   "mc0": 2066.74,
-   "deep_ok": false,
-   "deep_fails": [
-    "already dumped 58% from its high in the last 15 min"
-   ],
-   "pool": "82cM7ZPe26banjjFq67BtsVEtLFpPvTtJLWC1iYs6YuM",
-   "dex": "pump-fun",
-   "cs_t": 1796120047.1902108,
-   "pool_t": 1796119590.9303653,
-   "last_check": "dead pool"
-  },
-  "C4iEDZgNw4gBR2gRSuzV7CuPQinPiyzBnjSVS9kRuX9r": {
-   "name": "Jewnsen",
-   "stage": "final stretch",
-   "since": 1796116516.623435,
-   "mc0": 5411.05,
-   "deep_ok": false,
-   "deep_fails": [
-    "only 42 holders",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": "ioLGct7jrnmP4UgDarQFW3nn4Ea8qDoZKVvuZQX9dZp",
-   "dex": "pump-fun",
-   "cs_t": 1796120124.2986445,
-   "last_check": "waiting (drawdown 34%)",
-   "pool_t": 1796119818.0659993
-  },
   "5UTPf3pqUnBBQ6s2mtPPiFBpAfqU2MnPKE42WLxqpump": {
    "name": "STSY",
    "stage": "final stretch",
@@ -79,9 +14,9 @@
    ],
    "pool": "9kEYwfU6diUxhuKxTe6W7CCS2ejeaT5P4kTZSnEoE1bM",
    "dex": "pump-fun",
-   "cs_t": 1796120053.580147,
+   "cs_t": 1796122004.2424924,
    "last_check": "dead pool",
-   "pool_t": 1796119623.427846
+   "pool_t": 1796122010.113919
   },
   "61hqPPubgQC1K11LStekuSrNw6ayRKo8QwQbmVbJpump": {
    "name": "Asuka",
@@ -94,9 +29,9 @@
    ],
    "pool": "4efS66zk662yfECsQb3Q4GhUoTNGDstFrjwygNYLwM4e",
    "dex": "pump-fun",
-   "cs_t": 1796120130.468923,
+   "cs_t": 1796122036.4125793,
    "last_check": "dead pool",
-   "pool_t": 1796119830.5018096
+   "pool_t": 1796122042.4451694
   },
   "FwU6oWx4mGi6UQ6BQ7jQ1tnq1Y4w3yGMCjjV7Km2dVKp": {
    "name": "LAMB",
@@ -112,9 +47,9 @@
    ],
    "pool": "2ZMXbCVpBDUWbpXh59i9qX4AwFvqHESe5GswZb3kPq5u",
    "dex": "pump-fun",
-   "cs_t": 1796119856.7967634,
-   "last_check": "waiting (drawdown 73%)",
-   "pool_t": 1796119862.96116
+   "cs_t": 1796122048.7848861,
+   "last_check": "dead pool",
+   "pool_t": 1796122074.8433323
   },
   "AAFoA9EbEW8xcX8kcnJRc6dggGadXvNBfpGEdXcgNx7H": {
    "name": "BOUNCER",
@@ -127,10 +62,11 @@
     "DEX paid early / at a low market cap",
     "dev wallet has 1000+ transactions (serial launcher)"
    ],
-   "pool": null,
+   "pool": "6pHWPcxj1MGwRDyoaYAXtwct316RoCaVZaGGWDag7dzB",
    "dex": "pump-fun",
-   "cs_t": 1796119869.108803,
-   "last_check": "DIP40"
+   "cs_t": 1796122081.230851,
+   "last_check": "waiting (drawdown 11%)",
+   "pool_t": 1796121732.6565692
   },
   "GochX7d6AqNz7kSejtEYEcrSpCjM9kck9wYWFoFFoKSr": {
    "name": "Complain",
@@ -144,9 +80,9 @@
    ],
    "pool": "96tbToWb9wXwDg2sL5AkMEpPthaEJVa2xqnZ9yoYPM31",
    "dex": "pump-fun",
-   "cs_t": 1796120059.396473,
-   "last_check": "waiting (drawdown 23%)",
-   "pool_t": 1796120085.5257256
+   "cs_t": 1796122087.4241195,
+   "last_check": "waiting (drawdown 46%)",
+   "pool_t": 1796121765.0448384
   },
   "8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump": {
    "name": "Mochi",
@@ -158,10 +94,11 @@
     "already dumped 53% from its high in the last 15 min",
     "first buyers took 38% of supply (snipe/bundle)"
    ],
-   "pool": null,
+   "pool": "HEGnnKBCHPjjiewzRuZC8z8ypNBt12bz48qaJKb3qxxw",
    "dex": "pump-fun",
-   "cs_t": 1796119869.1088307,
-   "last_check": "DIP40"
+   "cs_t": 1796122113.6270528,
+   "last_check": "waiting (drawdown 12%)",
+   "pool_t": 1796121797.5793877
   },
   "CtGnsdzEdyU3P24v7jeY2EPyYqXHxEtxUH675ewopump": {
    "name": "Upcember",
@@ -172,10 +109,73 @@
    "deep_fails": [
     "6 wallets bought in the launch block (bundle)"
    ],
+   "pool": "8YD65pXow4G8mbotYsxUX9qDLWEoYau4hbihCGxTSY5U",
+   "dex": "pump-fun",
+   "cs_t": 1796122119.850479,
+   "last_check": "dead pool",
+   "pool_t": 1796121809.8120124
+  },
+  "Bx68VvgbfJ5XXFhQwXJ7sYMX8zjUG8Ph314VXzs3F6A8": {
+   "name": "ミロ",
+   "stage": "final stretch",
+   "since": 1796120939.2615237,
+   "mc0": 6351.027017533395,
+   "deep_ok": false,
+   "deep_fails": [
+    "7 wallets bought in the launch block (bundle)"
+   ],
+   "pool": "CAncPkA6D4YWB73iusnJMQadFmM5vdwhJdNhmCY2s4NK",
+   "dex": "pump-fun",
+   "cs_t": 1796122146.0867367,
+   "last_check": "waiting (drawdown 46%)",
+   "pool_t": 1796122152.0935595
+  },
+  "AABvzvoMzqXKGfg1rdQmfuxZnoHz3jkGi24D2vAQKNqF": {
+   "name": "Archer",
+   "stage": "final stretch",
+   "since": 1796121148.1818402,
+   "mc0": 9701.26,
+   "deep_ok": false,
+   "deep_fails": [
+    "fell 36% while being checked"
+   ],
+   "pool": "FCHX8jMBvK6feP4RHJjnWW7ucACHy2kubovetk5QtkCZ",
+   "dex": "pump-fun",
+   "cs_t": 1796122158.6291468,
+   "last_check": "waiting (drawdown 87%)",
+   "pool_t": 1796121842.4819725
+  },
+  "FMAkuirXkPL7LWQSyErfg3kYKsJmLrVT9btfqzkFbifV": {
+   "name": "KYBER",
+   "stage": "final stretch",
+   "since": 1796121922.1797767,
+   "mc0": 6349.97,
+   "deep_ok": false,
+   "deep_fails": [
+    "only 50 holders",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
    "pool": null,
    "dex": "pump-fun",
-   "cs_t": 1796119869.1088448,
-   "last_check": "waiting (drawdown 72%)"
+   "cs_t": 1796122184.7015536,
+   "last_check": "waiting (drawdown 0%)"
+  },
+  "F2vxHAYJgbQkLz2p2YNHvt9QQF3HsNwaJkG1XukyTzat": {
+   "name": "KYBER",
+   "stage": "final stretch",
+   "since": 1796121922.4495265,
+   "mc0": 4203.05,
+   "deep_ok": false,
+   "deep_fails": [
+    "fell 34% while being checked",
+    "already dumped 61% from its high in the last 15 min",
+    "4 top holders have the same SOL balance",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "dex": "pump-fun",
+   "cs_t": 1796122184.701571,
+   "last_check": "waiting (drawdown 69%)"
   }
  },
  "accounts": {
@@ -1805,6 +1805,46 @@
     [
      "10:15",
      1.3868
+    ],
+    [
+     "10:18",
+     1.3868
+    ],
+    [
+     "10:22",
+     1.3868
+    ],
+    [
+     "10:24",
+     1.3868
+    ],
+    [
+     "10:28",
+     1.3868
+    ],
+    [
+     "10:31",
+     1.3868
+    ],
+    [
+     "10:36",
+     1.3868
+    ],
+    [
+     "10:39",
+     1.3868
+    ],
+    [
+     "10:44",
+     1.3868
+    ],
+    [
+     "10:49",
+     1.3868
+    ],
+    [
+     "10:50",
+     1.3868
     ]
    ],
    "learn": {
@@ -1823,7 +1863,7 @@
    }
   },
   "B RugCheck only, buy now": {
-   "cash_sol": 0.7264143242263907,
+   "cash_sol": 0.6937420697340964,
    "open": [
     {
      "ca": "F76mgk1MbnktPcZPgEC7D7dDiZVfnMrqp75ypiVypump",
@@ -1850,7 +1890,7 @@
       "name": "HUSSMAS",
       "pool": "DGu4FFSkcqTjgZPdk7axgrkbcih5Ncfevx8aNBZbAiah",
       "dex": "pump-fun",
-      "pool_t": 1796119682.1550267
+      "pool_t": 1796121926.754436
      },
      "now_mc": 2054.3478334321867
     },
@@ -1880,7 +1920,7 @@
       "name": "Bounty",
       "pool": "Hzo3a4k4qFq56CPwXwWmc8EAbqmwCy8djANmAFZDvxAt",
       "dex": "pump-fun",
-      "pool_t": 1796119975.9150057
+      "pool_t": 1796122217.242619
      },
      "now_mc": 3155.4281869490583
     }
@@ -3650,6 +3690,140 @@
      "now_mc": 11015.934678981692,
      "pnl_sol": -0.0020086693011638207,
      "pnl_pct": -0.04394502766360074
+    },
+    {
+     "ca": "AABvzvoMzqXKGfg1rdQmfuxZnoHz3jkGi24D2vAQKNqF",
+     "name": "Archer",
+     "setup": "BUY NOW",
+     "deep_ok": false,
+     "deep_fails": [
+      "fell 36% while being checked"
+     ],
+     "entry_ts": 1796121148,
+     "last_ts": 1796121240,
+     "entry_mc": 9846.7789,
+     "entry_t": "10:32",
+     "qty": 0.042819306787093114,
+     "cost": 0.04346132332870189,
+     "dex": "pump-fun",
+     "stop_mc": 7877.4231199999995,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.024127374926809313,
+     "exits": [
+      {
+       "t": "10:34",
+       "mc": 5728.900829985331,
+       "why": "gap through stop",
+       "part": 1.0
+      }
+     ],
+     "now_mc": 3159.9914452563517,
+     "pnl_sol": -0.019333948401892575,
+     "pnl_pct": -0.44485411214168946
+    },
+    {
+     "ca": "Bx68VvgbfJ5XXFhQwXJ7sYMX8zjUG8Ph314VXzs3F6A8",
+     "name": "ミロ",
+     "setup": "BUY NOW",
+     "deep_ok": false,
+     "deep_fails": [
+      "7 wallets bought in the launch block (bundle)"
+     ],
+     "entry_ts": 1796120939,
+     "last_ts": 1796121480,
+     "entry_mc": 6446.292422796396,
+     "entry_t": "10:28",
+     "qty": 0.042851026178454654,
+     "cost": 0.04349344423134648,
+     "dex": "pump-fun",
+     "stop_mc": 5157.033938237117,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.03323809836683772,
+     "exits": [
+      {
+       "t": "10:38",
+       "mc": 5157.033938237117,
+       "why": "stop",
+       "part": 1.0
+      }
+     ],
+     "now_mc": 4515.595854971761,
+     "pnl_sol": -0.010255345864508762,
+     "pnl_pct": -0.23579061271761861
+    },
+    {
+     "ca": "F2vxHAYJgbQkLz2p2YNHvt9QQF3HsNwaJkG1XukyTzat",
+     "name": "KYBER",
+     "setup": "BUY NOW",
+     "deep_ok": false,
+     "deep_fails": [
+      "fell 34% while being checked",
+      "already dumped 61% from its high in the last 15 min",
+      "4 top holders have the same SOL balance",
+      "dev wallet has 1000+ transactions (serial launcher)"
+     ],
+     "entry_ts": 1796121922,
+     "last_ts": 1796121960,
+     "entry_mc": 4266.0957499999995,
+     "entry_t": "10:45",
+     "qty": 0.0413592484898173,
+     "cost": 0.04198278328082765,
+     "dex": "pump-fun",
+     "stop_mc": 3412.8765999999996,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.030799017238255174,
+     "exits": [
+      {
+       "t": "10:46",
+       "mc": 3277.275991498649,
+       "why": "stop",
+       "part": 1.0
+      }
+     ],
+     "now_mc": 3265.5375482366676,
+     "pnl_sol": -0.011183766042572475,
+     "pnl_pct": -0.2663893426922885
+    },
+    {
+     "ca": "FMAkuirXkPL7LWQSyErfg3kYKsJmLrVT9btfqzkFbifV",
+     "name": "KYBER",
+     "setup": "BUY NOW",
+     "deep_ok": false,
+     "deep_fails": [
+      "only 50 holders",
+      "dev wallet has 1000+ transactions (serial launcher)"
+     ],
+     "entry_ts": 1796121922,
+     "last_ts": 1796122140,
+     "entry_mc": 6445.21955,
+     "entry_t": "10:45",
+     "qty": 0.04139005477405109,
+     "cost": 0.04201397951802642,
+     "dex": "pump-fun",
+     "stop_mc": 6445.21955,
+     "tp1_done": true,
+     "left": 0.0,
+     "proceeds": 0.050114785334705855,
+     "exits": [
+      {
+       "t": "10:47",
+       "mc": 9667.829324999999,
+       "why": "50% out at +50%",
+       "part": 0.5
+      },
+      {
+       "t": "10:49",
+       "mc": 6445.21955,
+       "why": "break-even stop",
+       "part": 0.5
+      }
+     ],
+     "now_mc": 6875.307349624825,
+     "pnl_sol": 0.008100805816679435,
+     "pnl_pct": 0.19281215227906992
     }
    ],
    "equity_log": [
@@ -5100,6 +5274,46 @@
     [
      "10:15",
      0.8319
+    ],
+    [
+     "10:18",
+     0.8319
+    ],
+    [
+     "10:22",
+     0.8319
+    ],
+    [
+     "10:24",
+     0.8319
+    ],
+    [
+     "10:28",
+     0.8319
+    ],
+    [
+     "10:31",
+     0.8257
+    ],
+    [
+     "10:36",
+     0.8292
+    ],
+    [
+     "10:39",
+     0.8052
+    ],
+    [
+     "10:44",
+     0.8023
+    ],
+    [
+     "10:49",
+     0.8068
+    ],
+    [
+     "10:50",
+     0.7992
     ]
    ],
    "learn": {
@@ -5107,8 +5321,8 @@
      "BUY NOW": 1796125879.7388792
     },
     "require_deep_checks": true,
-    "paused_until": 1796116794.468983,
-    "loss_streak": 2,
+    "paused_until": 1796125604.025963,
+    "loss_streak": 0,
     "lessons": [
      "18:20 2 rug gaps on coins that failed the funding/launch check → only fully-checked coins from now on",
      "18:32 BUY NOW lost 3 in a row → switched off for 2 hours",
@@ -5123,7 +5337,8 @@
      "06:29 5 losses in a row → 1-hour pause",
      "07:44 BUY NOW lost 3 in a row → switched off for 2 hours",
      "08:19 5 losses in a row → 1-hour pause",
-     "09:51 BUY NOW lost 3 in a row → switched off for 2 hours"
+     "09:51 BUY NOW lost 3 in a row → switched off for 2 hours",
+     "10:46 5 losses in a row → 1-hour pause"
     ],
     "cooled": true
    }
@@ -6972,6 +7187,46 @@
     [
      "10:15",
      1.4244
+    ],
+    [
+     "10:18",
+     1.4244
+    ],
+    [
+     "10:22",
+     1.4244
+    ],
+    [
+     "10:24",
+     1.4244
+    ],
+    [
+     "10:28",
+     1.4244
+    ],
+    [
+     "10:31",
+     1.4244
+    ],
+    [
+     "10:36",
+     1.4244
+    ],
+    [
+     "10:39",
+     1.4244
+    ],
+    [
+     "10:44",
+     1.4244
+    ],
+    [
+     "10:49",
+     1.4244
+    ],
+    [
+     "10:50",
+     1.4244
     ]
    ],
    "learn": {
@@ -6993,7 +7248,7 @@
    }
   },
   "D Setuh size, safe coins (0.5 SOL)": {
-   "cash_sol": 0.16759583597490166,
+   "cash_sol": 0.20086697403690248,
    "open": [
     {
      "ca": "F76mgk1MbnktPcZPgEC7D7dDiZVfnMrqp75ypiVypump",
@@ -7344,6 +7599,44 @@
      "now_mc": 3494.805935889349,
      "pnl_sol": -0.050779958467064595,
      "pnl_pct": -0.2325347394697605
+    },
+    {
+     "ca": "FMAkuirXkPL7LWQSyErfg3kYKsJmLrVT9btfqzkFbifV",
+     "name": "KYBER",
+     "setup": "BUY NOW",
+     "deep_ok": false,
+     "deep_fails": [
+      "only 50 holders",
+      "dev wallet has 1000+ transactions (serial launcher)"
+     ],
+     "entry_ts": 1796121922,
+     "last_ts": 1796122140,
+     "entry_mc": 6445.21955,
+     "entry_t": "10:45",
+     "qty": 0.16540213802521542,
+     "cost": 0.16759583597490166,
+     "dex": "pump-fun",
+     "stop_mc": 6445.21955,
+     "tp1_done": true,
+     "left": 0.0,
+     "proceeds": 0.20086697403690248,
+     "exits": [
+      {
+       "t": "10:47",
+       "mc": 9667.829324999999,
+       "why": "50% out at +50%",
+       "part": 0.5
+      },
+      {
+       "t": "10:49",
+       "mc": 6445.21955,
+       "why": "break-even stop",
+       "part": 0.5
+      }
+     ],
+     "now_mc": 6875.307349624825,
+     "pnl_sol": 0.03327113806200083,
+     "pnl_pct": 0.19852007580297729
     }
    ],
    "equity_log": [
@@ -8382,6 +8675,46 @@
     [
      "10:15",
      0.4473
+    ],
+    [
+     "10:18",
+     0.4473
+    ],
+    [
+     "10:22",
+     0.4473
+    ],
+    [
+     "10:24",
+     0.4473
+    ],
+    [
+     "10:28",
+     0.4473
+    ],
+    [
+     "10:31",
+     0.4473
+    ],
+    [
+     "10:36",
+     0.4473
+    ],
+    [
+     "10:39",
+     0.4473
+    ],
+    [
+     "10:44",
+     0.4473
+    ],
+    [
+     "10:49",
+     0.5102
+    ],
+    [
+     "10:50",
+     0.4806
     ]
    ],
    "learn": {
@@ -9479,6 +9812,46 @@
     ],
     [
      "10:15",
+     1.5513
+    ],
+    [
+     "10:18",
+     1.5513
+    ],
+    [
+     "10:22",
+     1.5513
+    ],
+    [
+     "10:24",
+     1.5513
+    ],
+    [
+     "10:28",
+     1.5513
+    ],
+    [
+     "10:31",
+     1.5513
+    ],
+    [
+     "10:36",
+     1.5513
+    ],
+    [
+     "10:39",
+     1.5513
+    ],
+    [
+     "10:44",
+     1.5513
+    ],
+    [
+     "10:49",
+     1.5513
+    ],
+    [
+     "10:50",
      1.5513
     ]
    ],
