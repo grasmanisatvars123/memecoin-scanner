@@ -1,36 +1,37 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-01 01:15 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-01 01:42 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **fortnite** | FI, Fortnite2 |
 | **moon** | MoonBoy, moon |
+| **samsung** | Samsung, Samsung AI |
+| **american** | ABR |
+| **reserve** | ABR |
+| **bitcoin** | ABR |
 | **groktimus** | GROKTIMUS |
 | **pumpchan** | PUMPCHAN |
 | **wojak** | WOJAK |
 | **ansem** | ANSEM |
 | **mihao** | mihao |
-| **american** | ABR |
-| **reserve** | ABR |
-| **bitcoin** | ABR |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| ABR | American Bitcoin Reserve | $22.01M |
-| PUMPCHAN | PUMPCHAN | $21.50M |
-| ANSEM | ANSEM | $16.94M |
-| mihao | mihao | $4.46M |
-| JOB | JOB | $2.38M |
-| GROKTIMUS | GROKTIMUS | $2.02M |
-| WOJAK | WOJAK | $1.13M |
-| MoonBoy | MoonBoy | $665.2k |
-| JIMMY | JIMMY | $551.1k |
-| INFINITE | INFINITE | $519.6k |
-| FIONA | FIONA | $355.1k |
-| FI | Fortnite Inu | $305.3k |
-| WINSTON | WINSTON | $176.9k |
-| XRP1000 | XRP1000 | $156.7k |
+| ABR | American Bitcoin Reserve | $21.90M |
+| PUMPCHAN | PUMPCHAN | $21.02M |
+| ANSEM | ANSEM | $16.71M |
+| mihao | mihao | $4.36M |
+| JOB | JOB | $2.23M |
+| GROKTIMUS | GROKTIMUS | $1.92M |
+| WOJAK | WOJAK | $1.16M |
+| MoonBoy | MoonBoy | $715.7k |
+| JIMMY | JIMMY | $536.0k |
+| INFINITE | INFINITE | $498.4k |
+| FI | Fortnite Inu | $343.3k |
+| FIONA | FIONA | $339.4k |
+| WINSTON | WINSTON | $161.1k |
+| XRP1000 | XRP1000 | $152.1k |
 | Nidalhasan | No justice for nidal hasan | $136.1k |

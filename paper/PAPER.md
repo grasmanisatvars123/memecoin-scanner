@@ -2,12 +2,12 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-01 01:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-01 01:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
 | **A All checks, buy now** | 5% per trade, buys at the check, only coins with no hard flag and max 1 soft flag | **EUR 95.28** (1.468 SOL) | 3 | 0/3 = 0% | 0 |
-| **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 80.87** (1.246 SOL) | 27 | 6/27 = 22% | 3 |
+| **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 79.55** (1.226 SOL) | 29 | 6/29 = 21% | 2 |
 | **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 99.07** (1.527 SOL) | 6 | 1/6 = 17% | 0 |
 | **D Setuh size, safe coins (0.5 SOL)** | 0.5 SOL per trade, buys at the check, only coins with no hard flag | **EUR 79.61** (1.227 SOL) | 4 | 1/4 = 25% | 1 |
 | **E Meta riders** | 5% per trade, buys at the check, only coins with no hard flag that fit the meta | **EUR 100.00** (1.541 SOL) | 0 | – | 0 |
@@ -28,9 +28,10 @@ Lessons: 01:08 BUY NOW lost 3 in a row → switched off for 2 hours
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 01:15 | [Cortex](https://trade.padre.gg/trade/solana/DJHWUFV5tf89wWiMAxB7MJ7wHsHF1xVw79infKEpFAeD) | BUY NOW | failed: 10 wallets bought in the launch block (bundle); on | $4.8k | – | open |
 | 21:59 | [Bounty](https://trade.padre.gg/trade/solana/6SnPvaYxHSk2gaKvX3B9VKp7DbbfLjSvHbkuRyxipump) | BUY NOW | failed: fell 24% while being checked; only 25 holders; dev | $3.4k | – | open |
 | 21:12 | [HUSSMAS](https://trade.padre.gg/trade/solana/F76mgk1MbnktPcZPgEC7D7dDiZVfnMrqp75ypiVypump) | BUY NOW | failed: only 37 holders; dev wallet has 1000+ transactions | $3.6k | – | open |
+| 01:19 | [hold](https://trade.padre.gg/trade/solana/Dtw3v6x4mXhW6YdVcUGGq8votFeEmVLn28Bxu9Zipump) | BUY NOW | failed: already dumped 52% from its high in the last 15 mi | $9.2k | 01:20 stop @ $7.3k | -23% (-0.0146 SOL) |
+| 01:15 | [Cortex](https://trade.padre.gg/trade/solana/DJHWUFV5tf89wWiMAxB7MJ7wHsHF1xVw79infKEpFAeD) | BUY NOW | failed: 10 wallets bought in the launch block (bundle); on | $4.8k | 01:18 break-even stop @ $4.5k | -11% (-0.0066 SOL) |
 | 01:07 | [hold](https://trade.padre.gg/trade/solana/GLZHEBXcN7gzLcCE3zpEfr7jYUpDchhoMoa1fypPpump) | BUY NOW | ok | $15.4k | 01:08 stop @ $12.3k | -23% (-0.0148 SOL) |
 | 00:59 | [MONKEYS](https://trade.padre.gg/trade/solana/4qV9A898Qmg25JPCFGDepLXpLfWuu6KZmXHK1zgHpump) | BUY NOW | ok | $9.1k | 01:00 gap through stop @ $6.2k | -34% (-0.0220 SOL) |
 | 00:39 | [OPTIMUS](https://trade.padre.gg/trade/solana/HxEo4VPq7HGd77bkd2fsV88KXsGHPHg29XPAvcvZpump) | BUY NOW | failed: only 50 holders; ticker already ran 3x before (not | $12.0k | 00:40 gap through stop @ $3.5k | -73% (-0.0484 SOL) |
@@ -59,7 +60,7 @@ Lessons: 01:08 BUY NOW lost 3 in a row → switched off for 2 hours
 | 16:51 | [chris](https://trade.padre.gg/trade/solana/GGzVw3jEZPiyeNDfkCa3rjKm2zU4AXSdifFTcrANYBka) | BUY NOW | failed: dev wallet has 1000+ transactions (serial launcher | $5.1k | 16:58 stop @ $4.1k | -23% (-0.0182 SOL) |
 | 16:30 | [Nothing](https://trade.padre.gg/trade/solana/476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump) | BUY NOW | failed: ticker already ran 2x before (not OG) | $13.2k | 16:34 50% out at +50% @ $19.8k; 16:54 break-even stop @ $13.2k | +20% (+0.0151 SOL) |
 
-Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only fully-checked coins from now on; 18:32 BUY NOW lost 3 in a row → switched off for 2 hours; 18:51 5 losses in a row → 1-hour pause; 20:46 BUY NOW lost 3 in a row → switched off for 2 hours; 23:01 BUY NOW lost 3 in a row → switched off for 2 hours; 23:10 5 losses in a row → 1-hour pause; 01:02 BUY NOW lost 3 in a row → switched off for 2 hours
+Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only fully-checked coins from now on; 18:32 BUY NOW lost 3 in a row → switched off for 2 hours; 18:51 5 losses in a row → 1-hour pause; 20:46 BUY NOW lost 3 in a row → switched off for 2 hours; 23:01 BUY NOW lost 3 in a row → switched off for 2 hours; 23:10 5 losses in a row → 1-hour pause; 01:02 BUY NOW lost 3 in a row → switched off for 2 hours; 01:20 5 losses in a row → 1-hour pause
 
 ## C Dip entries
 
@@ -100,9 +101,15 @@ Lessons: none yet
 
 ## Watching for entries
 
-- AoOni (final stretch, deep checks failed) – dead pool
 - FEELESS (final stretch, deep checks failed) – dead pool
-- OPTIMUS (final stretch, deep checks failed) – waiting (drawdown 70%)
-- MONKEYS (final stretch, deep checks ok) – waiting (drawdown 72%)
+- OPTIMUS (final stretch, deep checks failed) – waiting (drawdown 72%)
+- MONKEYS (final stretch, deep checks ok) – dead pool
 - hold (final stretch, deep checks ok) – DIP40
-- Cortex (final stretch, deep checks failed) – waiting (drawdown 12%)
+- Cortex (final stretch, deep checks failed) – waiting (drawdown 65%)
+- hold (final stretch, deep checks failed) – dead pool
+- USDT (final stretch, deep checks failed) – waiting (drawdown 80%)
+- NYAN (final stretch, deep checks failed) – dead pool
+- quanty (final stretch, deep checks failed) – dead pool
+- ST (final stretch, deep checks failed) – dead pool
+- MONKEPAD (final stretch, deep checks failed) – dead pool
+- NVIDIA (final stretch, deep checks failed) – too few candles
