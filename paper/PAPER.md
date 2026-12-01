@@ -2,12 +2,12 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-01 14:30 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-01 15:03 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
 | **A All checks, buy now** | 5% per trade, buys at the check, only coins with no hard flag and max 1 soft flag | **EUR 86.59** (1.334 SOL) | 9 | 0/9 = 0% | 0 |
-| **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 46.00** (0.709 SOL) | 67 | 11/67 = 16% | 0 |
+| **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 45.21** (0.697 SOL) | 68 | 11/68 = 16% | 0 |
 | **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 92.36** (1.423 SOL) | 14 | 2/14 = 14% | 0 |
 | **E Meta riders** | 5% per trade, buys at the check, only coins with no hard flag that fit the meta | **EUR 100.68** (1.551 SOL) | 1 | 1/1 = 100% | 0 |
 | **D Bigger size, safe coins (15%)** | 15% per trade, buys at the check, only coins with no hard flag | **EUR 100.00** (1.541 SOL) | 0 | – | 0 |
@@ -34,6 +34,7 @@ Lessons: 01:08 BUY NOW lost 3 in a row → switched off for 2 hours; 05:17 BUY N
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 14:33 | [pDOGE](https://trade.padre.gg/trade/solana/C8LRCRwsdyvRk4L18gcsYRPMZcCL6G98dkCCCNGNpump) | BUY NOW | failed: already dumped 77% from its high in the last 15 mi | $5.6k | 14:35 gap through stop @ $3.8k | -35% (-0.0123 SOL) |
 | 12:16 | [MONERINU](https://trade.padre.gg/trade/solana/DPNTPpW6AhBsLqKwi6QuniPNeqLNmwawQfvvC6icpump) | BUY NOW | failed: first buyers took 48% of supply (snipe/bundle); on | $5.2k | 14:01 time stop 60 min (no trades since) @ $3.2k | -40% (-0.0167 SOL) |
 | 21:59 | [Bounty](https://trade.padre.gg/trade/solana/6SnPvaYxHSk2gaKvX3B9VKp7DbbfLjSvHbkuRyxipump) | BUY NOW | failed: fell 24% while being checked; only 25 holders; dev | $3.4k | 14:01 time stop 60 min (no trades since) @ $3.2k | -12% (-0.0088 SOL) |
 | 21:12 | [HUSSMAS](https://trade.padre.gg/trade/solana/F76mgk1MbnktPcZPgEC7D7dDiZVfnMrqp75ypiVypump) | BUY NOW | failed: only 37 holders; dev wallet has 1000+ transactions | $3.6k | 14:00 time stop 60 min (no trades since) @ $2.1k | -46% (-0.0323 SOL) |
@@ -102,7 +103,7 @@ Lessons: 01:08 BUY NOW lost 3 in a row → switched off for 2 hours; 05:17 BUY N
 | 16:51 | [chris](https://trade.padre.gg/trade/solana/GGzVw3jEZPiyeNDfkCa3rjKm2zU4AXSdifFTcrANYBka) | BUY NOW | failed: dev wallet has 1000+ transactions (serial launcher | $5.1k | 16:58 stop @ $4.1k | -23% (-0.0182 SOL) |
 | 16:30 | [Nothing](https://trade.padre.gg/trade/solana/476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump) | BUY NOW | failed: ticker already ran 2x before (not OG) | $13.2k | 16:34 50% out at +50% @ $19.8k; 16:54 break-even stop @ $13.2k | +20% (+0.0151 SOL) |
 
-Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only fully-checked coins from now on; 18:32 BUY NOW lost 3 in a row → switched off for 2 hours; 18:51 5 losses in a row → 1-hour pause; 20:46 BUY NOW lost 3 in a row → switched off for 2 hours; 23:01 BUY NOW lost 3 in a row → switched off for 2 hours; 23:10 5 losses in a row → 1-hour pause; 01:02 BUY NOW lost 3 in a row → switched off for 2 hours; 01:20 5 losses in a row → 1-hour pause; 02:26 balance down 20% → 2-hour cool-off, then continue; 04:46 BUY NOW lost 3 in a row → switched off for 2 hours; 06:29 5 losses in a row → 1-hour pause; 07:44 BUY NOW lost 3 in a row → switched off for 2 hours; 08:19 5 losses in a row → 1-hour pause; 09:51 BUY NOW lost 3 in a row → switched off for 2 hours; 10:46 5 losses in a row → 1-hour pause; 12:52 BUY NOW lost 3 in a row → switched off for 2 hours; 13:31 5 losses in a row → 1-hour pause
+Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only fully-checked coins from now on; 18:32 BUY NOW lost 3 in a row → switched off for 2 hours; 18:51 5 losses in a row → 1-hour pause; 20:46 BUY NOW lost 3 in a row → switched off for 2 hours; 23:01 BUY NOW lost 3 in a row → switched off for 2 hours; 23:10 5 losses in a row → 1-hour pause; 01:02 BUY NOW lost 3 in a row → switched off for 2 hours; 01:20 5 losses in a row → 1-hour pause; 02:26 balance down 20% → 2-hour cool-off, then continue; 04:46 BUY NOW lost 3 in a row → switched off for 2 hours; 06:29 5 losses in a row → 1-hour pause; 07:44 BUY NOW lost 3 in a row → switched off for 2 hours; 08:19 5 losses in a row → 1-hour pause; 09:51 BUY NOW lost 3 in a row → switched off for 2 hours; 10:46 5 losses in a row → 1-hour pause; 12:52 BUY NOW lost 3 in a row → switched off for 2 hours; 13:31 5 losses in a row → 1-hour pause; 14:37 5 losses in a row → 1-hour pause
 
 ## C Dip entries
 
@@ -148,12 +149,17 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Dec (final stretch, deep checks failed) – waiting (drawdown 79%)
-- BAG (final stretch, deep checks ok) – dead pool
-- INUMAS (final stretch, deep checks ok) – waiting (drawdown 18%)
+- INUMAS (final stretch, deep checks ok) – dead pool
 - Complain coin (final stretch, deep checks failed) – dead pool
 - TRENCH (final stretch, deep checks failed) – dead pool
-- ACTQ (final stretch, deep checks failed) – waiting (drawdown 56%)
-- EGG (final stretch, deep checks failed) – waiting (drawdown 70%)
+- ACTQ (final stretch, deep checks failed) – dead pool
+- EGG (final stretch, deep checks failed) – waiting (drawdown 69%)
 - UP (final stretch, deep checks failed) – dead pool
-- PFP (final stretch, deep checks failed) – waiting (drawdown 78%)
+- PFP (final stretch, deep checks failed) – dead pool
+- pDOGE (final stretch, deep checks failed) – waiting (drawdown 57%)
+- PAWS (final stretch, deep checks failed) – waiting (drawdown 73%)
+- FO (final stretch, deep checks failed) – dead pool
+- Glibs (final stretch, deep checks failed) – dead pool
+- tumbleweed (final stretch, deep checks failed) – waiting (drawdown 49%)
+- ZERO (final stretch, deep checks failed) – waiting (drawdown 35%)
+- pillcat (final stretch, deep checks failed) – waiting (drawdown 72%)

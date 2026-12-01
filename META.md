@@ -1,33 +1,34 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-01 14:27 UTC · from 24 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-01 14:58 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **exen** | EXEN |
-| **pumpchan** | PUMPCHAN |
-| **cate** | CATE |
-| **mihao** | mihao |
-| **wojak** | WOJAK |
 | **fund** | NOF |
 | **national** | NOF |
+| **pege** | PEGE |
+| **pumpchan** | PUMPCHAN |
+| **mihao** | mihao |
+| **cate** | CATE |
+| **wojak** | WOJAK |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| EXEN | EXEN | $105.21M |
+| EXEN | EXEN | $106.48M |
 | NOF | National Oil Fund | $103.88M |
-| CATE | CATE | $17.41M |
-| mihao | mihao | $4.52M |
-| JOB | JOB | $3.34M |
-| PUMPCHAN | PUMPCHAN | $2.50M |
-| WOJAK | WOJAK | $1.09M |
-| DCTY | DCTY | $855.1k |
-| PEGE | PEGE | $803.7k |
-| INFINITE | INFINITE | $605.3k |
-| GROKTIMUS | GROKTIMUS | $582.4k |
-| FIONA | FIONA | $358.1k |
-| Dec | Happy New Month | $180.4k |
-| WINSTON | WINSTON | $133.7k |
-| fomo | FomoFamily | Offical Team | $116.9k |
+| CATE | CATE | $17.70M |
+| mihao | mihao | $5.01M |
+| JOB | JOB | $3.57M |
+| PUMPCHAN | PUMPCHAN | $2.71M |
+| WOJAK | WOJAK | $1.12M |
+| PEGE | PEGE | $1.01M |
+| DCTY | DCTY | $852.4k |
+| INFINITE | INFINITE | $625.5k |
+| GROKTIMUS | GROKTIMUS | $555.2k |
+| FIONA | FIONA | $355.2k |
+| WINSTON | WINSTON | $135.3k |
+| Dec | Happy New Month | $121.0k |
+| MIKE | christmaikel | $100.9k |
