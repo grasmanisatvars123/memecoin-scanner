@@ -2,12 +2,12 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-01 05:59 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-01 06:33 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
 | **A All checks, buy now** | 5% per trade, buys at the check, only coins with no hard flag and max 1 soft flag | **EUR 90.46** (1.394 SOL) | 5 | 0/5 = 0% | 0 |
-| **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 71.80** (1.106 SOL) | 40 | 9/40 = 22% | 2 |
+| **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 66.24** (1.021 SOL) | 43 | 9/43 = 21% | 3 |
 | **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 94.58** (1.457 SOL) | 10 | 1/10 = 10% | 0 |
 | **D Setuh size, safe coins (0.5 SOL)** | 0.5 SOL per trade, buys at the check, only coins with no hard flag | **EUR 52.51** (0.809 SOL) | 7 | 2/7 = 29% | 1 |
 | **E Meta riders** | 5% per trade, buys at the check, only coins with no hard flag that fit the meta | **EUR 100.68** (1.551 SOL) | 1 | 1/1 = 100% | 0 |
@@ -30,8 +30,12 @@ Lessons: 01:08 BUY NOW lost 3 in a row → switched off for 2 hours; 05:17 BUY N
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 06:28 | [DDD](https://trade.padre.gg/trade/solana/5n1bLrFUkoh9ZzkZ8t2M4HYxtmwy7YbJZaJK7C4Ypump) | BUY NOW | failed: fell 20% while being checked | $4.9k | – | open |
 | 21:59 | [Bounty](https://trade.padre.gg/trade/solana/6SnPvaYxHSk2gaKvX3B9VKp7DbbfLjSvHbkuRyxipump) | BUY NOW | failed: fell 24% while being checked; only 25 holders; dev | $3.4k | – | open |
 | 21:12 | [HUSSMAS](https://trade.padre.gg/trade/solana/F76mgk1MbnktPcZPgEC7D7dDiZVfnMrqp75ypiVypump) | BUY NOW | failed: only 37 holders; dev wallet has 1000+ transactions | $3.6k | – | open |
+| 06:21 | [4plebs](https://trade.padre.gg/trade/solana/8qLJMpkw3VBgxT9FsotUq5NxFY8ZGFwUK7N7d9h3pump) | BUY NOW | failed: 4 wallets bought in the launch block (bundle); fir | $5.7k | 06:30 gap through stop @ $2.1k | -65% (-0.0360 SOL) |
+| 06:28 | [Swivel](https://trade.padre.gg/trade/solana/Dq2ixNNXvjKq36HMvnNqvpQXpqvPHA5Hdg9KEoLjpump) | BUY NOW | failed: 5 wallets bought in the launch block (bundle) | $7.9k | 06:29 gap through stop @ $4.3k | -48% (-0.0261 SOL) |
+| 06:20 | [DEBT](https://trade.padre.gg/trade/solana/36X4JXT44TMecw9KjJv6CrA2RiGJydQbjCF3KpBrpump) | BUY NOW | failed: already dumped 66% from its high in the last 15 mi | $8.5k | 06:21 gap through stop @ $5.3k | -41% (-0.0227 SOL) |
 | 05:56 | [Prognosticoin](https://trade.padre.gg/trade/solana/85LehNvxeU45U31vYdPwDYKVhgspf7byint4e6ANpump) | BUY NOW | failed: 12 wallets bought in the launch block (bundle); fi | $5.2k | 05:58 break-even stop @ $5.2k | -4% (-0.0024 SOL) |
 | 05:56 | [GLUMLOT](https://trade.padre.gg/trade/solana/9Mq4jPPodyoWkedVXc37CNSx2sk64pte3E1bhrXepump) | BUY NOW | failed: 8 wallets bought in the launch block (bundle); onl | $7.3k | 05:57 stop @ $5.5k | -27% (-0.0153 SOL) |
 | 05:29 | [WIC](https://trade.padre.gg/trade/solana/L8qnKYFWdyFwWQ7bCxmGrM6ajBViKtc61JvuZeKpump) | BUY NOW | failed: only 38 holders; dev wallet has 1000+ transactions | $6.4k | 05:52 stop @ $5.1k | -23% (-0.0131 SOL) |
@@ -73,7 +77,7 @@ Lessons: 01:08 BUY NOW lost 3 in a row → switched off for 2 hours; 05:17 BUY N
 | 16:51 | [chris](https://trade.padre.gg/trade/solana/GGzVw3jEZPiyeNDfkCa3rjKm2zU4AXSdifFTcrANYBka) | BUY NOW | failed: dev wallet has 1000+ transactions (serial launcher | $5.1k | 16:58 stop @ $4.1k | -23% (-0.0182 SOL) |
 | 16:30 | [Nothing](https://trade.padre.gg/trade/solana/476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump) | BUY NOW | failed: ticker already ran 2x before (not OG) | $13.2k | 16:34 50% out at +50% @ $19.8k; 16:54 break-even stop @ $13.2k | +20% (+0.0151 SOL) |
 
-Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only fully-checked coins from now on; 18:32 BUY NOW lost 3 in a row → switched off for 2 hours; 18:51 5 losses in a row → 1-hour pause; 20:46 BUY NOW lost 3 in a row → switched off for 2 hours; 23:01 BUY NOW lost 3 in a row → switched off for 2 hours; 23:10 5 losses in a row → 1-hour pause; 01:02 BUY NOW lost 3 in a row → switched off for 2 hours; 01:20 5 losses in a row → 1-hour pause; 02:26 balance down 20% → 2-hour cool-off, then continue; 04:46 BUY NOW lost 3 in a row → switched off for 2 hours
+Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only fully-checked coins from now on; 18:32 BUY NOW lost 3 in a row → switched off for 2 hours; 18:51 5 losses in a row → 1-hour pause; 20:46 BUY NOW lost 3 in a row → switched off for 2 hours; 23:01 BUY NOW lost 3 in a row → switched off for 2 hours; 23:10 5 losses in a row → 1-hour pause; 01:02 BUY NOW lost 3 in a row → switched off for 2 hours; 01:20 5 losses in a row → 1-hour pause; 02:26 balance down 20% → 2-hour cool-off, then continue; 04:46 BUY NOW lost 3 in a row → switched off for 2 hours; 06:29 5 losses in a row → 1-hour pause
 
 ## C Dip entries
 
@@ -121,12 +125,14 @@ Lessons: none yet
 
 ## Watching for entries
 
-- HOE (final stretch, deep checks failed) – waiting (drawdown 71%)
-- Pump (final stretch, deep checks failed) – FLOOR
-- KRUSTY (final stretch, deep checks ok) – waiting (drawdown 79%)
-- WIC (final stretch, deep checks failed) – not checked yet
-- KRUSTYCOIN (final stretch, deep checks failed) – not checked yet
-- TRENCHMAS (final stretch, deep checks failed) – not checked yet
-- frinkcoin (final stretch, deep checks failed) – not checked yet
-- GLUMLOT (final stretch, deep checks failed) – not checked yet
-- Prognosticoin (final stretch, deep checks failed) – not checked yet
+- KRUSTY (final stretch, deep checks ok) – dead pool
+- WIC (final stretch, deep checks failed) – waiting (drawdown 55%)
+- KRUSTYCOIN (final stretch, deep checks failed) – dead pool
+- TRENCHMAS (final stretch, deep checks failed) – waiting (drawdown 34%)
+- frinkcoin (final stretch, deep checks failed) – dead pool
+- GLUMLOT (final stretch, deep checks failed) – waiting (drawdown 25%)
+- Prognosticoin (final stretch, deep checks failed) – waiting (drawdown 75%)
+- DEBT (final stretch, deep checks failed) – dead pool
+- 4plebs (final stretch, deep checks failed) – dead pool
+- Swivel (final stretch, deep checks failed) – waiting (drawdown 61%)
+- DDD (final stretch, deep checks failed) – waiting (drawdown 67%)
