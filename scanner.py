@@ -400,7 +400,7 @@ def price_check(c):
                 f"/ohlcv/minute?aggregate=1&limit=60&currency=usd")
         candles += (o or {}).get("data", {}).get("attributes", {}).get("ohlcv_list", [])
     if not candles:
-        return {}, ["no live price yet"]
+        return ds_price_check(c)
     candles.sort()
     t_last, close = candles[-1][0], candles[-1][4] * 1e9
     recent = [x for x in candles if x[0] >= t_last - 15 * 60]
@@ -413,6 +413,31 @@ def price_check(c):
     if c["stage"].startswith("migrated") and over and over[0] - first < RULES["fast_bond_min"] * 60:
         fails.append(f"bonded in {(over[0] - first) / 60:.0f} min (one-candle bundle launch)")
     return {"live_mc": close, "high_15m": hi}, fails
+
+
+def ds_price_check(c):
+    """Fallback price check from DexScreener when GeckoTerminal has no candles (rate limit or brand-new pool)."""
+    pairs = [p for p in get("https://api.dexscreener.com/tokens/v1/solana/" + c["ca"]) or []
+             if p.get("baseToken", {}).get("address") == c["ca"]]
+    pairs = [p for p in pairs if p.get("dexId") in ("pumpfun", "pumpswap")] or pairs
+    if not pairs:
+        return {}, ["no live price yet"]
+    best = max(pairs, key=lambda p: (p.get("dexId") == "pumpswap", float((p.get("liquidity") or {}).get("usd") or 0)))
+    mc = float(best.get("marketCap") or best.get("fdv") or 0)
+    if not mc:
+        return {}, ["no live price yet"]
+    ch = best.get("priceChange") or {}
+    worst = min(float(ch.get("m5") or 0), float(ch.get("h1") or 0))
+    fails = []
+    if worst <= -RULES["dumped_max_pct"]:  # % change, e.g. -55 = down 55% vs 5 min / 1 h ago
+        fails.append(f"already dumped {-worst / 100:.0%} from its high in the last 60 min (DexScreener)")
+    made = {p.get("dexId"): (p.get("pairCreatedAt") or 0) / 1000 for p in pairs}
+    if c["stage"].startswith("migrated") and made.get("pumpswap") and made.get("pumpfun"):
+        mins = (made["pumpswap"] - made["pumpfun"]) / 60
+        if 0 <= mins < RULES["fast_bond_min"]:
+            fails.append(f"bonded in {mins:.0f} min (one-candle bundle launch)")
+    hi = mc / (1 + worst / 100) if worst < 0 else mc  # rough high from the bigger drop
+    return {"live_mc": mc, "high_15m": hi, "price_src": "dexscreener"}, fails
 
 
 def rpc_holder_checks(c):
