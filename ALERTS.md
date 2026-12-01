@@ -1,12 +1,12 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-11-30 23:49 UTC
+updated: 2026-12-01 00:17 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-11-30 23:49 UTC** · checked so far: 448 coins · passed: 13
+Last scan: **2026-12-01 00:17 UTC** · checked so far: 456 coins · passed: 13
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -28,18 +28,18 @@ Last scan: **2026-11-30 23:49 UTC** · checked so far: 448 coins · passed: 13
 
 | Reason | Coins |
 |---|---|
-| already dumped N% from its high in the last N min | 114 |
-| a holder has N% | 105 |
-| dev wallet has N+ transactions (serial launcher) | 101 |
-| bonded in N min (one-candle bundle launch) | 87 |
+| already dumped N% from its high in the last N min | 117 |
+| a holder has N% | 108 |
+| dev wallet has N+ transactions (serial launcher) | 102 |
+| bonded in N min (one-candle bundle launch) | 90 |
 | top N hold N% | 67 |
-| N insider-network wallets | 57 |
+| N insider-network wallets | 59 |
 | N wallets bought in the launch block (bundle) | 55 |
-| only N holders | 51 |
-| dev holds N% | 44 |
+| only N holders | 53 |
+| dev holds N% | 46 |
 | first buyers took N% of supply (snipe/bundle) | 39 |
-| RugCheck danger: Single holder ownership | 22 |
-| RugCheck danger: Creator history of rugged tokens | 16 |
+| RugCheck danger: Single holder ownership | 24 |
+| RugCheck danger: Creator history of rugged tokens | 18 |
 | RugCheck danger: Top N holders high ownership | 14 |
 | ticker already ran Nx before (not OG) | 13 |
 | RugCheck danger: Low Liquidity | 12 |
