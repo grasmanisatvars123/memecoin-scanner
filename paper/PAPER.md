@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-01 06:33 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-01 07:06 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -125,14 +125,14 @@ Lessons: none yet
 
 ## Watching for entries
 
-- KRUSTY (final stretch, deep checks ok) – dead pool
-- WIC (final stretch, deep checks failed) – waiting (drawdown 55%)
-- KRUSTYCOIN (final stretch, deep checks failed) – dead pool
-- TRENCHMAS (final stretch, deep checks failed) – waiting (drawdown 34%)
-- frinkcoin (final stretch, deep checks failed) – dead pool
-- GLUMLOT (final stretch, deep checks failed) – waiting (drawdown 25%)
+- TRENCHMAS (final stretch, deep checks failed) – waiting (drawdown 30%)
+- frinkcoin (final stretch, deep checks failed) – waiting (drawdown 51%)
+- GLUMLOT (final stretch, deep checks failed) – dead pool
 - Prognosticoin (final stretch, deep checks failed) – waiting (drawdown 75%)
 - DEBT (final stretch, deep checks failed) – dead pool
 - 4plebs (final stretch, deep checks failed) – dead pool
-- Swivel (final stretch, deep checks failed) – waiting (drawdown 61%)
+- Swivel (final stretch, deep checks failed) – dead pool
 - DDD (final stretch, deep checks failed) – waiting (drawdown 67%)
+- Ledger (final stretch, deep checks failed) – dead pool
+- Dreamcore (final stretch, deep checks failed) – waiting (drawdown 55%)
+- Mirumi (final stretch, deep checks failed) – waiting (drawdown 14%)
