@@ -1,12 +1,12 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-12-01 07:37 UTC
+updated: 2026-12-01 08:08 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-12-01 07:37 UTC** · checked so far: 654 coins · passed: 18
+Last scan: **2026-12-01 08:08 UTC** · checked so far: 668 coins · passed: 18
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -33,19 +33,19 @@ Last scan: **2026-12-01 07:37 UTC** · checked so far: 654 coins · passed: 18
 
 | Reason | Coins |
 |---|---|
-| a holder has N% | 185 |
-| dev wallet has N+ transactions (serial launcher) | 156 |
+| a holder has N% | 189 |
+| dev wallet has N+ transactions (serial launcher) | 162 |
 | already dumped N% from its high in the last N min | 134 |
 | bonded in N min (one-candle bundle launch) | 118 |
-| only N holders | 108 |
-| top N hold N% | 101 |
-| N wallets bought in the launch block (bundle) | 95 |
-| N insider-network wallets | 81 |
-| dev holds N% | 71 |
-| first buyers took N% of supply (snipe/bundle) | 54 |
+| only N holders | 117 |
+| top N hold N% | 104 |
+| N wallets bought in the launch block (bundle) | 98 |
+| N insider-network wallets | 83 |
+| dev holds N% | 73 |
+| first buyers took N% of supply (snipe/bundle) | 57 |
 | RugCheck danger: Single holder ownership | 32 |
-| ticker already ran Nx before (not OG) | 30 |
-| RugCheck danger: Low Liquidity | 22 |
+| ticker already ran Nx before (not OG) | 32 |
+| RugCheck danger: Low Liquidity | 23 |
 | RugCheck danger: Creator history of rugged tokens | 21 |
 | RugCheck danger: Top N holders high ownership | 20 |
 
