@@ -2,14 +2,14 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-01 07:06 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-01 07:37 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
 | **A All checks, buy now** | 5% per trade, buys at the check, only coins with no hard flag and max 1 soft flag | **EUR 90.46** (1.394 SOL) | 5 | 0/5 = 0% | 0 |
 | **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 66.24** (1.021 SOL) | 43 | 9/43 = 21% | 3 |
 | **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 94.58** (1.457 SOL) | 10 | 1/10 = 10% | 0 |
-| **D Setuh size, safe coins (0.5 SOL)** | 0.5 SOL per trade, buys at the check, only coins with no hard flag | **EUR 52.51** (0.809 SOL) | 7 | 2/7 = 29% | 1 |
+| **D Setuh size, safe coins (0.5 SOL)** | 0.5 SOL per trade, buys at the check, only coins with no hard flag | **EUR 52.24** (0.805 SOL) | 7 | 2/7 = 29% | 2 |
 | **E Meta riders** | 5% per trade, buys at the check, only coins with no hard flag that fit the meta | **EUR 100.68** (1.551 SOL) | 1 | 1/1 = 100% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: a fixed 0.5 SOL per trade (Setuh-size), up to 3 open. Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
@@ -100,6 +100,7 @@ Lessons: 20:03 DIP40 lost 3 in a row → switched off for 2 hours; 04:12 DIP40 l
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 07:20 | [Grinch](https://trade.padre.gg/trade/solana/ANsAMz6DySYCU9wa1jr4iaUjybDPEkY441BGhTWRpump) | BUY NOW | failed: only 82 holders; ticker already ran 3x before (not | $7.0k | – | open |
 | 21:12 | [HUSSMAS](https://trade.padre.gg/trade/solana/F76mgk1MbnktPcZPgEC7D7dDiZVfnMrqp75ypiVypump) | BUY NOW | failed: only 37 holders; dev wallet has 1000+ transactions | $3.6k | – | open |
 | 05:29 | [WIC](https://trade.padre.gg/trade/solana/L8qnKYFWdyFwWQ7bCxmGrM6ajBViKtc61JvuZeKpump) | BUY NOW | failed: only 38 holders; dev wallet has 1000+ transactions | $6.4k | 05:52 stop @ $5.1k | -23% (-0.0953 SOL) |
 | 05:14 | [KRUSTY](https://trade.padre.gg/trade/solana/HLRbWWNoiM4Uwu6NUdJj8s954UhURLi2ggYDAuibpump) | BUY NOW | ok | $13.7k | 05:15 gap through stop @ $3.1k | -78% (-0.3922 SOL) |
@@ -125,14 +126,14 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TRENCHMAS (final stretch, deep checks failed) – waiting (drawdown 30%)
-- frinkcoin (final stretch, deep checks failed) – waiting (drawdown 51%)
-- GLUMLOT (final stretch, deep checks failed) – dead pool
-- Prognosticoin (final stretch, deep checks failed) – waiting (drawdown 75%)
 - DEBT (final stretch, deep checks failed) – dead pool
 - 4plebs (final stretch, deep checks failed) – dead pool
 - Swivel (final stretch, deep checks failed) – dead pool
 - DDD (final stretch, deep checks failed) – waiting (drawdown 67%)
-- Ledger (final stretch, deep checks failed) – dead pool
-- Dreamcore (final stretch, deep checks failed) – waiting (drawdown 55%)
-- Mirumi (final stretch, deep checks failed) – waiting (drawdown 14%)
+- Ledger (final stretch, deep checks failed) – waiting (drawdown 45%)
+- Dreamcore (final stretch, deep checks failed) – waiting (drawdown 69%)
+- Mirumi (final stretch, deep checks failed) – dead pool
+- NongHanami (final stretch, deep checks failed) – dead pool
+- MEME (final stretch, deep checks failed) – waiting (drawdown 11%)
+- Grinch (final stretch, deep checks failed) – waiting (drawdown 21%)
+- Rajaba (final stretch, deep checks failed) – waiting (drawdown 58%)
