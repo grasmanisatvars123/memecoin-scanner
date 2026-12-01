@@ -1,32 +1,31 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-01 08:35 UTC · from 26 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-01 09:09 UTC · from 24 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **groktimus** | GROKTIMUS |
 | **pumpchan** | PUMPCHAN |
 | **pege** | PEGE |
 | **wojak** | WOJAK |
-| **mihao** | mihao |
 | **cate** | CATE |
+| **mihao** | mihao |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| CATE | CATE | $17.64M |
-| PUMPCHAN | PUMPCHAN | $9.67M |
-| mihao | mihao | $4.56M |
-| JOB | JOB | $3.59M |
+| CATE | CATE | $17.70M |
+| PUMPCHAN | PUMPCHAN | $10.02M |
+| mihao | mihao | $4.54M |
+| JOB | JOB | $4.14M |
 | WOJAK | WOJAK | $1.24M |
-| GROKTIMUS | GROKTIMUS | $1.03M |
-| PEGE | PEGE | $1.03M |
-| DCTY | DCTY | $996.9k |
-| INFINITE | INFINITE | $513.1k |
-| FIONA | FIONA | $412.2k |
-| WINSTON | WINSTON | $207.4k |
-| SODF | Strategic Oil Dividend Fund | $170.8k |
-| XRP1000 | XRP1000 | $133.2k |
-| FOLD | The Fold | $79.3k |
-| geeg | geeg | $76.8k |
+| PEGE | PEGE | $1.14M |
+| DCTY | DCTY | $964.6k |
+| GROKTIMUS | GROKTIMUS | $943.9k |
+| INFINITE | INFINITE | $515.5k |
+| FIONA | FIONA | $408.2k |
+| WINSTON | WINSTON | $191.3k |
+| SODF | Strategic Oil Dividend Fund | $170.9k |
+| NJR | NEYMAR JR | OFFICIAL | $143.5k |
+| XRP1000 | XRP1000 | $123.2k |
+| geeg | geeg | $71.5k |

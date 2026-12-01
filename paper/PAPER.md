@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-01 08:40 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-01 09:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -132,15 +132,13 @@ Lessons: none yet
 
 ## Watching for entries
 
-- NongHanami (final stretch, deep checks failed) – dead pool
-- MEME (final stretch, deep checks failed) – dead pool
-- Grinch (final stretch, deep checks failed) – waiting (drawdown 33%)
-- Rajaba (final stretch, deep checks failed) – dead pool
 - FLOKI (final stretch, deep checks failed) – dead pool
 - Infringed (final stretch, deep checks failed) – DIP40
-- wif (final stretch, deep checks failed) – dead pool
-- Haruka  (final stretch, deep checks failed) – DIP40
-- 簗瀬遥 (final stretch, deep checks failed) – waiting (drawdown 79%)
-- ELON (final stretch, deep checks failed) – waiting (drawdown 58%)
-- ebti (final stretch, deep checks ok) – waiting (drawdown 8%)
-- Goats (final stretch, deep checks failed) – waiting (drawdown 46%)
+- wif (final stretch, deep checks failed) – waiting (drawdown 78%)
+- Haruka  (final stretch, deep checks failed) – waiting (drawdown 71%)
+- 簗瀬遥 (final stretch, deep checks failed) – waiting (drawdown 71%)
+- ELON (final stretch, deep checks failed) – waiting (drawdown 64%)
+- ebti (final stretch, deep checks ok) – waiting (drawdown 20%)
+- Goats (final stretch, deep checks failed) – dead pool
+- Yuki (final stretch, deep checks failed) – dead pool
+- snowfall (final stretch, deep checks failed) – waiting (drawdown 11%)
