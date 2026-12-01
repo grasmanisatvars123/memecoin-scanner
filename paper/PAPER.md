@@ -2,19 +2,19 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-01 19:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-01 20:19 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
 | **A All checks, buy now** | 5% per trade, buys at the check, only coins with no hard flag and max 1 soft flag | **EUR 86.59** (1.334 SOL) | 9 | 0/9 = 0% | 0 |
-| **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 40.13** (0.618 SOL) | 87 | 13/87 = 15% | 0 |
-| **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 90.96** (1.401 SOL) | 16 | 2/16 = 12% | 0 |
+| **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 38.91** (0.600 SOL) | 88 | 13/88 = 15% | 0 |
+| **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 90.63** (1.396 SOL) | 17 | 2/17 = 12% | 0 |
 | **E Meta riders** | 5% per trade, buys at the check, only coins with no hard flag that fit the meta | **EUR 100.68** (1.551 SOL) | 1 | 1/1 = 100% | 0 |
 | **D Bigger size, safe coins (15%)** | 15% per trade, buys at the check, only coins with no hard flag | **EUR 93.50** (1.441 SOL) | 4 | 0/4 = 0% | 1 |
 | **F Breakout entries** | 5% per trade, waits for a volume breakout, stop -12% then trail 10% once +10%, basic checks only | **EUR 97.28** (1.499 SOL) | 3 | 0/3 = 0% | 0 |
-| **G Wait 10 min entries** | 5% per trade, buys only if still up 10 min after the check, stop -12% then trail 10% once +10%, basic checks only | **EUR 97.28** (1.499 SOL) | 3 | 0/3 = 0% | 0 |
-| **H Migrated, buy at check** | 5% per trade, buys at the check, stop -20% then trail 10% once +10%, migrated (PumpSwap) coins only, whatever the checks say | **EUR 101.65** (1.566 SOL) | 2 | 2/2 = 100% | 0 |
-| **I Migrated, wait 10 min** | 5% per trade, buys only if still up 10 min after the check, stop -20% then trail 10% once +10%, migrated (PumpSwap) coins only, whatever the checks say | **EUR 98.52** (1.518 SOL) | 2 | 0/2 = 0% | 0 |
+| **G Wait 10 min entries** | 5% per trade, buys only if still up 10 min after the check, stop -12% then trail 10% once +10%, basic checks only | **EUR 97.21** (1.498 SOL) | 3 | 0/3 = 0% | 1 |
+| **H Migrated, buy at check** | 5% per trade, buys at the check, stop -20% then trail 10% once +10%, migrated (PumpSwap) coins only, whatever the checks say | **EUR 108.45** (1.671 SOL) | 5 | 4/5 = 80% | 0 |
+| **I Migrated, wait 10 min** | 5% per trade, buys only if still up 10 min after the check, stop -20% then trail 10% once +10%, migrated (PumpSwap) coins only, whatever the checks say | **EUR 97.33** (1.500 SOL) | 3 | 0/3 = 0% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -38,6 +38,7 @@ Lessons: 01:08 BUY NOW lost 3 in a row → switched off for 2 hours; 05:17 BUY N
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 20:13 | [MARS](https://trade.padre.gg/trade/solana/GAKJ3GXWo95QT2g3V5Fqmdo9o7bUYxfZGgFkuvNDBiJJ) | BUY NOW | failed: already dumped 64% from its high in the last 15 mi | $9.8k | 20:14 gap through stop @ $4.1k | -61% (-0.0188 SOL) |
 | 19:06 | [BLU](https://trade.padre.gg/trade/solana/bQejNGWj3wZpAd6FWnYv9g17Do87AkzUqKaEwXRpump) | BUY NOW | failed: 4 top wallets first used in the same 10 min (walle | $17.9k | 19:32 break-even stop @ $17.3k | -7% (-0.0024 SOL) |
 | 18:32 | [ERGO](https://trade.padre.gg/trade/solana/GGYAdqDm1HrTmcYyyn1EQm9hiCDFJsJmnyQdMzKd2vz7) | BUY NOW | failed: only 36 holders; dev wallet has 1000+ transactions | $6.2k | 19:24 break-even stop @ $6.0k | -7% (-0.0024 SOL) |
 | 18:09 | [PILL](https://trade.padre.gg/trade/solana/4xNkvpUge9LbXHyzwigGHTwcHVGDX8ULKPdQqUk8u4iF) | BUY NOW | failed: already dumped 64% from its high in the last 15 mi | $3.9k | 19:18 time stop 60 min (no trades since) @ $3.2k | -22% (-0.0074 SOL) |
@@ -132,6 +133,7 @@ Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 20:09 | [BLU](https://trade.padre.gg/trade/solana/bQejNGWj3wZpAd6FWnYv9g17Do87AkzUqKaEwXRpump) | DIP40 | failed: 4 top wallets first used in the same 10 min (walle | $16.7k | 20:18 break-even stop @ $16.2k | -7% (-0.0050 SOL) |
 | 18:27 | [EI](https://trade.padre.gg/trade/solana/FDwh8ceSMFgSPWfcTwuKK7bi8sRYzJvvKnZVTmWvtGLc) | FLOOR | failed: already dumped 51% from its high in the last 15 mi | $15.5k | 18:33 break-even stop @ $15.0k | -7% (-0.0050 SOL) |
 | 15:21 | [pDOGE](https://trade.padre.gg/trade/solana/C8LRCRwsdyvRk4L18gcsYRPMZcCL6G98dkCCCNGNpump) | DIP40 | failed: already dumped 77% from its high in the last 15 mi | $19.2k | 15:23 stop @ $15.4k | -23% (-0.0167 SOL) |
 | 12:00 | [Diego](https://trade.padre.gg/trade/solana/5yyUY1rnhkp78Yefu26z7FDrmHXY6D9NKcn494vEpump) | FLOOR | ok | $19.8k | 12:02 50% out at +50% @ $29.7k; 12:24 break-even stop @ $19.8k | +22% (+0.0155 SOL) |
@@ -149,7 +151,7 @@ Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only
 | 19:37 | [MOG](https://trade.padre.gg/trade/solana/BCt5kFF4kWBwBJq8gQwuHbKExBfWvqsoHn8mzCYcpump) | DIP40 | failed: ticker already ran 2x before (not OG) | $8.4k | 19:38 break-even stop @ $7.8k | -12% (-0.0089 SOL) |
 | 16:30 | [Nothing](https://trade.padre.gg/trade/solana/476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump) | DIP40 | failed: ticker already ran 2x before (not OG) | $13.2k | 16:30 stop @ $10.6k | -23% (-0.0181 SOL) |
 
-Lessons: 20:03 DIP40 lost 3 in a row → switched off for 2 hours; 04:12 DIP40 lost 3 in a row → switched off for 2 hours; 05:21 FLOOR lost 3 in a row → switched off for 2 hours; 05:21 5 losses in a row → 1-hour pause; 08:30 DIP40 lost 3 in a row → switched off for 2 hours; 09:36 FLOOR lost 3 in a row → switched off for 2 hours; 11:00 DIP40 lost 3 in a row → switched off for 2 hours; 15:25 DIP40 lost 3 in a row → switched off for 2 hours
+Lessons: 20:03 DIP40 lost 3 in a row → switched off for 2 hours; 04:12 DIP40 lost 3 in a row → switched off for 2 hours; 05:21 FLOOR lost 3 in a row → switched off for 2 hours; 05:21 5 losses in a row → 1-hour pause; 08:30 DIP40 lost 3 in a row → switched off for 2 hours; 09:36 FLOOR lost 3 in a row → switched off for 2 hours; 11:00 DIP40 lost 3 in a row → switched off for 2 hours; 15:25 DIP40 lost 3 in a row → switched off for 2 hours; 20:19 DIP40 lost 3 in a row → switched off for 2 hours
 
 ## E Meta riders
 
@@ -185,6 +187,7 @@ Lessons: 19:34 BREAKOUT lost 3 in a row → switched off for 2 hours
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 20:11 | [Barney](https://trade.padre.gg/trade/solana/pQ6whWZwYzUN3xiArbw7cGjBjkLBPFFY2eEc3Ggpump) | WAIT10 | failed: 6 wallets bought in the launch block (bundle); fir | $16.5k | – | open |
 | 17:11 | [Hate](https://trade.padre.gg/trade/solana/9GX6dY1buyzEosLYk8X6CzoFExEckYyB6J1SuyKppump) | WAIT10 | failed: 4 wallets bought in the launch block (bundle); onl | $6.7k | 17:48 stop @ $5.7k | -18% (-0.0140 SOL) |
 | 17:11 | [GOD](https://trade.padre.gg/trade/solana/6ohgDzd8qqnrC54u2i1M5whh1iw3JQUpocSkVtmya6WY) | WAIT10 | failed: only 43 holders; dev wallet has 1000+ transactions | $4.7k | 17:38 stop @ $4.0k | -18% (-0.0139 SOL) |
 | 17:07 | [NOISE](https://trade.padre.gg/trade/solana/9D7F2sHX7pkQ6YewctsWWLXVg8APBgdUg6XAkQunpump) | WAIT10 | failed: 16 wallets bought in the launch block (bundle); fi | $8.9k | 17:07 stop @ $7.6k | -18% (-0.0141 SOL) |
@@ -195,6 +198,9 @@ Lessons: 17:50 WAIT10 lost 3 in a row → switched off for 2 hours
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 20:13 | [Bungus](https://trade.padre.gg/trade/solana/GWuKuEy3QnimWaaLczxcVREJ3TBCTwSqSAXaTd5upump) | BUY NOW | failed: bonded in 0 min (one-candle bundle launch) | $17.2k | 20:14 stop @ $13.3k | -24% (-0.0205 SOL) |
+| 19:51 | [charity](https://trade.padre.gg/trade/solana/8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump) | BUY NOW | failed: bonded in 0 min (one-candle bundle launch) | $58.9k | 19:54 trailing stop @ $136.1k | +126% (+0.0985 SOL) |
+| 19:50 | [Kota](https://trade.padre.gg/trade/solana/5eLRxKKf6hC2udXW7xoKrxtNfEQqxy2Ho9tgDYePrfRX) | BUY NOW | failed: already dumped 54% from its high in the last 15 mi | $11.8k | 19:52 gap through stop @ $16.3k | +34% (+0.0268 SOL) |
 | 19:29 | [XMASS](https://trade.padre.gg/trade/solana/2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump) | BUY NOW | failed: already dumped 77% from its high in the last 15 mi | $75.0k | 19:31 trailing stop @ $90.6k | +18% (+0.0138 SOL) |
 | 19:25 | [ADA](https://trade.padre.gg/trade/solana/6RaLz2mWcA7JqANaB6rLNoP4UR4pfw7AnHT864oipump) | BUY NOW | failed: RugCheck danger: Creator history of rugged tokens; | $28.9k | 19:28 trailing stop @ $34.1k | +15% (+0.0116 SOL) |
 
@@ -204,6 +210,7 @@ Lessons: none yet
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 20:03 | [charity](https://trade.padre.gg/trade/solana/8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump) | WAIT10 | failed: bonded in 0 min (one-candle bundle launch) | $100.3k | 20:02 stop @ $77.9k | -24% (-0.0184 SOL) |
 | 19:40 | [XMASS](https://trade.padre.gg/trade/solana/2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump) | WAIT10 | failed: already dumped 77% from its high in the last 15 mi | $142.3k | 19:42 trailing stop @ $141.2k | -3% (-0.0024 SOL) |
 | 19:28 | [Elonia](https://trade.padre.gg/trade/solana/HoxmeU3ZNRhkjoVBg9D2BSxKtRwu89KT55WRorp1pump) | WAIT10 | failed: fell 23% while being checked; a holder has 4.7%; d | $26.1k | 19:05 stop @ $20.1k | -26% (-0.0204 SOL) |
 
@@ -216,15 +223,20 @@ Lessons: none yet
 
 ## Watching for entries
 
-- shiken (final stretch, deep checks failed) – dead pool
-- ERGO (final stretch, deep checks failed) – waiting (drawdown 39%)
-- Dumpling (final stretch, deep checks failed) – dead pool
-- EP (final stretch, deep checks failed) – dead pool
 - Conviction (final stretch, deep checks failed) – dead pool
-- BLU (final stretch, deep checks failed) – waiting (drawdown 11%)
+- BLU (final stretch, deep checks failed) – waiting (drawdown 29%)
 - Harvestia (final stretch, deep checks failed) – dead pool
 - Elonia (migrated, deep checks failed) – waiting (drawdown 17%)
-- PC (final stretch, deep checks failed) – waiting (drawdown 0%)
-- ADA (migrated, deep checks failed) – waiting (drawdown 70%)
-- lucia (final stretch, deep checks failed) – dead pool
+- PC (final stretch, deep checks failed) – dead pool
+- ADA (migrated, deep checks failed) – dead pool
+- lucia (final stretch, deep checks failed) – waiting (drawdown 82%)
 - XMASS (migrated, deep checks failed) – waiting (drawdown 46%)
+- Kota (migrated, deep checks failed) – waiting (drawdown 51%)
+- charity (migrated, deep checks failed) – waiting (drawdown 51%)
+- Barney (final stretch, deep checks failed) – waiting (drawdown 0%)
+- AGI (final stretch, deep checks failed) – dead pool
+- Prezzies (final stretch, deep checks failed) – dead pool
+- TRUMPMAS (final stretch, deep checks failed) – waiting (drawdown 54%)
+- FIONA (final stretch, deep checks failed) – waiting (drawdown 74%)
+- Bungus (migrated, deep checks failed) – waiting (drawdown 82%)
+- MARS (final stretch, deep checks failed) – waiting (drawdown 51%)
