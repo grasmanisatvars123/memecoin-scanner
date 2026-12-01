@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-01 15:37 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-01 16:06 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -150,17 +150,14 @@ Lessons: none yet
 
 ## Watching for entries
 
-- UP (final stretch, deep checks failed) – waiting (drawdown 69%)
-- PFP (final stretch, deep checks failed) – dead pool
-- pDOGE (final stretch, deep checks failed) – DIP40
-- PAWS (final stretch, deep checks failed) – waiting (drawdown 73%)
+- PAWS (final stretch, deep checks failed) – dead pool
 - FO (final stretch, deep checks failed) – dead pool
 - Glibs (final stretch, deep checks failed) – dead pool
-- tumbleweed (final stretch, deep checks failed) – waiting (drawdown 72%)
+- tumbleweed (final stretch, deep checks failed) – dead pool
 - ZERO (final stretch, deep checks failed) – dead pool
 - pillcat (final stretch, deep checks failed) – waiting (drawdown 72%)
-- PATRÍCIA (final stretch, deep checks failed) – waiting (drawdown 45%)
+- PATRÍCIA (final stretch, deep checks failed) – waiting (drawdown 54%)
 - KLANK (final stretch, deep checks failed) – waiting (drawdown 77%)
-- abcdefg (final stretch, deep checks failed) – waiting (drawdown 28%)
-- Larry (final stretch, deep checks failed) – waiting (drawdown 87%)
-- Putin (final stretch, deep checks failed) – waiting (drawdown 66%)
+- abcdefg (final stretch, deep checks failed) – waiting (drawdown 85%)
+- Larry (final stretch, deep checks failed) – waiting (drawdown 88%)
+- Putin (final stretch, deep checks failed) – dead pool
