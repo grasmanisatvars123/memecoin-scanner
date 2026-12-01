@@ -311,6 +311,8 @@ def step(s, get, notify, fmt, between=None):
     # 1) manage open trades of every account
     for name, a in s["accounts"].items():
         for t in list(a["open"]):
+            if t not in a["open"]:
+                continue  # closed by the live feed during an earlier candle fetch
             cs = cs_for(t["ca"], t["w"])
             if t not in a["open"]:
                 continue  # closed by the live feed while the candles loaded
