@@ -72,8 +72,8 @@ def decode(logs):
                 o = 8
                 nm, o = _str(b, o)
                 sym, o = _str(b, o)
-                _uri, o = _str(b, o)
-                out.append({"k": "create", "name": nm, "symbol": sym, "mint": b58(b[o:o + 32]),
+                uri, o = _str(b, o)
+                out.append({"k": "create", "name": nm, "symbol": sym, "uri": uri, "mint": b58(b[o:o + 32]),
                             "user": b58(b[o + 64:o + 96]), "creator": b58(b[o + 96:o + 128]),
                             "ts": struct.unpack_from("<q", b, o + 128)[0]})
             elif name == "CompletePumpAmmMigrationEvent":
@@ -94,6 +94,7 @@ TICKS = {}                                   # mint -> deque of trade dicts (new
 WANTED = []                                  # mints whose trades we want, most important first
 STATS = {"births": collections.deque(maxlen=5000), "migrations": 0, "trades": 0, "drops": 0,
          "lag": collections.deque(maxlen=300), "started": 0.0}
+URIS = collections.OrderedDict()             # mint -> metadata uri of launches seen live (saves a Solana call)
 _SEEN = collections.OrderedDict()            # recent tx signatures per feed (the RPC sometimes repeats one)
 _loop = None
 
@@ -117,6 +118,9 @@ def _on_core(v):
         for e in evs:
             if e["k"] == "create":
                 BIRTHS.append({k: e[k] for k in ("mint", "symbol", "name", "ts", "creator")})
+                URIS[e["mint"]] = e["uri"]
+                while len(URIS) > 20000:
+                    URIS.popitem(last=False)
                 STATS["births"].append(now)
                 STATS["lag"].append(now - e["ts"])
             elif e["k"] == "pool" and e["quote"] == WSOL and (e["base"] in mig or not mig):
@@ -219,6 +223,51 @@ def start():
     STATS["started"] = time.time()
     threading.Thread(target=run, daemon=True, name="live-feed").start()
     return True
+
+
+# ---------- coin metadata (the links a dev puts on pump.fun)
+META_PROG = "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+_P = 2 ** 255 - 19
+_D = (-121665 * pow(121666, _P - 2, _P)) % _P
+
+
+def b58d(s):
+    n = 0
+    for ch in s:
+        n = n * 58 + B58.index(ch)
+    return n.to_bytes(32, "big")
+
+
+def _on_curve(b):
+    y = int.from_bytes(b, "little") & ((1 << 255) - 1)
+    if y >= _P:
+        return False
+    x2 = (y * y - 1) * pow(_D * y * y + 1, _P - 2, _P) % _P
+    return x2 == 0 or pow(x2, (_P - 1) // 2, _P) == 1
+
+
+def metadata_pda(mint):
+    """Metaplex metadata account of an older (non Token-2022) pump.fun coin."""
+    seeds = b"metadata" + b58d(META_PROG) + b58d(mint)
+    for bump in range(255, -1, -1):
+        h = hashlib.sha256(seeds + bytes([bump]) + b58d(META_PROG) + b"ProgramDerivedAddress").digest()
+        if not _on_curve(h):
+            return b58(h)
+
+
+def metaplex_uri(data):
+    o = 1 + 32 + 32
+    out = []
+    for _ in range(3):
+        n = struct.unpack_from("<I", data, o)[0]
+        out.append(data[o + 4:o + 4 + n].rstrip(b"\x00").decode("utf-8", "replace"))
+        o += 4 + n
+    return out[2]
+
+
+def uri_for(mint):
+    with LOCK:
+        return URIS.get(mint)
 
 
 # ---------- calls for the main thread

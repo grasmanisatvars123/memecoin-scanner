@@ -67,7 +67,8 @@ RULES = {
 
 # Minimum seconds between two calls to the same free API (all threads together), so we don't get blocked.
 LIMITS = {"solana-rpc.publicnode.com": 0.15, "api.geckoterminal.com": 6.2, "api.rugcheck.xyz": 1.0, "api.dexscreener.com": 0.22,
-          "api.mainnet-beta.solana.com": 0.11, "api.coingecko.com": 3.0}
+          "api.mainnet-beta.solana.com": 0.11, "api.coingecko.com": 3.0,
+          "gateway.pinata.cloud": 0.3}
 _last_call, _lim_lock = {}, threading.Lock()
 
 
@@ -248,7 +249,7 @@ def candidates():
                 out[ca] = {"ca": ca, "name": p["baseToken"].get("symbol") or "", "mc": mc,
                            "fullname": p["baseToken"].get("name") or "", "stage": "migrated",
                            "age": age_min(WATCH[ca][0]) if ca in WATCH else (time.time() - MIGRATED[ca]) / 60,
-                           "fresh_mig": True}
+                           "fresh_mig": True, "pools": [("pumpswap", p.get("pairAddress"))]}
                 continue
             if mc >= 30_000:
                 RUNNERS[ca] = {"name": p["baseToken"].get("name") or "", "sym": p["baseToken"].get("symbol") or "",
@@ -820,9 +821,51 @@ def is_soft(f):
     return any(k in f for k in SOFT) or (f.startswith("only ") and f.endswith(" holders"))
 
 
+def pump_socials(ca):
+    """The links the dev put in the coin's pump.fun metadata (X / Telegram / website). Free: the metadata link is
+    on Solana (or seen live at the launch), the file itself on pump.fun's public IPFS gateway. Recorded for learning."""
+    import base64
+    uri = live.uri_for(ca)
+    if not uri:
+        r = rpc("getAccountInfo", [ca, {"encoding": "jsonParsed"}], tries=2) or {}
+        try:
+            for ext in r["value"]["data"]["parsed"]["info"].get("extensions") or []:
+                if ext["extension"] == "tokenMetadata":
+                    uri = ext["state"]["uri"]
+        except Exception:
+            pass
+    if not uri:  # older coins: Metaplex metadata account
+        r = rpc("getAccountInfo", [live.metadata_pda(ca), {"encoding": "base64"}], tries=2) or {}
+        try:
+            uri = live.metaplex_uri(base64.b64decode(r["value"]["data"][0]))
+        except Exception:
+            return {}
+    url = "https://gateway.pinata.cloud/ipfs/" + uri.split("/ipfs/", 1)[1] if "/ipfs/" in uri else uri
+    m = None
+    for k in range(2 if url.startswith("https://") else 0):
+        throttle(url)
+        try:  # honest client name (no browser User-Agent)
+            req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "memecoin-scanner/1.0"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                m = json.load(r)
+            break
+        except Exception:
+            time.sleep(3)
+    if not isinstance(m, dict):
+        return {}
+    x = str(m.get("twitter") or "")
+    return {"x_link": bool(x), "tg_link": bool(m.get("telegram")), "web_link": bool(m.get("website")),
+            "x_kind": "" if not x else "community" if "/communities/" in x else "post" if "/status/" in x else "profile"}
+
+
 def check_coin(c, PAPER):
     t0 = time.time()
     r = _check_coin(c, PAPER)
+    if not r.get("skip"):
+        try:
+            r["feats"] = {**(r.get("feats") or {}), **pump_socials(c["ca"])}
+        except Exception as e:
+            print("socials error", repr(e), flush=True)
     r["secs"] = round(time.time() - t0)
     return r
 

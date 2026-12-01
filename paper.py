@@ -161,6 +161,10 @@ def add_candidate(s, c, info, deep_fails, notify=None, fmt=None, hard_fails=None
     w = {"name": c["name"], "stage": c["stage"], "since": time.time(), "mc0": c["mc"],
          "deep_ok": not deep_fails, "deep_fails": deep_fails, "pool": None, "rug_ok": rug_ok,
          "dex": "pumpswap" if c["stage"].startswith("migrated") else "pump-fun"}
+    if w["dex"] == "pumpswap":  # DexScreener's PumpSwap pair = the pool the live feed should price from
+        w["pool"] = next((a for d, a in c.get("pools") or [] if d == "pumpswap" and a), None)
+        if w["pool"]:
+            w["pool_t"] = time.time()
     bought = []
     for n, R in ACCOUNTS.items():
         if not rug_ok and not R.get("any_check"):
