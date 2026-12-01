@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-01 03:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-01 03:56 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -106,12 +106,17 @@ Lessons: none yet
 
 ## Watching for entries
 
-- der (final stretch, deep checks failed) – DIP40
-- WLFI (final stretch, deep checks failed) – waiting (drawdown 21%)
 - Pepe (final stretch, deep checks failed) – FLOOR
-- TRUNKS (final stretch, deep checks failed) – waiting (drawdown 79%)
+- TRUNKS (final stretch, deep checks failed) – waiting (drawdown 60%)
 - Mogger (final stretch, deep checks failed) – dead pool
-- Nailong (final stretch, deep checks failed) – waiting (drawdown 95%)
-- Called (final stretch, deep checks ok) – waiting (drawdown 26%)
-- RSA-2048 (final stretch, deep checks failed) – waiting (drawdown 37%)
-- MEGAJAW (final stretch, deep checks failed) – dead pool
+- Nailong (final stretch, deep checks failed) – waiting (drawdown 94%)
+- Called (final stretch, deep checks ok) – dead pool
+- RSA-2048 (final stretch, deep checks failed) – dead pool
+- MEGAJAW (final stretch, deep checks failed) – waiting (drawdown 60%)
+- LarpGPT (final stretch, deep checks failed) – waiting (drawdown 28%)
+- Mbio (final stretch, deep checks failed) – dead pool
+- Probelium (final stretch, deep checks failed) – dead pool
+- Naiwa (final stretch, deep checks failed) – dead pool
+- MEOW (final stretch, deep checks failed) – waiting (drawdown 27%)
+- NET (final stretch, deep checks failed) – dead pool
+- Missiletoe (final stretch, deep checks failed) – waiting (drawdown 79%)
