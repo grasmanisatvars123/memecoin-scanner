@@ -269,7 +269,8 @@ def sell(a, t, part, px, why, ts_label):
     t["exits"].append({"t": ts_label, "mc": px, "why": why, "part": part})
 
 
-def step(s, get, notify, fmt):
+def step(s, get, notify, fmt, between=None):
+    """between: called before every candle fetch (each can wait ~6 s on GeckoTerminal), so live exits keep running."""
     if s.get("sol_eur") is None:
         d = get("https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=eur")
         if not d or "solana" not in d:
@@ -288,6 +289,8 @@ def step(s, get, notify, fmt):
 
     def cs_for(ca, w):
         if ca not in cache:
+            if between:
+                between()
             cache[ca] = get_candles(get, w, ca)
         return cache[ca]
 
@@ -296,6 +299,8 @@ def step(s, get, notify, fmt):
     for name, a in s["accounts"].items():
         for t in list(a["open"]):
             cs = cs_for(t["ca"], t["w"])
+            if t not in a["open"]:
+                continue  # closed by the live feed while the candles loaded
             if cs:  # no candles = nobody traded (dead pool) or the API was busy: the time stop below still applies
                 last_mc[t["ca"]] = cs[-1][4]
                 t["now_mc"] = cs[-1][4]
@@ -402,6 +407,64 @@ def step(s, get, notify, fmt):
         eur = s["sol_eur"]
         parts = [f"{n}: EUR {eq_sol(a, {}) * eur:.0f} ({len(a['closed'])} trades)" for n, a in s["accounts"].items()]
         notify("Paper night done", " | ".join(parts), "https://github.com/grasmanisatvars123/memecoin-scanner/blob/main/paper/PAPER.md")
+
+
+def live_mints(s):
+    """Coins the live trade feed should follow: every open paper trade, newest first."""
+    ts = sorted(((t["entry_ts"], t["ca"]) for a in s["accounts"].values() for t in a["open"]), reverse=True)
+    return [ca for _, ca in ts]
+
+
+def live_step(s, trades_since, sol_usd, notify):
+    """Manage open trades on every live trade (chain time, ~2-10 s late) with the same rules as the candle loop.
+    Candle minutes the live feed already covered are skipped by step(). Returns how many trades were closed."""
+    if not sol_usd:
+        return 0
+    closed = 0
+    for name, a in s["accounts"].items():
+        R = ACCOUNTS.get(name, {**EXITS})
+        for t in list(a["open"]):
+            pool = t.get("live_pool") or ((t.get("w") or {}).get("pool") if (t.get("w") or {}).get("dex") == "pumpswap" else None)
+            for e in trades_since(t["ca"], max(t.get("live_ts", 0), t["entry_ts"])):
+                mc = e["mc_sol"] * sol_usd
+                if e["dex"] == "pumpswap":
+                    if pool and e["pool"] != pool:
+                        continue  # another pool in the same transaction (a routed swap)
+                    if not pool:  # first PumpSwap trade: accept the pool only if its price is plausible
+                        ref = t.get("now_mc") or t["entry_mc"]
+                        if not 0.5 * ref <= mc <= 2 * ref:
+                            continue
+                        pool = t["live_pool"] = e["pool"]
+                t["live_ts"], t["now_mc"] = e["ts"], mc
+                lab = f"{datetime.fromtimestamp(e['ts'], timezone.utc):%H:%M:%S}"
+                if mc <= t["stop_mc"]:
+                    px = min(mc, t["stop_mc"] * (1 - P["stop_slip"]))
+                    why = "gap through stop" if mc < t["stop_mc"] * 0.9 else (
+                        "trailing stop" if R.get("trail") and t["stop_mc"] > t["entry_mc"] else
+                        "break-even stop" if t["stop_mc"] >= t["entry_mc"] else "stop")
+                    sell(a, t, t["left"], px, why + " (live)", lab)
+                elif R["tp1"] and not t["tp1_done"] and mc >= t["entry_mc"] * (1 + R["tp1"]):
+                    part = t["left"] * R["tp1_part"]
+                    sell(a, t, part, t["entry_mc"] * (1 + R["tp1"]), f"{R['tp1_part']:.0%} out at +{R['tp1']:.0%} (live)", lab)
+                    t["tp1_done"], t["stop_mc"] = True, t["entry_mc"]
+                elif R["tp2"] and mc >= t["entry_mc"] * (1 + R["tp2"]):
+                    sell(a, t, t["left"], t["entry_mc"] * (1 + R["tp2"]), "target 2x (live)", lab)
+                elif e["ts"] - t["entry_ts"] >= R["time_stop_min"] * 60:
+                    sell(a, t, t["left"], mc * (1 - P["slip"]), f"time stop {R['time_stop_min']} min (live)", lab)
+                elif R["be_after"] and mc >= t["entry_mc"] * (1 + R["be_after"]) and t["stop_mc"] < t["entry_mc"]:
+                    t["stop_mc"] = t["entry_mc"]
+                if R.get("trail") and t["left"] > 1e-9:
+                    t["hi"] = max(t.get("hi", t["entry_mc"]), mc)
+                    if t["hi"] >= t["entry_mc"] * (1 + R["trail_arm"]):
+                        t["stop_mc"] = max(t["stop_mc"], t["hi"] * (1 - R["trail"]), t["entry_mc"])
+                if t["left"] <= 1e-9:
+                    close_trade(s, name, a, t, notify)
+                    closed += 1
+                    break
+            if t in a["open"] and t.get("live_ts"):
+                t["live"] = True
+                t["last_ts"] = max(t["last_ts"], int(t["live_ts"]) // 60 * 60)  # candles up to here: already handled live
+    return closed
 
 
 def close_trade(s, name, a, t, notify):

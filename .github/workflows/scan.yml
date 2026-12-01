@@ -39,6 +39,11 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Live feeds (live.py) need the websockets package. If the install fails, the scanner still runs without them.
+      - name: Install websockets
+        continue-on-error: true
+        run: pip install "websockets>=15,<18"
+
       - name: Test notification
         if: ${{ inputs.test_message }}
         env:

@@ -21,6 +21,7 @@ import json, os, subprocess, sys, threading, time, urllib.parse, urllib.request,
 from concurrent.futures import ThreadPoolExecutor, wait
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import paper  # noqa: E402
+import live  # noqa: E402  free Solana websocket feeds: launches, migrations, trades of held coins
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -152,6 +153,9 @@ def age_min(iso):
 
 
 WATCH = {}  # every new pump.fun coin seen in the last 45 min: ca -> (created_iso, name)
+MIGRATED = {}  # coins the live feed saw move to PumpSwap: ca -> unix time (kept 60 min)
+SOL_USD = [0.0]  # from DexScreener pairs (priceUsd / priceNative): turns live market caps in SOL into USD
+LIVE = [False]
 LAST_FIND = 0.0
 LAST_TREND = [0.0]
 
@@ -208,6 +212,16 @@ def candidates():
     # 1) record every new pump.fun launch (~38 per minute; 6 pages cover ~2.5 minutes)
     global LAST_FIND
     pages = max(1, min(3, int((time.time() - LAST_FIND) / 40) + 1))
+    if LIVE[0]:
+        for b in live.drain(live.BIRTHS):  # launches straight from the chain, ~2 s after they happen
+            WATCH.setdefault(b["mint"], (datetime.fromtimestamp(b["ts"], timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                                         b["symbol"] or b["name"]))
+        for m in live.drain(live.MIGRATIONS):
+            MIGRATED.setdefault(m["mint"], m["ts"])
+        for ca in [k for k, ts in MIGRATED.items() if time.time() - ts > 3600]:
+            del MIGRATED[ca]
+        if live.healthy():
+            pages = 1  # the live feed has the launches; 1 GeckoTerminal page only catches what a reconnect missed
     LAST_FIND = time.time()
     for page in range(1, pages + 1):
         d = get(f"https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page={page}")
@@ -219,7 +233,7 @@ def candidates():
     for ca in [k for k, (created, _) in WATCH.items() if age_min(created) > RULES["final_age_max_min"]]:
         del WATCH[ca]
     # 2) market cap of all watched coins via DexScreener (30 per request)
-    cas = list(WATCH)
+    cas = list(WATCH) + [ca for ca in MIGRATED if ca not in WATCH]
     pairs = {}
     for i in range(0, len(cas), 30):
         data = get("https://api.dexscreener.com/tokens/v1/solana/" + ",".join(cas[i:i + 30])) or []
@@ -227,13 +241,23 @@ def candidates():
             ca = p["baseToken"]["address"]
             pairs.setdefault(ca, []).append((p.get("dexId"), p.get("pairAddress")))
             mc = float(p.get("marketCap") or p.get("fdv") or 0)
+            if (p.get("quoteToken") or {}).get("symbol") == "SOL" and float(p.get("priceNative") or 0) > 0:
+                SOL_USD[0] = float(p.get("priceUsd") or 0) / float(p["priceNative"])
+            if ca in MIGRATED and p.get("dexId") == "pumpswap" and mc >= RULES["mig_mc_min"]:
+                # just moved to PumpSwap (live feed): the group that made money in the 2026-12-01 grid search
+                out[ca] = {"ca": ca, "name": p["baseToken"].get("symbol") or "", "mc": mc,
+                           "fullname": p["baseToken"].get("name") or "", "stage": "migrated",
+                           "age": age_min(WATCH[ca][0]) if ca in WATCH else (time.time() - MIGRATED[ca]) / 60,
+                           "fresh_mig": True}
+                continue
             if mc >= 30_000:
                 RUNNERS[ca] = {"name": p["baseToken"].get("name") or "", "sym": p["baseToken"].get("symbol") or "",
                                "mc": mc, "t": time.time()}
-            if ca in WATCH and RULES["final_mc_min"] <= mc <= RULES["final_mc_max"]:
+            if ca in WATCH and RULES["final_mc_min"] <= mc <= RULES["final_mc_max"] and not (
+                    ca in MIGRATED and p.get("dexId") != "pumpswap"):  # migrated: wait for DexScreener's PumpSwap pair
                 created, name = WATCH[ca]
                 stage = "migrated" if p.get("dexId") == "pumpswap" else "final stretch"
-                if ca not in out or stage == "migrated":
+                if ca not in out or (stage == "migrated" and not out[ca].get("fresh_mig")):
                     out[ca] = {"ca": ca, "name": p["baseToken"].get("symbol") or name, "mc": mc,
                                "fullname": p["baseToken"].get("name") or "", "age": age_min(created), "stage": stage}
     for ca, c in out.items():
@@ -325,8 +349,8 @@ def write_dashboard(state, pstate):
     accounts = []
     for n, a in ((pstate or {}).get("accounts") or {}).items():
         R = paper.ACCOUNTS.get(n, {})
-        live = {t["ca"]: t.get("now_mc", t["entry_mc"]) for t in a["open"]}
-        e = paper.eq_sol(a, live) if a["cash_sol"] is not None else (pstate.get("start_sol") or 0)
+        now_mcs = {t["ca"]: t.get("now_mc", t["entry_mc"]) for t in a["open"]}
+        e = paper.eq_sol(a, now_mcs) if a["cash_sol"] is not None else (pstate.get("start_sol") or 0)
         closed = a["closed"]
         accounts.append({
             "name": n, "eur": round(e * eur, 2), "sol": round(e, 4),
@@ -358,6 +382,7 @@ def write_dashboard(state, pstate):
     d = {"updated": time.time(), "sol_eur": eur, "start_eur": 100,
          "stats": {"checked": (state.get("stats") or {}).get("checked", 0), "alerts": len(state.get("alerts", [])),
                    "watching": len(WATCH), "reasons": reasons},
+         "live": live.status() if LIVE[0] else None,
          "accounts": accounts, "trades": trades[:40], "feed": state.get("feed", [])[-60:][::-1], "alerts": alerts,
          "meta": [{"word": w, "coins": syms[:6]} for w, syms in sorted(META.items(), key=lambda kv: -len(kv[1]))[:12]],
          "runners": [{"sym": v["sym"], "mc": v["mc"]} for v in sorted(RUNNERS.values(), key=lambda v: -v["mc"])[:10]]}
@@ -926,6 +951,21 @@ def main():
     PAPER = os.environ.get("PAPER") == "1"
     pstate = paper.load() if PAPER else None
     last_p = [0.0]
+    LIVE[0] = os.environ.get("LIVE", "1") == "1" and live.start()
+    print(f"{now():%H:%M:%S} live feed: {'on' if LIVE[0] else 'off (pip install websockets)'}", flush=True)
+    last_live = [0.0]
+
+    def live_step():
+        """Paper exits on every live trade (~2-10 s behind the chain) instead of 1-min candles every 150 s."""
+        if not (LIVE[0] and PAPER) or time.time() - last_live[0] < 2:
+            return
+        last_live[0] = time.time()
+        try:
+            live.want(paper.live_mints(pstate))
+            if paper.live_step(pstate, live.trades_since, SOL_USD[0], notify):
+                paper.save(pstate)
+        except Exception as e:
+            print("live paper error", repr(e), flush=True)
 
     def pstep(force=False):
         """Manage paper trades every ~75 s, also in the middle of a long scan cycle."""
@@ -933,7 +973,7 @@ def main():
             return
         last_p[0] = time.time()
         try:
-            paper.step(pstate, get, notify, fmt)
+            paper.step(pstate, get, notify, fmt, between=live_step)
         except Exception as e:
             print("paper error", repr(e), flush=True)
         paper.save(pstate)
@@ -1028,7 +1068,8 @@ def main():
             busy = set(in_flight.values())
             todo = sorted([c for c in cands if c["ca"] not in alerted and c["ca"] not in busy
                            and time.time() - state["checked_at"].get(c["ca"], 0) >= 600],
-                          key=lambda c: ((c.get("age") or 0) < 5, c.get("age") or 0))  # 5+ min old first: data ready
+                          key=lambda c: (not c.get("fresh_mig"), (c.get("age") or 0) < 5, c.get("age") or 0))
+            # just-migrated coins first, then 5+ min old ones (data ready)
             queue[:] = todo
             top_up()
             followups(state)
@@ -1038,11 +1079,16 @@ def main():
             print(f"{now():%H:%M:%S} cycle: {len(cands)} in range, {len(in_flight)} being checked, "
                   f"{counter[0]} checked this run, {len(state['alerts'])} alerts total", flush=True)
             print(f"{now():%H:%M:%S} api: {api_report()}", flush=True)
+            if LIVE[0]:
+                print(f"{now():%H:%M:%S} live: {live.status()} | SOL ${SOL_USD[0]:.0f} | migrated (live) {len(MIGRATED)}",
+                      flush=True)
             if skips:
                 print(f"{now():%H:%M:%S} not ready yet (retry in 2 min): " + ", ".join(f"{k} x{n}" for k, n in skips.items()), flush=True)
                 skips.clear()
+        if LIVE[0] and live.MIGRATIONS and time.time() < next_find - 20:
+            next_find = time.time() + 20  # a coin just migrated: look it up soon (DexScreener needs a moment)
         if in_flight:
-            done, _ = wait(list(in_flight), timeout=10)
+            done, _ = wait(list(in_flight), timeout=2 if LIVE[0] else 10)
             for fu in done:
                 in_flight.pop(fu, None)
                 try:
@@ -1051,7 +1097,8 @@ def main():
                     print("check error", repr(e), flush=True)
             top_up()
         else:
-            time.sleep(5)
+            time.sleep(2 if LIVE[0] else 5)
+        live_step()
         pstep()
     ex.shutdown(wait=False, cancel_futures=True)
     pstep(force=True)
