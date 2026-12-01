@@ -331,7 +331,9 @@ def write_dashboard(state, pstate):
         accounts.append({
             "name": n, "eur": round(e * eur, 2), "sol": round(e, 4),
             "rules": (f"{R['size_sol']} SOL" if R.get("size_sol") else f"{R.get('size_pct') or 0:.0%}") + " · " + (
-                "dip entries" if R.get("mode") == "dip" else "no hard flag, max 1 soft" if R.get("strict")
+                "dip entries" if R.get("mode") == "dip" else
+                {"BREAKOUT": "volume breakout, trail", "WAIT10": "still up after 10 min, trail"}.get(R.get("entry"), "")
+                if R.get("mode") == "confirm" else "no hard flag, max 1 soft" if R.get("strict")
                 else "no hard flag + meta" if R.get("need_meta") else "no hard flag" if R.get("no_hard")
                 else "basic checks"),
             "trades": len(closed), "wins": sum(1 for t in closed if t["pnl_sol"] > 0),
@@ -780,10 +782,15 @@ def reason_key(r):
 # Soft flags = warning signs that cost points but don't block a coin on their own (today's data: WIC +68% and
 # ANIMAL +20% both had a "serial launcher" dev). Everything else is a HARD flag (bundles, insiders, rugs).
 SOFT = ("serial launcher", "serial dev", "ticker already ran", "DEX paid", "same SOL balance", "tracked KOL wallets",
-        "bundle not checked (too many trades)")
+        "bundle not checked (too many trades)", "Creator history of rugged tokens")
 
 
 def is_soft(f):
+    if f.startswith("a holder has ") and f.endswith("%"):
+        try:
+            return float(f[13:-1]) <= 8
+        except ValueError:
+            return False
     return any(k in f for k in SOFT) or (f.startswith("only ") and f.endswith(" holders"))
 
 

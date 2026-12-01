@@ -27,6 +27,7 @@ P = {
     "night_end_utc": os.environ.get("PAPER_END", "2026-11-30T05:00:00"),  # 07:00 Riga
     "stop": 0.20, "tp1": 0.50, "tp2": 1.00, "time_stop_min": 60, "watch_min": 90,
     "fee_curve": 0.0125, "fee_amm": 0.003, "slip": 0.015, "prio_sol": 0.0001, "min_vol_3m": 150,
+    "stop_slip": 0.03,  # a stop is a market sell into a falling 1-min candle: fill ~3% under the stop line
 }
 EXITS = {"stop": 0.20, "tp1": 0.50, "tp1_part": 0.5, "tp2": 1.00, "be_after": 0.10, "time_stop_min": 60}
 ACCOUNTS = {  # 2026-11-30: owner wants MANY trades to learn which coins are good (fake money)
@@ -41,6 +42,15 @@ ACCOUNTS = {  # 2026-11-30: owner wants MANY trades to learn which coins are goo
     # owner, 2026-11-30: "see the meta, see what's trading": coins with no hard flag whose name fits today's meta
     "E Meta riders": {"size_pct": 0.05, "max_open": 10, "mode": "now", "strict": False, "no_hard": True,
                       "need_meta": True, "confirm": False, **EXITS},
+    # 2026-12-01 backtest on 134 coins' saved candles: buying at the check averaged -11% per trade. These two entries
+    # lost the least (-4%..+5%, not yet a proven edge), with a tight exit: stop -12%, trail 10% once +10%.
+    # Forward test with fake money to see if it holds on new coins.
+    "F Breakout entries": {"size_pct": 0.05, "max_open": 10, "mode": "confirm", "entry": "BREAKOUT", "strict": False,
+                           "confirm": False, **EXITS, "stop": 0.12, "tp1": None, "tp2": None, "be_after": None,
+                           "trail": 0.10, "trail_arm": 0.10},
+    "G Wait 10 min entries": {"size_pct": 0.05, "max_open": 10, "mode": "confirm", "entry": "WAIT10", "strict": False,
+                              "confirm": False, **EXITS, "stop": 0.12, "tp1": None, "tp2": None, "be_after": None,
+                              "trail": 0.10, "trail_arm": 0.10},
 }
 
 
@@ -209,6 +219,24 @@ def setup_signal(cs, confirm=False):
     return None, f"waiting (drawdown {d:.0%})"
 
 
+def confirm_signals(cs, w):
+    """BREAKOUT: a closed candle since the check closes above every high since the check on 2x the average volume of
+    the 5 candles before it (and the price is still within 5% of that close). WAIT10: 10+ min after the check the
+    price is still at or above the check price (decided once)."""
+    out = {}
+    post = [c for c in cs[:-1] if c[0] >= w["since"] - 60]
+    for i in range(max(5, len(post) - 5), len(post)):
+        hi = max(c[2] for c in post[:i])
+        vavg = sum(c[5] for c in post[i - 5:i]) / 5 or 1
+        if post[i][4] > hi and post[i][5] >= 2 * vavg and cs[-1][4] >= post[i][4] * 0.95:
+            out["BREAKOUT"] = cs[-1][4]
+    if time.time() - w["since"] >= 600 and not w.get("w10_done") and cs:
+        w["w10_done"] = True
+        if cs[-1][4] >= w["mc0"]:
+            out["WAIT10"] = cs[-1][4]
+    return out
+
+
 def eq_sol(a, last_mc):
     e = a["cash_sol"] or 0
     for t in a["open"]:
@@ -261,11 +289,12 @@ def step(s, get, notify, fmt):
                 lab = f"{datetime.fromtimestamp(ts, timezone.utc):%H:%M}"
                 R = ACCOUNTS.get(name, {**EXITS})
                 if l <= t["stop_mc"]:
-                    px = min(o, t["stop_mc"])
+                    px = min(o, t["stop_mc"] * (1 - P["stop_slip"]))
                     why = "gap through stop" if o < t["stop_mc"] * 0.9 else (
+                        "trailing stop" if R.get("trail") and t["stop_mc"] > t["entry_mc"] else
                         "break-even stop" if t["stop_mc"] >= t["entry_mc"] else "stop")
                     sell(a, t, t["left"], px, why, lab)
-                elif not t["tp1_done"] and h >= t["entry_mc"] * (1 + R["tp1"]):
+                elif R["tp1"] and not t["tp1_done"] and h >= t["entry_mc"] * (1 + R["tp1"]):
                     part = t["left"] * R["tp1_part"]
                     sell(a, t, part, t["entry_mc"] * (1 + R["tp1"]), f"{R['tp1_part']:.0%} out at +{R['tp1']:.0%}", lab)
                     t["tp1_done"], t["stop_mc"] = True, t["entry_mc"]
@@ -275,6 +304,10 @@ def step(s, get, notify, fmt):
                     sell(a, t, t["left"], c, f"time stop {R['time_stop_min']} min", lab)
                 elif R["be_after"] and h >= t["entry_mc"] * (1 + R["be_after"]) and t["stop_mc"] < t["entry_mc"]:
                     t["stop_mc"] = t["entry_mc"]  # protect: stop to break-even after +15%
+                if R.get("trail") and t["left"] > 1e-9:  # trail the stop under the highest high once armed
+                    t["hi"] = max(t.get("hi", t["entry_mc"]), h)
+                    if t["hi"] >= t["entry_mc"] * (1 + R["trail_arm"]):
+                        t["stop_mc"] = max(t["stop_mc"], t["hi"] * (1 - R["trail"]), t["entry_mc"])
                 if t["left"] <= 1e-9:
                     close_trade(s, name, a, t, notify)
                     break
@@ -296,7 +329,7 @@ def step(s, get, notify, fmt):
         if night:
             continue
         wanting = [n for n, a in s["accounts"].items()
-                   if ACCOUNTS[n]["mode"] == "dip" and len(a["open"]) < ACCOUNTS[n]["max_open"] and time.time() >= a["learn"]["paused_until"]
+                   if ACCOUNTS[n]["mode"] in ("dip", "confirm") and len(a["open"]) < ACCOUNTS[n]["max_open"] and time.time() >= a["learn"]["paused_until"]
                    and not ((ACCOUNTS[n]["strict"] or a["learn"]["require_deep_checks"]) and not w["deep_ok"])
                    and not any(t["ca"] == ca for t in a["open"] + a["closed"])]
         if not wanting or time.time() - w.get("cs_t", 0) < 300:
@@ -306,10 +339,16 @@ def step(s, get, notify, fmt):
         if not cs:
             continue
         sig = {False: setup_signal(cs, False), True: setup_signal(cs, True)}
+        csig = confirm_signals(cs, w)
         w["last_check"] = sig[False][0] or sig[False][1]
         bought = []
         for n in wanting:
-            setup, px = sig[ACCOUNTS[n]["confirm"]]
+            if ACCOUNTS[n]["mode"] == "confirm":
+                setup, px = ACCOUNTS[n]["entry"], csig.get(ACCOUNTS[n]["entry"])
+                if px is None:
+                    continue
+            else:
+                setup, px = sig[ACCOUNTS[n]["confirm"]]
             if not setup:
                 continue
             entry = px * (1 + P["slip"])
@@ -396,7 +435,10 @@ def write_note(s, fmt):
         w = sum(1 for x in a["closed"] if x["pnl_sol"] > 0)
         R = ACCOUNTS.get(n, {})
         rules = ((f"{R['size_sol']} SOL per trade, " if R.get("size_sol") else f"{R.get('size_pct', 0):.0%} per trade, ")
-                 + {"now": "buys at the check", "dip": "waits for DIP40 / FLOOR"}.get(R.get("mode"), "")
+                 + {"now": "buys at the check", "dip": "waits for DIP40 / FLOOR",
+                    "confirm": {"BREAKOUT": "waits for a volume breakout", "WAIT10": "buys only if still up 10 min after the check"}
+                    .get(R.get("entry"), "")}.get(R.get("mode"), "")
+                 + (", stop -12% then trail 10%" if R.get("trail") else "")
                  + (", only coins with no hard flag and max 1 soft flag" if R.get("strict")
                     else ", only coins with no hard flag" + (" that fit the meta" if R.get("need_meta") else "")
                     if R.get("no_hard") else ", basic checks only"))
