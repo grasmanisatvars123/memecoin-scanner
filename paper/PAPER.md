@@ -2,13 +2,13 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-01 03:56 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-01 04:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
 | **A All checks, buy now** | 5% per trade, buys at the check, only coins with no hard flag and max 1 soft flag | **EUR 94.16** (1.451 SOL) | 4 | 0/4 = 0% | 0 |
 | **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 76.02** (1.171 SOL) | 31 | 6/31 = 19% | 2 |
-| **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 96.76** (1.491 SOL) | 8 | 1/8 = 12% | 0 |
+| **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 95.63** (1.473 SOL) | 9 | 1/9 = 11% | 0 |
 | **D Setuh size, safe coins (0.5 SOL)** | 0.5 SOL per trade, buys at the check, only coins with no hard flag | **EUR 79.61** (1.227 SOL) | 4 | 1/4 = 25% | 1 |
 | **E Meta riders** | 5% per trade, buys at the check, only coins with no hard flag that fit the meta | **EUR 100.00** (1.541 SOL) | 0 | – | 0 |
 
@@ -69,6 +69,7 @@ Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 04:11 | [SNIBBU](https://trade.padre.gg/trade/solana/CWSh2A7Z5UtZcbtkL2RFpXzBEp3cimxaPX2qCvRopump) | DIP40 | failed: already dumped 56% from its high in the last 15 mi | $15.1k | 04:12 stop @ $12.0k | -23% (-0.0175 SOL) |
 | 02:51 | [Pepe](https://trade.padre.gg/trade/solana/HcmKjHJPBkiv7wsUh7UGXUMHduVsmz5SaGuoWTPhpump) | FLOOR | failed: 7 wallets bought in the launch block (bundle); fir | $5.7k | 02:55 stop @ $4.5k | -23% (-0.0177 SOL) |
 | 02:11 | [der](https://trade.padre.gg/trade/solana/EhjFw3uP8jiB3iG8v8gdPDPDbRqp8HFPP38qsn1opump) | DIP40 | failed: 6 wallets bought in the launch block (bundle); fir | $13.1k | 02:15 stop @ $10.5k | -23% (-0.0179 SOL) |
 | 01:10 | [hold](https://trade.padre.gg/trade/solana/GLZHEBXcN7gzLcCE3zpEfr7jYUpDchhoMoa1fypPpump) | DIP40 | ok | $12.6k | 01:09 stop @ $10.1k | -23% (-0.0181 SOL) |
@@ -78,7 +79,7 @@ Lessons: 18:20 2 rug gaps on coins that failed the funding/launch check → only
 | 19:37 | [MOG](https://trade.padre.gg/trade/solana/BCt5kFF4kWBwBJq8gQwuHbKExBfWvqsoHn8mzCYcpump) | DIP40 | failed: ticker already ran 2x before (not OG) | $8.4k | 19:38 break-even stop @ $7.8k | -12% (-0.0089 SOL) |
 | 16:30 | [Nothing](https://trade.padre.gg/trade/solana/476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump) | DIP40 | failed: ticker already ran 2x before (not OG) | $13.2k | 16:30 stop @ $10.6k | -23% (-0.0181 SOL) |
 
-Lessons: 20:03 DIP40 lost 3 in a row → switched off for 2 hours
+Lessons: 20:03 DIP40 lost 3 in a row → switched off for 2 hours; 04:12 DIP40 lost 3 in a row → switched off for 2 hours
 
 ## D Setuh size, safe coins (0.5 SOL)
 
@@ -106,17 +107,16 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Pepe (final stretch, deep checks failed) – FLOOR
-- TRUNKS (final stretch, deep checks failed) – waiting (drawdown 60%)
-- Mogger (final stretch, deep checks failed) – dead pool
-- Nailong (final stretch, deep checks failed) – waiting (drawdown 94%)
-- Called (final stretch, deep checks ok) – dead pool
+- Called (final stretch, deep checks ok) – waiting (drawdown 61%)
 - RSA-2048 (final stretch, deep checks failed) – dead pool
-- MEGAJAW (final stretch, deep checks failed) – waiting (drawdown 60%)
-- LarpGPT (final stretch, deep checks failed) – waiting (drawdown 28%)
-- Mbio (final stretch, deep checks failed) – dead pool
+- MEGAJAW (final stretch, deep checks failed) – dead pool
+- LarpGPT (final stretch, deep checks failed) – waiting (drawdown 20%)
+- Mbio (final stretch, deep checks failed) – waiting (drawdown 40%)
 - Probelium (final stretch, deep checks failed) – dead pool
-- Naiwa (final stretch, deep checks failed) – dead pool
-- MEOW (final stretch, deep checks failed) – waiting (drawdown 27%)
+- Naiwa (final stretch, deep checks failed) – waiting (drawdown 70%)
+- MEOW (final stretch, deep checks failed) – dead pool
 - NET (final stretch, deep checks failed) – dead pool
-- Missiletoe (final stretch, deep checks failed) – waiting (drawdown 79%)
+- Missiletoe (final stretch, deep checks failed) – dead pool
+- SNIBBU (final stretch, deep checks failed) – DIP40
+- Wall (final stretch, deep checks failed) – waiting (drawdown 65%)
+- jit (final stretch, deep checks failed) – waiting (drawdown 62%)
