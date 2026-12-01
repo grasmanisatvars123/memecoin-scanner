@@ -330,7 +330,8 @@ def write_dashboard(state, pstate):
         closed = a["closed"]
         accounts.append({
             "name": n, "eur": round(e * eur, 2), "sol": round(e, 4),
-            "rules": (f"{R['size_sol']} SOL" if R.get("size_sol") else f"{R.get('size_pct') or 0:.0%}") + " · " + (
+            "rules": (f"{R['size_sol']} SOL" if R.get("size_sol") else f"{R.get('size_pct') or 0:.0%}") + " · "
+                     + ("migrated only, any checks · " if R.get("need_swap") else "") + (
                 "dip entries" if R.get("mode") == "dip" else
                 {"BREAKOUT": "volume breakout, trail", "WAIT10": "still up after 10 min, trail"}.get(R.get("entry"), "")
                 if R.get("mode") == "confirm" else "no hard flag, max 1 soft" if R.get("strict")
@@ -957,13 +958,15 @@ def main():
         feats = {**feats, "in_meta": bool(c["in_meta"]), "soft_n": len(soft)}
         # "good enough" tier: no hard flag and at most 1 soft flag
         tier_fails = hard + (soft if len(soft) > 1 else [])
-        if PAPER and rug_ok:
+        # migrated coins go to the paper bot even when checks fail: accounts H/I test them (grid search 2026-12-01)
+        if PAPER and (rug_ok or c["stage"].startswith("migrated")):
             pc = c
             if not (info or {}).get("mc_at_start"):
                 fresh = ds_mc([c["ca"]]).get(c["ca"])
                 if fresh:
                     pc = {**c, "mc": fresh}
-            paper.add_candidate(pstate, pc, info, tier_fails, notify, fmt, hard_fails=hard)
+            paper.add_candidate(pstate, pc, info, tier_fails if rug_ok else fails, notify, fmt, hard_fails=hard,
+                                rug_ok=rug_ok)
         record_coin(state, c, info or {}, feats, fails, rug_ok)
         counter[0] += 1
         state["stats"]["checked"] += 1

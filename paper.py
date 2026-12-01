@@ -48,6 +48,19 @@ ACCOUNTS = {  # 2026-11-30: owner wants MANY trades to learn which coins are goo
     "F Breakout entries": {"size_pct": 0.05, "max_open": 10, "mode": "confirm", "entry": "BREAKOUT", "strict": False,
                            "confirm": False, **EXITS, "stop": 0.12, "tp1": None, "tp2": None, "be_after": None,
                            "trail": 0.10, "trail_arm": 0.10},
+    # 2026-12-01 grid search on 305 coins' 1-min candles (picked on the earlier 60%, judged on the later 40%):
+    # coins still on the bonding curve lost with EVERY entry/exit tried (median -5% to -15% per trade), while coins
+    # already on PumpSwap (migrated) made money with most of them: buy at the check, stop -20%, trail 10% once +10%:
+    # +12% / +18% per trade in the two halves (n=77/40), median +1%. Most of those coins FAILED our RugCheck checks,
+    # so these accounts trade migrated coins whatever the checks say. Not proven yet: 2 days of data.
+    "H Migrated, buy at check": {"size_pct": 0.05, "max_open": 10, "mode": "now", "strict": False, "confirm": False,
+                                 "need_swap": True, "any_check": True, "no_learn": True, **EXITS,
+                                 "stop": 0.20, "tp1": None, "tp2": None, "be_after": None, "trail": 0.10,
+                                 "trail_arm": 0.10, "time_stop_min": 90},
+    "I Migrated, wait 10 min": {"size_pct": 0.05, "max_open": 10, "mode": "confirm", "entry": "WAIT10", "strict": False,
+                                "confirm": False, "need_swap": True, "any_check": True, "no_learn": True, **EXITS,
+                                "stop": 0.20, "tp1": None, "tp2": None, "be_after": None, "trail": 0.10,
+                                "trail_arm": 0.10, "time_stop_min": 60},
     "G Wait 10 min entries": {"size_pct": 0.05, "max_open": 10, "mode": "confirm", "entry": "WAIT10", "strict": False,
                               "confirm": False, **EXITS, "stop": 0.12, "tp1": None, "tp2": None, "be_after": None,
                               "trail": 0.10, "trail_arm": 0.10},
@@ -140,16 +153,20 @@ def allowed(R, deep_fails, hard_fails, c):
     return True
 
 
-def add_candidate(s, c, info, deep_fails, notify=None, fmt=None, hard_fails=None):
+def add_candidate(s, c, info, deep_fails, notify=None, fmt=None, hard_fails=None, rug_ok=True):
     """Called by the scanner for every coin that passed the live-price and RugCheck checks.
     'buy now' accounts enter right away; dip accounts put the coin on the watchlist."""
     if c["ca"] in s["watch"]:
         return
     w = {"name": c["name"], "stage": c["stage"], "since": time.time(), "mc0": c["mc"],
-         "deep_ok": not deep_fails, "deep_fails": deep_fails, "pool": None,
+         "deep_ok": not deep_fails, "deep_fails": deep_fails, "pool": None, "rug_ok": rug_ok,
          "dex": "pumpswap" if c["stage"].startswith("migrated") else "pump-fun"}
     bought = []
     for n, R in ACCOUNTS.items():
+        if not rug_ok and not R.get("any_check"):
+            continue
+        if R.get("need_swap") and not c["stage"].startswith("migrated"):
+            continue
         if R["mode"] == "now" and allowed(R, deep_fails, hard_fails or [], c) and not night_over_ts():
             if open_trade(s, n, c["ca"], w, "BUY NOW", c["mc"], int(time.time())):
                 bought.append(n)
@@ -331,7 +348,9 @@ def step(s, get, notify, fmt):
         wanting = [n for n, a in s["accounts"].items()
                    if ACCOUNTS[n]["mode"] in ("dip", "confirm") and len(a["open"]) < ACCOUNTS[n]["max_open"] and time.time() >= a["learn"]["paused_until"]
                    and not ((ACCOUNTS[n]["strict"] or a["learn"]["require_deep_checks"]) and not w["deep_ok"])
-                   and not any(t["ca"] == ca for t in a["open"] + a["closed"])]
+                   and not any(t["ca"] == ca for t in a["open"] + a["closed"])
+                   and (w.get("rug_ok", True) or ACCOUNTS[n].get("any_check"))
+                   and (not ACCOUNTS[n].get("need_swap") or w["stage"].startswith("migrated"))]
         if not wanting or time.time() - w.get("cs_t", 0) < 300:
             continue
         w["cs_t"] = time.time()
@@ -391,7 +410,8 @@ def close_trade(s, name, a, t, notify):
     t["pnl_pct"] = t["pnl_sol"] / t["cost"]
     t.pop("w", None)
     a["closed"].append(t)
-    learn(s, a, t)
+    if not ACCOUNTS.get(name, {}).get("no_learn"):  # H/I test one fixed rule: no auto-pauses
+        learn(s, a, t)
     notify(f"Paper SELL {t['name']} {t['pnl_pct']:+.0%} [{name}]",
            f"{t['setup']}: {' / '.join(e['why'] for e in t['exits'])}. {name} balance ~EUR {eq_sol(a, {}) * s['sol_eur']:.0f}",
            f"https://trade.padre.gg/trade/solana/{t['ca']}", low="trade")
@@ -438,8 +458,9 @@ def write_note(s, fmt):
                  + {"now": "buys at the check", "dip": "waits for DIP40 / FLOOR",
                     "confirm": {"BREAKOUT": "waits for a volume breakout", "WAIT10": "buys only if still up 10 min after the check"}
                     .get(R.get("entry"), "")}.get(R.get("mode"), "")
-                 + (", stop -12% then trail 10%" if R.get("trail") else "")
-                 + (", only coins with no hard flag and max 1 soft flag" if R.get("strict")
+                 + (f", stop -{R['stop']:.0%} then trail {R['trail']:.0%} once +{R['trail_arm']:.0%}" if R.get("trail") else "")
+                 + (", migrated (PumpSwap) coins only, whatever the checks say" if R.get("need_swap") else
+                    ", only coins with no hard flag and max 1 soft flag" if R.get("strict")
                     else ", only coins with no hard flag" + (" that fit the meta" if R.get("need_meta") else "")
                     if R.get("no_hard") else ", basic checks only"))
         wr = f"{w}/{len(a['closed'])} = {w / len(a['closed']):.0%}" if a["closed"] else "–"
