@@ -798,13 +798,13 @@ def _check_coin(c, PAPER):
     """All checks for one coin (runs in a worker thread; touches no shared state except API limits).
     Order = cheapest / most common fails first, so GeckoTerminal (the scarcest free API) is used only when needed."""
     info, fails = rug_checks(c)  # RugCheck, or Solana directly when RugCheck has no data yet
-    if info is None:
-        return {"c": c, "skip": True}
+    if info is None:  # RugCheck has no report yet (brand-new coin, < 20 holders) and Solana RPC blocks the fallback
+        return {"c": c, "skip": True, "why": "no RugCheck data yet"}
     if any(not is_soft(f) for f in fails):  # HARD fail on holders / insiders / authorities: skip GeckoTerminal
         return {"c": c, "info": info, "fails": fails, "rug_ok": False, "deep": [], "feats": {}}
     p_info, p_fails = price_check(c)
     if p_fails == ["no live price yet"]:
-        return {"c": c, "skip": True}
+        return {"c": c, "skip": True, "why": "no live price yet"}
     if p_info.get("live_mc"):
         c["mc"] = p_info["live_mc"]
     # For alerts a coin that already dumped fails. For paper trading a 35-80% pullback IS the setup,
@@ -938,8 +938,8 @@ def main():
         c = r["c"]
         rpc_busy = [x for x in r.get("hard") or [] if x.startswith("bundle check could not run")]
         if r.get("skip") or r["fails"] == ["no RugCheck report"] or (rpc_busy and rpc_busy == r.get("hard")):
-            why = "no live price yet" if r.get("skip") and "info" not in r else (
-                "no holder data yet" if r.get("skip") or r["fails"] == ["no RugCheck report"] else "bundle check RPC busy")
+            why = r.get("why") or ("no live price yet" if r.get("skip") and "info" not in r else (
+                "no holder data yet" if r.get("skip") or r["fails"] == ["no RugCheck report"] else "bundle check RPC busy"))
             skips[why] = skips.get(why, 0) + 1
             state["checked_at"][c["ca"]] = time.time() - 480  # data not ready yet: try again in ~2 min
             return
