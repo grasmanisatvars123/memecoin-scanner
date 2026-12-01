@@ -1,12 +1,12 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-12-01 02:19 UTC
+updated: 2026-12-01 02:52 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-12-01 02:19 UTC** · checked so far: 502 coins · passed: 15
+Last scan: **2026-12-01 02:52 UTC** · checked so far: 521 coins · passed: 15
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -30,20 +30,20 @@ Last scan: **2026-12-01 02:19 UTC** · checked so far: 502 coins · passed: 15
 
 | Reason | Coins |
 |---|---|
-| a holder has N% | 131 |
-| already dumped N% from its high in the last N min | 121 |
-| dev wallet has N+ transactions (serial launcher) | 113 |
-| bonded in N min (one-candle bundle launch) | 94 |
-| top N hold N% | 77 |
-| only N holders | 66 |
-| N insider-network wallets | 64 |
-| N wallets bought in the launch block (bundle) | 61 |
-| dev holds N% | 52 |
-| first buyers took N% of supply (snipe/bundle) | 42 |
+| a holder has N% | 141 |
+| already dumped N% from its high in the last N min | 122 |
+| dev wallet has N+ transactions (serial launcher) | 118 |
+| bonded in N min (one-candle bundle launch) | 95 |
+| top N hold N% | 84 |
+| only N holders | 70 |
+| N wallets bought in the launch block (bundle) | 66 |
+| N insider-network wallets | 66 |
+| dev holds N% | 57 |
+| first buyers took N% of supply (snipe/bundle) | 45 |
 | RugCheck danger: Single holder ownership | 27 |
 | RugCheck danger: Creator history of rugged tokens | 20 |
+| ticker already ran Nx before (not OG) | 20 |
 | RugCheck danger: Low Liquidity | 18 |
-| ticker already ran Nx before (not OG) | 17 |
 | RugCheck danger: Top N holders high ownership | 16 |
 
 Passed coins are also followed in [[Coin Tracker]]. Script: `05 Bot/memecoin_bt/scanner.py`.
