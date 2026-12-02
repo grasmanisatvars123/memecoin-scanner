@@ -238,6 +238,8 @@ def main(d):
     board = leaderboard(R)
     write_md(board, R)
     json.dump(board, open(os.path.join(HERE, "docs", "lab.json"), "w", encoding="utf-8"), separators=(",", ":"))
+    if os.environ.get("NTFY_TOPIC") and (time.gmtime().tm_hour == 4 or os.environ.get("FORCE_PING")):
+        morning_ping(board)
     print(f"lab: {added} new coins scored ({len(R['coins'])} kept), {nb_added} new launches ({len(R['newborn'])} kept)")
 
 
@@ -264,6 +266,40 @@ def leaderboard(R):
             "coins_traded": len(scored), "coins_forward": sum(c["t"] >= t_add for c in scored),
             "smart_wallets": sum(1 for w in R["wallets"].values() if w[1] >= SMART_MIN and w[0] / w[1] >= SMART_RATE),
             "rules": rows, "newborn": nb, "launches": len(R["newborn"])}
+
+
+def morning_ping(b):
+    """One phone message a day (~06:17 Riga): the lab's best forward rules and the paper accounts."""
+    import urllib.request
+    fw = [r for r in b["rules"] if r["forward"]["n"] >= 10]
+    lines = []
+    for r in fw[:3]:
+        f = r["forward"]
+        ok = f["n"] >= 100 and f["lo"] > 0 and (f["no_top3"] or 0) > 0
+        lines.append(f"{'PROVEN ' if ok else ''}{r['entry']} -> {r['exit']}: {f['mean']:+.1%}/trade, {f['n']} coins, "
+                     f"wins {f['win']:.0%}")
+    base = next((r for r in b["rules"] if r["id"] == "all+hold"), None)
+    if base and base["forward"]["n"]:
+        lines.append(f"Buy everything and hold: {base['forward']['mean']:+.1%}")
+    try:
+        S = json.load(open(os.path.join(HERE, "paper", "state.json"), encoding="utf-8"))
+        for n, a in S["accounts"].items():
+            c = a["closed"]
+            if c:
+                lines.append(f"Paper {n.split()[0]}: {len(c)} trades, {st.mean(t['pnl_pct'] for t in c):+.1%}/trade, "
+                             f"{sum(t['pnl_sol'] for t in c):+.3f} SOL")
+    except Exception as e:
+        print("paper summary error", repr(e))
+    if not fw:
+        lines.insert(0, f"Not enough new coins yet ({b['coins_forward']} since the rules froze).")
+    lines.append("Nothing is proven until a rule stays positive over 100+ new coins. Paper only.")
+    try:
+        req = urllib.request.Request(f"https://ntfy.sh/{os.environ['NTFY_TOPIC']}", data="\n".join(lines).encode("utf-8"),
+                                     headers={"Title": "Morning lab report", "Tags": "test_tube", "Priority": "default",
+                                              "Click": "https://grasmanisatvars123.github.io/memecoin-scanner/#lab"})
+        urllib.request.urlopen(req, timeout=20).read()
+    except Exception as e:
+        print("ntfy error", repr(e))
 
 
 def _p(x):
