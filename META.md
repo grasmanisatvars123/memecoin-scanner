@@ -1,13 +1,12 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-02 20:45 UTC · from 24 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-02 21:18 UTC · from 21 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **lucky** | LCASH🍀, LKY☘️ |
+| **cate** | $CAT, CATE |
 | **usoi** | USOI |
 | **claudia** | CLAUDIA |
-| **cate** | CATE |
 | **mihao** | mihao |
 | **catboy** | CatBoy |
 | **ansem** | ANSEM |
@@ -17,17 +16,17 @@ Updated 2026-12-02 20:45 UTC · from 24 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | USOI | USOI | $898.93M |
-| CATE | CATE | $20.35M |
-| ANSEM | ANSEM | $19.54M |
-| CLAUDIA | CLAUDIA | $13.37M |
-| JOB | JOB | $6.50M |
-| mihao | mihao | $4.43M |
-| CatBoy | CatBoy | $1.47M |
-| Jellykit | Jellykit | $562.2k |
-| JIMMY | JIMMY | $178.3k |
-| NOMORE | NO MORE NO | $122.0k |
-| LKY☘️ | Mr Lucky☘️ coin | $111.3k |
-| DELIA | DELIA | $100.2k |
+| CATE | CATE | $20.74M |
+| ANSEM | ANSEM | $19.24M |
+| CLAUDIA | CLAUDIA | $13.22M |
+| JOB | JOB | $6.01M |
+| mihao | mihao | $4.39M |
+| CatBoy | CatBoy | $1.87M |
+| Jellykit | Jellykit | $577.0k |
+| JIMMY | JIMMY | $185.7k |
+| fomo | FomoFamily | Offical Team | $80.0k |
 | sol | goku coin | $79.8k |
-| sol | batman | $75.9k |
-| BUFFETT | BUFFETT | $52.9k |
+| MrBeast | MrBeast | $79.1k |
+| TATO | tato | $77.8k |
+| TERMINUS | TERMINUSCOIN | $77.2k |
+| BUFFETT | BUFFETT | $54.3k |
