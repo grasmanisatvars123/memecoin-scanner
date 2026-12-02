@@ -22,6 +22,7 @@ from concurrent.futures import ThreadPoolExecutor, wait
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import paper  # noqa: E402
 import live  # noqa: E402  free Solana websocket feeds: launches, migrations, trades of held coins
+import newborn  # noqa: E402  newborn study: every launch's curve over 60 min + a sample followed trade by trade
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -389,6 +390,7 @@ def write_dashboard(state, pstate):
          "stats": {"checked": (state.get("stats") or {}).get("checked", 0), "alerts": len(state.get("alerts", [])),
                    "watching": len(WATCH), "reasons": reasons},
          "live": live.status() if LIVE[0] else None,
+         "newborn": newborn.status() if LIVE[0] else None,
          "accounts": accounts, "trades": trades[:40], "feed": state.get("feed", [])[-60:][::-1], "alerts": alerts,
          "meta": [{"word": w, "coins": syms[:6]} for w, syms in sorted(META.items(), key=lambda kv: -len(kv[1]))[:12]],
          "runners": [{"sym": v["sym"], "mc": v["mc"]} for v in sorted(RUNNERS.values(), key=lambda v: -v["mc"])[:10]]}
@@ -1001,6 +1003,8 @@ def main():
     last_p = [0.0]
     LIVE[0] = os.environ.get("LIVE", "1") == "1" and live.start()
     OBSERVE.update({k: {**v, "rx": 0.0} for k, v in (state.get("observe") or {}).items() if time.time() - v["t"] < 3600})
+    if LIVE[0]:
+        newborn.load()
     print(f"{now():%H:%M:%S} live feed: {'on' if LIVE[0] else 'off (pip install websockets)'}", flush=True)
     last_live = [0.0]
 
@@ -1013,6 +1017,10 @@ def main():
         try:
             obs = [ca for ca, o in sorted(OBSERVE.items(), key=lambda kv: -kv[1]["t"]) if time.time() - o["t"] < 3600]
             live.want((paper.live_mints(pstate) if PAPER else []) + obs)
+            try:
+                newborn.step()
+            except Exception as e:
+                print("newborn error", repr(e), flush=True)
             if PAPER and paper.live_step(pstate, live.trades_since, SOL_USD[0], notify):
                 paper.save(pstate)
         except Exception as e:
@@ -1108,8 +1116,13 @@ def main():
                 del OBSERVE[ca]
         state["observe"] = OBSERVE
 
-    def save_all():
+    def save_all(final=False):
         record_ticks()
+        if LIVE[0]:
+            try:
+                newborn.save(final)
+            except Exception as e:
+                print("newborn save error", repr(e), flush=True)
         try:
             write_dashboard(state, pstate if PAPER else None)
         except Exception as e:
@@ -1158,6 +1171,7 @@ def main():
             if LIVE[0]:
                 print(f"{now():%H:%M:%S} live: {live.status()} | SOL ${SOL_USD[0]:.0f} | migrated (live) {len(MIGRATED)}",
                       flush=True)
+                print(f"{now():%H:%M:%S} newborn: {newborn.status()}", flush=True)
             if skips:
                 print(f"{now():%H:%M:%S} not ready yet (retry in 2 min): " + ", ".join(f"{k} x{n}" for k, n in skips.items()), flush=True)
                 skips.clear()
@@ -1178,7 +1192,7 @@ def main():
         pstep()
     ex.shutdown(wait=False, cancel_futures=True)
     pstep(force=True)
-    save_all()
+    save_all(final=True)
     print(f"{now():%H:%M:%S} run done: {counter[0]} coins checked", flush=True)
     # Don't wait for still-running coin checks (a launch trace can take minutes): everything is saved already,
     # so exit now and let the next run start on time.

@@ -213,7 +213,7 @@ function render(d) {
   const feed = d.feed || [];
   const lv = d.live;
   $("checksN").textContent = `${(d.stats || {}).checked || 0} checked in total` + (lv
-    ? ` · live feed: ${lv.launches_per_min}/min launches, ${lv.migrations} migrations, ${lv.following} coins followed, ~${lv.lag_s ?? "?"} s behind`
+    ? ` · live feed: ${lv.launches_per_min}/min launches, ${lv.migrations} migrations, ${lv.following} coins followed, ~${lv.lag_s ?? "?"} s behind` + (d.newborn ? ` · newborn study: ${d.newborn.births} launches logged, ${d.newborn.following} followed now (${d.newborn.kept_now} still alive)` : "")
     : " · live feed off");
   $("feedList").innerHTML = feed.map(f => {
     const chip = f.verdict === "pass" ? `<span class="chip c-pass">pass</span>` : `<span class="chip c-fail">fail</span>`;

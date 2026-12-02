@@ -44,6 +44,16 @@ jobs:
         continue-on-error: true
         run: pip install "websockets>=15,<18"
 
+      # Newborn study (newborn.py): launches still waiting for their 60-min snapshot carry over to the next run.
+      - name: Restore newborn queue
+        if: ${{ !inputs.test_message }}
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: cache/
+          key: newborn-${{ github.run_id }}
+          restore-keys: newborn-
+
       - name: Test notification
         if: ${{ inputs.test_message }}
         env:
@@ -73,6 +83,14 @@ jobs:
           path: ticks/
           retention-days: 90
           if-no-files-found: ignore
+
+      - name: Save newborn queue
+        if: ${{ always() && !inputs.test_message }}
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: cache/
+          key: newborn-${{ github.run_id }}
 
       - name: Save state and alerts
         if: ${{ always() && !inputs.test_message }}
