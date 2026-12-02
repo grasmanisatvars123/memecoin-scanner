@@ -19,7 +19,7 @@ huge numbers when the curve is not SOL-quoted): analyse ratios to the 10 s snaps
 
 Coins still waiting for snapshots when a run ends are carried to the next run in cache/ (actions/cache).
 """
-import base64, hashlib, json, os, struct, threading, time, urllib.request
+import base64, concurrent.futures, hashlib, json, os, struct, threading, time, urllib.request
 
 import live
 
@@ -35,7 +35,6 @@ BORN = {}      # mint -> {"sym","name","ts","slot","creator","rx","dev_sol","sna
 FOL = {}       # mint -> {"since","kept","rx","buyers":set,"last","n"}
 DONE = set()   # mints whose follow ended (never followed twice)
 STATS = {"births": 0, "followed": 0, "kept": 0, "rows": 0, "snaps": 0, "snap_calls": 0, "snap_err": 0, "written": 0}
-_last_snap = [0.0]
 NB_LOCK = threading.RLock()  # newborn runs in its own thread (the scanner's main loop pauses for many seconds)
 
 
@@ -144,10 +143,8 @@ def _write(m, evs):
     STATS["rows"] += len(rows)
 
 
-def _snapshots(now):
-    if now - _last_snap[0] < 5:
-        return
-    _last_snap[0] = now
+def _due(now):
+    """Coins with a snapshot due, the earliest snapshots first (a 10 s snapshot cannot wait, a 60 min one can)."""
     due = []
     for m, b in BORN.items():
         age = now - b["ts"]
@@ -157,31 +154,53 @@ def _snapshots(now):
             if age > s + 240:  # too late to count as this snapshot (run gap)
                 b["snaps"][str(s)] = None
                 continue
-            due.append(m)
+            due.append((s, m))
             break
-    for i in range(0, min(len(due), 300), 100):
-        batch = due[i:i + 100]
-        for m in batch:
-            BORN[m].setdefault("pda", curve_pda(m))
-        STATS["snap_calls"] += 1
-        r = _rpc("getMultipleAccounts", [[BORN[m]["pda"] for m in batch], {"encoding": "base64"}])
-        if not r:
+    due.sort()
+    due = [m for _, m in due[:300]]
+    for m in due:
+        BORN[m].setdefault("pda", curve_pda(m))
+    return due
+
+
+def _snapshots():
+    """One pass: read the due curves (up to 3 parallel calls of 100, about 3 s each) outside the lock."""
+    with NB_LOCK:
+        due = _due(time.time())
+        pdas = [BORN[m]["pda"] for m in due]
+    batches = [(due[i:i + 100], pdas[i:i + 100]) for i in range(0, len(due), 100)]
+    if not batches:
+        return
+
+    def call(bp):
+        r = _rpc("getMultipleAccounts", [bp[1], {"encoding": "base64"}])
+        return bp[0], r, time.time()
+    with concurrent.futures.ThreadPoolExecutor(3) as ex:
+        res = list(ex.map(call, batches))
+    with NB_LOCK:
+        STATS["snap_calls"] += len(batches)
+        for batch, r, t in res:
+            if r:
+                _assign(batch, r, t)
+
+
+def _assign(batch, r, t):
+    for m, acc in zip(batch, r.get("value") or []):
+        b = BORN.get(m)
+        if b is None:
             continue
-        t = time.time()
-        for m, acc in zip(batch, r.get("value") or []):
-            b = BORN[m]
-            age = t - b["ts"]
-            # the earliest missing snapshot if we are still close to its time, else the latest one reached
-            s = next((x for x in SNAPS if str(x) not in b["snaps"] and x <= age <= x + max(15, 0.3 * x)),
-                     max(x for x in SNAPS if x <= age))
-            try:
-                b["snaps"][str(s)] = [round(age)] + decode_curve(acc["data"][0]) if acc else [round(age), None, None, None]
-                STATS["snaps"] += 1
-            except Exception:
-                b["snaps"][str(s)] = [round(age), None, None, None]
-            for x in SNAPS:  # snapshots skipped in between (late call) stay empty
-                if x < s and str(x) not in b["snaps"]:
-                    b["snaps"][str(x)] = None
+        age = t - b["ts"]
+        # the earliest missing snapshot if we are still close to its time, else the latest one reached
+        s = next((x for x in SNAPS if str(x) not in b["snaps"] and x <= age <= x + max(15, 0.3 * x)),
+                 max(x for x in SNAPS if x <= age))
+        try:
+            b["snaps"][str(s)] = [round(age)] + decode_curve(acc["data"][0]) if acc else [round(age), None, None, None]
+            STATS["snaps"] += 1
+        except Exception:
+            b["snaps"][str(s)] = [round(age), None, None, None]
+        for x in SNAPS:  # snapshots skipped in between (late call) stay empty
+            if x < s and str(x) not in b["snaps"]:
+                b["snaps"][str(x)] = None
 
 
 def _flush(now, final=False):
@@ -203,21 +222,24 @@ def step():
     with NB_LOCK:
         _intake(now)
         _follow(now)
-        _snapshots(now)
         _flush(now)
 
 
 def start():
-    """Run step() every second in a background thread (first cloud run: called from the main loop, it missed half
-    of the launches and most 10 s snapshots while the loop waited on slow checks)."""
-    def run():
-        while True:
-            try:
-                step()
-            except Exception as e:
-                print("newborn error", repr(e), flush=True)
-            time.sleep(1)
-    threading.Thread(target=run, daemon=True, name="newborn").start()
+    """Two background threads: following (every 0.5 s) and curve snapshots (every 2 s). First cloud run: called from
+    the main loop, it missed half of the launches. Second: one thread, the 3 s snapshot calls held the follow loop,
+    so following started ~6 s after birth and the 10 s snapshot landed at 15-55 s."""
+    def loop(fn, pause, name):
+        def run():
+            while True:
+                try:
+                    fn()
+                except Exception as e:
+                    print(f"newborn {name} error", repr(e), flush=True)
+                time.sleep(pause)
+        threading.Thread(target=run, daemon=True, name=f"newborn-{name}").start()
+    loop(step, 0.5, "follow")
+    loop(_snapshots, 2, "snaps")
 
 
 def save(final=False):
