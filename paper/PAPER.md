@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-02 16:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-02 17:14 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -26,20 +26,6 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 ## Watching for entries
 
-- R.I.P-Buffett (migrated, deep checks failed) – not checked yet
-- FAIL (migrated, deep checks failed) – not checked yet
-- Unity (final stretch, deep checks failed) – not checked yet
-- Grok AI (migrated, deep checks failed) – not checked yet
-- SQUIDCAT (migrated, deep checks failed) – not checked yet
-- JACKET (migrated, deep checks failed) – not checked yet
-- pumpv2 (final stretch, deep checks failed) – not checked yet
-- PETRYK (final stretch, deep checks failed) – not checked yet
-- KI (migrated, deep checks failed) – not checked yet
-- AICOIN (migrated, deep checks failed) – not checked yet
-- 𝕏mas (final stretch, deep checks failed) – not checked yet
-- RIP-BUFFETT (final stretch, deep checks failed) – not checked yet
-- MrBeast (migrated, deep checks failed) – not checked yet
-- NIGGER (final stretch, deep checks failed) – not checked yet
 - 2027 (final stretch, deep checks failed) – not checked yet
 - RUNNERSCLUB (final stretch, deep checks failed) – not checked yet
 - 12/05 (migrated, deep checks failed) – not checked yet
@@ -80,3 +66,25 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 - PRESS (migrated, deep checks failed) – not checked yet
 - Theo (migrated, deep checks failed) – not checked yet
 - PVE (final stretch, deep checks failed) – not checked yet
+- circlejerk (final stretch, deep checks failed) – not checked yet
+- ishoespeed (migrated, deep checks failed) – not checked yet
+- JOB (migrated, deep checks failed) – not checked yet
+- Melaniamas (final stretch, deep checks failed) – not checked yet
+- WP (final stretch, deep checks failed) – not checked yet
+- Warren (migrated, deep checks failed) – not checked yet
+- ONE (final stretch, deep checks failed) – not checked yet
+- HEYCLAUDIA (migrated, deep checks failed) – not checked yet
+- Area51kitty (final stretch, deep checks failed) – not checked yet
+- SADCAT (migrated, deep checks failed) – not checked yet
+- Xwrapped (final stretch, deep checks ok) – not checked yet
+- Rockstar (migrated, deep checks failed) – not checked yet
+- pup (migrated, deep checks failed) – not checked yet
+- Claude AI (migrated, deep checks failed) – not checked yet
+- MARIKA (final stretch, deep checks failed) – not checked yet
+- qINU (migrated, deep checks failed) – not checked yet
+- KAERU (migrated, deep checks failed) – not checked yet
+- MOSS (final stretch, deep checks failed) – not checked yet
+- BUFFETT (migrated, deep checks failed) – not checked yet
+- BTC 3.0 (final stretch, deep checks failed) – not checked yet
+- meme (final stretch, deep checks failed) – not checked yet
+- CI (migrated, deep checks failed) – not checked yet
