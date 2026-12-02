@@ -84,6 +84,44 @@ def new_account():
                       "loss_streak": 0, "lessons": []}}
 
 
+# 2026-12-02: PumpSwap pools quoted in another token (RUGRIOT, PUMP, GMEx, AMZNx). The live feed read their reserves
+# as SOL (GTECH "+9349%" in H and J). These paper trades are voided once: money back, not counted in any result.
+VOID_CAS = {"71CoU7PbaTVvgznGCdyN7CBmneM6JUVoVodpehMUc1QD", "6EvkkC3nhgq2ncb784X8n7nNvgZZh81ovhcMcjm3pump",
+            "BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump", "EnvgNkJwKFY2FGXsQmyA9RHYdUynAseJRRqnBT3Mpump"}
+
+
+def void_bad_trades(s):
+    if s.get("void_fix_1"):
+        return
+    for a in list(s.get("accounts", {}).values()) + list(s.get("archive", {}).values()):
+        for lst in ("open", "closed"):
+            for t in [t for t in a[lst] if t["ca"] in VOID_CAS]:
+                a[lst].remove(t)
+                if a.get("cash_sol") is not None:
+                    a["cash_sol"] += t["cost"] - t["proceeds"]
+                t["void"] = "PumpSwap pool not quoted in SOL: the live prices were wrong"
+                a.setdefault("void", []).append(t)
+    # The fake win also inflated the balance, so later trades were sized on money that never existed. Replay every
+    # trade of the hit accounts in entry order at its real size (size_pct of the real balance), same % result.
+    for name, a in s.get("accounts", {}).items():
+        R = ACCOUNTS.get(name, {})
+        if not a.get("void") or not R.get("size_pct") or s.get("start_sol") is None:
+            continue
+        eq = s["start_sol"]
+        for t in sorted(a["closed"], key=lambda t: t["entry_ts"]):
+            k = eq * R["size_pct"] / t["cost"] if t["cost"] else 0
+            t["cost"], t["qty"], t["proceeds"] = t["cost"] * k, t["qty"] * k, t["proceeds"] * k
+            t["pnl_sol"] = t["proceeds"] - t["cost"]
+            eq += t["pnl_sol"]
+        for t in a["open"]:
+            k = eq * R["size_pct"] / t["cost"] if t["cost"] else 0
+            t["cost"], t["qty"], t["proceeds"] = t["cost"] * k, t["qty"] * k, t["proceeds"] * k
+        a["cash_sol"] = eq - sum(t["cost"] - t["proceeds"] for t in a["open"])
+        a["equity_log"] = []
+        a["replayed"] = "2026-12-02: sizes replayed after voiding the non-SOL pool trades"
+    s["void_fix_1"] = True
+
+
 def load():
     s = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
     if "accounts" not in s:  # first version had one account: it becomes "A Baseline"
@@ -107,6 +145,7 @@ def load():
             s.setdefault("archive", {})[name] = old
     for name in ACCOUNTS:
         s["accounts"].setdefault(name, new_account())
+    void_bad_trades(s)
     for a in s["accounts"].values():  # trades saved by the first version
         for t in a["open"] + a["closed"]:
             t.setdefault("qty", t.get("qty_sol_at_entry", 0))
@@ -442,14 +481,10 @@ def live_step(s, trades_since, sol_usd, notify):
             pool = t.get("live_pool") or ((t.get("w") or {}).get("pool") if (t.get("w") or {}).get("dex") == "pumpswap" else None)
             for e in trades_since(t["ca"], max(t.get("live_ts", 0), t["entry_ts"])):
                 mc = e["mc_sol"] * sol_usd
-                if e["dex"] == "pumpswap":
-                    if pool and e["pool"] != pool:
-                        continue  # another pool in the same transaction (a routed swap)
-                    if not pool:  # first PumpSwap trade: accept the pool only if its price is plausible
-                        ref = t.get("now_mc") or t["entry_mc"]
-                        if not 0.5 * ref <= mc <= 2 * ref:
-                            continue
-                        pool = t["live_pool"] = e["pool"]
+                if e["dex"] == "pumpswap" and (not pool or e["pool"] != pool):
+                    # only DexScreener's SOL-quoted PumpSwap pair. Never guess: GTECH's pool was quoted in RUGRIOT,
+                    # its reserves read as SOL gave a fake +9349% (2026-12-02). Without a known pool: candles only.
+                    continue
                 t["live_ts"], t["now_mc"] = e["ts"], mc
                 lab = f"{datetime.fromtimestamp(e['ts'], timezone.utc):%H:%M:%S}"
                 if mc <= t["stop_mc"]:

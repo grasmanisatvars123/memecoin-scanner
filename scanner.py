@@ -240,6 +240,8 @@ def candidates():
         data = get("https://api.dexscreener.com/tokens/v1/solana/" + ",".join(cas[i:i + 30])) or []
         for p in data:
             ca = p["baseToken"]["address"]
+            if p.get("dexId") == "pumpswap" and (p.get("quoteToken") or {}).get("symbol") != "SOL":
+                continue  # PumpSwap pool priced in another token (RUGRIOT, PUMP...): not a normal migration (2026-12-02)
             pairs.setdefault(ca, []).append((p.get("dexId"), p.get("pairAddress")))
             mc = float(p.get("marketCap") or p.get("fdv") or 0)
             if (p.get("quoteToken") or {}).get("symbol") == "SOL" and float(p.get("priceNative") or 0) > 0:
@@ -276,7 +278,7 @@ def candidates():
             mc = float(a.get("market_cap_usd") or a.get("fdv_usd") or 0)
             age = age_min(a["pool_created_at"])
             ca = p["relationships"]["base_token"]["data"]["id"].split("_", 1)[1]
-            if mc >= RULES["mig_mc_min"] and age <= RULES["mig_age_max_min"]:
+            if mc >= RULES["mig_mc_min"] and age <= RULES["mig_age_max_min"] and a["name"].endswith(" / SOL"):
                 out[ca] = {"ca": ca, "name": a["name"].split(" / ")[0], "mc": mc, "age": age, "stage": "migrated (trending)",
                            "pools": [("pumpswap", a["address"])]}
     for p in trending:
