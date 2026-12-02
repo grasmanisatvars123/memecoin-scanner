@@ -2,20 +2,20 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-02 06:27 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-02 07:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **A All checks, buy now** | 5% per trade, buys at the check, only coins with no hard flag and max 1 soft flag | **EUR 84.26** (1.298 SOL) | 12 | 0/12 = 0% | 0 |
-| **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 31.22** (0.481 SOL) | 118 | 17/118 = 14% | 0 |
+| **A All checks, buy now** | 5% per trade, buys at the check, only coins with no hard flag and max 1 soft flag | **EUR 87.11** (1.342 SOL) | 13 | 1/13 = 8% | 0 |
+| **B RugCheck only, buy now** | 5% per trade, buys at the check, basic checks only | **EUR 32.24** (0.497 SOL) | 119 | 18/119 = 15% | 1 |
 | **C Dip entries** | 5% per trade, waits for DIP40 / FLOOR, basic checks only | **EUR 85.38** (1.316 SOL) | 21 | 2/21 = 10% | 0 |
 | **E Meta riders** | 5% per trade, buys at the check, only coins with no hard flag that fit the meta | **EUR 99.61** (1.535 SOL) | 2 | 1/2 = 50% | 0 |
 | **D Bigger size, safe coins (15%)** | 15% per trade, buys at the check, only coins with no hard flag | **EUR 73.17** (1.127 SOL) | 12 | 1/12 = 8% | 0 |
 | **F Breakout entries** | 5% per trade, waits for a volume breakout, stop -12% then trail 10% once +10%, basic checks only | **EUR 96.07** (1.480 SOL) | 8 | 2/8 = 25% | 0 |
 | **G Wait 10 min entries** | 5% per trade, buys only if still up 10 min after the check, stop -12% then trail 10% once +10%, basic checks only | **EUR 92.24** (1.421 SOL) | 12 | 1/12 = 8% | 0 |
-| **H Migrated, buy at check** | 5% per trade, buys at the check, stop -20% then trail 10% once +10%, migrated (PumpSwap) coins only, whatever the checks say | **EUR 34.42** (0.530 SOL) | 87 | 19/87 = 22% | 1 |
-| **I Migrated, wait 10 min** | 5% per trade, buys only if still up 10 min after the check, stop -20% then trail 10% once +10%, migrated (PumpSwap) coins only, whatever the checks say | **EUR 77.04** (1.187 SOL) | 45 | 11/45 = 24% | 1 |
-| **J Migrated + own X profile** | 5% per trade, buys at the check, stop -20% then trail 10% once +10%, only coins whose pump.fun metadata links their own X profile, migrated (PumpSwap) coins only, whatever the checks say | **EUR 99.25** (1.529 SOL) | 23 | 9/23 = 39% | 0 |
+| **H Migrated, buy at check** | 5% per trade, buys at the check, stop -20% then trail 10% once +10%, migrated (PumpSwap) coins only, whatever the checks say | **EUR 32.75** (0.505 SOL) | 89 | 20/89 = 22% | 2 |
+| **I Migrated, wait 10 min** | 5% per trade, buys only if still up 10 min after the check, stop -20% then trail 10% once +10%, migrated (PumpSwap) coins only, whatever the checks say | **EUR 75.85** (1.169 SOL) | 47 | 11/47 = 23% | 2 |
+| **J Migrated + own X profile** | 5% per trade, buys at the check, stop -20% then trail 10% once +10%, only coins whose pump.fun metadata links their own X profile, migrated (PumpSwap) coins only, whatever the checks say | **EUR 94.47** (1.456 SOL) | 24 | 9/24 = 38% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -23,6 +23,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 06:44 | [Goonberg](https://trade.padre.gg/trade/solana/DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump) | BUY NOW | ok | $9.3k | 06:49:29 50% out at +50% (live) @ $14.0k; 06:51:15 target 2x (live) @ $18.6k | +67% (+0.0439 SOL) |
 | 06:18 | [PIMP](https://trade.padre.gg/trade/solana/ANzBTCwwmyDovDKZfbMvPzpYHyUbLWK8sCAnbKQVpump) | BUY NOW | ok | $14.7k | 06:23 break-even stop @ $14.3k | -7% (-0.0047 SOL) |
 | 00:18 | [OWB](https://trade.padre.gg/trade/solana/Diozcz68PC8wuE7xQ3QvNBYPrgngFtphXdCCvHw2pump) | BUY NOW | ok | $9.2k | 00:20 gap through stop @ $7.6k | -21% (-0.0141 SOL) |
 | 21:00 | [Rip Alfred](https://trade.padre.gg/trade/solana/3A5e21bvjuaj67QP4mBHxzxcvJQKVuY3jDyAVQuw1TtA) | BUY NOW | ok | $4.7k | 21:11 stop @ $3.6k | -26% (-0.0172 SOL) |
@@ -42,6 +43,8 @@ Lessons: 01:08 BUY NOW lost 3 in a row → switched off for 2 hours; 05:17 BUY N
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 06:44 | [R.I.P-Buffett](https://trade.padre.gg/trade/solana/CpQajA65UFmpWqqxdnEM12xUebDuxUxo4kGXSx1Npump) | BUY NOW | failed: bundle/first-buyer wallets still hold 9% (Terminal | $4.6k | – | open |
+| 06:44 | [Goonberg](https://trade.padre.gg/trade/solana/DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump) | BUY NOW | ok | $9.3k | 06:49:29 50% out at +50% (live) @ $14.0k; 06:51:15 target 2x (live) @ $18.6k | +67% (+0.0161 SOL) |
 | 05:08 | [TheManager](https://trade.padre.gg/trade/solana/3qPX1JoPmDXvTkfJhGcREDkkLrKKbffwMUS7S4m4pump) | BUY NOW | failed: already dumped 50% from its high in the last 15 mi | $4.5k | 05:21:57 50% out at +50% (live) @ $6.7k; 06:08:46 time stop 60 min (live) @ $5.4k | +29% (+0.0072 SOL) |
 | 05:40 | [PUMPCHAN](https://trade.padre.gg/trade/solana/EwwBruKafZWTkWk3fDzn59Umr9ftFqLYj7NStZP1pump) | BUY NOW | failed: RugCheck danger: Creator history of rugged tokens; | $9.6k | 05:41 gap through stop @ $3.9k | -62% (-0.0154 SOL) |
 | 05:40 | [NESSUS](https://trade.padre.gg/trade/solana/B2vRyNudWmDKxTkXPopCjysmWBt4t8x9jLh8PLkjpump) | BUY NOW | failed: 10 wallets bought in the launch block (bundle) | $4.5k | 05:41:12 break-even stop (live) @ $4.1k | -13% (-0.0032 SOL) |
@@ -257,7 +260,10 @@ Lessons: 17:50 WAIT10 lost 3 in a row → switched off for 2 hours; 21:45 WAIT10
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 06:51 | [VIDA](https://trade.padre.gg/trade/solana/K2G3dBx7yaYgTHsXVUrxN8zhF6mrnbpMiBna5m3pump) | BUY NOW | failed: RugCheck danger: Top 10 holders high ownership; Ru | $3.54M | – | open |
 | 05:51 | [OTF](https://trade.padre.gg/trade/solana/LYQQaLrnReXWe5eWPb6VoVBFDXE6ipcciEF3LuGpump) | BUY NOW | failed: bonded in 0 min (one-candle bundle launch) | $127.17M | – | open |
+| 06:51 | [RAWR](https://trade.padre.gg/trade/solana/5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump) | BUY NOW | failed: a holder has 8.1%; top 10 hold 52%; 13 insider-net | $60.6k | 06:52:41 trailing stop (live) @ $62.6k | +0% (+0.0001 SOL) |
+| 06:38 | [BUFFETT](https://trade.padre.gg/trade/solana/8ugjHvBrTLvKsaaQiNWC7U92BkoJiEKKFwNcCNYEpump) | BUY NOW | failed: bonded in 0 min (one-candle bundle launch) | $37.8k | 06:53:09 gap through stop (live) @ $1.6k | -96% (-0.0256 SOL) |
 | 06:01 | [NAIWA](https://trade.padre.gg/trade/solana/547vDzvKbEemKgR6fAzPpy7SJa5boDEeQgV7yNX1pump) | BUY NOW | failed: 9 insider-network wallets | $35.5k | 06:01:12 gap through stop (live) @ $23.9k | -35% (-0.0094 SOL) |
 | 05:47 | [GTA6 Coin](https://trade.padre.gg/trade/solana/HYvTA7wD9deqGpGxcwBU6EQ5di4SMZLP1G7Wv9jzpump) | BUY NOW | failed: dev holds 11.5%; a holder has 6.8%; top 10 hold 45 | $33.1k | 05:55:27 trailing stop (live) @ $37.6k | +11% (+0.0028 SOL) |
 | 05:34 | [CAN](https://trade.padre.gg/trade/solana/Ar3n9AukJDU46XXXXwFShJnVeVerZqRzNEKpbZ3Spump) | BUY NOW | failed: a holder has 9.8%; top 10 hold 61%; 9 insider-netw | $44.8k | 05:36:57 trailing stop (live) @ $51.4k | +12% (+0.0033 SOL) |
@@ -352,7 +358,10 @@ Lessons: none yet
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 06:03 | [OTF](https://trade.padre.gg/trade/solana/LYQQaLrnReXWe5eWPb6VoVBFDXE6ipcciEF3LuGpump) | WAIT10 | failed: bonded in 0 min (one-candle bundle launch) | $128.15M | – | open |
+| 07:04 | [VIDA](https://trade.padre.gg/trade/solana/K2G3dBx7yaYgTHsXVUrxN8zhF6mrnbpMiBna5m3pump) | WAIT10 | failed: RugCheck danger: Top 10 holders high ownership; Ru | $5.18M | – | open |
+| 07:04 | [RAWR](https://trade.padre.gg/trade/solana/5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump) | WAIT10 | failed: a holder has 8.1%; top 10 hold 52%; 13 insider-net | $72.7k | – | open |
+| 06:03 | [OTF](https://trade.padre.gg/trade/solana/LYQQaLrnReXWe5eWPb6VoVBFDXE6ipcciEF3LuGpump) | WAIT10 | failed: bonded in 0 min (one-candle bundle launch) | $128.15M | 06:57:48 time stop 60 min (live) @ $123.58M | -6% (-0.0036 SOL) |
+| 06:51 | [BUFFETT](https://trade.padre.gg/trade/solana/8ugjHvBrTLvKsaaQiNWC7U92BkoJiEKKFwNcCNYEpump) | WAIT10 | failed: bonded in 0 min (one-candle bundle launch) | $44.2k | 06:44:01 stop (live) @ $34.3k | -24% (-0.0144 SOL) |
 | 06:03 | [GTA6 Coin](https://trade.padre.gg/trade/solana/HYvTA7wD9deqGpGxcwBU6EQ5di4SMZLP1G7Wv9jzpump) | WAIT10 | failed: dev holds 11.5%; a holder has 6.8%; top 10 hold 45 | $86.7k | 06:09:25 gap through stop (live) @ $37.5k | -58% (-0.0355 SOL) |
 | 05:40 | [WCENTS](https://trade.padre.gg/trade/solana/BHbunvHezkpydEpuUoaTnq43SCCqxihjbTgpx8Twpump) | WAIT10 | failed: 7 insider-network wallets | $37.9k | 05:49 gap through stop @ $38.4k | -1% (-0.0007 SOL) |
 | 05:44 | [CAN](https://trade.padre.gg/trade/solana/Ar3n9AukJDU46XXXXwFShJnVeVerZqRzNEKpbZ3Spump) | WAIT10 | failed: a holder has 9.8%; top 10 hold 61%; 9 insider-netw | $58.6k | 05:48:34 trailing stop (live) @ $63.9k | +6% (+0.0039 SOL) |
@@ -405,6 +414,7 @@ Lessons: none yet
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 06:38 | [BUFFETT](https://trade.padre.gg/trade/solana/8ugjHvBrTLvKsaaQiNWC7U92BkoJiEKKFwNcCNYEpump) | BUY NOW | failed: bonded in 0 min (one-candle bundle launch) | $37.8k | 06:53:09 gap through stop (live) @ $1.6k | -96% (-0.0735 SOL) |
 | 05:47 | [GTA6 Coin](https://trade.padre.gg/trade/solana/HYvTA7wD9deqGpGxcwBU6EQ5di4SMZLP1G7Wv9jzpump) | BUY NOW | failed: dev holds 11.5%; a holder has 6.8%; top 10 hold 45 | $33.1k | 05:55:27 trailing stop (live) @ $37.6k | +11% (+0.0084 SOL) |
 | 05:34 | [CAN](https://trade.padre.gg/trade/solana/Ar3n9AukJDU46XXXXwFShJnVeVerZqRzNEKpbZ3Spump) | BUY NOW | failed: a holder has 9.8%; top 10 hold 61%; 9 insider-netw | $44.8k | 05:36:57 trailing stop (live) @ $51.4k | +12% (+0.0096 SOL) |
 | 05:34 | [BUFFETT](https://trade.padre.gg/trade/solana/BdcHNrT8txZis1QyGpsdWtWhusqrxw1YGaR8cWLYpump) | BUY NOW | failed: RugCheck danger: Single holder ownership; a holder | $48.2k | 05:36:10 gap through stop (live) @ $1.7k | -97% (-0.0769 SOL) |
@@ -438,12 +448,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Anthropic (migrated, deep checks failed) – dead pool
-- TheManager (final stretch, deep checks failed) – waiting (drawdown 46%)
-- jdvanish (migrated, deep checks failed) – waiting (drawdown 12%)
-- SOCIAL (final stretch, deep checks failed) – dead pool
-- BUFFETT (migrated, deep checks failed) – waiting (drawdown 0%)
-- WCENTS (migrated, deep checks failed) – waiting (drawdown 1%)
 - Appix0 (migrated, deep checks failed) – waiting (drawdown 0%)
 - CAN (migrated, deep checks failed) – waiting (drawdown 36%)
 - BUFFETT (migrated, deep checks failed) – dead pool
@@ -451,11 +455,18 @@ Lessons: none yet
 - PUMPCHAN (final stretch, deep checks failed) – dead pool
 - GTA6 Coin (migrated, deep checks failed) – waiting (drawdown 1%)
 - OTF (migrated, deep checks failed) – dead pool
-- HOLD (final stretch, deep checks failed) – waiting (drawdown 48%)
-- NAIWA (migrated, deep checks failed) – waiting (drawdown 43%)
-- HODL (final stretch, deep checks failed) – waiting (drawdown 46%)
+- HOLD (final stretch, deep checks failed) – waiting (drawdown 71%)
+- NAIWA (migrated, deep checks failed) – waiting (drawdown 73%)
+- HODL (final stretch, deep checks failed) – waiting (drawdown 64%)
 - DREW (final stretch, deep checks failed) – dead pool
-- CAN (final stretch, deep checks failed) – waiting (drawdown 0%)
+- CAN (final stretch, deep checks failed) – waiting (drawdown 45%)
 - ponk (final stretch, deep checks failed) – dead pool
 - CURL (final stretch, deep checks failed) – waiting (drawdown 66%)
-- PIMP (final stretch, deep checks ok) – waiting (drawdown 30%)
+- PIMP (final stretch, deep checks ok) – waiting (drawdown 19%)
+- Archer (final stretch, deep checks failed) – dead pool
+- BUFFETT (migrated, deep checks failed) – waiting (drawdown 3%)
+- DAYBREAK (final stretch, deep checks failed) – waiting (drawdown 80%)
+- Goonberg (final stretch, deep checks ok) – waiting (drawdown 8%)
+- R.I.P-Buffett (final stretch, deep checks failed) – waiting (drawdown 16%)
+- RAWR (migrated, deep checks failed) – waiting (drawdown 22%)
+- VIDA (migrated, deep checks failed) – waiting (drawdown 0%)
