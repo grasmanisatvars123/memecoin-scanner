@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-02 15:49 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-02 16:17 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -26,11 +26,6 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 ## Watching for entries
 
-- SLOP (migrated, deep checks failed) – dead pool
-- SALT (final stretch, deep checks failed) – waiting (drawdown 8%)
-- Moon (migrated, deep checks failed) – dead pool
-- CHARITY (final stretch, deep checks failed) – waiting (drawdown 70%)
-- GALCREMIE (final stretch, deep checks ok) – waiting (drawdown 9%)
 - Trumpism (migrated, deep checks failed) – too few candles
 - 4M (migrated, deep checks failed) – waiting (drawdown 34%)
 - RSI (migrated, deep checks failed) – DIP40
@@ -53,3 +48,28 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 - NIGGER (final stretch, deep checks failed) – not checked yet
 - 2027 (final stretch, deep checks failed) – not checked yet
 - RUNNERSCLUB (final stretch, deep checks failed) – not checked yet
+- 12/05 (migrated, deep checks failed) – not checked yet
+- RIP-BUFFETT (final stretch, deep checks failed) – not checked yet
+- SPAY (final stretch, deep checks failed) – not checked yet
+- RIP-BUFFETT (final stretch, deep checks failed) – not checked yet
+- GYATT (migrated, deep checks failed) – not checked yet
+- BadBunny (migrated, deep checks failed) – not checked yet
+- MAPLE (final stretch, deep checks failed) – not checked yet
+- CHINUP (migrated, deep checks failed) – not checked yet
+- RIP-BUFFETT (final stretch, deep checks failed) – not checked yet
+- GYATT (final stretch, deep checks failed) – not checked yet
+- G (migrated, deep checks failed) – not checked yet
+- GYATT (final stretch, deep checks failed) – not checked yet
+- Radcat (final stretch, deep checks failed) – not checked yet
+- FAIL (final stretch, deep checks failed) – not checked yet
+- Warren (migrated, deep checks failed) – not checked yet
+- KAZUNON (migrated, deep checks failed) – not checked yet
+- fomo (migrated, deep checks failed) – not checked yet
+- MEME (final stretch, deep checks failed) – not checked yet
+- BULLCEMBER (migrated, deep checks failed) – not checked yet
+- BUFFETT (final stretch, deep checks failed) – not checked yet
+- BLACKOUT (migrated, deep checks failed) – not checked yet
+- KINDNESS (migrated, deep checks failed) – not checked yet
+- SPEEDY (migrated, deep checks failed) – not checked yet
+- S1s (migrated, deep checks failed) – not checked yet
+- SPD-01 (migrated, deep checks failed) – not checked yet
