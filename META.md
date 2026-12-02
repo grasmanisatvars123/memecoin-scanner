@@ -1,10 +1,10 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-02 15:05 UTC · from 17 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-02 15:49 UTC · from 19 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **gotf** | GOTF |
+| **buffett** | BUFFETT, R.I.P-Buffett |
 | **claudia** | CLAUDIA |
 | **cate** | CATE |
 | **mihao** | mihao |
@@ -16,18 +16,18 @@ Updated 2026-12-02 15:05 UTC · from 17 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| GOTF | GOTF | $459.30M |
-| TROLL | TROLL | $23.00M |
-| CATE | CATE | $20.98M |
-| ANSEM | ANSEM | $19.60M |
-| CLAUDIA | CLAUDIA | $13.38M |
-| mihao | mihao | $4.98M |
-| JOB | JOB | $3.92M |
-| CatBoy | CatBoy | $2.14M |
-| Jellykit | Jellykit | $822.0k |
-| DELIA | DELIA | $132.7k |
-| INFINITE | INFINITE | $108.5k |
-| BUFDAQ | BUFDAQ | $99.6k |
-| PJ.2.1 | PERIJOVE | $77.3k |
-| BAG | BAG | $45.3k |
-| BUFFETT | BUFFETT | $39.7k |
+| TROLL | TROLL | $22.90M |
+| CATE | CATE | $20.92M |
+| ANSEM | ANSEM | $19.30M |
+| CLAUDIA | CLAUDIA | $13.45M |
+| mihao | mihao | $4.79M |
+| JOB | JOB | $3.83M |
+| CatBoy | CatBoy | $2.28M |
+| Jellykit | Jellykit | $602.8k |
+| JIMMY | JIMMY | $201.3k |
+| DELIA | DELIA | $134.7k |
+| INFINITE | INFINITE | $124.1k |
+| R.I.P-Buffett | Warren Buffett Legacy | $63.8k |
+| 4M | BUILDING | $55.9k |
+| BUFFETT | BUFFETT | $47.6k |
+| RSI | Retarded Super Inu | $46.2k |
