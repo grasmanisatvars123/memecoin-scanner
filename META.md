@@ -1,40 +1,40 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-02 08:45 UTC · from 26 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-02 09:18 UTC · from 24 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **vida** | VIDA |
-| **warren** | Warren |
+| **warren** | Warren, warren  |
 | **currency** | Warren |
-| **united** | USAR |
-| **reserve** | USAR |
 | **usar** | USAR |
-| **states** | USAR |
 | **asset** | USAR |
+| **united** | USAR |
+| **states** | USAR |
+| **reserve** | USAR |
+| **vida** | VIDA |
+| **usff** | USFF |
 | **claudia** | CLAUDIA |
 | **cate** | CATE |
 | **mihao** | mihao |
 | **troll** | TROLL |
 | **ansem** | ANSEM |
-| **project** |  |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| VIDA | VIDA | $495.83M |
-| USAR | United States Asset Reserve | $101.89M |
-| TROLL | TROLL | $22.89M |
-| CATE | CATE | $21.88M |
-| ANSEM | ANSEM | $18.25M |
-| CLAUDIA | CLAUDIA | $14.87M |
-| VIDA | PROJECT VIDA | $6.68M |
-| Warren | Warren Currency | $5.05M |
-| mihao | mihao | $4.88M |
-| JOB | JOB | $3.11M |
-| Pois | Pois | $899.2k |
-| PUMPCHAN | PUMPCHAN | $784.3k |
-| INFINITE | INFINITE | $199.7k |
-| Warren | Warren Currency | $165.7k |
-| HANS | HANS | $138.5k |
+| VIDA | VIDA | $776.07M |
+| USAR | United States Asset Reserve | $101.22M |
+| USFF | USFF | $34.62M |
+| TROLL | TROLL | $22.81M |
+| CATE | CATE | $21.87M |
+| ANSEM | ANSEM | $19.18M |
+| CLAUDIA | CLAUDIA | $15.13M |
+| Warren | Warren Currency | $5.60M |
+| mihao | mihao | $4.87M |
+| JOB | JOB | $2.93M |
+| Pois | Pois | $891.9k |
+| PUMPCHAN | PUMPCHAN | $781.0k |
+| INFINITE | INFINITE | $192.1k |
+| BUFFETT | Warren Buffett | $139.6k |
+| DELIA | DELIA | $138.8k |
