@@ -1,33 +1,32 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-02 06:51 UTC · from 23 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-02 07:31 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **warren** | WCENTS, Warren |
-| **currency** | Warren |
+| **vida** | VIDA |
 | **claudia** | CLAUDIA |
 | **cate** | CATE |
 | **mihao** | mihao |
-| **baton** | baton |
 | **troll** | TROLL |
+| **project** |  |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| OTF | OTF | $126.33M |
-| TROLL | TROLL | $22.55M |
-| CATE | CATE | $20.84M |
-| CLAUDIA | CLAUDIA | $14.61M |
-| baton | baton | $5.02M |
-| Warren | Warren Currency | $4.80M |
-| mihao | mihao | $4.71M |
-| JOB | JOB | $3.56M |
-| PUMPCHAN | PUMPCHAN | $990.2k |
-| Pois | Pois | $835.9k |
-| INFINITE | INFINITE | $171.4k |
-| DELIA | DELIA | $140.6k |
-| HANS | HANS | $136.7k |
+| VIDA | VIDA | $493.23M |
+| OTF | OTF | $125.66M |
+| TROLL | TROLL | $22.38M |
+| CATE | CATE | $21.08M |
+| CLAUDIA | CLAUDIA | $14.32M |
+| VIDA | PROJECT VIDA | $5.70M |
+| mihao | mihao | $4.77M |
+| JOB | JOB | $3.48M |
+| PUMPCHAN | PUMPCHAN | $907.1k |
+| INFINITE | INFINITE | $185.6k |
+| HANS | HANS | $136.6k |
+| DELIA | DELIA | $124.2k |
 | Lone | Loneliness | $99.1k |
-| BUFFETT | BUFFETT | $91.4k |
+| BUFFETT | BUFFETT | $93.5k |
+| RAWR | Emo Trump | $60.8k |
