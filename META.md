@@ -1,18 +1,16 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-02 00:23 UTC · from 38 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-02 00:48 UTC · from 36 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **buffett** | BUFFET, BUFFETT, BUFFETTCOIN, GOAT |
-| **buffet** | BUFFET, BUFFETT, BUFFETTCOIN, GOAT |
+| **buffett** | BUFFETT, BUFFETTCOIN, GOAT, R.I.P-Buffett, RIPBUFFETT |
+| **warren** | R.I.P-Buffett, RIPBUFFETT, Warren |
 | **states** | USAR, USOI |
 | **united** | USAR, USOI |
-| **buffettcoin** | BUFFETT, BUFFETTCOIN |
-| **warren** | BUFFET, Warren |
 | **cate** | $CAT, CATE |
-| **index** | USOI |
 | **usoi** | USOI |
+| **index** | USOI |
 | **project** | VIDA |
 | **vida** | VIDA |
 | **asset** | USAR |
@@ -31,17 +29,17 @@ Updated 2026-12-02 00:23 UTC · from 38 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | VIDA | PROJECT VIDA | $327.99M |
-| ABR | ABR | $104.73M |
-| TROLL | TROLL | $24.35M |
-| CATE | CATE | $20.19M |
+| ABR | ABR | $105.18M |
+| TROLL | TROLL | $24.28M |
+| CATE | CATE | $20.07M |
 | USOI | United States Oil Index | $15.02M |
-| CLAUDIA | CLAUDIA | $12.44M |
 | USAR | United States Asset Reserve | $12.31M |
-| Warren | Warren Currency | $5.88M |
-| baton | baton | $5.23M |
-| mihao | mihao | $4.79M |
-| VIDA | PROJECT VIDA | $4.65M |
-| JOB | JOB | $3.24M |
-| PUMPCHAN | PUMPCHAN | $1.25M |
-| SICLA | SICLA | $1.12M |
-| DCTY | DCTY | $940.9k |
+| CLAUDIA | CLAUDIA | $12.14M |
+| Warren | Warren Currency | $6.28M |
+| baton | baton | $5.35M |
+| VIDA | PROJECT VIDA | $5.05M |
+| mihao | mihao | $4.57M |
+| JOB | JOB | $3.43M |
+| PUMPCHAN | PUMPCHAN | $1.21M |
+| SICLA | SICLA | $1.14M |
+| DCTY | DCTY | $917.9k |
