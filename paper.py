@@ -90,10 +90,17 @@ ACCOUNTS = {
     "K Stop -50%, out at +60%": {"size_pct": 0.05, "max_open": 10, "mode": "live15", "strict": False,
                                  "confirm": False, "any_check": True, "all_coins": True, "no_learn": True, **EXITS,
                                  "stop": 0.50, "tp1": None, "tp2": 0.60, "be_after": None, "time_stop_min": 55},
-    "L Out when buyers dry up": {"size_pct": 0.05, "max_open": 10, "mode": "live15", "strict": False,
-                                 "confirm": False, "any_check": True, "all_coins": True, "no_learn": True, **EXITS,
-                                 "stop": 0.50, "tp1": None, "tp2": None, "be_after": None, "time_stop_min": 55,
-                                 "buyers_exit": {"w": 60, "k": 8}},
+    # L stopped 2026-12-02 22:30 UTC after 60 live trades: -20% per trade, 15% wins (the buyers exit fired before
+    # any pump). Its test slot goes to M.
+    # M (2026-12-02 night study, 177 checked coins with every trade): K's exit, but only buy when the first 15 s
+    # after the check show net SOL flowing IN and 5+ different buyers. K itself did +8% on the study coins but -16%
+    # on the 42 newer ones (and -20% live): its edge was luck. With this filter: +10% (n=41) on the study coins and
+    # +5% (n=16) on the newer ones while unfiltered lost 16%. Chosen after seeing both halves, so only a forward
+    # test on new coins counts. K stays as the unfiltered control (same exit, same coins).
+    "M K + money flowing in": {"size_pct": 0.05, "max_open": 10, "mode": "live15", "strict": False,
+                               "confirm": False, "any_check": True, "all_coins": True, "no_learn": True, **EXITS,
+                               "stop": 0.50, "tp1": None, "tp2": 0.60, "be_after": None, "time_stop_min": 55,
+                               "flow_filter": {"net_sol_min": 0.0, "buyers_min": 5}},
 }
 ALL_COINS = any(R.get("all_coins") for R in ACCOUNTS.values())  # scanner sends every checked coin, not only passes
 
@@ -509,12 +516,21 @@ def _live_entries(s, trades_since, sol_usd, notify):
                 del s["pending"][ca]
             continue
         del s["pending"][ca]
+        # money flow between the check and the entry (what a watcher sees in those 15 s)
+        pre = [e for e in trades_since(ca, p["t0"] - 1) if e["ts"] < ev["ts"]
+               and (e["dex"] == "pump-fun" or (pool and e["pool"] == pool))]
+        flow = {"net_sol": round(sum(e["sol"] if e["buy"] else -e["sol"] for e in pre), 3),
+                "buyers": len({e["user"] for e in pre if e["buy"]}), "trades": len(pre)}
         bought = []
         for n in p["accts"]:
+            F = ACCOUNTS.get(n, {}).get("flow_filter")
+            if F and (flow["net_sol"] < F["net_sol_min"] or flow["buyers"] < F["buyers_min"]):
+                continue
             if n in ACCOUNTS and n in s["accounts"]:
                 t = open_trade(s, n, ca, w, "LIVE +15s", ev["mc_sol"] * sol_usd, ev["ts"])
                 if t:
                     t["live_ts"] = ev["ts"]
+                    t["flow15"] = flow
                     bought.append(n)
         if bought:
             notify(f"Paper BUY {w['name']} (15 s after check)", f"Accounts: {', '.join(bought)}",
