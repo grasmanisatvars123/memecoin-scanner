@@ -77,7 +77,25 @@ STOPPED_2026_12_02 = {  # 2026-11-30: owner wants MANY trades to learn which coi
 # 1 h after the check the median coin is -67%, only 16% are up, 6% are 2x+, 33% are -80% or worse, and no check or
 # feature (stage, MC, holders, socials, meta) picked the risers. The checks only cut rugs (dead 10% vs 49%).
 # load() moves the old accounts to the archive. New tests start here once there is a new idea worth testing.
-ACCOUNTS = {}
+ACCOUNTS = {
+    # 2026-12-02 tick study (107 checked coins, every trade recorded, ~3 h): entry = first trade 15 s after the check
+    # (click delay), exit 10 s after the signal, 3% costs. Holding 55 min: -2% mean, median -44%. Two exits did best
+    # among 46 tried (so expect some luck in these numbers):
+    #  K: stop -50%, all out at +60%: +4.7% per trade, median +3%, 51% wins, still +0.2% without the 5 best coins,
+    #     5 of 6 runs not negative. Steady small wins.
+    #  L: out when fewer than 8 different wallets bought in the last 60 s (momentum gone), stop -50%: +14.8% per
+    #     trade but -5% without the 3 best coins, median -4%: lives on rare runners.
+    # Forward test on new coins with fake money. Every checked coin, whatever the checks say. Paper fees here
+    # (curve fee + 1.5% slippage each way) are higher than the study's 3%, so a real edge has to beat that too.
+    "K Stop -50%, out at +60%": {"size_pct": 0.05, "max_open": 10, "mode": "live15", "strict": False,
+                                 "confirm": False, "any_check": True, "all_coins": True, "no_learn": True, **EXITS,
+                                 "stop": 0.50, "tp1": None, "tp2": 0.60, "be_after": None, "time_stop_min": 55},
+    "L Out when buyers dry up": {"size_pct": 0.05, "max_open": 10, "mode": "live15", "strict": False,
+                                 "confirm": False, "any_check": True, "all_coins": True, "no_learn": True, **EXITS,
+                                 "stop": 0.50, "tp1": None, "tp2": None, "be_after": None, "time_stop_min": 55,
+                                 "buyers_exit": {"w": 60, "k": 8}},
+}
+ALL_COINS = any(R.get("all_coins") for R in ACCOUNTS.values())  # scanner sends every checked coin, not only passes
 
 
 def now():
@@ -228,6 +246,9 @@ def add_candidate(s, c, info, deep_fails, notify=None, fmt=None, hard_fails=None
         if R["mode"] == "now" and allowed(R, deep_fails, hard_fails or [], c) and not night_over_ts():
             if open_trade(s, n, c["ca"], w, "BUY NOW", c["mc"], int(time.time())):
                 bought.append(n)
+        elif R["mode"] == "live15" and allowed(R, deep_fails, hard_fails or [], c) and not night_over_ts():
+            pend = s.setdefault("pending", {}).setdefault(c["ca"], {"t0": int(time.time()), "w": w, "accts": []})
+            pend["accts"].append(n)
     if bought and notify:
         notify(f"Paper BUY {c['name']} (at check)", f"{fmt(c['mc'])} MC. Accounts: {', '.join(bought)}. "
                f"Checks: {'all passed' if not deep_fails else '; '.join(deep_fails)[:70]}"
@@ -381,7 +402,7 @@ def step(s, get, notify, fmt, between=None):
                     sell(a, t, part, t["entry_mc"] * (1 + R["tp1"]), f"{R['tp1_part']:.0%} out at +{R['tp1']:.0%}", lab)
                     t["tp1_done"], t["stop_mc"] = True, t["entry_mc"]
                 elif R["tp2"] and h >= t["entry_mc"] * (1 + R["tp2"]):
-                    sell(a, t, t["left"], t["entry_mc"] * (1 + R["tp2"]), "target 2x", lab)
+                    sell(a, t, t["left"], t["entry_mc"] * (1 + R["tp2"]), f"target +{R['tp2']:.0%}", lab)
                 elif ts - t["entry_ts"] >= R["time_stop_min"] * 60:
                     sell(a, t, t["left"], c, f"time stop {R['time_stop_min']} min", lab)
                 elif R["be_after"] and h >= t["entry_mc"] * (1 + R["be_after"]) and t["stop_mc"] < t["entry_mc"]:
@@ -470,9 +491,34 @@ def step(s, get, notify, fmt, between=None):
 
 
 def live_mints(s):
-    """Coins the live trade feed should follow: every open paper trade, newest first."""
+    """Coins the live trade feed should follow: coins waiting for a live entry, then every open paper trade, newest first."""
     ts = sorted(((t["entry_ts"], t["ca"]) for a in s["accounts"].values() for t in a["open"]), reverse=True)
-    return [ca for _, ca in ts]
+    return list(s.get("pending") or {}) + [ca for _, ca in ts]
+
+
+def _live_entries(s, trades_since, sol_usd, notify):
+    """live15 accounts: buy at the first live trade 15 s after the check (the owner's click delay), at that trade's
+    price. No trade within 3 min -> no entry."""
+    for ca, p in list((s.get("pending") or {}).items()):
+        w = p["w"]
+        pool = w.get("pool") if w.get("dex") == "pumpswap" else None
+        ev = next((e for e in trades_since(ca, p["t0"] + 14)
+                   if e["dex"] == "pump-fun" or (pool and e["pool"] == pool)), None)
+        if ev is None:
+            if time.time() - p["t0"] > 180:
+                del s["pending"][ca]
+            continue
+        del s["pending"][ca]
+        bought = []
+        for n in p["accts"]:
+            if n in ACCOUNTS and n in s["accounts"]:
+                t = open_trade(s, n, ca, w, "LIVE +15s", ev["mc_sol"] * sol_usd, ev["ts"])
+                if t:
+                    t["live_ts"] = ev["ts"]
+                    bought.append(n)
+        if bought:
+            notify(f"Paper BUY {w['name']} (15 s after check)", f"Accounts: {', '.join(bought)}",
+                   f"https://trade.padre.gg/trade/solana/{ca}", low="trade")
 
 
 def live_step(s, trades_since, sol_usd, notify):
@@ -480,6 +526,7 @@ def live_step(s, trades_since, sol_usd, notify):
     Candle minutes the live feed already covered are skipped by step(). Returns how many trades were closed."""
     if not sol_usd:
         return 0
+    _live_entries(s, trades_since, sol_usd, notify)
     closed = 0
     for name, a in s["accounts"].items():
         R = ACCOUNTS.get(name, {**EXITS})
@@ -504,7 +551,10 @@ def live_step(s, trades_since, sol_usd, notify):
                     sell(a, t, part, t["entry_mc"] * (1 + R["tp1"]), f"{R['tp1_part']:.0%} out at +{R['tp1']:.0%} (live)", lab)
                     t["tp1_done"], t["stop_mc"] = True, t["entry_mc"]
                 elif R["tp2"] and mc >= t["entry_mc"] * (1 + R["tp2"]):
-                    sell(a, t, t["left"], t["entry_mc"] * (1 + R["tp2"]), "target 2x (live)", lab)
+                    sell(a, t, t["left"], t["entry_mc"] * (1 + R["tp2"]), f"target +{R['tp2']:.0%} (live)", lab)
+                elif R.get("buyers_exit") and _buyers_gone(t, e, R["buyers_exit"]):
+                    sell(a, t, t["left"], mc * (1 - P["slip"]), f"buyers dried up (<{R['buyers_exit']['k']} in "
+                         f"{R['buyers_exit']['w']} s, live)", lab)
                 elif e["ts"] - t["entry_ts"] >= R["time_stop_min"] * 60:
                     sell(a, t, t["left"], mc * (1 - P["slip"]), f"time stop {R['time_stop_min']} min (live)", lab)
                 elif R["be_after"] and mc >= t["entry_mc"] * (1 + R["be_after"]) and t["stop_mc"] < t["entry_mc"]:
@@ -523,11 +573,21 @@ def live_step(s, trades_since, sol_usd, notify):
     return closed
 
 
+def _buyers_gone(t, e, B):
+    """True once the trade is older than the window and fewer than k different wallets bought in the last w seconds."""
+    bw = t.setdefault("bw", [])
+    if e["buy"]:
+        bw.append([e["ts"], e["user"]])
+    bw[:] = [x for x in bw if e["ts"] - x[0] <= B["w"]]
+    return e["ts"] - t["entry_ts"] > B["w"] and len({x[1] for x in bw}) < B["k"]
+
+
 def close_trade(s, name, a, t, notify):
     a["open"].remove(t)
     t["pnl_sol"] = t["proceeds"] - t["cost"]
     t["pnl_pct"] = t["pnl_sol"] / t["cost"]
     t.pop("w", None)
+    t.pop("bw", None)
     a["closed"].append(t)
     if not ACCOUNTS.get(name, {}).get("no_learn"):  # H/I test one fixed rule: no auto-pauses
         learn(s, a, t)

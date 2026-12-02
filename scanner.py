@@ -1058,7 +1058,7 @@ def main():
         # "good enough" tier: no hard flag and at most 1 soft flag
         tier_fails = hard + (soft if len(soft) > 1 else [])
         # migrated coins go to the paper bot even when checks fail: accounts H/I test them (grid search 2026-12-01)
-        if PAPER and (rug_ok or c["stage"].startswith("migrated")):
+        if PAPER and (rug_ok or c["stage"].startswith("migrated") or paper.ALL_COINS):
             pc = {**c, "x_kind": feats.get("x_kind", "")}  # account J: own X profile in the metadata
             if not (info or {}).get("mc_at_start"):
                 fresh = ds_mc([c["ca"]]).get(c["ca"])
