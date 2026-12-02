@@ -88,7 +88,7 @@ h2 small{font:400 12px var(--mono);letter-spacing:0;text-transform:none}
     <div class="status"><span id="ago">loading…</span><span class="dot" id="dot"></span></div>
   </div>
   <div class="wrap"><nav>
-    <a href="#accounts">Accounts</a><a href="#open">Open</a><a href="#trades">Trades</a>
+    <a href="#accounts">Accounts</a><a href="#open">Open</a><a href="#trades">Trades</a><a href="#lab">Lab</a>
     <a href="#checks">Live checks</a><a href="#alerts">Alerts</a><a href="#meta">Meta</a><a href="#why">Why coins fail</a>
   </nav></div>
 </header>
@@ -109,6 +109,11 @@ h2 small{font:400 12px var(--mono);letter-spacing:0;text-transform:none}
   <section id="trades">
     <h2>Closed trades <small id="tradesN"></small></h2>
     <div class="card" id="tradeList"></div>
+  </section>
+
+  <section id="lab">
+    <h2>Strategy lab <small id="labN">rules scored on coins they never saw</small></h2>
+    <div class="card" id="labList"><div class="empty">Loading…</div></div>
   </section>
 
   <section id="checks">
@@ -251,8 +256,34 @@ function render(d) {
     || empty("No data yet.");
 }
 
+async function loadLab() {
+  const srcs = [SRC[0].replace("dashboard.json", "lab.json"), "lab.json"];
+  for (const u of srcs) {
+    try {
+      const r = await fetch(u + (u.startsWith("http") ? "?t=" + Math.floor(Date.now() / 600000) : ""), {cache: "no-store"});
+      if (!r.ok) continue;
+      const b = await r.json();
+      const p = v => v == null ? "–" : `<span class="${cls(v)}">${pct(v * 100, 1)}</span>`;
+      $("labN").textContent = `${b.coins_forward} new coins since the rules froze · updated ${b.updated}`;
+      const fw = b.rules.filter(x => x.forward.n >= 10);
+      const show = (fw.length ? fw : b.rules.slice().sort((x, y) => (y.all.mean ?? -9) - (x.all.mean ?? -9))).slice(0, 8);
+      const base = b.rules.find(x => x.id === "all+hold");
+      const row = x => { const s = fw.length ? x.forward : x.all;
+        return `<div class="row"><div class="t" style="white-space:normal">${esc(x.entry)} → ${esc(x.exit)}</div><div class="r">${p(s.mean)}</div>
+          <div class="d num">${s.n} coins · median ${p(s.median)} · wins ${s.n ? (s.win * 100).toFixed(0) + "%" : "–"} · without top 3 ${p(s.no_top3)} · low ${p(s.lo)}</div></div>`; };
+      $("labList").innerHTML = `<div class="empty" style="text-align:left">${fw.length ? "Forward results (coins after the rules froze)." : "Not enough new coins yet: showing all-time (includes the coins the rules were picked on, so too rosy)."} A rule counts only when its low stays above 0 over 100+ coins. Paper only.</div>`
+        + show.map(row).join("") + (base ? `<div class="d dim" style="padding-top:8px">Buy every coin and hold: ${p((fw.length ? base.forward : base.all).mean)}</div>` : "")
+        + (b.newborn || []).map(x => { const s = fw.length ? x.forward : x.all; return `<div class="row"><div class="t" style="white-space:normal">New launch: ${esc(x.entry)}</div><div class="r">${p(s.mean)}</div><div class="d num">${s.n} launches · wins ${s.n ? (s.win * 100).toFixed(0) + "%" : "–"}</div></div>`; }).join("");
+      return;
+    } catch (e) {}
+  }
+  $("labList").innerHTML = empty("The lab's first results show up after its next run.");
+}
+
 load();
+loadLab();
 setInterval(load, 60000);
+setInterval(loadLab, 600000);
 setInterval(() => { if (last) { $("ago").textContent = "updated " + ago(last.updated); } }, 15000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
 </script>

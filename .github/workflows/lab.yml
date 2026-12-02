@@ -1,0 +1,76 @@
+# Strategy lab (lab.py): every 2 hours, downloads the tick data of the scan runs from the last 14 hours and scores
+# ~45 frozen paper rules on every coin whose hour of trades is complete. Paper only: nothing is bought.
+# Per-coin results live in the Actions cache (too big for git); the leaderboard goes to lab/LAB.md and docs/lab.json.
+name: Strategy lab
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: strategy-lab
+  cancel-in-progress: false
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore lab results
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: lab/results.json
+          key: lab-results-${{ github.run_id }}
+          restore-keys: lab-results-
+
+      - name: Download recent tick data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          since=$(date -u -d '14 hours ago' +%FT%TZ)
+          gh run list -R "$GITHUB_REPOSITORY" -w scan.yml -s completed -L 60 --json databaseId,createdAt \
+            --jq ".[] | select(.createdAt > \"$since\") | .databaseId" > runs.txt
+          wc -l < runs.txt
+          while read id; do
+            gh run download "$id" -R "$GITHUB_REPOSITORY" -n "ticks-$id" -D "dl/$id" 2>/dev/null || true
+          done < runs.txt
+          du -sh dl || true
+
+      - name: Score
+        run: python lab.py dl
+
+      - name: Save lab results
+        if: always()
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: lab/results.json
+          key: lab-results-${{ github.run_id }}
+
+      - name: Commit leaderboard
+        run: |
+          git config user.name "memecoin-scanner"
+          git config user.email "memecoin-scanner@users.noreply.github.com"
+          git add lab/LAB.md docs/lab.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "lab $(date -u +%F' '%H:%M)"
+          for i in 1 2 3 4; do
+            git pull -q --rebase -X theirs || git rebase --abort
+            git push -q && exit 0
+            sleep 7
+          done
+          exit 1

@@ -90,7 +90,7 @@ ACCOUNTS = {
     "K Stop -50%, out at +60%": {"size_pct": 0.05, "max_open": 10, "mode": "live15", "strict": False,
                                  "confirm": False, "any_check": True, "all_coins": True, "no_learn": True, **EXITS,
                                  "stop": 0.50, "tp1": None, "tp2": 0.60, "be_after": None, "time_stop_min": 55},
-    # L stopped 2026-12-02 22:30 UTC after 60 live trades: -20% per trade, 15% wins (the buyers exit fired before
+    # L stopped 2026-12-02 21:50 UTC after 60 live trades: -20% per trade, 15% wins (the buyers exit fired before
     # any pump). Its test slot goes to M.
     # M (2026-12-02 night study, 177 checked coins with every trade): K's exit, but only buy when the first 15 s
     # after the check show net SOL flowing IN and 5+ different buyers. K itself did +8% on the study coins but -16%
