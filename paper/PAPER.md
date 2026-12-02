@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-02 16:17 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-02 16:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -26,12 +26,6 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 ## Watching for entries
 
-- Trumpism (migrated, deep checks failed) – too few candles
-- 4M (migrated, deep checks failed) – waiting (drawdown 34%)
-- RSI (migrated, deep checks failed) – DIP40
-- PAWS (final stretch, deep checks failed) – waiting (drawdown 51%)
-- DD (migrated, deep checks failed) – waiting (drawdown 15%)
-- MEMELIFT (migrated, deep checks failed) – dead pool
 - R.I.P-Buffett (migrated, deep checks failed) – not checked yet
 - FAIL (migrated, deep checks failed) – not checked yet
 - Unity (final stretch, deep checks failed) – not checked yet
@@ -73,3 +67,16 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 - SPEEDY (migrated, deep checks failed) – not checked yet
 - S1s (migrated, deep checks failed) – not checked yet
 - SPD-01 (migrated, deep checks failed) – not checked yet
+- BALUN (final stretch, deep checks failed) – not checked yet
+- sansan (final stretch, deep checks failed) – not checked yet
+- BALUN (final stretch, deep checks ok) – not checked yet
+- slopanion (final stretch, deep checks failed) – not checked yet
+- DWS (final stretch, deep checks failed) – not checked yet
+- BUFFETT (migrated, deep checks failed) – not checked yet
+- Buffet (migrated, deep checks failed) – not checked yet
+- Buffett (migrated, deep checks failed) – not checked yet
+- GRASS (migrated, deep checks failed) – not checked yet
+- VIBESTACK (migrated, deep checks failed) – not checked yet
+- PRESS (migrated, deep checks failed) – not checked yet
+- Theo (migrated, deep checks failed) – not checked yet
+- PVE (final stretch, deep checks failed) – not checked yet
