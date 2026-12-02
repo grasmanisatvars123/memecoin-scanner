@@ -1,22 +1,20 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-02 04:47 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-02 05:23 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **buffett** | BUFFET, BUFFETT, BUFFETTCOIN, R.I.P-Buffett, RIP.BUFFETT |
-| **buffet** | BUFFET, BUFFETT, BUFFETTCOIN, R.I.P-Buffett, RIP.BUFFETT |
-| **warren** | BBWARREN, R.I.P-Buffett, RIP.BUFFETT |
-| **buffettcoin** | BUFFET, BUFFETTCOIN |
+| **buffet** | BUFFET, BUFFETT, BUFFETTCOIN |
+| **buffett** | BUFFETT, BUFFETTCOIN |
 | **asset** | USAR |
-| **reserve** | USAR |
 | **states** | USAR |
-| **united** | USAR |
+| **reserve** | USAR |
 | **usar** | USAR |
+| **united** | USAR |
+| **gotf** | GOTF |
 | **claudia** | CLAUDIA |
 | **cate** | CATE |
 | **mihao** | mihao |
-| **pumpchan** | PUMPCHAN |
 | **baton** | baton |
 | **troll** | TROLL |
 | **dcty** | DCTY |
@@ -25,18 +23,18 @@ Updated 2026-12-02 04:47 UTC · from 29 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| TROLL | TROLL | $22.68M |
-| CATE | CATE | $21.03M |
-| CLAUDIA | CLAUDIA | $15.09M |
-| baton | baton | $5.04M |
-| mihao | mihao | $4.81M |
-| JOB | JOB | $3.73M |
+| TROLL | TROLL | $22.89M |
+| CATE | CATE | $21.57M |
+| CLAUDIA | CLAUDIA | $15.37M |
+| baton | baton | $5.01M |
+| mihao | mihao | $4.74M |
+| JOB | JOB | $3.39M |
 | USAR | United States Asset Reserve | $3.16M |
+| GOTF | GOTF | $3.01M |
 | ABR | ABR | $2.99M |
-| DCTY | DCTY | $1.10M |
-| PUMPCHAN | PUMPCHAN | $1.00M |
-| Pois | Pois | $845.9k |
-| R.I.P-Buffett | Warren Buffett Legacy | $624.4k |
-| BUFFET | Warren Buffet | $218.9k |
-| INFINITE | INFINITE | $167.4k |
-| RIP.BUFFETT | RIP Warren Buffett | $137.5k |
+| DCTY | DCTY | $1.05M |
+| PUMPCHAN | PUMPCHAN | $908.1k |
+| Pois | Pois | $844.6k |
+| BUFFET | Warren Buffet | $201.5k |
+| POINTLESS | POINTLESS COIN | $171.5k |
+| INFINITE | INFINITE | $161.7k |
