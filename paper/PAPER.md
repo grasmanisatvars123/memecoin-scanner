@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-02 17:43 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-02 18:11 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -26,22 +26,6 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 ## Watching for entries
 
-- SPEEDY (migrated, deep checks failed) – not checked yet
-- S1s (migrated, deep checks failed) – not checked yet
-- SPD-01 (migrated, deep checks failed) – not checked yet
-- BALUN (final stretch, deep checks failed) – not checked yet
-- sansan (final stretch, deep checks failed) – not checked yet
-- BALUN (final stretch, deep checks ok) – not checked yet
-- slopanion (final stretch, deep checks failed) – not checked yet
-- DWS (final stretch, deep checks failed) – not checked yet
-- BUFFETT (migrated, deep checks failed) – not checked yet
-- Buffet (migrated, deep checks failed) – not checked yet
-- Buffett (migrated, deep checks failed) – not checked yet
-- GRASS (migrated, deep checks failed) – not checked yet
-- VIBESTACK (migrated, deep checks failed) – not checked yet
-- PRESS (migrated, deep checks failed) – not checked yet
-- Theo (migrated, deep checks failed) – not checked yet
-- PVE (final stretch, deep checks failed) – not checked yet
 - circlejerk (final stretch, deep checks failed) – not checked yet
 - ishoespeed (migrated, deep checks failed) – not checked yet
 - JOB (migrated, deep checks failed) – not checked yet
@@ -85,3 +69,16 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 - Mog (final stretch, deep checks failed) – not checked yet
 - ARNOLD (final stretch, deep checks failed) – not checked yet
 - MAPLE (migrated, deep checks failed) – not checked yet
+- TAILINU (migrated, deep checks failed) – not checked yet
+- Neggnog (final stretch, deep checks failed) – not checked yet
+- TIT (final stretch, deep checks failed) – not checked yet
+- TRENCH (final stretch, deep checks failed) – not checked yet
+- TIT (final stretch, deep checks ok) – not checked yet
+- jelq (final stretch, deep checks failed) – not checked yet
+- YOKO (final stretch, deep checks failed) – not checked yet
+- jelq (final stretch, deep checks failed) – not checked yet
+- Mmmmm (migrated, deep checks failed) – not checked yet
+- Coca-Cola (migrated, deep checks failed) – not checked yet
+- CASH (final stretch, deep checks failed) – not checked yet
+- ZEROSUM (final stretch, deep checks failed) – not checked yet
+- VLVT (final stretch, deep checks failed) – not checked yet
