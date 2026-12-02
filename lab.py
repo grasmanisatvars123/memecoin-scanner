@@ -32,7 +32,13 @@ FILTERS = {
     "swap": ("already migrated (PumpSwap)", lambda f: f["dex"] == "pumpswap"),
     "swapflow": ("PumpSwap + net SOL in", lambda f: f["dex"] == "pumpswap" and f["net"] >= 0),
     "notdump": ("price not down 10%+ in the 15 s before entry", lambda f: f["trend"] >= 0.9),
+    # added 2026-12-02 22:30 UTC. Smart wallets are learned walk-forward: only from coins whose hour ended before
+    # this coin's check (2+ early buys, 2/3 of them in coins that went on to 2x). First look (165 coins, tiny
+    # samples): coins with such a buyer reached 2x 60% of the time vs 29%.
+    "smart": ("a smart wallet bought in the 15 s before entry", lambda f: f.get("smart", 0) >= 1),
 }
+FILTER_ADDED = {"smart": "2026-12-02T22:30:00Z"}
+SMART_MIN, SMART_RATE = 2, 0.66
 EXITS = {
     "hold": ("hold 55 min", {"kind": "hold"}),
     "K": ("stop -50%, out at +60%", {"kind": "stop_tp", "sl": 0.5, "tp": 0.6}),
@@ -118,10 +124,21 @@ def simulate(rows, i, p):
     return rows[-1][1] / entry - 1 - COST
 
 
-def score_coin(rows):
+def early_buyers(rows):
+    i, _ = entry_of(rows)
+    return sorted({r[4] for r in rows[:i] if r[3]}) if i is not None else []
+
+
+def ran_2x(rows):
+    i, _ = entry_of(rows)
+    return i is not None and max(r[1] for r in rows[i:]) >= 2 * rows[i][1]
+
+
+def score_coin(rows, smart=0):
     i, f = entry_of(rows)
     if i is None:
         return None
+    f["smart"] = smart
     res = {}
     for fid, (_, fn) in FILTERS.items():
         if fn(f):
@@ -171,18 +188,36 @@ def stats(xs):
 
 def main(d):
     os.makedirs(OUT, exist_ok=True)
-    R = json.load(open(RES, encoding="utf-8")) if os.path.exists(RES) else {"coins": {}, "newborn": {}}
+    R = json.load(open(RES, encoding="utf-8")) if os.path.exists(RES) else {}
+    if R.get("version") != 2:  # v2 adds the smart-wallet table: rescore what the download window has
+        R = {"version": 2, "coins": {}, "newborn": R.get("newborn", {}), "wallets": {}, "pending_w": []}
     ticks, newest = load_ticks(d)
     oldest_run_start = min((r[0][0] for r in ticks.values()), default=0)
     added = 0
-    for m, rows in ticks.items():
-        if m in R["coins"] or newest - rows[0][0] < COMPLETE_AFTER:
-            continue
-        if rows[0][0] < oldest_run_start + 600 and R["coins"]:
-            continue  # checked before this download window: its start may be cut (an earlier lab run had it)
-        sc = score_coin(rows)
-        R["coins"][m] = sc or {"t": rows[0][0], "dead": 1, "r": {}}
+    W = R["wallets"]  # wallet -> [early buys in coins that went 2x, early buys]
+    todo = sorted((rows[0][0], m) for m, rows in ticks.items()
+                  if m not in R["coins"] and newest - rows[0][0] >= COMPLETE_AFTER
+                  and not (rows[0][0] < oldest_run_start + 600 and R["coins"]))  # start may be cut: had it before
+    for t, m in todo:
+        # learn from coins whose hour ended before this coin's check (what a live bot would know)
+        ready = [p for p in R["pending_w"] if p[0] <= t]
+        R["pending_w"] = [p for p in R["pending_w"] if p[0] > t]
+        for _, ws, won in ready:
+            for u in ws:
+                w = W.setdefault(u, [0, 0])
+                w[0] += won
+                w[1] += 1
+        rows = ticks[m]
+        eb = early_buyers(rows)
+        smart = sum(1 for u in eb if u in W and W[u][1] >= SMART_MIN and W[u][0] / W[u][1] >= SMART_RATE)
+        sc = score_coin(rows, smart)
+        R["coins"][m] = sc or {"t": t, "dead": 1, "r": {}}
+        if eb:
+            R["pending_w"].append([t + 3600, eb, int(ran_2x(rows))])
         added += 1
+    R["pending_w"].sort()
+    if len(W) > 50000:  # keeps the cache small: forget wallets seen early only once
+        R["wallets"] = {u: w for u, w in W.items() if w[1] >= 2}
     nb_added = 0
     for f in glob.glob(os.path.join(d, "*", "newborn", "_births.jsonl")):
         for line in open(f, encoding="utf-8"):
@@ -207,14 +242,16 @@ def main(d):
 
 
 def leaderboard(R):
-    t_add = _ts(RULES_ADDED)
     rows = []
     for fid, (fd, _) in FILTERS.items():
+        t_add = _ts(max(RULES_ADDED, FILTER_ADDED.get(fid, "")))
         for eid, (ed, _) in EXITS.items():
             k = f"{fid}+{eid}"
             allx = [c["r"][k] for c in R["coins"].values() if k in c["r"]]
             fwd = [c["r"][k] for c in R["coins"].values() if k in c["r"] and c["t"] >= t_add]
-            rows.append({"id": k, "entry": fd, "exit": ed, "forward": stats(fwd), "all": stats(allx)})
+            rows.append({"id": k, "entry": fd, "exit": ed, "forward": stats(fwd), "all": stats(allx),
+                         "since": max(RULES_ADDED, FILTER_ADDED.get(fid, ""))})
+    t_add = _ts(RULES_ADDED)
     nb = []
     for k, (desc, _) in NEWBORN.items():
         allx = [c["r"][k] for c in R["newborn"].values() if k in c["r"]]
@@ -225,6 +262,7 @@ def leaderboard(R):
     scored = [c for c in R["coins"].values() if not c.get("dead")]
     return {"updated": R["updated"], "rules_added": RULES_ADDED, "coins": len(R["coins"]),
             "coins_traded": len(scored), "coins_forward": sum(c["t"] >= t_add for c in scored),
+            "smart_wallets": sum(1 for w in R["wallets"].values() if w[1] >= SMART_MIN and w[0] / w[1] >= SMART_RATE),
             "rules": rows, "newborn": nb, "launches": len(R["newborn"])}
 
 
@@ -236,8 +274,8 @@ def write_md(b, R):
     L = ["# Strategy lab", "",
          f"Updated {b['updated']}. Paper only: nothing is bought. Rules frozen since {b['rules_added']}; "
          f"\"forward\" = coins checked after that (the rule never saw them). {b['coins_traded']} checked coins scored "
-         f"({b['coins_forward']} forward), {b['launches']} brand-new launches.", "",
-         "Read it with care: with 42 rules, the best one beats the rest by luck alone. A rule is worth real money only "
+         f"({b['coins_forward']} forward), {b['launches']} brand-new launches. Smart wallets known: {b['smart_wallets']}.", "",
+         f"Read it with care: with {len(b['rules'])} rules, the best one beats the rest by luck alone. A rule is worth real money only "
          "if its forward mean stays above zero over 100+ coins AND its \"low\" (mean minus 2 standard errors) is above "
          "zero AND it still wins without its 3 best coins.", "",
          "| Rule | Entry | Exit | Forward n | Mean | Median | Wins | No top 3 | Low | All-time n | All-time mean |",
