@@ -1,12 +1,12 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-12-02 09:25 UTC
+updated: 2026-12-02 09:58 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-12-02 09:25 UTC** · checked so far: 1284 coins · passed: 30
+Last scan: **2026-12-02 09:58 UTC** · checked so far: 1293 coins · passed: 30
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -45,19 +45,19 @@ Last scan: **2026-12-02 09:25 UTC** · checked so far: 1284 coins · passed: 30
 
 | Reason | Coins |
 |---|---|
-| a holder has N% | 380 |
-| dev wallet has N+ transactions (serial launcher) | 353 |
-| only N holders | 273 |
-| top N hold N% | 222 |
-| N wallets bought in the launch block (bundle) | 221 |
+| a holder has N% | 384 |
+| dev wallet has N+ transactions (serial launcher) | 356 |
+| only N holders | 275 |
+| top N hold N% | 224 |
+| N wallets bought in the launch block (bundle) | 224 |
 | bonded in N min (one-candle bundle launch) | 207 |
 | already dumped N% from its high in the last N min | 189 |
-| N insider-network wallets | 182 |
-| first buyers took N% of supply (snipe/bundle) | 139 |
-| dev holds N% | 138 |
+| N insider-network wallets | 186 |
+| first buyers took N% of supply (snipe/bundle) | 141 |
+| dev holds N% | 139 |
 | RugCheck danger: Single holder ownership | 65 |
-| ticker already ran Nx before (not OG) | 61 |
-| DEX paid early / at a low market cap | 58 |
+| ticker already ran Nx before (not OG) | 62 |
+| DEX paid early / at a low market cap | 60 |
 | RugCheck danger: Creator history of rugged tokens | 49 |
 | RugCheck danger: Low Liquidity | 37 |
 
