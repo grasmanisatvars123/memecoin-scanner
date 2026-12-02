@@ -1,16 +1,17 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-12-02 22:21 UTC
+updated: 2026-12-02 22:52 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-12-02 22:21 UTC** · checked so far: 1880 coins · passed: 46
+Last scan: **2026-12-02 22:52 UTC** · checked so far: 1898 coins · passed: 47
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 12-02 21:45 | GIGAPILL | final stretch | $21.0k | 408 | 0.0% | 2.1% | 15% | 0% | 1 wallets in launch block, first buyers took 1% and still hold 0.0%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 0/5 | -74% / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/GN7uALnCyJDFrwqqQueuLUzm3B2iddZKtEsVSeCrmXKs) |
+| 12-02 22:35 | BAGSI | final stretch | $11.3k | 260 | 0.0% | 1.9% | 12% | 0% | 1 wallets in launch block, first buyers took 8% and still hold 0.9%, dev holds 0.0%, dev wallet 1000+ txs | cluster 2, fresh 2/14 | … / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/ABdkW4qiELFJDcdUKGxBx5PQ5hnEENw7J6LMVXPiooW8) |
+| 12-02 21:45 | GIGAPILL | final stretch | $21.0k | 408 | 0.0% | 2.1% | 15% | 0% | 1 wallets in launch block, first buyers took 1% and still hold 0.0%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 0/5 | -74% / -83% / … / … | [Terminal](https://trade.padre.gg/trade/solana/GN7uALnCyJDFrwqqQueuLUzm3B2iddZKtEsVSeCrmXKs) |
 | 12-02 20:29 | Sola-tan | final stretch | $20.0k | 316 | 0.0% | 3.6% | 24% | 0% | 2 wallets in launch block, first buyers took 1% and still hold 0.0%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 1/4 | -62% / -74% / … / … | [Terminal](https://trade.padre.gg/trade/solana/99uwKAB6n37E9aS2jJpQvjD2BuBgUmkQeuczPSLZeMX4) |
 | 12-02 19:59 | PLATO | migrated | $61.8k | 759 | 0.0% | 3.2% | 22% | 0% | not checked (too many trades) | cluster 1, fresh 1/2 | -35% / -89% / … / … | [Terminal](https://trade.padre.gg/trade/solana/DpcJdsauLci4kakFX5E5C7bisptCoMVmpch3weJFpump) |
 | 12-02 18:57 | RETARDMAXXING | final stretch | $6.6k | 166 | 0.0% | 3.5% | 26% | 0% | 3 wallets in launch block, first buyers took 2% and still hold 0.0%, dev holds 0.0%, dev wallet 1000+ txs | cluster 2, fresh 1/5 | -33% / +3% / … / … | [Terminal](https://trade.padre.gg/trade/solana/EaMjuSVDYRoXeocmns1NDts9P2X8CKk4N7AeQSpFpump) |
@@ -61,20 +62,20 @@ Last scan: **2026-12-02 22:21 UTC** · checked so far: 1880 coins · passed: 46
 
 | Reason | Coins |
 |---|---|
-| a holder has N% | 535 |
-| dev wallet has N+ transactions (serial launcher) | 519 |
-| only N holders | 422 |
-| N wallets bought in the launch block (bundle) | 333 |
-| top N hold N% | 323 |
-| bonded in N min (one-candle bundle launch) | 318 |
-| N insider-network wallets | 278 |
-| already dumped N% from its high in the last N min | 257 |
+| a holder has N% | 545 |
+| dev wallet has N+ transactions (serial launcher) | 524 |
+| only N holders | 430 |
+| N wallets bought in the launch block (bundle) | 336 |
+| top N hold N% | 328 |
+| bonded in N min (one-candle bundle launch) | 320 |
+| N insider-network wallets | 284 |
+| already dumped N% from its high in the last N min | 260 |
 | dev holds N% | 208 |
-| first buyers took N% of supply (snipe/bundle) | 196 |
+| first buyers took N% of supply (snipe/bundle) | 197 |
 | DEX paid early / at a low market cap | 103 |
-| RugCheck danger: Single holder ownership | 100 |
-| ticker already ran Nx before (not OG) | 84 |
-| RugCheck danger: Creator history of rugged tokens | 82 |
+| RugCheck danger: Single holder ownership | 101 |
+| ticker already ran Nx before (not OG) | 85 |
+| RugCheck danger: Creator history of rugged tokens | 83 |
 | fell N% while being checked | 52 |
 
 Passed coins are also followed in [[Coin Tracker]]. Script: `05 Bot/memecoin_bt/scanner.py`.
