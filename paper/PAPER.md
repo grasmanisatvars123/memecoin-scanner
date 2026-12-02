@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-02 17:14 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-02 17:43 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -26,30 +26,6 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 ## Watching for entries
 
-- 2027 (final stretch, deep checks failed) – not checked yet
-- RUNNERSCLUB (final stretch, deep checks failed) – not checked yet
-- 12/05 (migrated, deep checks failed) – not checked yet
-- RIP-BUFFETT (final stretch, deep checks failed) – not checked yet
-- SPAY (final stretch, deep checks failed) – not checked yet
-- RIP-BUFFETT (final stretch, deep checks failed) – not checked yet
-- GYATT (migrated, deep checks failed) – not checked yet
-- BadBunny (migrated, deep checks failed) – not checked yet
-- MAPLE (final stretch, deep checks failed) – not checked yet
-- CHINUP (migrated, deep checks failed) – not checked yet
-- RIP-BUFFETT (final stretch, deep checks failed) – not checked yet
-- GYATT (final stretch, deep checks failed) – not checked yet
-- G (migrated, deep checks failed) – not checked yet
-- GYATT (final stretch, deep checks failed) – not checked yet
-- Radcat (final stretch, deep checks failed) – not checked yet
-- FAIL (final stretch, deep checks failed) – not checked yet
-- Warren (migrated, deep checks failed) – not checked yet
-- KAZUNON (migrated, deep checks failed) – not checked yet
-- fomo (migrated, deep checks failed) – not checked yet
-- MEME (final stretch, deep checks failed) – not checked yet
-- BULLCEMBER (migrated, deep checks failed) – not checked yet
-- BUFFETT (final stretch, deep checks failed) – not checked yet
-- BLACKOUT (migrated, deep checks failed) – not checked yet
-- KINDNESS (migrated, deep checks failed) – not checked yet
 - SPEEDY (migrated, deep checks failed) – not checked yet
 - S1s (migrated, deep checks failed) – not checked yet
 - SPD-01 (migrated, deep checks failed) – not checked yet
@@ -88,3 +64,24 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 - BTC 3.0 (final stretch, deep checks failed) – not checked yet
 - meme (final stretch, deep checks failed) – not checked yet
 - CI (migrated, deep checks failed) – not checked yet
+- Mouse (final stretch, deep checks failed) – not checked yet
+- wINU (final stretch, deep checks failed) – not checked yet
+- IRONMAN (final stretch, deep checks failed) – not checked yet
+- MUSKDI (final stretch, deep checks failed) – not checked yet
+- MUSKDI (final stretch, deep checks failed) – not checked yet
+- 米娅 (migrated, deep checks failed) – not checked yet
+- Soratan (final stretch, deep checks failed) – not checked yet
+- croccat (migrated, deep checks failed) – not checked yet
+- VALUELESS (final stretch, deep checks failed) – not checked yet
+- IRONMAN (final stretch, deep checks failed) – not checked yet
+- Cryptocat (final stretch, deep checks failed) – not checked yet
+- IDOLS (migrated, deep checks failed) – not checked yet
+- Finn (migrated, deep checks failed) – not checked yet
+- UNITE (final stretch, deep checks failed) – not checked yet
+- MOONDOG (migrated, deep checks failed) – not checked yet
+- RUNNER (final stretch, deep checks failed) – not checked yet
+- MUSKDI (final stretch, deep checks failed) – not checked yet
+- GROKLET (final stretch, deep checks failed) – not checked yet
+- Mog (final stretch, deep checks failed) – not checked yet
+- ARNOLD (final stretch, deep checks failed) – not checked yet
+- MAPLE (migrated, deep checks failed) – not checked yet
