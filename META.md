@@ -1,38 +1,33 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-02 20:17 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-02 20:45 UTC · from 24 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **energy** | EXEN |
-| **exen** | EXEN |
-| **exxon** | EXEN |
-| **network** | EXEN |
-| **currency** | Warren |
-| **warren** | Warren |
+| **lucky** | LCASH🍀, LKY☘️ |
 | **usoi** | USOI |
 | **claudia** | CLAUDIA |
 | **cate** | CATE |
 | **mihao** | mihao |
-| **ansem** | ANSEM |
 | **catboy** | CatBoy |
+| **ansem** | ANSEM |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
 | USOI | USOI | $898.93M |
-| EXEN | Exxon Energy Network  🔥 | $105.03M |
-| CATE | CATE | $20.76M |
-| ANSEM | ANSEM | $19.64M |
-| CLAUDIA | CLAUDIA | $12.83M |
-| Warren | Warren Currency | $4.78M |
-| JOB | JOB | $4.73M |
-| mihao | mihao | $4.53M |
-| CatBoy | CatBoy | $1.68M |
-| Jellykit | Jellykit | $660.0k |
-| SI | Speed Inu | $299.9k |
-| JIMMY | JIMMY | $182.8k |
-| DOGE PAID | DOGE PAID | $139.4k |
+| CATE | CATE | $20.35M |
+| ANSEM | ANSEM | $19.54M |
+| CLAUDIA | CLAUDIA | $13.37M |
+| JOB | JOB | $6.50M |
+| mihao | mihao | $4.43M |
+| CatBoy | CatBoy | $1.47M |
+| Jellykit | Jellykit | $562.2k |
+| JIMMY | JIMMY | $178.3k |
 | NOMORE | NO MORE NO | $122.0k |
 | LKY☘️ | Mr Lucky☘️ coin | $111.3k |
+| DELIA | DELIA | $100.2k |
+| sol | goku coin | $79.8k |
+| sol | batman | $75.9k |
+| BUFFETT | BUFFETT | $52.9k |
