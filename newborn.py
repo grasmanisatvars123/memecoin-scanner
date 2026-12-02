@@ -110,7 +110,7 @@ def _follow(now):
         elif f["kept"] and (age > KEEP_FOR or now - f["last"] > IDLE):
             _end(m, "time" if age > KEEP_FOR else "idle", now)
     room = live.NEW_PER_CONN * live.NEW_CONN - len(FOL)
-    fresh = sorted([m for m, b in BORN.items() if m not in FOL and m not in DONE and now - b["rx"] < 15],
+    fresh = sorted([m for m, b in BORN.items() if m not in FOL and m not in DONE and now - b["rx"] < 30],
                    key=lambda m: -BORN[m]["rx"])[:max(0, room)]
     for m in fresh:
         FOL[m] = {"since": now, "kept": False, "rx": 0.0, "buyers": set(), "last": now, "n": 0}
