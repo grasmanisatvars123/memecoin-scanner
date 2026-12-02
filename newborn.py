@@ -19,7 +19,7 @@ huge numbers when the curve is not SOL-quoted): analyse ratios to the 10 s snaps
 
 Coins still waiting for snapshots when a run ends are carried to the next run in cache/ (actions/cache).
 """
-import base64, hashlib, json, os, struct, time, urllib.request
+import base64, hashlib, json, os, struct, threading, time, urllib.request
 
 import live
 
@@ -36,6 +36,7 @@ FOL = {}       # mint -> {"since","kept","rx","buyers":set,"last","n"}
 DONE = set()   # mints whose follow ended (never followed twice)
 STATS = {"births": 0, "followed": 0, "kept": 0, "rows": 0, "snaps": 0, "snap_calls": 0, "snap_err": 0, "written": 0}
 _last_snap = [0.0]
+NB_LOCK = threading.RLock()  # newborn runs in its own thread (the scanner's main loop pauses for many seconds)
 
 
 def _pda(seeds, prog):
@@ -144,7 +145,7 @@ def _write(m, evs):
 
 
 def _snapshots(now):
-    if now - _last_snap[0] < 10:
+    if now - _last_snap[0] < 5:
         return
     _last_snap[0] = now
     due = []
@@ -170,7 +171,9 @@ def _snapshots(now):
         for m, acc in zip(batch, r.get("value") or []):
             b = BORN[m]
             age = t - b["ts"]
-            s = max(x for x in SNAPS if x <= age)
+            # the earliest missing snapshot if we are still close to its time, else the latest one reached
+            s = next((x for x in SNAPS if str(x) not in b["snaps"] and x <= age <= x + max(15, 0.3 * x)),
+                     max(x for x in SNAPS if x <= age))
             try:
                 b["snaps"][str(s)] = [round(age)] + decode_curve(acc["data"][0]) if acc else [round(age), None, None, None]
                 STATS["snaps"] += 1
@@ -196,15 +199,33 @@ def _flush(now, final=False):
 
 
 def step():
-    """Called every ~2 s from the scanner's main loop."""
     now = time.time()
-    _intake(now)
-    _follow(now)
-    _snapshots(now)
-    _flush(now)
+    with NB_LOCK:
+        _intake(now)
+        _follow(now)
+        _snapshots(now)
+        _flush(now)
+
+
+def start():
+    """Run step() every second in a background thread (first cloud run: called from the main loop, it missed half
+    of the launches and most 10 s snapshots while the loop waited on slow checks)."""
+    def run():
+        while True:
+            try:
+                step()
+            except Exception as e:
+                print("newborn error", repr(e), flush=True)
+            time.sleep(1)
+    threading.Thread(target=run, daemon=True, name="newborn").start()
 
 
 def save(final=False):
+    with NB_LOCK:
+        _save(final)
+
+
+def _save(final):
     now = time.time()
     if final:
         for m in list(FOL):
@@ -216,4 +237,5 @@ def save(final=False):
 
 
 def status():
-    return {**STATS, "pending": len(BORN), "following": len(FOL), "kept_now": sum(f["kept"] for f in FOL.values())}
+    with NB_LOCK:
+        return {**STATS, "pending": len(BORN), "following": len(FOL), "kept_now": sum(f["kept"] for f in FOL.values())}

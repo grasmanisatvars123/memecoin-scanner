@@ -1005,6 +1005,7 @@ def main():
     OBSERVE.update({k: {**v, "rx": 0.0} for k, v in (state.get("observe") or {}).items() if time.time() - v["t"] < 3600})
     if LIVE[0]:
         newborn.load()
+        newborn.start()
     print(f"{now():%H:%M:%S} live feed: {'on' if LIVE[0] else 'off (pip install websockets)'}", flush=True)
     last_live = [0.0]
 
@@ -1017,10 +1018,6 @@ def main():
         try:
             obs = [ca for ca, o in sorted(OBSERVE.items(), key=lambda kv: -kv[1]["t"]) if time.time() - o["t"] < 3600]
             live.want((paper.live_mints(pstate) if PAPER else []) + obs)
-            try:
-                newborn.step()
-            except Exception as e:
-                print("newborn error", repr(e), flush=True)
             if PAPER and paper.live_step(pstate, live.trades_since, SOL_USD[0], notify):
                 paper.save(pstate)
         except Exception as e:
