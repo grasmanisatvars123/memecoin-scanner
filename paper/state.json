@@ -2,192 +2,6 @@
  "sol_eur": 64.9,
  "start_sol": 1.5408320493066254,
  "watch": {
-  "Acja2mDJbsAGyQKhwzcHMT88FvJauKbuYoq3x2aBpump": {
-   "name": "CIGINU",
-   "stage": "final stretch",
-   "since": 1796241592.4518855,
-   "mc0": 2043.51,
-   "deep_ok": false,
-   "deep_fails": [
-    "fell 84% while being checked",
-    "already dumped 88% from its high in the last 15 min"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "nJBKxR8DvJph3sVkC8J8Q4cwXTXDZkEPo8ddeRFpump": {
-   "name": "SON",
-   "stage": "final stretch",
-   "since": 1796241592.4948163,
-   "mc0": 9802.62,
-   "deep_ok": false,
-   "deep_fails": [
-    "7 wallets bought in the launch block (bundle)",
-    "first buyers took 30% of supply (snipe/bundle)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "AKJmG9aoyjaQ7zNab5oSYgoiEGTP81qtiox4oi5spump": {
-   "name": "SI",
-   "stage": "final stretch",
-   "since": 1796241592.71761,
-   "mc0": 5380.4,
-   "deep_ok": false,
-   "deep_fails": [
-    "5 wallets bought in the launch block (bundle)",
-    "ticker already ran 7x before (not OG)",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "6SqEoR3MJJnQWwJCUeJ4WGYtZSB5JYbm8qyo7vQMpump": {
-   "name": "ELIJAH",
-   "stage": "final stretch",
-   "since": 1796241592.9412477,
-   "mc0": 12237.97,
-   "deep_ok": false,
-   "deep_fails": [
-    "6 wallets bought in the launch block (bundle)",
-    "DEX paid early / at a low market cap",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "DpcJdsauLci4kakFX5E5C7bisptCoMVmpch3weJFpump": {
-   "name": "PLATO",
-   "stage": "migrated",
-   "since": 1796241592.9414485,
-   "mc0": 61834.0,
-   "deep_ok": true,
-   "deep_fails": [],
-   "pool": "6ftCtq7Hr9fwoZuckMgyPixpgVBQCo8srkFqTb53Fiom",
-   "rug_ok": true,
-   "dex": "pumpswap",
-   "pool_t": 1796241592.9414551
-  },
-  "Gm5gVMyuY1woGXPUtUJumbW9HK7UPNepvBnWoQbfpump": {
-   "name": "seedplex",
-   "stage": "final stretch",
-   "since": 1796241593.2299576,
-   "mc0": 4372.89,
-   "deep_ok": false,
-   "deep_fails": [
-    "bundle/first-buyer wallets still hold 5% (Terminal 'Bundles %')",
-    "RugCheck danger: Creator history of rugged tokens",
-    "a holder has 5.0%",
-    "only 86 holders",
-    "serial dev (37 coins)",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "7p2AdaeYUwuMVpfZUW9gXZCtqnZrqMFTLTiSRHampump": {
-   "name": "MAIN",
-   "stage": "final stretch",
-   "since": 1796242104.0842712,
-   "mc0": 6126.82,
-   "deep_ok": false,
-   "deep_fails": [
-    "6 wallets bought in the launch block (bundle)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "EbA4biEGFP46zzjNcbgwxq466optBcmgAYoAbWWppump": {
-   "name": "pеrp",
-   "stage": "final stretch",
-   "since": 1796242456.9955714,
-   "mc0": 2885.65,
-   "deep_ok": false,
-   "deep_fails": [
-    "already dumped 61% from its high in the last 15 min",
-    "9 wallets bought in the launch block (bundle)",
-    "first buyers took 23% of supply (snipe/bundle)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "67hmnGGs6viYrqzKUPzneNm8JxchfLwEkWRJcjPApump": {
-   "name": "motion",
-   "stage": "final stretch",
-   "since": 1796242457.1855066,
-   "mc0": 10035.75,
-   "deep_ok": false,
-   "deep_fails": [
-    "6 wallets bought in the launch block (bundle)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "CcdubwKjXt7YnLKUq8d2mAgqtVzEoPQ5J4Fq2YBupump": {
-   "name": "GTA6 Coin",
-   "stage": "migrated",
-   "since": 1796242498.3097417,
-   "mc0": 32239.0,
-   "deep_ok": false,
-   "deep_fails": [
-    "bonded in 0 min (one-candle bundle launch)"
-   ],
-   "pool": "FJpthCNCsExdjyyU8Cvw2xJ6Z1opg4yofchjSYoc93TT",
-   "rug_ok": false,
-   "dex": "pumpswap",
-   "pool_t": 1796242498.3097513
-  },
-  "5e2hpqN2TiEp6Fdd1SM3L7bBTvYWsuE2otQe3c2Upump": {
-   "name": "LARS",
-   "stage": "final stretch",
-   "since": 1796242624.0405703,
-   "mc0": 2294.95,
-   "deep_ok": false,
-   "deep_fails": [
-    "9 wallets bought in the launch block (bundle)",
-    "first buyers took 46% of supply (snipe/bundle)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "353bt7pFK2NCyPRR3XAYkdXPFPak3JtqvPu8hLQhpump": {
-   "name": "Thalie ",
-   "stage": "final stretch",
-   "since": 1796242624.2297206,
-   "mc0": 6784.53,
-   "deep_ok": false,
-   "deep_fails": [
-    "7 wallets bought in the launch block (bundle)",
-    "first buyers took 23% of supply (snipe/bundle)",
-    "a holder has 4.6%",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "A95iDxx7HUkNVDGhgJvoGJPok8YnjupUt3dAU1bQpump": {
-   "name": "UJI",
-   "stage": "final stretch",
-   "since": 1796242624.2298975,
-   "mc0": 3550.81,
-   "deep_ok": false,
-   "deep_fails": [
-    "already dumped 58% from its high in the last 15 min"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
   "8GH4L4xibuqk7KAe5CSv9spiwVktPRjKcwAHwCffpump": {
    "name": "RETARDMAXXING",
    "stage": "final stretch",
@@ -568,11 +382,300 @@
    "pool": null,
    "rug_ok": true,
    "dex": "pump-fun"
+  },
+  "FKScHTHWT3oyACrCgFqQJoG743UqFvNzEA2iF9k3pump": {
+   "name": "LEADER",
+   "stage": "migrated",
+   "since": 1796246476.9448879,
+   "mc0": 42321.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "a holder has 12.9%",
+    "top 10 hold 47%"
+   ],
+   "pool": "J47KRybkrpXq8ZFVx3UBFjwnMaHzxr5pwLSFqry6yp6E",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796246476.9448955
+  },
+  "88qREndBXMdySAoEgR8RWNA4CBgMJfheVLQ34HKgpump": {
+   "name": "PE",
+   "stage": "final stretch",
+   "since": 1796246483.0608146,
+   "mc0": 4590.2,
+   "deep_ok": false,
+   "deep_fails": [
+    "a holder has 8.6%",
+    "only 47 holders"
+   ],
+   "pool": null,
+   "rug_ok": false,
+   "dex": "pump-fun"
+  },
+  "5kWMNaZsXyApYZ4WNTK2knTaVC67Wi3meEAzKG2ypump": {
+   "name": "WRAPPED",
+   "stage": "final stretch",
+   "since": 1796246758.54344,
+   "mc0": 2072.45,
+   "deep_ok": false,
+   "deep_fails": [
+    "already dumped 53% from its high in the last 15 min",
+    "fell 44% while being checked"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "4VBeu6vbTNxwjkJxZni2jj2nZEmWbFtV3PJJs6qkpump": {
+   "name": "LEADER",
+   "stage": "migrated",
+   "since": 1796246839.827345,
+   "mc0": 34976.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "bonded in 0 min (one-candle bundle launch)"
+   ],
+   "pool": "9mRcGeosysyCWXDoaAR9tMzzZEyhphMz9EJ5GUVKG1GD",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796246839.8273532
+  },
+  "CB6Bo2nfzGtqQSFHtRGAerbeN7BYpXBDDRnEDKJkpump": {
+   "name": "wPUMP",
+   "stage": "final stretch",
+   "since": 1796246851.9835753,
+   "mc0": 5014.92,
+   "deep_ok": false,
+   "deep_fails": [
+    "already dumped 80% from its high in the last 15 min"
+   ],
+   "pool": null,
+   "rug_ok": false,
+   "dex": "pump-fun"
+  },
+  "oouqsC21pgfCH2tvc84p1HRm4zZgtmitY7xpgUapump": {
+   "name": "wINU",
+   "stage": "final stretch",
+   "since": 1796246895.5056424,
+   "mc0": 7719.16,
+   "deep_ok": false,
+   "deep_fails": [
+    "already dumped 65% from its high in the last 15 min",
+    "fell 36% while being checked"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "As681m9PKogiK9qw1ToWj53b4JpUYPFtF625jxHmpump": {
+   "name": "Pumpers",
+   "stage": "migrated",
+   "since": 1796246897.615202,
+   "mc0": 34338.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "bonded in 0 min (one-candle bundle launch)"
+   ],
+   "pool": "52HhFwvrPZZTEYNhPpY8cD59kydCXGGvueJyUjqAUFgf",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796246897.6152084
+  },
+  "76BayNTgFyfsj6SL2DCvb592zhrdyqp9odumjWnUpump": {
+   "name": "Wpump",
+   "stage": "final stretch",
+   "since": 1796246998.698071,
+   "mc0": 16278.71,
+   "deep_ok": false,
+   "deep_fails": [
+    "already dumped 64% from its high in the last 15 min"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "CmwQeRjgA3PvHUMK5TQddZab6QqY1PgLYP3fccEtpump": {
+   "name": "PUMP",
+   "stage": "final stretch",
+   "since": 1796246998.6981654,
+   "mc0": 17035.26,
+   "deep_ok": false,
+   "deep_fails": [
+    "already dumped 70% from its high in the last 15 min",
+    "ticker already ran 13x before (not OG)",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "3UVpoMHoRefnytKiDE6TbLNaFZojEa62e7TP3twHpump": {
+   "name": "Forge",
+   "stage": "migrated",
+   "since": 1796247004.767228,
+   "mc0": 199016.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "a holder has 6.6%",
+    "top 10 hold 54%"
+   ],
+   "pool": "HKYH8ADJYMkLbhzV7LPyBojjLzPcAWwYBAinvNY74E82",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796247004.7672374
+  },
+  "TZVg6LzGzU1Xn2RCsEprSFrJzSrvPgTnTUmfLompump": {
+   "name": "Claude AI",
+   "stage": "migrated",
+   "since": 1796247076.151542,
+   "mc0": 39187.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "RugCheck danger: Top 10 holders high ownership",
+    "RugCheck danger: Single holder ownership",
+    "dev holds 5.9%",
+    "a holder has 63.5%",
+    "top 10 hold 70%"
+   ],
+   "pool": "4vDHKJgt8BLCvsxvWqdDnCVdxBEuRapUeznhVAfFTs1t",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796247076.1515503
+  },
+  "3tKTt2ShKB8upphjk5MXYsoTvhRN7RC47KzA3uzEpump": {
+   "name": ">_",
+   "stage": "final stretch",
+   "since": 1796247226.884553,
+   "mc0": 6677.17,
+   "deep_ok": false,
+   "deep_fails": [
+    "5 wallets bought in the launch block (bundle)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "4QV4jpUDoHAEMnXQ1L9N8LzdaXxUoQhh49t8c4adpump": {
+   "name": "ICON",
+   "stage": "migrated",
+   "since": 1796247227.102157,
+   "mc0": 32809.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "bonded in 0 min (one-candle bundle launch)"
+   ],
+   "pool": "CBGNFPvaeAtpwJakbgFPnFisYmSRgEfq6EEtTEYAxpY1",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796247227.1021636
+  },
+  "542Ad1i6FbHmHXiaZTEgpT677eDGsZWM5PpsLEaLgVkf": {
+   "name": "Pumpers",
+   "stage": "final stretch",
+   "since": 1796247390.0742455,
+   "mc0": 12165.82,
+   "deep_ok": false,
+   "deep_fails": [
+    "already dumped 77% from its high in the last 15 min",
+    "a holder has 4.4%",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "BbqEgmYhqLMMFU4koZ2SG4wQoofQkbsawLTwoYvPpump": {
+   "name": "COTY",
+   "stage": "final stretch",
+   "since": 1796247390.0743496,
+   "mc0": 8069.21,
+   "deep_ok": false,
+   "deep_fails": [
+    "a holder has 6.4%",
+    "only 64 holders",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "2wWwGYcJeCe1zuHvcEycK7awFpP51LUe3ZY6t8LYpump": {
+   "name": "Coin",
+   "stage": "final stretch",
+   "since": 1796247390.2261643,
+   "mc0": 3949.17,
+   "deep_ok": false,
+   "deep_fails": [
+    "4 wallets bought in the launch block (bundle)",
+    "only 97 holders",
+    "ticker already ran 9x before (not OG)",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "99jrUR7Ts6LNn6RL6qujHoPMncbN1ryorDmiRCwhpump": {
+   "name": "BUFFETT",
+   "stage": "migrated",
+   "since": 1796247593.8526208,
+   "mc0": 33504.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "a holder has 5.6%",
+    "top 10 hold 34%"
+   ],
+   "pool": "E5FZcZ7ojRspU9XbJb4BYPpm79nb2BPct29N97D4Lvo6",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796247593.8526275
+  },
+  "74DAi8XMDfBXX85soN4feQakn9SgBQdFwetaYrPiALrp": {
+   "name": "Leader",
+   "stage": "final stretch",
+   "since": 1796247593.8527756,
+   "mc0": 3787.51,
+   "deep_ok": false,
+   "deep_fails": [
+    "fell 25% while being checked",
+    "already dumped 62% from its high in the last 15 min",
+    "only 80 holders",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "GN7uALnCyJDFrwqqQueuLUzm3B2iddZKtEsVSeCrmXKs": {
+   "name": "GIGAPILL",
+   "stage": "final stretch",
+   "since": 1796247941.4584417,
+   "mc0": 20962.37,
+   "deep_ok": true,
+   "deep_fails": [],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "tMYB3sY7MqajAJJvaQ1p1Bv8zGUksbnCqidPqsJpump": {
+   "name": "ALON",
+   "stage": "migrated",
+   "since": 1796248027.5671775,
+   "mc0": 20534.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "a holder has 6.9%",
+    "top 10 hold 50%"
+   ],
+   "pool": "8bU56rQ2VgnXLkfpANPKeaW6bH3Xa6YRE6Lacay1FS1g",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796248027.5671842
   }
  },
  "accounts": {
   "K Stop -50%, out at +60%": {
-   "cash_sol": 0.9137477903450476,
+   "cash_sol": 0.6946267790357319,
    "open": [
     {
      "ca": "4Vn6Y9AxHkr4ENC8mjQcysiBDJZkUXtap81e1mo5pump",
@@ -584,7 +687,7 @@
       "first buyers took 24% of supply (snipe/bundle)"
      ],
      "entry_ts": 1796245425,
-     "last_ts": 1796245560,
+     "last_ts": 1796246760,
      "entry_mc": 2125.9605164843583,
      "entry_t": "21:03",
      "qty": 0.057064642211052,
@@ -599,45 +702,107 @@
       "name": "HAMSTER",
       "pool": "Cc5Ye9z2YCHDFanw2rG92F7tWwjnvYP9VrxRLkk9eEp",
       "dex": "pump-fun",
-      "pool_t": 1796246313.4306512
+      "pool_t": 1796247791.4466681
      },
-     "live_ts": 1796245605,
+     "live_ts": 1796246797,
      "live": true,
-     "now_mc": 2082.2803498217204
+     "now_mc": 2053.903884784723
     },
     {
-     "ca": "28Q17C9Wihha8s2HBs8A8ggyR8kGXMZGzaKR8KEfpump",
-     "name": "frub",
+     "ca": "88qREndBXMdySAoEgR8RWNA4CBgMJfheVLQ34HKgpump",
+     "name": "PE",
      "setup": "LIVE +15s",
      "deep_ok": false,
      "deep_fails": [
-      "6 wallets bought in the launch block (bundle)",
-      "RugCheck danger: Creator history of rugged tokens",
-      "serial dev (40 coins)",
-      "DEX paid early / at a low market cap",
-      "dev wallet has 1000+ transactions (serial launcher)"
+      "a holder has 8.6%",
+      "only 47 holders"
      ],
-     "entry_ts": 1796245578,
-     "last_ts": 1796246280,
-     "entry_mc": 7200.0221305020195,
-     "entry_t": "21:06",
-     "qty": 0.0553408087869207,
-     "cost": 0.056141325353843745,
+     "entry_ts": 1796246509,
+     "last_ts": 1796247600,
+     "entry_mc": 2963.6812633286004,
+     "entry_t": "21:22",
+     "qty": 0.04914597142409526,
+     "cost": 0.04986807232819773,
      "dex": "pump-fun",
-     "stop_mc": 3600.0110652510098,
+     "stop_mc": 1481.8406316643002,
      "tp1_done": false,
      "left": 1.0,
      "proceeds": 0.0,
      "exits": [],
      "w": {
-      "name": "frub",
-      "pool": "D3DGSVwnhLuzpCzLbpMr7AWSrxJwxhu9AF17jwjXUxzr",
+      "name": "PE",
+      "pool": "6R5CshDaAq4StEdqTGgsRipRNT33wKdrJwxd9QszoFiP",
       "dex": "pump-fun",
-      "pool_t": 1796245856.6067765
+      "pool_t": 1796248097.089188
      },
-     "live_ts": 1796246309,
-     "now_mc": 8776.065776596293,
+     "live_ts": 1796247656,
+     "now_mc": 2222.861669773626,
      "live": true
+    },
+    {
+     "ca": "TZVg6LzGzU1Xn2RCsEprSFrJzSrvPgTnTUmfLompump",
+     "name": "Claude AI",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "RugCheck danger: Top 10 holders high ownership",
+      "RugCheck danger: Single holder ownership",
+      "dev holds 5.9%",
+      "a holder has 63.5%",
+      "top 10 hold 70%"
+     ],
+     "entry_ts": 1796247091,
+     "last_ts": 1796248080,
+     "entry_mc": 33759.00438421802,
+     "entry_t": "21:31",
+     "qty": 0.044389224910247965,
+     "cost": 0.044622793290118326,
+     "dex": "pumpswap",
+     "stop_mc": 16879.50219210901,
+     "tp1_done": false,
+     "left": 1.0,
+     "proceeds": 0.0,
+     "exits": [],
+     "w": {
+      "name": "Claude AI",
+      "pool": "4vDHKJgt8BLCvsxvWqdDnCVdxBEuRapUeznhVAfFTs1t",
+      "dex": "pumpswap",
+      "pool_t": 1796247862.5798275
+     },
+     "live_ts": 1796248116,
+     "now_mc": 41300.242343366575,
+     "live": true
+    },
+    {
+     "ca": "tMYB3sY7MqajAJJvaQ1p1Bv8zGUksbnCqidPqsJpump",
+     "name": "ALON",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "a holder has 6.9%",
+      "top 10 hold 50%"
+     ],
+     "entry_ts": 1796248042,
+     "last_ts": 1796248080,
+     "entry_mc": 20602.35145949283,
+     "entry_t": "21:47",
+     "qty": 0.04435740198570441,
+     "cost": 0.04459087460953302,
+     "dex": "pumpswap",
+     "stop_mc": 10301.175729746416,
+     "tp1_done": false,
+     "left": 1.0,
+     "proceeds": 0.0,
+     "exits": [],
+     "w": {
+      "name": "ALON",
+      "pool": "8bU56rQ2VgnXLkfpANPKeaW6bH3Xa6YRE6Lacay1FS1g",
+      "dex": "pumpswap",
+      "pool_t": 1796248027.5671842
+     },
+     "live_ts": 1796248116,
+     "live": true,
+     "now_mc": 22054.95398620423
     }
    ],
    "closed": [
@@ -2340,6 +2505,417 @@
      "now_mc": 2327.574047958039,
      "pnl_sol": -0.019091272896717894,
      "pnl_pct": -0.2559687409929007
+    },
+    {
+     "ca": "3HjmPpaDmaXzKq7CMGhoqQA6PB4UDUPuarRPw1kapump",
+     "name": "vibe",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "bonded in 0 min (one-candle bundle launch)"
+     ],
+     "entry_ts": 1796246423,
+     "last_ts": 1796246423,
+     "entry_mc": 8135.7630067748205,
+     "entry_t": "21:20",
+     "qty": 0.05115373908094956,
+     "cost": 0.05140766206715102,
+     "dex": "pumpswap",
+     "stop_mc": 4067.8815033874102,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.02186016969997798,
+     "exits": [
+      {
+       "t": "21:20:59",
+       "mc": 3556.682592042669,
+       "why": "gap through stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796246459,
+     "now_mc": 3556.682592042669,
+     "live": true,
+     "pnl_sol": -0.02954749236717304,
+     "pnl_pct": -0.5747682578635217
+    },
+    {
+     "ca": "HAQNqDveyz6VvFuHSAeZbYMs9X7AXFEgDaegSYmwpump",
+     "name": "Forge",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "a holder has 7.5%",
+      "top 10 hold 46%",
+      "only 36 holders"
+     ],
+     "entry_ts": 1796246437,
+     "last_ts": 1796246460,
+     "entry_mc": 24851.720644832116,
+     "entry_t": "21:21",
+     "qty": 0.051104132844449875,
+     "cost": 0.051357906564142304,
+     "dex": "pumpswap",
+     "stop_mc": 12425.860322416058,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.0008322468710861001,
+     "exits": [
+      {
+       "t": "21:21:35",
+       "mc": 461.65749034297613,
+       "why": "gap through stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796246495,
+     "now_mc": 461.65749034297613,
+     "live": true,
+     "pnl_sol": -0.0505256596930562,
+     "pnl_pct": -0.9837951558627748
+    },
+    {
+     "ca": "FKScHTHWT3oyACrCgFqQJoG743UqFvNzEA2iF9k3pump",
+     "name": "LEADER",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "a holder has 12.9%",
+      "top 10 hold 47%"
+     ],
+     "entry_ts": 1796246491,
+     "last_ts": 1796246580,
+     "entry_mc": 24010.041431847287,
+     "entry_t": "21:21",
+     "qty": 0.049631197790881765,
+     "cost": 0.049880539409109095,
+     "dex": "pumpswap",
+     "stop_mc": 12005.020715923643,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.023290870691230904,
+     "exits": [
+      {
+       "t": "21:23:09",
+       "mc": 11523.19876831745,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796246589,
+     "live": true,
+     "now_mc": 11523.19876831745,
+     "pnl_sol": -0.02658966871787819,
+     "pnl_pct": -0.5330669842961328
+    },
+    {
+     "ca": "LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf",
+     "name": "LEAN",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "bundle/first-buyer wallets still hold 6% (Terminal 'Bundles %')",
+      "a holder has 5.3%",
+      "DEX paid early / at a low market cap",
+      "ticker already ran 7x before (not OG)",
+      "dev wallet has 1000+ transactions (serial launcher)"
+     ],
+     "entry_ts": 1796246423,
+     "last_ts": 1796246880,
+     "entry_mc": 20864.984859212538,
+     "entry_t": "21:20",
+     "qty": 0.050653778843867944,
+     "cost": 0.05139496591784096,
+     "dex": "pump-fun",
+     "stop_mc": 10432.492429606269,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.023791487963945868,
+     "exits": [
+      {
+       "t": "21:28:45",
+       "mc": 10119.51765671808,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796246925,
+     "now_mc": 10226.283287125492,
+     "live": true,
+     "pnl_sol": -0.02760347795389509,
+     "pnl_pct": -0.5370852467928765
+    },
+    {
+     "ca": "As681m9PKogiK9qw1ToWj53b4JpUYPFtF625jxHmpump",
+     "name": "Pumpers",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "bonded in 0 min (one-candle bundle launch)"
+     ],
+     "entry_ts": 1796246912,
+     "last_ts": 1796247060,
+     "entry_mc": 18736.68099435461,
+     "entry_t": "21:28",
+     "qty": 0.04575180301156992,
+     "cost": 0.045989471425847465,
+     "dex": "pumpswap",
+     "stop_mc": 9368.340497177305,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.021690211220320405,
+     "exits": [
+      {
+       "t": "21:32:11",
+       "mc": 9087.290282261985,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796247131,
+     "now_mc": 9299.66424033943,
+     "live": true,
+     "pnl_sol": -0.02429926020552706,
+     "pnl_pct": -0.5283657205042401
+    },
+    {
+     "ca": "4VBeu6vbTNxwjkJxZni2jj2nZEmWbFtV3PJJs6qkpump",
+     "name": "LEADER",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "bonded in 0 min (one-candle bundle launch)"
+     ],
+     "entry_ts": 1796246854,
+     "last_ts": 1796247120,
+     "entry_mc": 30712.335338875648,
+     "entry_t": "21:27",
+     "qty": 0.04576365255945384,
+     "cost": 0.04600135662934187,
+     "dex": "pumpswap",
+     "stop_mc": 15356.167669437824,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.07180385090141388,
+     "exits": [
+      {
+       "t": "21:32:38",
+       "mc": 49139.73654220104,
+       "why": "target +60% (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796247158,
+     "now_mc": 49189.44236378041,
+     "live": true,
+     "pnl_sol": 0.025802494272072006,
+     "pnl_pct": 0.5609072462792095
+    },
+    {
+     "ca": "4QV4jpUDoHAEMnXQ1L9N8LzdaXxUoQhh49t8c4adpump",
+     "name": "ICON",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "bonded in 0 min (one-candle bundle launch)"
+     ],
+     "entry_ts": 1796247242,
+     "last_ts": 1796247420,
+     "entry_mc": 26418.146846128882,
+     "entry_t": "21:34",
+     "qty": 0.04447621506306435,
+     "cost": 0.044710045198660335,
+     "dex": "pumpswap",
+     "stop_mc": 13209.073423064441,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.06978102910708671,
+     "exits": [
+      {
+       "t": "21:37:56",
+       "mc": 42269.034953806215,
+       "why": "target +60% (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796247476,
+     "now_mc": 42461.957681821135,
+     "live": true,
+     "pnl_sol": 0.025070983908426374,
+     "pnl_pct": 0.5607461096724095
+    },
+    {
+     "ca": "3UVpoMHoRefnytKiDE6TbLNaFZojEa62e7TP3twHpump",
+     "name": "Forge",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "a holder has 6.6%",
+      "top 10 hold 54%"
+     ],
+     "entry_ts": 1796247019,
+     "last_ts": 1796247720,
+     "entry_mc": 194382.24403805775,
+     "entry_t": "21:31",
+     "qty": 0.044400870040754076,
+     "cost": 0.04463447346113749,
+     "dex": "pumpswap",
+     "stop_mc": 97191.12201902887,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.020820345897109786,
+     "exits": [
+      {
+       "t": "21:42:02",
+       "mc": 93265.81386315422,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796247722,
+     "now_mc": 93265.81386315422,
+     "live": true,
+     "pnl_sol": -0.023814127564027704,
+     "pnl_pct": -0.5335366526674113
+    },
+    {
+     "ca": "BbqEgmYhqLMMFU4koZ2SG4wQoofQkbsawLTwoYvPpump",
+     "name": "COTY",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "a holder has 6.4%",
+      "only 64 holders",
+      "dev wallet has 1000+ transactions (serial launcher)"
+     ],
+     "entry_ts": 1796247405,
+     "last_ts": 1796247720,
+     "entry_mc": 11614.98640876946,
+     "entry_t": "21:37",
+     "qty": 0.04400841122431282,
+     "cost": 0.04466547972082311,
+     "dex": "pump-fun",
+     "stop_mc": 5807.49320438473,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.020657117259087445,
+     "exits": [
+      {
+       "t": "21:42:04",
+       "mc": 5633.268408253188,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796247724,
+     "now_mc": 5735.001937072857,
+     "live": true,
+     "pnl_sol": -0.024008362461735665,
+     "pnl_pct": -0.5375149357355482
+    },
+    {
+     "ca": "99jrUR7Ts6LNn6RL6qujHoPMncbN1ryorDmiRCwhpump",
+     "name": "BUFFETT",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "a holder has 5.6%",
+      "top 10 hold 34%"
+     ],
+     "entry_ts": 1796247608,
+     "last_ts": 1796247780,
+     "entry_mc": 28359.87577494863,
+     "entry_t": "21:40",
+     "qty": 0.04566047339720412,
+     "cost": 0.045897866998198714,
+     "dex": "pumpswap",
+     "stop_mc": 14179.937887474314,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.07164173580168712,
+     "exits": [
+      {
+       "t": "21:43:21",
+       "mc": 45375.80123991781,
+       "why": "target +60% (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796247801,
+     "now_mc": 46424.57609682706,
+     "live": true,
+     "pnl_sol": 0.025743868803488404,
+     "pnl_pct": 0.560894666510292
+    },
+    {
+     "ca": "28Q17C9Wihha8s2HBs8A8ggyR8kGXMZGzaKR8KEfpump",
+     "name": "frub",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "6 wallets bought in the launch block (bundle)",
+      "RugCheck danger: Creator history of rugged tokens",
+      "serial dev (40 coins)",
+      "DEX paid early / at a low market cap",
+      "dev wallet has 1000+ transactions (serial launcher)"
+     ],
+     "entry_ts": 1796245578,
+     "last_ts": 1796247720,
+     "entry_mc": 7200.0221305020195,
+     "entry_t": "21:06",
+     "qty": 0.0553408087869207,
+     "cost": 0.056141325353843745,
+     "dex": "pump-fun",
+     "stop_mc": 3600.0110652510098,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.026002184224460986,
+     "exits": [
+      {
+       "t": "21:43:47",
+       "mc": 3492.0107332934795,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796247827,
+     "now_mc": 3552.3011803689524,
+     "live": true,
+     "pnl_sol": -0.03013914112938276,
+     "pnl_pct": -0.536844132898962
+    },
+    {
+     "ca": "3tKTt2ShKB8upphjk5MXYsoTvhRN7RC47KzA3uzEpump",
+     "name": ">_",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "5 wallets bought in the launch block (bundle)"
+     ],
+     "entry_ts": 1796247253,
+     "last_ts": 1796247840,
+     "entry_mc": 6287.97590603827,
+     "entry_t": "21:34",
+     "qty": 0.04404087427073203,
+     "cost": 0.044698353691880535,
+     "dex": "pump-fun",
+     "stop_mc": 3143.987953019135,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.06842760036525904,
+     "exits": [
+      {
+       "t": "21:44:18",
+       "mc": 10060.761449661233,
+       "why": "target +60% (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796247858,
+     "now_mc": 10075.00520939644,
+     "live": true,
+     "pnl_sol": 0.0237292466733785,
+     "pnl_pct": 0.5308751824944489
     }
    ],
    "equity_log": [
@@ -2546,6 +3122,50 @@
     [
      "21:19",
      1.0371
+    ],
+    [
+     "21:20",
+     1.026
+    ],
+    [
+     "21:24",
+     0.8961
+    ],
+    [
+     "21:26",
+     0.9012
+    ],
+    [
+     "21:29",
+     0.8883
+    ],
+    [
+     "21:33",
+     0.8921
+    ],
+    [
+     "21:35",
+     0.9003
+    ],
+    [
+     "21:39",
+     0.9432
+    ],
+    [
+     "21:42",
+     0.9176
+    ],
+    [
+     "21:45",
+     0.8936
+    ],
+    [
+     "21:46",
+     0.8945
+    ],
+    [
+     "21:49",
+     0.9106
     ]
    ],
    "learn": {
@@ -2557,8 +3177,2150 @@
    }
   },
   "L Out when buyers dry up": {
-   "cash_sol": 0.9528063922124764,
-   "open": [],
+   "cash_sol": 0.5981304606912051,
+   "open": [
+    {
+     "ca": "4VBeu6vbTNxwjkJxZni2jj2nZEmWbFtV3PJJs6qkpump",
+     "name": "LEADER",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "bonded in 0 min (one-candle bundle launch)"
+     ],
+     "entry_ts": 1796246854,
+     "last_ts": 1796248140,
+     "entry_mc": 30712.335338875648,
+     "entry_t": "21:27",
+     "qty": 0.04167196452509334,
+     "cost": 0.04189735659487798,
+     "dex": "pumpswap",
+     "stop_mc": 15356.167669437824,
+     "tp1_done": false,
+     "left": 1.0,
+     "proceeds": 0.0,
+     "exits": [],
+     "w": {
+      "name": "LEADER",
+      "pool": "9mRcGeosysyCWXDoaAR9tMzzZEyhphMz9EJ5GUVKG1GD",
+      "dex": "pumpswap",
+      "pool_t": 1796248141.987619
+     },
+     "live_ts": 1796248116,
+     "now_mc": 147082.35161470826,
+     "bw": [
+      [
+       1796248056,
+       "7p59TD7427VpGhh6LJC9SXSXSdeHMPNnToAu5F2aYhX2"
+      ],
+      [
+       1796248056,
+       "7469qNRtVsZfZSB24VoLH2yjqwGjW49BKA4kFfD7iarw"
+      ],
+      [
+       1796248056,
+       "EvZz82xc8KPHGn8dsCGb2CRr4eZgX8aExKHLY1EydMjY"
+      ],
+      [
+       1796248057,
+       "fJvPUcxVPHjL1fvj4G5eaudxwxXePxoM6P1oUXpbXkQ"
+      ],
+      [
+       1796248057,
+       "GMeT5NVrEkohfsEQG5AbAnc1dLDsXSfw6FL7ZbUb8ei7"
+      ],
+      [
+       1796248057,
+       "AYxfuGGHvcEE6RMghmmjFK3Y6QuMeXbakaB3Y3MQG3xg"
+      ],
+      [
+       1796248057,
+       "DsXc5AvrSfrq2EjNGeZG6W9D8kVQuvFMMdiUo3kVku6r"
+      ],
+      [
+       1796248057,
+       "AqGP8zVBAY9uKTygmGNKtVL1Zyu35mqo3Hqbr53fme1w"
+      ],
+      [
+       1796248058,
+       "5qr1MQzUnFeph4xrh8RZBMcVvW6xVJSygxvdyEH6C5At"
+      ],
+      [
+       1796248058,
+       "AVyUFA98kEusbEbL8mxuwyLK58nEZC2c5rPB1KRtWkUz"
+      ],
+      [
+       1796248058,
+       "FQ3zJcDaYnKzURYEjtU8oU7aLqF1Zt9DdUzdYQHTPTDn"
+      ],
+      [
+       1796248059,
+       "4gBEL7pmaV7h8sVZyPKZer4CRuby3qMUjB5eg3uzRrLA"
+      ],
+      [
+       1796248059,
+       "4gBEL7pmaV7h8sVZyPKZer4CRuby3qMUjB5eg3uzRrLA"
+      ],
+      [
+       1796248059,
+       "HMjrgvj6QM2mcdjCerDnzR3iEaf4fXfnzyr4gQnAXjmZ"
+      ],
+      [
+       1796248059,
+       "7dw5HAe7NV6TkkSwAuFJbUs5kWE1vCbpR4EgiZNDW6eL"
+      ],
+      [
+       1796248059,
+       "4T2Se84MrBtLgYE2qy7WpntKSqfGYFWrnC4x7YwNjBUP"
+      ],
+      [
+       1796248059,
+       "4gBEL7pmaV7h8sVZyPKZer4CRuby3qMUjB5eg3uzRrLA"
+      ],
+      [
+       1796248061,
+       "DTeGGipwJk4fvMsmbQQGDrgF3Nx1wT4qHEjKr2GvCw5R"
+      ],
+      [
+       1796248061,
+       "BLWUxuMDXCBS4EYrQHQ2FjW92vN8aGPSDFX8MZScFovp"
+      ],
+      [
+       1796248061,
+       "Hfyb4JTxz758y1XzJ48t4sWhgwMAhmSBdYEeF1P5uM3o"
+      ],
+      [
+       1796248064,
+       "3QG3ReSG5FNB6cVYqbWfrqtQrQJJsRy6RTzgCg45DfKw"
+      ],
+      [
+       1796248065,
+       "2cYcVfGjhJkAY8P3s4YPq82sgLBPR1mw1ZTdQ7o8umXm"
+      ],
+      [
+       1796248065,
+       "2U3Gf6TbNbttgJeWWYtzRafAHGruCVCL56xsAhg5Nj2w"
+      ],
+      [
+       1796248065,
+       "94LFVoWe2TxpMdsQ3C86deBKerfQ9WZBBoGUoLqeHp7Q"
+      ],
+      [
+       1796248065,
+       "GfK8htfpTxK7stHosmogGp2FdiJq4s9qMpPXQRt5jBgQ"
+      ],
+      [
+       1796248065,
+       "9XryeVH3uTXGPP1mwfQ3vEG1FvnvLXiCrvhymNoLBZe6"
+      ],
+      [
+       1796248065,
+       "2z2Mcc9vgzN7yP2piaZuYhTfr84iLDHJLBPhM6Wo3jAe"
+      ],
+      [
+       1796248066,
+       "84TozBYbSQvcbV88CsR18T9anKqonQeHFEQq3q2dP75s"
+      ],
+      [
+       1796248066,
+       "7iaDtGFi2wfb1NQ3BmE5VdE9fCc3kRn3erJZBatKvkVs"
+      ],
+      [
+       1796248066,
+       "7fWdPTbFmTPeDw1qeooz4DBJT65s6KBH1BzSZxf3LCz"
+      ],
+      [
+       1796248066,
+       "9ez1VTjziy4UikCTAh3xrJnXgfqLtiZiEWnzDJkjAcPm"
+      ],
+      [
+       1796248066,
+       "ASLXGRTvBFmgoKq8xUeEN5XK1Jj9yMhiB6KhpGCjfLEh"
+      ],
+      [
+       1796248066,
+       "GAjzZQkhXcGw8PZjZZJ8MXpeN1EmwS7ww17ggZUXLH2M"
+      ],
+      [
+       1796248067,
+       "CYGZ4jPKk3Yj1v8Qrnu58bwXdDGM145upwY8fYkhSqN8"
+      ],
+      [
+       1796248067,
+       "GUWXCowRckZhkdLfDF5mqKAz8KfD84L6juaPdB66PrqY"
+      ],
+      [
+       1796248067,
+       "6z1VrWp7za9QSddyMbSQhnLDXC4NYgzv9fS6ndXrL1Qa"
+      ],
+      [
+       1796248067,
+       "8NNMyA6MEHzsdB6g5bYDDzyE9RChgBSKbMC5bJg5aeoS"
+      ],
+      [
+       1796248068,
+       "AUZ1SkeNckkKGRLFAtzt5VB6HNyJHNp9p8ddoGqSUKVQ"
+      ],
+      [
+       1796248068,
+       "BWc6EZoHAptLxamGAv1fdRqahdVp3uXJDC7xgJBwRZpP"
+      ],
+      [
+       1796248068,
+       "5cDj59ebWTC1HpW3XZpRyufbwh8dRxKH685fXNdAFayR"
+      ],
+      [
+       1796248069,
+       "7Y27i2moDQocTTQMnSDEpXnHCRmqNijaFkV4sw8tgzeL"
+      ],
+      [
+       1796248069,
+       "BPZGYy4tMGrEGAC2zcFzZuMJB9gNksdy9L2XEPr5Jy5h"
+      ],
+      [
+       1796248069,
+       "6rmeWnabD3nVdc3uyPqckN68cYQ2PsFhwnVk8xsJuvvw"
+      ],
+      [
+       1796248070,
+       "13ir2wjoSi9MQgESRHdeosPR443bdRYGqYdZCwYkB7Ro"
+      ],
+      [
+       1796248070,
+       "7xCoHZCyNGpL2yXrRPZpug9BHNUgtfrqzPmZKBKCdm4o"
+      ],
+      [
+       1796248071,
+       "34utYL7wsG6gMbarMXzwSEiiqEkeP5PHwxqcktu6w4px"
+      ],
+      [
+       1796248071,
+       "HWW7UpXHskjn2Vx7YE9gTxPDpGNh6qXzNV3oPNo2dGf3"
+      ],
+      [
+       1796248071,
+       "GTdcBryt8VhdwP5EBR9Bs2fjjPjDdBkVsKJ7v4A4pE9X"
+      ],
+      [
+       1796248071,
+       "43oQyDjj3ecd5m2X6B9rvCfiZE2X7wPZwVc7Lw4pK63t"
+      ],
+      [
+       1796248071,
+       "7b3cWmGGWWoHZryFNQwHaZfE9YbJQgD7GaaWTUnH599y"
+      ],
+      [
+       1796248072,
+       "DkU9wZFqfG8uCp6UiAErpoWMS54SywoXx7M5ZyddmuHF"
+      ],
+      [
+       1796248072,
+       "BigkAwMSTDnY9KqbpmDPGQs6nNPJVhPGxsoJ6SXFYFaP"
+      ],
+      [
+       1796248072,
+       "C7dVxAA58VcreT3ESCdsJC9GwqmUs8JPFUwhLTqFntQo"
+      ],
+      [
+       1796248072,
+       "6F7rCcGxWgVUYLQzPYN7amEjzUT7W5rzuqhi2TXEPuPF"
+      ],
+      [
+       1796248073,
+       "8ru1nPvw7WqRnRK35JBv6dN2Q2E9HcyH9gocNyKwKmCH"
+      ],
+      [
+       1796248074,
+       "6RFPnta6qx5ZVxmkP8ynDkFdk2xMdBNorAeHWhhL4EQo"
+      ],
+      [
+       1796248075,
+       "DvLSmjW6tmWdoJPnXxyDZCiUZfhHM5xFv5ojqXZEHjZh"
+      ],
+      [
+       1796248076,
+       "BCxYKqnqwUjMFGwcic1Q6kFwUTf4P7TKJnPBmxqNPG81"
+      ],
+      [
+       1796248076,
+       "3w6B7uMM9JcWHJooMgr6DWG1JFhRiSHCRrTwhMQGhqi4"
+      ],
+      [
+       1796248077,
+       "ARQxpMapQ8eaSoe3uX6GAYwdAhwKkM4YA4rGEPd7tzuR"
+      ],
+      [
+       1796248077,
+       "Bhko6xm2XoAsyWTHvDJ37nRNNAbKE2g737m6LgEj2N16"
+      ],
+      [
+       1796248077,
+       "8QovQZBayXywwhDrjgRdKsDiqo347nTmuFBvyU8khJsQ"
+      ],
+      [
+       1796248077,
+       "BQUNuQvANHbmf1oaZvYyrQe5iNapsxg6Y5DKXRCR7JBG"
+      ],
+      [
+       1796248077,
+       "73oFNczdhRJ3zWSJUmQ4Uv9UWq8qJc5cxa1WngANr8Zw"
+      ],
+      [
+       1796248078,
+       "mNd7CSzvFcGDVzYY7Yz4GWLJ8mfsfc7zCfChu5QjZSY"
+      ],
+      [
+       1796248078,
+       "9MGCgzYAjSx44ULMpudLVTJR9neENELFZVQnqnCTzyLA"
+      ],
+      [
+       1796248078,
+       "2FqsXZAcB8czPEV32PwPeZcbFq2Y1EREmNubFo2tutxC"
+      ],
+      [
+       1796248078,
+       "9GmigKKVDsfCZd1dWeQHGkt7hLCf9yPzTt4tDw6RMt8L"
+      ],
+      [
+       1796248078,
+       "8qSteBLyMn8ofAjL7AGDMADwQwAYjMBFMu6NB5im9dz1"
+      ],
+      [
+       1796248078,
+       "5rVqZB3Pi7nfUHSg5hWJ7DFeyHVXXvhgpue4j6KfUHL3"
+      ],
+      [
+       1796248079,
+       "FaK9xY7b1ep2FZPMnoJgDDBSMRCV8BWQ32r2BdtaG3zC"
+      ],
+      [
+       1796248080,
+       "A9YikwjvABL9pehu2e5J1NY4maYhNxBKPXhbnWZbWz3s"
+      ],
+      [
+       1796248081,
+       "6CaVwHYXJKSVAYjpReSuSgTGamXZeiYtgWSiUVj4hCPe"
+      ],
+      [
+       1796248081,
+       "5e7Tsm2p24TdJE7KCG5vywh4D5GAcJ6xHFsiU3JMWaoX"
+      ],
+      [
+       1796248082,
+       "Gp9Kqa1dtvx96wW5vDyPpTT5KMx8sCY4hc2tjJWwwNHK"
+      ],
+      [
+       1796248082,
+       "12JDLU9j8hGxmMdbqdH8dBYeRbpbZg6q258PkAqdyspA"
+      ],
+      [
+       1796248082,
+       "2kxJ5s73JNUQ9VeGprGrfWWRUPP7b6Q23q468dX52G65"
+      ],
+      [
+       1796248082,
+       "FHBH6WtgLf2aV2rxniwe2hhFSKTsCwpu4cpi4b56GUMj"
+      ],
+      [
+       1796248082,
+       "4gBEL7pmaV7h8sVZyPKZer4CRuby3qMUjB5eg3uzRrLA"
+      ],
+      [
+       1796248083,
+       "8kiYHFvyRtrLFHFnJjvUT7k12bpwmCzgpihYpj6FvYra"
+      ],
+      [
+       1796248083,
+       "B7eiMqEPctFB4jsPX8GMr8kaYosyEQQ8BXyWTR2zMKM9"
+      ],
+      [
+       1796248083,
+       "DWqY7q63AxhRxMgDm5ufjSSnyjG4n6DSsrFnHtEB7NDs"
+      ],
+      [
+       1796248083,
+       "G8yhkBFx1c18XDqsZ4vbCVtCxLVKn2AhUm9wcE3hX2n1"
+      ],
+      [
+       1796248085,
+       "6TFqYr7BPWX3Ho651u7UZn6n41H1kn2B9N1cBEcbygcz"
+      ],
+      [
+       1796248085,
+       "AeBgCFnkSWMAwv3zjaJPB93hxEBUEVkhEyKVFaxT84pJ"
+      ],
+      [
+       1796248086,
+       "HuaQSDmvTuk5ygWF8oFfyyrBp1mZpQ9prdCCUXe1jm9s"
+      ],
+      [
+       1796248086,
+       "2bUMsoiXDeAWNoYExiwj1kA6SRrD2Ruisd2iCbPbFSj9"
+      ],
+      [
+       1796248087,
+       "4gBEL7pmaV7h8sVZyPKZer4CRuby3qMUjB5eg3uzRrLA"
+      ],
+      [
+       1796248087,
+       "GrzmfDVQmrE46UC1QxfcUjgodCrsUzXXQnh288GqUi63"
+      ],
+      [
+       1796248087,
+       "HTbmNcdJZeMxfRdzw7BGYAC5FbeCapxqyPrRWkEFVpFX"
+      ],
+      [
+       1796248087,
+       "Gj8SADnTM663TPsWU7XTf4SDgssqZo7Mdo6LWs7pWzi1"
+      ],
+      [
+       1796248087,
+       "6NpBDCoPzfAeuTnKpV2v6wqfJzu8bdMq5dH4X8GiRxDb"
+      ],
+      [
+       1796248088,
+       "4KFtmLDxDTH1eKg7VABjc6MkkNM3SV2MeF7tUvyhiKcs"
+      ],
+      [
+       1796248088,
+       "8MtWk7pWw3SLvBDX3ndxUbF94Z7nPxpgFWA5yy7njVwY"
+      ],
+      [
+       1796248088,
+       "GhnigdEL2rXbiP4UFqe1u1WF4k7vW5xQG9MSuNf2cY4g"
+      ],
+      [
+       1796248088,
+       "8yT2bEXYQwbrZVwFqKpizyFfeA3HVyeGEuZM5sFy7Hsv"
+      ],
+      [
+       1796248089,
+       "AjPSkoRmu3ZuAk9Zje5Rsyw13ByxdSN6RixuHrRfDTJb"
+      ],
+      [
+       1796248089,
+       "14N87uvXSoBdytyFuN45v1oWYseHGT3UCYQ1cteBEdXu"
+      ],
+      [
+       1796248090,
+       "6TYDxGmVxkBPBmEfnmLXx6jVff9LknsjRHqdTjVyZmG8"
+      ],
+      [
+       1796248090,
+       "MZqqNUfjaKR8qF1YxQ9hxbmxnNhaAJHXMAYHb56dfiv"
+      ],
+      [
+       1796248091,
+       "HxcfDDdQFzaCquRmCbcjaWupwnotRY6durBNkXECFpS5"
+      ],
+      [
+       1796248091,
+       "E4GS1HNSr3pJT64QWvGRsy1UEFKnW7LKNQk4VpHiqE2B"
+      ],
+      [
+       1796248091,
+       "G2qKGSP8YjRDZSx4qd6CpM9GrmZ84qa7pMVU2Lns2LhY"
+      ],
+      [
+       1796248091,
+       "AZrELfqdxCLgC4tnY6CzTzDeAU12Yd21nMkAbTNBKooZ"
+      ],
+      [
+       1796248092,
+       "7d8nMNsxNfveYuR8Meqfc9KUhLsnvLQjp9bKtmpV6uw2"
+      ],
+      [
+       1796248092,
+       "CVgAWyNtGr7AFTUgcT4NCHnpjFhDeBS5siLUbbpsVAPw"
+      ],
+      [
+       1796248093,
+       "2s8T5maU3GFKxxjAfEpSofhBinp31uHNv8fXpczZKHHB"
+      ],
+      [
+       1796248093,
+       "BJWbXUnoy3hQjmacL7cPSSJuAvXoWSEhjLMLpHQ5AC13"
+      ],
+      [
+       1796248094,
+       "63w4EF3dJHWbyfroUpkAwmGZp5T2oR29GeK9Wo3e6HNb"
+      ],
+      [
+       1796248096,
+       "BGzLYcFcUZkW5GPZZAYK4Jxyf1W7aigyHQbvmKsQeeuq"
+      ],
+      [
+       1796248096,
+       "FuVSiyQH5i1PJcF8bMD3Rf1SuhuwtXqicBZ9Ag4ohBg7"
+      ],
+      [
+       1796248096,
+       "4VoQrvuT5cucWqB65HbTL9PHgVmB1w34uoDT9iRPVhfz"
+      ],
+      [
+       1796248096,
+       "haqq6qnVBCZt97amh9VUFZRFCkD6NJxoYifacCuqqqq"
+      ],
+      [
+       1796248097,
+       "25Tw7itpqYh4LPixawcKDkM3DEkgycipCfsrJbhTRXRL"
+      ],
+      [
+       1796248097,
+       "52EaZo3Nn8Ktnqohk5KzCBYWAzkvrPhPVu7r7m8pTjja"
+      ],
+      [
+       1796248097,
+       "HJFhAKc57Ezxv1dM7gW3qmNm2HpsBLqo3XABcdrkfp6C"
+      ],
+      [
+       1796248098,
+       "CY9JZyD1YtC3DdVgjzPjZqdtnFJJELhXQbUbq9yTZT6T"
+      ],
+      [
+       1796248099,
+       "FtKUPG8uypJd9T2hc8AHY8h4amT85BxQRge1cvDG6mdV"
+      ],
+      [
+       1796248099,
+       "129rtvMQdKn1QiLqCutA5JqPq5bDBWtbMEfH2zUt83k6"
+      ],
+      [
+       1796248100,
+       "CKbYE9Wmo6tYryFBzGhb3Ad2vYbzyPb7rVbsAzER1oiA"
+      ],
+      [
+       1796248100,
+       "HvjLFa8kUfciZaa5UthwnnVc52jCcmHvw5V2mjMRQWBe"
+      ],
+      [
+       1796248101,
+       "4gBEL7pmaV7h8sVZyPKZer4CRuby3qMUjB5eg3uzRrLA"
+      ],
+      [
+       1796248101,
+       "AidZ6Ds8RgvpeneUaDNFmYFutp7YJMHPKPY4bZmY1zkd"
+      ],
+      [
+       1796248101,
+       "CwgFzPZiWuZagfGULLj4ofmr4gkcPLUcwwib3SqRGjFq"
+      ],
+      [
+       1796248101,
+       "5w1Rq14jKwaadQgdk5VKqc6Hh3fUmQaD6iQo1vCdHnZW"
+      ],
+      [
+       1796248101,
+       "4gBEL7pmaV7h8sVZyPKZer4CRuby3qMUjB5eg3uzRrLA"
+      ],
+      [
+       1796248102,
+       "8k892EhBdBLZHj8pxXkdZak8eLz2mRNz45U7HJ2RWLbR"
+      ],
+      [
+       1796248102,
+       "Ckz1xBaV1fX9WtV98GbBDmPAE5kjNfk3XAFzpqzxcWJx"
+      ],
+      [
+       1796248102,
+       "FWHauCwyQbKypikMg41xYTWSsRg2KdAZdA6W6dzPpeEz"
+      ],
+      [
+       1796248103,
+       "7ao2Twnu6gpYc6DkiJ3vbLUAWYMN1cQirNnZM2YAu2wh"
+      ],
+      [
+       1796248104,
+       "E5u3yeBWEcFWhH3oV8XBa3ndRwtVxo1MW55qgsofBNLK"
+      ],
+      [
+       1796248104,
+       "3WceHQ6ujsWr11XSXJMg6nESpQmSLhY4gcGyrkWxshct"
+      ],
+      [
+       1796248105,
+       "Es3i9KpvPsLgKfMKBFqKANwnxa7jdbjupRemF7Cn5Wgc"
+      ],
+      [
+       1796248105,
+       "CNdp7chEBxMueZhkQtAMbobg9Mqx737QqnZg1XNHeJRr"
+      ],
+      [
+       1796248105,
+       "BVs16u5h8p48L2LwvnofTXfiN6qVRxi9cbw7CCurXVhW"
+      ],
+      [
+       1796248106,
+       "34bwnzkNqxs2yKeaYRXQciTa2KKfmKjEK3VUk7cs6F3g"
+      ],
+      [
+       1796248106,
+       "DvC7BY6uKEdBfzPjWUiTceJHbzMeBnXz6fRCYyRaiFtz"
+      ],
+      [
+       1796248106,
+       "HSPUpRBopKcBLrF1WkE7WmVfymXKmvjJqr4JokGi29Rx"
+      ],
+      [
+       1796248106,
+       "4Z1q8ccbVc2kUowUaC3K15uiet34wyd3S6ia5nmZMMVD"
+      ],
+      [
+       1796248106,
+       "8DRujBPdbQL2bkZZbxjXzLW3AEP1agoVgzZernAFarBM"
+      ],
+      [
+       1796248106,
+       "6cTQYSqhCPngCC94TdAoUrdK7fUcZ68tSNbBvFA8yvqY"
+      ],
+      [
+       1796248107,
+       "37bZPsUz2Gst51FLTiQFxjf37H7VTGyYD1LjXkuNLe4H"
+      ],
+      [
+       1796248107,
+       "BJkqrmkw6UVvPBwyB9VL7AAfZZEP2ig5pNHJrn4nh9k1"
+      ],
+      [
+       1796248107,
+       "EM9fTXLzz2mwi7f7RGBnRhXwkvM1wg3HcT4MtmTFTLdi"
+      ],
+      [
+       1796248107,
+       "3SLRHgywfoJNWz8h4mjaoWfp1Hr2QpRMnfDz1c94SpTe"
+      ],
+      [
+       1796248107,
+       "AKiVyEnXFVAMkGpF6gEqq7tKDsoixUC77s4fHtpJyxsF"
+      ],
+      [
+       1796248108,
+       "HSPUpRBopKcBLrF1WkE7WmVfymXKmvjJqr4JokGi29Rx"
+      ],
+      [
+       1796248108,
+       "GzJqUbndvJd7Gzppeke2yA2G763dtHHRYAu7TtSTGyAZ"
+      ],
+      [
+       1796248108,
+       "DXJ7ab9puZo9yVBcnDNUR7K4zcF82LBsAZABCzfWYrv5"
+      ],
+      [
+       1796248108,
+       "AiKMo9fdWRE2iXgVk5F5fsWZr911Kxo4ZpCiV5eS71JQ"
+      ],
+      [
+       1796248108,
+       "ADrTqaR3umRjTm1WAPHM8w84wNTXHeuruWfCaM8u1ryp"
+      ],
+      [
+       1796248108,
+       "6UkbAV4n3DCfb7QKBZw1uRhjTLmYFoARWN2QnuSh96Dq"
+      ],
+      [
+       1796248109,
+       "3WzUWx3svD7LwusJNEP4uZ3ryquzpqkG2vfQqHhJhLGQ"
+      ],
+      [
+       1796248110,
+       "ENUPPaGdA1LYw4ZNEtDAcW7mYcYgf8mjLWW5xWFjF7hz"
+      ],
+      [
+       1796248110,
+       "D7sN8T3iTzW5Kpp8XJnSxWfYYqQfcqSU2S81p2MsSQcr"
+      ],
+      [
+       1796248110,
+       "2mbx3zYgiCiakXsaQNjNqd92Yrw9mSo3PndUNXEsumJi"
+      ],
+      [
+       1796248110,
+       "8TNSqhLUTe6swDBB6MX92PSuHi1HrhwWGEP4ahVzZPN9"
+      ],
+      [
+       1796248111,
+       "AfbbVB3cwf68hqppgiVv4j8Ff8F7eVua8QxhNSox4Lnm"
+      ],
+      [
+       1796248111,
+       "9Zm2gDhfk4hhmayHBALa6nE9otoqJYMx4wUwfDx7LA1c"
+      ],
+      [
+       1796248111,
+       "8JUA5QpPSeRwif7Jn3XMVykueh66MHyprCpjh4jaCRv9"
+      ],
+      [
+       1796248112,
+       "5eX1ES7ereabRn8xkKuLMato7mzUSZWQzprxmVQsfvCf"
+      ],
+      [
+       1796248113,
+       "BWsPiRZkUm38uAJuFvwj4F6UwFCbfEXQYMhw4YnMXKEp"
+      ],
+      [
+       1796248113,
+       "4KK2gp9zN2ohgHM5MRyffRSBhCEV2628tcdk3RwGMwRe"
+      ],
+      [
+       1796248113,
+       "4uLFTJHvJdochX7Yhez2gdimTTeR6qGT6ewbySi7fF69"
+      ],
+      [
+       1796248114,
+       "B86xQM6ad6j8k1gWKzFyjsv5HbhiZEVqb89K6ymvyH9R"
+      ],
+      [
+       1796248114,
+       "3s92g57muGvNEJH9CDTqh3jcSz7c66mctsSwPS9tt3P8"
+      ],
+      [
+       1796248114,
+       "H2tHxG5eVAp5pVYDKvuL87mDtk7RApkH5MVphzjE3fVm"
+      ],
+      [
+       1796248115,
+       "9aoMgmHVVFZPe16oQGrSAUkHBibKiaUeje6fbtn9o3hJ"
+      ],
+      [
+       1796248116,
+       "GPAadwrujkxVckV9tSCqb7QqNGSmGrSxEBwTr6QUPZ6F"
+      ],
+      [
+       1796248116,
+       "2MJMeZ8jG4SCitJWDKyFkakxR5A63zNJs6QhfpTzgSzj"
+      ]
+     ],
+     "live": true
+    },
+    {
+     "ca": "TZVg6LzGzU1Xn2RCsEprSFrJzSrvPgTnTUmfLompump",
+     "name": "Claude AI",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "RugCheck danger: Top 10 holders high ownership",
+      "RugCheck danger: Single holder ownership",
+      "dev holds 5.9%",
+      "a holder has 63.5%",
+      "top 10 hold 70%"
+     ],
+     "entry_ts": 1796247091,
+     "last_ts": 1796248080,
+     "entry_mc": 33759.00438421802,
+     "entry_t": "21:31",
+     "qty": 0.04163826219691184,
+     "cost": 0.041863552855478284,
+     "dex": "pumpswap",
+     "stop_mc": 16879.50219210901,
+     "tp1_done": false,
+     "left": 1.0,
+     "proceeds": 0.0,
+     "exits": [],
+     "w": {
+      "name": "Claude AI",
+      "pool": "4vDHKJgt8BLCvsxvWqdDnCVdxBEuRapUeznhVAfFTs1t",
+      "dex": "pumpswap",
+      "pool_t": 1796247076.1515503
+     },
+     "live_ts": 1796248116,
+     "now_mc": 48515.08790056607,
+     "bw": [
+      [
+       1796248056,
+       "74XKAoqa4g73uikdjA8cXres3CNbbANaw222SXRETz58"
+      ],
+      [
+       1796248056,
+       "J7gaA1dSFgFwEoZx4WYQG6Vp1b44e7XU1XbvFCHTvo7Q"
+      ],
+      [
+       1796248056,
+       "5eMJoLDyhu1e8pe9EriGe3aFEreMh9xgCSCfud5JSzkM"
+      ],
+      [
+       1796248057,
+       "D82qErX24roQoH2KBmDXipMDJDjpVbvjZeuQLgH3rxoA"
+      ],
+      [
+       1796248057,
+       "CYFLQdwKy9t3MipfLpf2s1mU5SCHKktzKUZWdeF9Ci3J"
+      ],
+      [
+       1796248057,
+       "D58NQVCAZ9ez2YYXwdgqesz5zGMwkQgFZbnEVKQZ9Uwv"
+      ],
+      [
+       1796248058,
+       "3L4LCtcKz9XpJrgtJfuBxwMm8Zgcghxk2L1NskxAYhU2"
+      ],
+      [
+       1796248058,
+       "D5DK7ZcnfDcmLYQzCCWpk1BW1HD1vELiLALWPbHjn3Ye"
+      ],
+      [
+       1796248058,
+       "3KhgAaLreJGzg19ozzxwHPHpmuszHWmGuDM68ThGKU2a"
+      ],
+      [
+       1796248059,
+       "8zDNzF3ZDp3EZWnJjUttmSYJPYBguzdG3q9fj2nt7t5Y"
+      ],
+      [
+       1796248059,
+       "H53kv38Pq9RofoaJW2Nty6RMH6cSCZhTyhWTaUHVHius"
+      ],
+      [
+       1796248059,
+       "62x5Sh19aCF99BA8EwApcoknseebB14WC9n9kZ2YQQQC"
+      ],
+      [
+       1796248060,
+       "3YjJZAGT7rVkaG2yWHn8ATdrFDynx5i2C3pDY29rh65y"
+      ],
+      [
+       1796248060,
+       "2kAXo7JGVFf5BtFu3zrPR6aPaY5WXcrRjtZQMnDt1k3n"
+      ],
+      [
+       1796248060,
+       "9qowxtBBHwmWTKhLVW2kufMxg8vXTapsGLKpBwBGVP8S"
+      ],
+      [
+       1796248061,
+       "C5SMuv8Ezf4yGBerN1WUj2t5jCFRDSCnLAiLmAVGcFUm"
+      ],
+      [
+       1796248061,
+       "3S5EHHbqn2xsQQCdrQ2jdAf49iRy996hDYxfcwGvpjEV"
+      ],
+      [
+       1796248061,
+       "83XGhRbNZhK2kkb18nH2zfm3Ln3S1yYpX1haHzvksfko"
+      ],
+      [
+       1796248061,
+       "FDptDfFYPoeHzvwF6bpgAspAzemfHRj8SSHdjxq6RrRJ"
+      ],
+      [
+       1796248062,
+       "ExSQp7FpBLFmSmjvGeJ8LPfrBJPVFCcd7crdGFjTnq2c"
+      ],
+      [
+       1796248062,
+       "3ebHvoiu1vVCAPLqELpWi1ikttzQAWxBFiKVm3AhceQc"
+      ],
+      [
+       1796248062,
+       "BS2BNvgZGERVstRqbXpGtT6gxwLfTPYmUCAEkArGwNBT"
+      ],
+      [
+       1796248062,
+       "EfcZyUxx5hwVwonyYTTuwRmAymmtmgvJBxLPR2nnbugS"
+      ],
+      [
+       1796248063,
+       "BiAEzXc1QrEXhHmr16bpN1PBprz9s7YiQ4gzYH8FYALQ"
+      ],
+      [
+       1796248063,
+       "6kgAtJMMNHpSWP6HfBr3fUAwTNN7DYouMr2unpQRB7zV"
+      ],
+      [
+       1796248063,
+       "5vBUCSAxtM29v7paY9cdrz2UaPPwLJ4oLh5ScVPbtKHY"
+      ],
+      [
+       1796248064,
+       "8keHxAz8pPXRe8UYL2RxctfoMM3s14agGHqrdXW3s3Sj"
+      ],
+      [
+       1796248064,
+       "5dG9VSyHTNCt9D2CkqpHEyjjEiWzsvFFhf3NGgRotRaR"
+      ],
+      [
+       1796248064,
+       "3epBmXA1QGnjYnjGLtbNhaamsmkrfxYBaPeZzJFCEU1j"
+      ],
+      [
+       1796248065,
+       "8TDiCzyXn3hkoV5Go6TB6sY4LZ54UVb8kgZEfPUzoQQe"
+      ],
+      [
+       1796248065,
+       "8odjDrD4qp2qt6ebXgcerEpZ6aopfe8ivStkwUjc3yNc"
+      ],
+      [
+       1796248065,
+       "CV8yn5n2xGde4Qp9xZtDtX4h3qHqBKSKqX8GcRi1XWX3"
+      ],
+      [
+       1796248065,
+       "54qoaw1v9zb9zTr3G1nkVRcPNbXX9CjzT7AjRapRPRpt"
+      ],
+      [
+       1796248066,
+       "GLSqf8ViqJxpr47BAg4ps2sRFAe1i3dLAvXqTifqHHEr"
+      ],
+      [
+       1796248066,
+       "3dURSU6JP1xTJ6WGRHs3WDcdbJd111FPoApZSR9c3xGi"
+      ],
+      [
+       1796248066,
+       "83XGhRbNZhK2kkb18nH2zfm3Ln3S1yYpX1haHzvksfko"
+      ],
+      [
+       1796248067,
+       "zLTSyzNokysSqpbxpaec4mBSPDpNDACNAUuHGrruxpm"
+      ],
+      [
+       1796248067,
+       "8a8YnPfftLBcqybQUPdzsTh3ofskw9o9pCV9jmNE3xce"
+      ],
+      [
+       1796248067,
+       "HcaWXvfbagQSr4bJQUb3AqijumAEcbYYvKW6o5oWpBLF"
+      ],
+      [
+       1796248067,
+       "9u4Qes6EkvzR3DkjdQ9CZDNxvE7R1EeZagR4qa7B65ga"
+      ],
+      [
+       1796248068,
+       "5dG9VSyHTNCt9D2CkqpHEyjjEiWzsvFFhf3NGgRotRaR"
+      ],
+      [
+       1796248068,
+       "EHy5XS2mRNBHbxm3jbdsw5S43QgQhs1R3hQpV5QoiqSZ"
+      ],
+      [
+       1796248068,
+       "7YNxun5i44fMvMDiXyWhvqVi5F3Jh8NEEE9diRhEt5CL"
+      ],
+      [
+       1796248068,
+       "42kZJNP1pBERBUSg2HvKZTxkQDQEGNHzy5QgeovaU343"
+      ],
+      [
+       1796248069,
+       "Em9xRboL4fP3UtV8SjVD9uSavQVWRqEAgWgYVNc4BgqB"
+      ],
+      [
+       1796248069,
+       "24YK57Xfi3PaXfktowsaC5AMxbk6RUA8BJRhuaWNhYXb"
+      ],
+      [
+       1796248069,
+       "54qoaw1v9zb9zTr3G1nkVRcPNbXX9CjzT7AjRapRPRpt"
+      ],
+      [
+       1796248070,
+       "HeAMVmdMo5qvsfcGXoRaxe8KFYzKDy8sQHVaLuKi4RaL"
+      ],
+      [
+       1796248070,
+       "7SQLAaiAFxppnZA49Gp88Ep5SCTWGNgq2mj5mweprjHt"
+      ],
+      [
+       1796248070,
+       "GYyVSwpLDw73N2sniULm58rDvknUGfxNU1aJPszsGBSt"
+      ],
+      [
+       1796248070,
+       "7v5xqCZ4tQNexqVMpw9GjmDpWqRbbJzNoaWQRvAiiPAa"
+      ],
+      [
+       1796248071,
+       "2gPvkpkimN6DNMaa4qoYXTtGUo7xzV71aERJhCBUsV9S"
+      ],
+      [
+       1796248071,
+       "81AeEUwDQhbZLU6RCeChXQQw2UvVYNBgVYwYyzgjzBVg"
+      ],
+      [
+       1796248071,
+       "79ehovoGUk2HBzWkvdxCCXbcgbgN2eqxCStBUY5Vxeit"
+      ],
+      [
+       1796248072,
+       "B76TYQR3NGbg55cgXpaSnTgGxedaTVVNnxwr2jyeeKJB"
+      ],
+      [
+       1796248072,
+       "Fotpgv7Emvy5UG6FyrgLXRosHBbgPN5JnMh22ah9JUvc"
+      ],
+      [
+       1796248072,
+       "3dLdrasE4FsGCums1gs1qApZYJHYui8KfqqYCT7TeVni"
+      ],
+      [
+       1796248073,
+       "hfzB6CQQPAnRn1fqJN4gv76xHmyTh8rBPiooYukGiR4"
+      ],
+      [
+       1796248073,
+       "81AeEUwDQhbZLU6RCeChXQQw2UvVYNBgVYwYyzgjzBVg"
+      ],
+      [
+       1796248073,
+       "4dkqFdxLay7xQw2jWfa1jHKFfAfogU33cJzZCpD2RqVs"
+      ],
+      [
+       1796248074,
+       "AN5ciyzzcPGf71ryeHtNedb3zHZBeFqBGHDz2TPwkQvn"
+      ],
+      [
+       1796248074,
+       "DanQL3t9zB8fEHEbBjxogmfp4vD1Gk7fSPgZqUt7crss"
+      ],
+      [
+       1796248075,
+       "6athgb7PeFoDFgmbYw62RBDHuZTpP856d5B4UtFbYd2g"
+      ],
+      [
+       1796248075,
+       "4J1hmmRyV37NM2HdBM4bxBpARvWn1Ujw887eTrTu76Kc"
+      ],
+      [
+       1796248075,
+       "CV8yn5n2xGde4Qp9xZtDtX4h3qHqBKSKqX8GcRi1XWX3"
+      ],
+      [
+       1796248075,
+       "7vHbXd9PBptkwaRwUF5wkFTZwLfNCCvMoQhcgJKLQci9"
+      ],
+      [
+       1796248075,
+       "J2gQJ1yrcZQYVcKJp59KrmHjUvs9TPSrzk9x1GAiU8CK"
+      ],
+      [
+       1796248076,
+       "CYx1YmV4rnuxKJzhV2pUvTkk7uV1otK5CW8W5hn8Ubc9"
+      ],
+      [
+       1796248076,
+       "GTSHKGSMPRQVeVCnVXRXaqNS9jTtYGGbNb1LsYx242SW"
+      ],
+      [
+       1796248076,
+       "J4pQRP5h4VgMF4EZdUoZDKdLYeUxpAf9SXZC2VEmHBTc"
+      ],
+      [
+       1796248077,
+       "9VWhTYjinDhNnT2rQXw3Pz8zaGpUUZMSPK6P683dpZc7"
+      ],
+      [
+       1796248077,
+       "34HYikDmrN2YKWEE2f6kZiLiM7zj5YdjjwUPjKgE851L"
+      ],
+      [
+       1796248077,
+       "CQzQmZMQhhmZFZkCZnPNfNDUPCaYDhvP7A6yHTjDrBBa"
+      ],
+      [
+       1796248080,
+       "HWD5yMSardHyUo8jQrzZfYYDFzi1UDdYs5eoyc419cSX"
+      ],
+      [
+       1796248080,
+       "5o4bJJ73MSWt9yAMCHdLXXxULHXgTDCrx9gZbHAp6roT"
+      ],
+      [
+       1796248080,
+       "6UPAmxGSghLDyXiCYh7tko2B62HbfRRHrTfuP1rAzW5U"
+      ],
+      [
+       1796248081,
+       "CybQr4ztR2LynFNAFu2uGbwSTRQsMgL3coZmC9wU6NCX"
+      ],
+      [
+       1796248081,
+       "7W4e9zmGwD1qq7xTVSN8agzTdzaJvb3pAisbeEDXeGHf"
+      ],
+      [
+       1796248081,
+       "9wQza3iRcuNm8swHmZaow3vf14MMmHvgPGS68i3USwkZ"
+      ],
+      [
+       1796248081,
+       "7yDxoAVGwERLgGT1Jf2Po8ZGtzJwSgyoff41S57Ckcem"
+      ],
+      [
+       1796248082,
+       "Eois31fk2GViGPfDfW71UtbJrut6DV23TFBTt6xDW7Vw"
+      ],
+      [
+       1796248082,
+       "mP1nVbwwRyzwYPV84p77qBfG5fqzEL4rBYwoC4z2GcQ"
+      ],
+      [
+       1796248082,
+       "5US4hmGVD6Loed3LhoMP7GUVijwxgEmSU21LqfwaZ1Pb"
+      ],
+      [
+       1796248082,
+       "24XZNBNypQP8Ph6KqdDvacS9XArXQJc8W3nufvT5bB7v"
+      ],
+      [
+       1796248083,
+       "A4Amz4H6trpz29yuMrzWPo1BUk1y1gGSRyeFeRozpadj"
+      ],
+      [
+       1796248083,
+       "2cpNBmQNxpUzX26bJEhmMhFkWMhvBMbBkLCCWUGpcqEn"
+      ],
+      [
+       1796248083,
+       "5o4bJJ73MSWt9yAMCHdLXXxULHXgTDCrx9gZbHAp6roT"
+      ],
+      [
+       1796248084,
+       "HsioKdosu4TSzTpLxFTw6JKaT1YiUFJFRF5Vqiujdimi"
+      ],
+      [
+       1796248084,
+       "9VWhTYjinDhNnT2rQXw3Pz8zaGpUUZMSPK6P683dpZc7"
+      ],
+      [
+       1796248084,
+       "7y13t9WcaDrkCH7ZXqffSNyLV818H3kje6brNxA8rQHf"
+      ],
+      [
+       1796248085,
+       "982x612Wt9LxcBcJ2Hioe4k1QpYNkqWg9mPYt2TE2nVG"
+      ],
+      [
+       1796248085,
+       "2iiDgGTxd5YF2MA2Z6QDx6YZsTs7frfSEANM7D7Fq4Dk"
+      ],
+      [
+       1796248085,
+       "GNBqpyeWcX8sZkBvjg238vd395mVySxrzFUqS2AU7p8n"
+      ],
+      [
+       1796248086,
+       "zLTSyzNokysSqpbxpaec4mBSPDpNDACNAUuHGrruxpm"
+      ],
+      [
+       1796248086,
+       "9u4Qes6EkvzR3DkjdQ9CZDNxvE7R1EeZagR4qa7B65ga"
+      ],
+      [
+       1796248086,
+       "BQjb7yDeXkQ26jA4T7K7uDxwqcdCGkZUtbDtQd2tj3pq"
+      ],
+      [
+       1796248086,
+       "4Yqbj1o6fJKRiDHBjpev3s8j2p1E3nyE3nwV8SBcj7di"
+      ],
+      [
+       1796248087,
+       "9wQza3iRcuNm8swHmZaow3vf14MMmHvgPGS68i3USwkZ"
+      ],
+      [
+       1796248087,
+       "GS2SZGmCD85dqVLSxUVcVSEJVtxkpfr2ZV6uyfEDZJdt"
+      ],
+      [
+       1796248087,
+       "7W4e9zmGwD1qq7xTVSN8agzTdzaJvb3pAisbeEDXeGHf"
+      ],
+      [
+       1796248088,
+       "81AeEUwDQhbZLU6RCeChXQQw2UvVYNBgVYwYyzgjzBVg"
+      ],
+      [
+       1796248088,
+       "5gvXXHz1ymdN699RrnKkT1QJMZU3iEAdwGckFTMo4bzh"
+      ],
+      [
+       1796248088,
+       "DKbWaVvU6jEHEtX9ZQ9vT3X6jQ7Xvet7Y1x9dDUmnguF"
+      ],
+      [
+       1796248088,
+       "83TLAPu87hon5TxZjca7bE69MpuhBmg8TgLNfSMHNNhE"
+      ],
+      [
+       1796248089,
+       "7Gyd7F4YJz7o1SUdHJKmk2zsYRCUeZfzmJ9hDVaumpg7"
+      ],
+      [
+       1796248089,
+       "DUzWNtpSvtE57TpDUhJb2aZz2xdGUbfLF2cqPD1HZwdH"
+      ],
+      [
+       1796248089,
+       "982x612Wt9LxcBcJ2Hioe4k1QpYNkqWg9mPYt2TE2nVG"
+      ],
+      [
+       1796248090,
+       "HtmrNdwB1a4QNu5SkRJmQ1fQ6bpzCYN1yYQ2Az1PcmSs"
+      ],
+      [
+       1796248090,
+       "C6VHpxKNn4jk5kELUBTiuvvmMtJn29XXtxvw8TjQ1dme"
+      ],
+      [
+       1796248090,
+       "9u4Qes6EkvzR3DkjdQ9CZDNxvE7R1EeZagR4qa7B65ga"
+      ],
+      [
+       1796248091,
+       "ETHW9rV4qWcmkZY4ChAijs4NtqjqpEeSyHm52obeL7n4"
+      ],
+      [
+       1796248091,
+       "98UaEobu1bRtonnc897CVGhrJBjCctzMqyTbNg3j5ya7"
+      ],
+      [
+       1796248091,
+       "GfLcZuq5EcboBKC3zkMtnNhixhfz1DKMtuvXWvkcGyPz"
+      ],
+      [
+       1796248091,
+       "bAo64F7q7K1wJSaxExoXA8Yai5xbjNGeXLxMpxPdztS"
+      ],
+      [
+       1796248092,
+       "CGAmVXLbD9ggdAWdGoZ6q4zHSYEcBNV2HwyvWcSAM5oq"
+      ],
+      [
+       1796248092,
+       "mP1nVbwwRyzwYPV84p77qBfG5fqzEL4rBYwoC4z2GcQ"
+      ],
+      [
+       1796248092,
+       "5qJqx3iNeQZw46ezA5s7j6XopKdMXuxiByU7d3Jw1hGJ"
+      ],
+      [
+       1796248093,
+       "7zMPxoT4e2yLSFqkCRJ5nZ8M1VGD69JtFoR2Dh2Dpkww"
+      ],
+      [
+       1796248093,
+       "GaborZTDdSvwSyWQ4XUjgVv8ZY944k2axZcxjCBvTgZS"
+      ],
+      [
+       1796248093,
+       "8thsie3at24PgFURAWBE5tJ9twSuCDabdsSg253TWVcn"
+      ],
+      [
+       1796248093,
+       "H53kv38Pq9RofoaJW2Nty6RMH6cSCZhTyhWTaUHVHius"
+      ],
+      [
+       1796248094,
+       "B56wZtqaRm7mLW7WopbefFr19GL5jaPxrhx8mKn1W59x"
+      ],
+      [
+       1796248094,
+       "969Nym39rcc9zUKvvB9VUFtjxpzxVkgpraoZ4xRLCuot"
+      ],
+      [
+       1796248094,
+       "8zDNzF3ZDp3EZWnJjUttmSYJPYBguzdG3q9fj2nt7t5Y"
+      ],
+      [
+       1796248095,
+       "5qJqx3iNeQZw46ezA5s7j6XopKdMXuxiByU7d3Jw1hGJ"
+      ],
+      [
+       1796248095,
+       "F1jCt4tDR8SxDqMUKKm2awfWzbY8i8cTKsQLki9ERXFb"
+      ],
+      [
+       1796248095,
+       "6sSRsHziKfd1AUYs2WUVZZs6FZYmMinMraPEmXzo5j6E"
+      ],
+      [
+       1796248096,
+       "Gm2H1d6vm1j4hun7xC4v5E7bg9RgfHL8RC6psCpeiTcW"
+      ],
+      [
+       1796248096,
+       "BppBRocqJTKW3MR1HHaZFywAXWRFTF2kj5qxmeNTKo4R"
+      ],
+      [
+       1796248096,
+       "Hf6CF9YUkCgZhCvcgJvDBvGFRSQr5JjUqukcJNw6So3R"
+      ],
+      [
+       1796248096,
+       "FDptDfFYPoeHzvwF6bpgAspAzemfHRj8SSHdjxq6RrRJ"
+      ],
+      [
+       1796248097,
+       "FezpyQ2G2DmMqyq5bdLTVDQE1mvfqz24df2tjLFginwV"
+      ],
+      [
+       1796248097,
+       "8TDiCzyXn3hkoV5Go6TB6sY4LZ54UVb8kgZEfPUzoQQe"
+      ],
+      [
+       1796248098,
+       "YL7kNV5NHKf3DX4UsfD15WVdh9oRTX5tzp8XfC2CrXJ"
+      ],
+      [
+       1796248098,
+       "5yy6azH6LEKaQXBnuRjTXWB5V8U9NxM8TAPiSA4GzKXP"
+      ],
+      [
+       1796248098,
+       "Ft6wMqECkhMfQ1gfKY5WeHDSxbzi2wdZmp5aSyveQLDw"
+      ],
+      [
+       1796248098,
+       "F1jCt4tDR8SxDqMUKKm2awfWzbY8i8cTKsQLki9ERXFb"
+      ],
+      [
+       1796248098,
+       "6xkPdT6JgVV4dDC36SapSvS4XpNPYPXfk5MDxeTzj9aN"
+      ],
+      [
+       1796248099,
+       "Em9xRboL4fP3UtV8SjVD9uSavQVWRqEAgWgYVNc4BgqB"
+      ],
+      [
+       1796248099,
+       "C9xabwCkMgeEkpmMr8oNxhmsqiVKRjz6T6gh8qnFbRds"
+      ],
+      [
+       1796248099,
+       "8b9UvRRbEjCFctjcbpRLuiVApC1PyKiRpESNt1bB8Mew"
+      ],
+      [
+       1796248099,
+       "CUPTkoHj7GF998Jrj2BJjDHWtk83Gzfho3p5GzY1ii6P"
+      ],
+      [
+       1796248100,
+       "FDptDfFYPoeHzvwF6bpgAspAzemfHRj8SSHdjxq6RrRJ"
+      ],
+      [
+       1796248100,
+       "BGVzPTi7Z5S9ef3VkxreaPrNsvSPR8yiqeafwB3paTTN"
+      ],
+      [
+       1796248100,
+       "3UMjC2woyMqye1VEY7TwJx1Jequ93Cn9ooeM9RA3PXs8"
+      ],
+      [
+       1796248101,
+       "BsABEN1fZWxkgroJYczSRw6krGQRua9Gr2BnnEyX6W2S"
+      ],
+      [
+       1796248101,
+       "5CzYgBKymvngB2ZLfJcuYdmvuHfybXDFZfK8HHxU7Tqf"
+      ],
+      [
+       1796248101,
+       "GwmdmmQEddjoJYYE3uhuHbBYPEEtp2LV8K7v9J7yFu6R"
+      ],
+      [
+       1796248102,
+       "7HS1gH81wpo5ySyzeYhuJfdyFZ1pZQvo45v24bzrsxqy"
+      ],
+      [
+       1796248102,
+       "7rfBFsbUXJ5PLjHM3oQ6Kp8q9RqGnnushhjnW9p7hfy8"
+      ],
+      [
+       1796248102,
+       "smPaT5TjQBMB9Y85gtVyxMV2GX1iDMK6Z5u5EwonmaT"
+      ],
+      [
+       1796248103,
+       "K9NGDCSsXFBq8GoGpvvgrZA4qxjuCGuY3CW4QieepWj"
+      ],
+      [
+       1796248104,
+       "GwmdmmQEddjoJYYE3uhuHbBYPEEtp2LV8K7v9J7yFu6R"
+      ],
+      [
+       1796248104,
+       "H8ZpdszgrNRBWRTTVPaKGt3yBDLKTHNdaB1gowLcRb38"
+      ],
+      [
+       1796248104,
+       "5vBUCSAxtM29v7paY9cdrz2UaPPwLJ4oLh5ScVPbtKHY"
+      ],
+      [
+       1796248105,
+       "GDcZdJ4KaKWQayt2prW9UaUhgwKdCcdd7Xy8XwpFt2NZ"
+      ],
+      [
+       1796248105,
+       "JD1JDjrkQ2Dq9C69zzCuywQyp2tEn22zKf1zMMEqLbYf"
+      ],
+      [
+       1796248105,
+       "6athgb7PeFoDFgmbYw62RBDHuZTpP856d5B4UtFbYd2g"
+      ],
+      [
+       1796248105,
+       "HSmCW32ehrap3tPTaXeCUFdW9TMqceQn5X8LWantY4fo"
+      ],
+      [
+       1796248106,
+       "7YNxun5i44fMvMDiXyWhvqVi5F3Jh8NEEE9diRhEt5CL"
+      ],
+      [
+       1796248106,
+       "EfoN3Kv4SgAi3PUGVts919Wm6pgHB7FiFjaNoeBjoWHH"
+      ],
+      [
+       1796248106,
+       "8YMoPYGFC5gN9Ce7hy3tebf4dWVUJhNjZVBapZuVN6r5"
+      ],
+      [
+       1796248106,
+       "GDcZdJ4KaKWQayt2prW9UaUhgwKdCcdd7Xy8XwpFt2NZ"
+      ],
+      [
+       1796248107,
+       "FawoDuqJtwtbuZJbUfy63gmGNFoj5SYwUW3hGXBXmiHe"
+      ],
+      [
+       1796248107,
+       "7t6Mtr8pp84gpBrCxP5PU1rsn8U8Gk2ujJnirkfCjru6"
+      ],
+      [
+       1796248107,
+       "H9bhyTcBqD6nJ5XLWwN7AqafTKsCLT2mDATbYZRygiq7"
+      ],
+      [
+       1796248108,
+       "4fmPNzn6DKCgsHuTpUtUxu6fTRGvRwY9KBnf1JJR4Jcj"
+      ],
+      [
+       1796248108,
+       "BVJ5He5Uwc4Roef2ev2aVnoYVrfm48SKYNLrto2QUbpi"
+      ],
+      [
+       1796248109,
+       "9wQza3iRcuNm8swHmZaow3vf14MMmHvgPGS68i3USwkZ"
+      ],
+      [
+       1796248109,
+       "3YjJZAGT7rVkaG2yWHn8ATdrFDynx5i2C3pDY29rh65y"
+      ],
+      [
+       1796248109,
+       "9u4Qes6EkvzR3DkjdQ9CZDNxvE7R1EeZagR4qa7B65ga"
+      ],
+      [
+       1796248110,
+       "BVJ5He5Uwc4Roef2ev2aVnoYVrfm48SKYNLrto2QUbpi"
+      ],
+      [
+       1796248110,
+       "8Bwn2kehXPEWTE4C1jJGY6qH3xhChD8DkhkXzUEGsHdb"
+      ],
+      [
+       1796248110,
+       "bAo64F7q7K1wJSaxExoXA8Yai5xbjNGeXLxMpxPdztS"
+      ],
+      [
+       1796248111,
+       "H6VdM7A45asAPK5VuJ2s9Q9y9WzRgDMvQ4oFePakvKH8"
+      ],
+      [
+       1796248111,
+       "D5DK7ZcnfDcmLYQzCCWpk1BW1HD1vELiLALWPbHjn3Ye"
+      ],
+      [
+       1796248111,
+       "5uLLDqXJQ9uGCTmHpiu15Gqxh63kN5toW5VEfAojoBJ4"
+      ],
+      [
+       1796248112,
+       "8nnxCvn4edJRLGHsTmHESZeLqZtCeLAbc37EjW1XM1bA"
+      ],
+      [
+       1796248112,
+       "H53kv38Pq9RofoaJW2Nty6RMH6cSCZhTyhWTaUHVHius"
+      ],
+      [
+       1796248112,
+       "7UsXTSPM112uYSeocf4UhYdoujfdf9ezZwDQXj3wuP7j"
+      ],
+      [
+       1796248112,
+       "8pvnR8GcYBiz6ray7LtfzdgKW2AVLPSJTfgFZuUZQyXQ"
+      ],
+      [
+       1796248113,
+       "FTzho9jk97wdF7JnmEfjFEDizNx8DdW7PVDqdoZcHALr"
+      ],
+      [
+       1796248113,
+       "FDptDfFYPoeHzvwF6bpgAspAzemfHRj8SSHdjxq6RrRJ"
+      ],
+      [
+       1796248113,
+       "mP1nVbwwRyzwYPV84p77qBfG5fqzEL4rBYwoC4z2GcQ"
+      ],
+      [
+       1796248114,
+       "EXoL6JJwqPT8SBnhcdXVpKGydSQBas7qV6ejiEVsEuKm"
+      ],
+      [
+       1796248114,
+       "Cwf8NxBeVvk22SwWUY8sNr5NLvgy8ZV3a955oJJYgZ4y"
+      ],
+      [
+       1796248114,
+       "DanQL3t9zB8fEHEbBjxogmfp4vD1Gk7fSPgZqUt7crss"
+      ],
+      [
+       1796248114,
+       "96ix5vHpGZSuWhK6Lg3KQiKELqdqH5AAjQZuEF6vK75a"
+      ],
+      [
+       1796248115,
+       "2kBHAjciqZdM65gAHCnHnx1RLmzf8ty1hAgHAuYtyfyE"
+      ],
+      [
+       1796248115,
+       "Bjj5Fp25hp8U2DZyYJnayVw8WzjxBtJ3oMGpWvudri28"
+      ],
+      [
+       1796248115,
+       "9AxDNCyFKv4Jpo17YYjyoBxetzfKpTAyhf3F578EMDyD"
+      ],
+      [
+       1796248116,
+       "G8cnhL11XtNQ1YK3Fcc8NricxkuNeLtYgVF1Dx6X1XWw"
+      ]
+     ],
+     "live": true
+    },
+    {
+     "ca": "tMYB3sY7MqajAJJvaQ1p1Bv8zGUksbnCqidPqsJpump",
+     "name": "ALON",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "a holder has 6.9%",
+      "top 10 hold 50%"
+     ],
+     "entry_ts": 1796248042,
+     "last_ts": 1796248080,
+     "entry_mc": 20602.35145949283,
+     "entry_t": "21:47",
+     "qty": 0.03576295080794583,
+     "cost": 0.03597056249543213,
+     "dex": "pumpswap",
+     "stop_mc": 10301.175729746416,
+     "tp1_done": false,
+     "left": 1.0,
+     "proceeds": 0.0,
+     "exits": [],
+     "w": {
+      "name": "ALON",
+      "pool": "8bU56rQ2VgnXLkfpANPKeaW6bH3Xa6YRE6Lacay1FS1g",
+      "dex": "pumpswap",
+      "pool_t": 1796248027.5671842
+     },
+     "live_ts": 1796248116,
+     "live": true,
+     "now_mc": 27968.917317107764,
+     "bw": [
+      [
+       1796248056,
+       "Fwo5PBcs61RybvjAF8hX1WgatCKNdaqfFbbzifr6rbbW"
+      ],
+      [
+       1796248056,
+       "3tveXCMhDGXqmXy2C1Ed7iWgVSodBaKFnM5YVkpsGryN"
+      ],
+      [
+       1796248056,
+       "9rH7QJZSvBNY6y9dQotR55LiM9bHKSwKxMbk6dWpC9BY"
+      ],
+      [
+       1796248057,
+       "8F8hwFFt3hYhwCfQZtWaGCtUW4iyR1ELwKBfWxDvcYJY"
+      ],
+      [
+       1796248057,
+       "HU3WuRUUtQ1TQ24qotvBL6DkScchHc19Ljnf8B5zDNyr"
+      ],
+      [
+       1796248057,
+       "7FMy3CyJbXxs67UzXV93ENTMCbdDpZYs5Qcw6XsG9HHZ"
+      ],
+      [
+       1796248058,
+       "9FPMnzYS4aDEtmiF81EzFMNAYfBLPoT8C2L6ke5mPHUn"
+      ],
+      [
+       1796248058,
+       "4rAtjnx54NfMsDyJfFW8mSxx2Fr4xipEetkeDFqUAkMU"
+      ],
+      [
+       1796248058,
+       "5DMSfN9bR4SmfUDi77UVh5JUEiCcPx1VGNCJxzmfbTjZ"
+      ],
+      [
+       1796248058,
+       "7HA99yKPqbAdY9mW4b3aEbduSVSw4K2K5Dt68gsKiDGP"
+      ],
+      [
+       1796248059,
+       "AiKqcE2HdDHCdXguMG7YotFKXyd7rcz2rkMevK67QXXT"
+      ],
+      [
+       1796248059,
+       "EHBw1XXQNKDds6qF9jWuL394HnMM7BDiNAiXt9CZb6ub"
+      ],
+      [
+       1796248059,
+       "7F7vfZEN8XC2tWwUHrg5HpLUk1QmPuoPJDXhb33qvb7j"
+      ],
+      [
+       1796248060,
+       "9nBEsz48fKASPYG47cBevFc7yyam8e7cSQrTS6ihW5Ka"
+      ],
+      [
+       1796248061,
+       "RhcBAa1TQz2QQHCbUUf5mCikjYqAqfzKeMPGtuM9KD7"
+      ],
+      [
+       1796248061,
+       "CKbHcDjWSz2huNSoxUWcSiNjQjRvFdKgigeWeMLNHSCM"
+      ],
+      [
+       1796248061,
+       "DFZarSdhRYqMJwLVhewz1A4wv6jxHNf65CW2u6mfxB9"
+      ],
+      [
+       1796248062,
+       "9GpWhFRk9vDKJ1qKKB7oFtG9XuweYrU3kzY51AQHbd3s"
+      ],
+      [
+       1796248062,
+       "DGwwot511774fWnEMMDDKmLa8r2D5NMJpFDpEUfvotZc"
+      ],
+      [
+       1796248063,
+       "46zJWroNLSETsXwuNnDtnAvZRUtbBV5mscqQvEuCrjau"
+      ],
+      [
+       1796248063,
+       "3cLYypt89faJvdyCgDcuvZrv967Uzea9K293bgr5a3rZ"
+      ],
+      [
+       1796248063,
+       "a3haWdMn4ueCzKuJhZKAKrGNks77P2GZcFMNm3Hn1as"
+      ],
+      [
+       1796248063,
+       "6msTSaoSU2imP8Gxyi8Gy5i7PG64rAwoVvX36G7QosaS"
+      ],
+      [
+       1796248064,
+       "8hrAzMMHBYQrEszymJD34AcABSTX6ThXjjGM7SBnEWrm"
+      ],
+      [
+       1796248064,
+       "6tBbMMHP8JXd8yUuiGPTjf8A9yC7Xs5dczE9D5HZtmpT"
+      ],
+      [
+       1796248065,
+       "5XPU756pWjmwLeLVZ3uCerxQuquyNE3LbdhHqwu4BCh2"
+      ],
+      [
+       1796248065,
+       "CvB3mcYAgrrtdpMkwevoX3QG6XA2d8L1hw2hD7msATM5"
+      ],
+      [
+       1796248065,
+       "4ASX4EmWR3FRFUqmJQjUwow3RDXWZPxCEZY5LvRYE1Zb"
+      ],
+      [
+       1796248065,
+       "EqqhgzAaVFfWgzvvkhTaQd1k6QYU6mgW8vrcHVrJzzBJ"
+      ],
+      [
+       1796248066,
+       "BpU4xnBDrBct3tWX8NKtUKWud1CrApe3R3UUFWsaPiVg"
+      ],
+      [
+       1796248066,
+       "21wxR1vZjECwTTmEcQSa2DH18ULt2p2qD8NW69G8dbkm"
+      ],
+      [
+       1796248067,
+       "5vbSNdzM6arczBXzC4nxNXntGyieNxgJRZyE3i6ZK9k8"
+      ],
+      [
+       1796248067,
+       "DijSMjC4syEVqk7g9QRksqqjTWMUkHZED5hddi13GoJi"
+      ],
+      [
+       1796248067,
+       "7zQaVHDSTVpfBcJqgutVVojbZYFjhVd4kWgcPKC1yhcf"
+      ],
+      [
+       1796248068,
+       "22V5UGiBbmgsm2qFUd6AXsrsjgwL15kni1TXRf3A9zaE"
+      ],
+      [
+       1796248069,
+       "4LEPes6QiYxvx95wa7Kchz7RxSNmSECPkcKNbaCRm419"
+      ],
+      [
+       1796248069,
+       "5cyWdzqJxV8grjwTKTPn3PGMiEWGiAwpthJiNN46W6Es"
+      ],
+      [
+       1796248069,
+       "9AsADRWD3QiyvJxtQCv9CHEYjfBGsx8BqBgNcGUkdbe6"
+      ],
+      [
+       1796248069,
+       "AHEHbpVocQGfxTGpUKChnxBWiwRb2Z4GoRb9bxsksFH1"
+      ],
+      [
+       1796248070,
+       "8cJgtX9tJ2UgJo9u7dzZCn6RJG19pkkBAwssf1Tuj9ud"
+      ],
+      [
+       1796248070,
+       "HcaZ4xDugWWYEfzX3qC3xLbCGJCmfnuFWQfYLLTDsTrG"
+      ],
+      [
+       1796248071,
+       "5KQTXztUTS7nwBpDpG32GRnW7cFsSoobZ5vEbHUn2YHB"
+      ],
+      [
+       1796248071,
+       "AKzXCcPtedvJiJrHmJBtvppT4n4ucpdv5Hx2nm3MyELp"
+      ],
+      [
+       1796248071,
+       "7vkeGMvZe5LpwXRLHPdMnzbvxYec27kesB6Vi4xP82a"
+      ],
+      [
+       1796248071,
+       "GCJEMe9fFQuRpyhZYsQgZNtCtRjoMdHzRPcn5V9S1jqS"
+      ],
+      [
+       1796248072,
+       "GpZomBdC7t8ukJmEuMxZ2Dm3oJ5yevXGXivYRTXYgMt2"
+      ],
+      [
+       1796248072,
+       "5YP7EgUFVidfbMQj2HnomCxWjpP536cCAT2UT8H635G7"
+      ],
+      [
+       1796248073,
+       "4ksgtJ5pXPnjvvvkgprDXaSxnmAZytQ6caoMVTactNRb"
+      ],
+      [
+       1796248073,
+       "9U7cKisVvEVX6TW86wPDe6Bmnnrcx9bTbbrywBoLem8D"
+      ],
+      [
+       1796248074,
+       "FEgTBhtxsmFnjFSJDet11YJtpmBVGZUYE5yJkfQoaAN5"
+      ],
+      [
+       1796248075,
+       "9PYBZZVsdNYxGV7v1Sw2CAZjYUumviX1nZriJhCUwSf"
+      ],
+      [
+       1796248075,
+       "a3haWdMn4ueCzKuJhZKAKrGNks77P2GZcFMNm3Hn1as"
+      ],
+      [
+       1796248075,
+       "2rQNW4Sd34XqX4ThEyjKcBrGxGB4rkdkr4sZMWokThtV"
+      ],
+      [
+       1796248076,
+       "Eu4Rhz5ti4oH6cgoZF6jhn5DuZ7jd4WtxqbQjpZpfsPU"
+      ],
+      [
+       1796248076,
+       "Awdd3i6hyDm1RkzA6AiwZ4xm58yaAioavLWKTkosjSo5"
+      ],
+      [
+       1796248076,
+       "9U7qWMvNFbQ1R3gzfpWzfxRCiHTGpzFVZWgsruhp5B2t"
+      ],
+      [
+       1796248077,
+       "DkjEH5ka8XNyznX6o3pmsEJebxodpUw4rKXXd2DxRX9D"
+      ],
+      [
+       1796248077,
+       "Dfman7gN4SQxwyguZsz2FmTEy9Ft1yrNQipfMZo2mdvY"
+      ],
+      [
+       1796248077,
+       "NikriWEvcD2bbNE3Z2XSX7UHnqDu7c7fniPtxx49zzj"
+      ],
+      [
+       1796248078,
+       "C92Ky9AZXdxiy2yvGW9W1t46Zg1EQDzLW8gFWzaKEUyo"
+      ],
+      [
+       1796248078,
+       "584pwEnUAppdN6rjCyUC9rJMttAYEeJ6ATRfiaZkbYAH"
+      ],
+      [
+       1796248079,
+       "paG6v9FpjtiRNoFFqke7qacVxQSTh6SN55VxY7VNckw"
+      ],
+      [
+       1796248079,
+       "AKkv4JXpBvGex8oV8M5NBYcDo85ZwA6hiF8V78j8nekT"
+      ],
+      [
+       1796248079,
+       "AwhThixqTdLcbSGVKYcdcMRJLRkQhYQ4FAY9bK1tdzkN"
+      ],
+      [
+       1796248079,
+       "3eJV3n9UsiBZ88ctVbKvwf3ZFfqr6SvzjVqXxeizwv9E"
+      ],
+      [
+       1796248080,
+       "8Y4DwJmswTtQ5FADkSuY6Wv5EHCRVLi9Qe8qDD9gTam4"
+      ],
+      [
+       1796248081,
+       "FsnbUwK6G7rgQpnACKybChwbQ3ZCS1Z5FfKUt4z3tWuv"
+      ],
+      [
+       1796248081,
+       "Bv94tfSSj6xackGGxogWjLMPEXk2odwqMNVGX5Na7otF"
+      ],
+      [
+       1796248082,
+       "9DL3dCkjCpKPuRJXz9M73L6LZScey1RhBdPmgPgmXW6F"
+      ],
+      [
+       1796248082,
+       "CaeCJkqfQBYj7TQ4XGhbtgRxdRD4M8xEaRy1BZm6UVNj"
+      ],
+      [
+       1796248082,
+       "Ac3qGYxPy1zhJ85m17515NmMvNiHBSaoU8q4cdJasQEg"
+      ],
+      [
+       1796248082,
+       "Hyc4zK8sSQTF1gLW2U3V8xCdRtYr9nwfvLs9x2f7ZkQT"
+      ],
+      [
+       1796248083,
+       "9b33f4FPndXgexYRhvHUud9TTPMVxWmgJa8GMJ9SPK8B"
+      ],
+      [
+       1796248083,
+       "4pBYFVgWWtNT9obcuw91w68WzFeXSeKg2XtjRxxNqZJt"
+      ],
+      [
+       1796248083,
+       "HhPQm25ZR8mCqDoF2qG7o3CirkAmKTgZXa9GgUbq2rmK"
+      ],
+      [
+       1796248084,
+       "G1F7uS4pDSFC9uTK9KKiXWGPothnUuNGtQh4UPukqTdN"
+      ],
+      [
+       1796248084,
+       "7FXa6FwkMfpwXTjhz6iz81YKERds8jJtMCKBwn6X6Cbe"
+      ],
+      [
+       1796248085,
+       "ELQfafsWkg1GAyaBjUFdC5LusHKaE6nUBVkr88cjTDcr"
+      ],
+      [
+       1796248085,
+       "5KfqrVqgbgq9U22hL1o2gAEfoKNXj4rjpLSNwLJE8RM4"
+      ],
+      [
+       1796248085,
+       "73wxMVFbwpyJCDcT55hZ1w74xZS5SJrpqKB7vv6uPhJR"
+      ],
+      [
+       1796248085,
+       "GcZAP7hcJEbKw36eYxHgeUq4nTb9FQMt2daimHVBKeND"
+      ],
+      [
+       1796248086,
+       "3kUkby26b4dnEPSLdwpwmxhSY76eUcDSsz5aFNiGtq8T"
+      ],
+      [
+       1796248086,
+       "a3haWdMn4ueCzKuJhZKAKrGNks77P2GZcFMNm3Hn1as"
+      ],
+      [
+       1796248087,
+       "CgGsr4X46aFXrdf4MS7j7aH1XMBaTAuuiHW3sqZD7ZEW"
+      ],
+      [
+       1796248087,
+       "9WJHkzXd6EmDsV5CjWZkrDuvAMR91N3DsgjVfVQx4VNJ"
+      ],
+      [
+       1796248088,
+       "2wVhJPADg3uiDJiHcgdt8X6evqHX8HoGWmroZ8cjJThf"
+      ],
+      [
+       1796248088,
+       "FHbBvYTQzH3hnm4bM6C6BNSwjXpBZEHUTh3Qrx5A1Tgm"
+      ],
+      [
+       1796248089,
+       "J4tavKFKTNGMrCVGN3ZqfZmcFg2BHmArGKh3Gf96yM6N"
+      ],
+      [
+       1796248090,
+       "DCWc2ahUnJEA31vqwabBrv5gZXW6YDXHB493VgXVvgyn"
+      ],
+      [
+       1796248090,
+       "FdJQjc8CMoqEcV34uR66KwFaszo3H9Tw1smuffajsLAe"
+      ],
+      [
+       1796248090,
+       "3ft1Sig27adf5eEho1SZNGq2NNJHgRwyMkx52nurqoMy"
+      ],
+      [
+       1796248090,
+       "DZDK85kaAsVDpQWdeyAGBNmNoS2zQa7qKP7EqosZecFi"
+      ],
+      [
+       1796248091,
+       "3TZLuT5aiqEfUMfqGjWtUWk5UEYwm9ibzZayJ1SQMjhg"
+      ],
+      [
+       1796248091,
+       "2K3y9rWgVJuEbeskDSG5xgR81R59924GbSJFSRMq23xc"
+      ],
+      [
+       1796248091,
+       "AuqJznNGTPqpRtszyTJesVWDfX6StzRqDA5sgJvR7scX"
+      ],
+      [
+       1796248092,
+       "4GzCk7dewpiqAyFmoZhWHyvPZhEEyrKGUSWyDUkgzn8w"
+      ],
+      [
+       1796248092,
+       "D3dUzmU4ipDoqvnr5qsHS3CZPcuqfSK7byd2jYsnESQt"
+      ],
+      [
+       1796248093,
+       "Gjuc9CUsCeu62e1iTJg8Xrhjc1SC89MfuZ9ancSgecee"
+      ],
+      [
+       1796248093,
+       "9qMZETxMG9fTS6tc6TL6q6BvNc1azZvrWxcAJCkNEY1S"
+      ],
+      [
+       1796248093,
+       "GZU958F62jvHQ9V3idwxY99PWuaVRB6ggmjFUMT3jtNy"
+      ],
+      [
+       1796248093,
+       "DHpaSEhh39iG2BQb5etuzsy8mf7RV671x77U6tTc43Fr"
+      ],
+      [
+       1796248094,
+       "8N1KH4w9wsvF5qLBz6gt2MJ2kD4KLfAywHv77zvnHQeu"
+      ],
+      [
+       1796248094,
+       "FWMR4gTWAA9wG6v3eZr48yZ7U7J9JJAgfy1zqPUMabce"
+      ],
+      [
+       1796248095,
+       "BYm7bC9dhkLnkDU5PYnCX2dz9RN98kK1kZXzVoKuDpsi"
+      ],
+      [
+       1796248095,
+       "EkiXhCJsrgPrB5td9Z4n9hUbySb8oWU9b576yGhoztzA"
+      ],
+      [
+       1796248096,
+       "4hBkUg1dFeDC4a8XLpLstXdKS6FCZLC9Pepz3VBpTwWL"
+      ],
+      [
+       1796248096,
+       "Gp9d4dkgdNoa7vENpLCzVgGSCq1La4gK1avzcAGa1A4V"
+      ],
+      [
+       1796248096,
+       "vX6LUQi4yqqzYmzLKjLGCSZdcRojmRShWeioYppQ8y2"
+      ],
+      [
+       1796248097,
+       "F7t38okFJ2Wjga8YtQTyYB9H3WFTsYacFjX1E7Nc32Bw"
+      ],
+      [
+       1796248097,
+       "Hys2iYcqFUUYDxS6TjWLcSDXdJX3xppdP6awPs8DQeSv"
+      ],
+      [
+       1796248097,
+       "a3haWdMn4ueCzKuJhZKAKrGNks77P2GZcFMNm3Hn1as"
+      ],
+      [
+       1796248097,
+       "Arhiu1wgKzCs4oky8GPeC4xaGY1zDK4umzKcxbRUP35u"
+      ],
+      [
+       1796248098,
+       "CZBmU7jVUDNanV7SAQnrpZS13ue7CtcfPPrQYgGuWgne"
+      ],
+      [
+       1796248099,
+       "CCMh2N9Zpw5fqdjTZJM6w8LhQWHQ5cyPnZPkTm4yREwn"
+      ],
+      [
+       1796248099,
+       "GUg19P7YxbwyWhhVcD9TqMSjSCdkKaNi3Hn1Qgp15ZmV"
+      ],
+      [
+       1796248100,
+       "J2h2ub44bXN8ZFPhYfaj3VfuWcyicRJTQwCKrzXdgVCa"
+      ],
+      [
+       1796248100,
+       "4LTjMxfu1uf333hMqYUkVjBXnTK9XrXXhvvWmLzhrsCR"
+      ],
+      [
+       1796248100,
+       "7TGPAiEXCVVfwFg4teyLMBYn9AeSFPgGzQijE55LYkcz"
+      ],
+      [
+       1796248101,
+       "2BZLBCqgRzCuFpFfk9Nv7YqFGbwAtbH2YP16qNmyeMkT"
+      ],
+      [
+       1796248102,
+       "7jPzdVHcdDFYj7DdKzZBWRJu2n3gS1uUhUad8HoxX85h"
+      ],
+      [
+       1796248102,
+       "GaAWjE6LdgtaRtuG89Vy8jaDYXijoTM6vrPxkQLR1qSN"
+      ],
+      [
+       1796248103,
+       "B4zr4PfbCE17QLz5FbSJzL46KpsDGfhHgn5Yyb8X2xfW"
+      ],
+      [
+       1796248103,
+       "8bXfKVhzPYgqHU2QuHSMyKU1v1tHym6GkaMHkV1GdnGT"
+      ],
+      [
+       1796248104,
+       "HD5tVRvLwLVTJYru5gpQv277z13oKxmJXt8i1wdEKe5j"
+      ],
+      [
+       1796248105,
+       "3me6fAdviGcHMN4put9S1Z8AWdya93mgxxq4qHoCFQu6"
+      ],
+      [
+       1796248105,
+       "FgzFgP7GrVJTREdQnkt44apqg8CmHJn8oHWo5vxQu11i"
+      ],
+      [
+       1796248106,
+       "7R8QqFhTPzAzGnpk7gcyZ5RQEmrbw6XaEpzFvhmePY7D"
+      ],
+      [
+       1796248106,
+       "DFMwYzvzo7wVKnAqadasdkp3mZuhwTNGLv16esiHuAa4"
+      ],
+      [
+       1796248107,
+       "8JWeD9z4ybzFqBMyTBpVg1YKesZ3zZ6Hm5nKQAqH9oSQ"
+      ],
+      [
+       1796248107,
+       "6VbZfMcYiQDotJ8Vqe3Y6mvMfQbcf49adWEy3MMgMYvw"
+      ],
+      [
+       1796248107,
+       "pB4nGjViM43f4PHf5sVrBrzdY9aqJh5x8eYuD3ZcUEm"
+      ],
+      [
+       1796248108,
+       "G1vRSkbaRCxfxZxRFM7SJNuzWBCWTDX4PBCnHhSygpYx"
+      ],
+      [
+       1796248108,
+       "4Qvv5GDrTf6i2JNm7Fg4gaumMMGtcVivJ7Vdodu5A8Tt"
+      ],
+      [
+       1796248109,
+       "4mr9T5ngf7x2jVweaLUFGcB3cCrDZERWz7PN9L2h3f1Q"
+      ],
+      [
+       1796248110,
+       "3LDSVapr6V4BfLkuLXHD3JS8J567u9Xq9faiZYhr42dF"
+      ],
+      [
+       1796248110,
+       "DHs24CqaY86B7wcrR5UEnZZuq8pscF4Wh1Er1sbjJta9"
+      ],
+      [
+       1796248111,
+       "A8zMcR5ZzVssFk9bCG5wZxAhVkLS9SSVmYB54rNaHYj5"
+      ],
+      [
+       1796248111,
+       "BiasuMKYMVviyFd1KKPFptm5a3WM6ESV1FBhGiCweYBa"
+      ],
+      [
+       1796248111,
+       "D84zLYoNMfdXfEgKpjAqnwhcp7vM1h5YQ1auqPaXaMrw"
+      ],
+      [
+       1796248112,
+       "23J15tpipMaHSEehcwoL68wBp7uDdYwWsd985tcLqP94"
+      ],
+      [
+       1796248113,
+       "3uTpY2ueD2xmGTwSRSJFezBqQWoDL3ZHbDe6SfgKradp"
+      ],
+      [
+       1796248113,
+       "4krRUm8oq8aoUzVqysBNfD7vE2776KGKCR8ngQB5YnGH"
+      ],
+      [
+       1796248113,
+       "5S6xnLWXwpMtD8umpqUz521tvJPj9i1ahKUjkFcfqGbL"
+      ],
+      [
+       1796248114,
+       "7x42dshJPECUrg4SXDmaut2gfSmoQXFmfxkFNJXmTAaJ"
+      ],
+      [
+       1796248114,
+       "AoskAibSCHMZNutdTBtM63SKQuCJddyiGsKvUv3sx2Ta"
+      ],
+      [
+       1796248114,
+       "AvwjBEhSoiFw94QjYW8nkDgVNCpT7HSECof7joRCCRMG"
+      ],
+      [
+       1796248115,
+       "BHgqwUgtpsSQWdypidrJwQQpLQpKcLTcZx1t4ck2d2Fj"
+      ],
+      [
+       1796248116,
+       "72QRdJyBSciiRGGrgphKfh1qCvGAF2uWaxvGXGemHYpg"
+      ]
+     ]
+    }
+   ],
    "closed": [
     {
      "ca": "36nHamNUn94fs8akMRTHvFMhHCgrdXLsvGYsLug7pump",
@@ -4612,6 +7374,381 @@
      "live": true,
      "pnl_sol": -0.029224735503653933,
      "pnl_pct": -0.5939798992229558
+    },
+    {
+     "ca": "3HjmPpaDmaXzKq7CMGhoqQA6PB4UDUPuarRPw1kapump",
+     "name": "vibe",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "bonded in 0 min (one-candle bundle launch)"
+     ],
+     "entry_ts": 1796246423,
+     "last_ts": 1796246423,
+     "entry_mc": 8135.7630067748205,
+     "entry_t": "21:20",
+     "qty": 0.04749739865179195,
+     "cost": 0.047740319610623826,
+     "dex": "pumpswap",
+     "stop_mc": 4067.8815033874102,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.02029051208065658,
+     "exits": [
+      {
+       "t": "21:20:59",
+       "mc": 3556.682592042669,
+       "why": "gap through stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796246459,
+     "now_mc": 3556.682592042669,
+     "live": true,
+     "pnl_sol": -0.027449807529967247,
+     "pnl_pct": -0.574981645574462
+    },
+    {
+     "ca": "HAQNqDveyz6VvFuHSAeZbYMs9X7AXFEgDaegSYmwpump",
+     "name": "Forge",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "a holder has 7.5%",
+      "top 10 hold 46%",
+      "only 36 holders"
+     ],
+     "entry_ts": 1796246437,
+     "last_ts": 1796246460,
+     "entry_mc": 24851.720644832116,
+     "entry_t": "21:21",
+     "qty": 0.047450625736342934,
+     "cost": 0.047693405954205556,
+     "dex": "pumpswap",
+     "stop_mc": 12425.860322416058,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.0007655992169640631,
+     "exits": [
+      {
+       "t": "21:21:35",
+       "mc": 461.65749034297613,
+       "why": "gap through stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796246495,
+     "now_mc": 461.65749034297613,
+     "live": true,
+     "pnl_sol": -0.04692780673724149,
+     "pnl_pct": -0.9839474828512105
+    },
+    {
+     "ca": "88qREndBXMdySAoEgR8RWNA4CBgMJfheVLQ34HKgpump",
+     "name": "PE",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "a holder has 8.6%",
+      "only 47 holders"
+     ],
+     "entry_ts": 1796246509,
+     "last_ts": 1796246520,
+     "entry_mc": 2963.6812633286004,
+     "entry_t": "21:22",
+     "qty": 0.0456313771079089,
+     "cost": 0.046308989476363444,
+     "dex": "pump-fun",
+     "stop_mc": 1481.8406316643002,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.043344491429599084,
+     "exits": [
+      {
+       "t": "21:22:51",
+       "mc": 2901.4362091583325,
+       "why": "buyers dried up (<8 in 60 s, live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796246571,
+     "now_mc": 2945.6205169120126,
+     "live": true,
+     "pnl_sol": -0.002964498046764359,
+     "pnl_pct": -0.06401560647911499
+    },
+    {
+     "ca": "FKScHTHWT3oyACrCgFqQJoG743UqFvNzEA2iF9k3pump",
+     "name": "LEADER",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "a holder has 12.9%",
+      "top 10 hold 47%"
+     ],
+     "entry_ts": 1796246491,
+     "last_ts": 1796246580,
+     "entry_mc": 24010.041431847287,
+     "entry_t": "21:21",
+     "qty": 0.04608225984691139,
+     "cost": 0.04632092261475566,
+     "dex": "pumpswap",
+     "stop_mc": 12005.020715923643,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.021618278607348836,
+     "exits": [
+      {
+       "t": "21:23:09",
+       "mc": 11523.19876831745,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796246589,
+     "live": true,
+     "now_mc": 11523.19876831745,
+     "pnl_sol": -0.02470264400740682,
+     "pnl_pct": -0.5332934365935476
+    },
+    {
+     "ca": "LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf",
+     "name": "LEAN",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "bundle/first-buyer wallets still hold 6% (Terminal 'Bundles %')",
+      "a holder has 5.3%",
+      "DEX paid early / at a low market cap",
+      "ticker already ran 7x before (not OG)",
+      "dev wallet has 1000+ transactions (serial launcher)"
+     ],
+     "entry_ts": 1796246423,
+     "last_ts": 1796246580,
+     "entry_mc": 20864.984859212538,
+     "entry_t": "21:20",
+     "qty": 0.047032821393148704,
+     "cost": 0.04772817356268223,
+     "dex": "pump-fun",
+     "stop_mc": 10432.492429606269,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.03291366956914509,
+     "exits": [
+      {
+       "t": "21:23:46",
+       "mc": 15059.870319874106,
+       "why": "buyers dried up (<8 in 60 s, live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796246626,
+     "now_mc": 15289.208446572697,
+     "live": true,
+     "pnl_sol": -0.014814503993537141,
+     "pnl_pct": -0.310393272729806
+    },
+    {
+     "ca": "As681m9PKogiK9qw1ToWj53b4JpUYPFtF625jxHmpump",
+     "name": "Pumpers",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "bonded in 0 min (one-candle bundle launch)"
+     ],
+     "entry_ts": 1796246912,
+     "last_ts": 1796247060,
+     "entry_mc": 18736.68099435461,
+     "entry_t": "21:28",
+     "qty": 0.04166072873041458,
+     "cost": 0.041886086991388745,
+     "dex": "pumpswap",
+     "stop_mc": 9368.340497177305,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.01974175527243455,
+     "exits": [
+      {
+       "t": "21:32:11",
+       "mc": 9087.290282261985,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796247131,
+     "now_mc": 9299.66424033943,
+     "live": true,
+     "pnl_sol": -0.022144331718954195,
+     "pnl_pct": -0.52867988655772
+    },
+    {
+     "ca": "3tKTt2ShKB8upphjk5MXYsoTvhRN7RC47KzA3uzEpump",
+     "name": ">_",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "5 wallets bought in the launch block (bundle)"
+     ],
+     "entry_ts": 1796247253,
+     "last_ts": 1796247300,
+     "entry_mc": 6287.97590603827,
+     "entry_t": "21:34",
+     "qty": 0.04013717568371972,
+     "cost": 0.04074524119870351,
+     "dex": "pump-fun",
+     "stop_mc": 3143.987953019135,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.042010704972599476,
+     "exits": [
+      {
+       "t": "21:36:07",
+       "mc": 6783.705122079559,
+       "why": "buyers dried up (<8 in 60 s, live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796247367,
+     "now_mc": 6887.010276222903,
+     "live": true,
+     "pnl_sol": 0.0012654637738959626,
+     "pnl_pct": 0.03105795269991502
+    },
+    {
+     "ca": "4QV4jpUDoHAEMnXQ1L9N8LzdaXxUoQhh49t8c4adpump",
+     "name": "ICON",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "bonded in 0 min (one-candle bundle launch)"
+     ],
+     "entry_ts": 1796247242,
+     "last_ts": 1796247480,
+     "entry_mc": 26418.146846128882,
+     "entry_t": "21:34",
+     "qty": 0.040534370630702005,
+     "cost": 0.04075633964965096,
+     "dex": "pumpswap",
+     "stop_mc": 13209.073423064441,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.014918851373022027,
+     "exits": [
+      {
+       "t": "21:39:20",
+       "mc": 9967.910902645044,
+       "why": "gap through stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796247560,
+     "now_mc": 9967.910902645044,
+     "live": true,
+     "pnl_sol": -0.025837488276628934,
+     "pnl_pct": -0.6339501657590638
+    },
+    {
+     "ca": "3UVpoMHoRefnytKiDE6TbLNaFZojEa62e7TP3twHpump",
+     "name": "Forge",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "a holder has 6.6%",
+      "top 10 hold 54%"
+     ],
+     "entry_ts": 1796247019,
+     "last_ts": 1796247720,
+     "entry_mc": 194382.24403805775,
+     "entry_t": "21:31",
+     "qty": 0.04164949462110502,
+     "cost": 0.041874819078340036,
+     "dex": "pumpswap",
+     "stop_mc": 97191.12201902887,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.019523981086712338,
+     "exits": [
+      {
+       "t": "21:42:02",
+       "mc": 93265.81386315422,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796247722,
+     "now_mc": 93265.81386315422,
+     "live": true,
+     "pnl_sol": -0.0223508379916277,
+     "pnl_pct": -0.5337536611158467
+    },
+    {
+     "ca": "BbqEgmYhqLMMFU4koZ2SG4wQoofQkbsawLTwoYvPpump",
+     "name": "COTY",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "a holder has 6.4%",
+      "only 64 holders",
+      "dev wallet has 1000+ transactions (serial launcher)"
+     ],
+     "entry_ts": 1796247405,
+     "last_ts": 1796247720,
+     "entry_mc": 11614.98640876946,
+     "entry_t": "21:37",
+     "qty": 0.04019965795755583,
+     "cost": 0.04080851438739831,
+     "dex": "pump-fun",
+     "stop_mc": 5807.49320438473,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.018860671171405677,
+     "exits": [
+      {
+       "t": "21:42:04",
+       "mc": 5633.268408253188,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796247724,
+     "now_mc": 5735.001937072857,
+     "live": true,
+     "pnl_sol": -0.021947843215992635,
+     "pnl_pct": -0.5378250971755575
+    },
+    {
+     "ca": "99jrUR7Ts6LNn6RL6qujHoPMncbN1ryorDmiRCwhpump",
+     "name": "BUFFETT",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "a holder has 5.6%",
+      "top 10 hold 34%"
+     ],
+     "entry_ts": 1796247608,
+     "last_ts": 1796247780,
+     "entry_mc": 28359.87577494863,
+     "entry_t": "21:40",
+     "qty": 0.039279103716213126,
+     "cost": 0.039497295603022196,
+     "dex": "pumpswap",
+     "stop_mc": 14179.937887474314,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.012427133771763606,
+     "exits": [
+      {
+       "t": "21:43:24",
+       "mc": 9210.495233111751,
+       "why": "gap through stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796247804,
+     "now_mc": 9210.495233111751,
+     "live": true,
+     "pnl_sol": -0.027070161831258592,
+     "pnl_pct": -0.6853674768858675
     }
    ],
    "equity_log": [
@@ -4818,6 +7955,50 @@
     [
      "21:19",
      0.9528
+    ],
+    [
+     "21:20",
+     0.9528
+    ],
+    [
+     "21:24",
+     0.8359
+    ],
+    [
+     "21:26",
+     0.8359
+    ],
+    [
+     "21:29",
+     0.8412
+    ],
+    [
+     "21:33",
+     0.8396
+    ],
+    [
+     "21:35",
+     0.8768
+    ],
+    [
+     "21:39",
+     0.9433
+    ],
+    [
+     "21:42",
+     0.879
+    ],
+    [
+     "21:45",
+     0.8539
+    ],
+    [
+     "21:46",
+     0.8669
+    ],
+    [
+     "21:49",
+     0.9061
     ]
    ],
    "learn": {
@@ -33118,65 +36299,15 @@
  },
  "void_fix_1": true,
  "pending": {
-  "HAQNqDveyz6VvFuHSAeZbYMs9X7AXFEgDaegSYmwpump": {
-   "t0": 1796246306,
+  "GN7uALnCyJDFrwqqQueuLUzm3B2iddZKtEsVSeCrmXKs": {
+   "t0": 1796247941,
    "w": {
-    "name": "Forge",
-    "stage": "migrated",
-    "since": 1796246306.5321028,
-    "mc0": 21938.0,
-    "deep_ok": false,
-    "deep_fails": [
-     "a holder has 7.5%",
-     "top 10 hold 46%",
-     "only 36 holders"
-    ],
-    "pool": "7cVZ6GowY9eD76qWfeuo8oVW8wReoPfkUWt54t9vkwWD",
-    "rug_ok": false,
-    "dex": "pumpswap",
-    "pool_t": 1796246306.5321112
-   },
-   "accts": [
-    "K Stop -50%, out at +60%",
-    "L Out when buyers dry up"
-   ]
-  },
-  "3HjmPpaDmaXzKq7CMGhoqQA6PB4UDUPuarRPw1kapump": {
-   "t0": 1796246306,
-   "w": {
-    "name": "vibe",
-    "stage": "migrated",
-    "since": 1796246306.7277825,
-    "mc0": 34836.0,
-    "deep_ok": false,
-    "deep_fails": [
-     "bonded in 0 min (one-candle bundle launch)"
-    ],
-    "pool": "3m7B5J1ccp9H7pMWhruVDtsJE86kfVK3QWQDftR5LETN",
-    "rug_ok": false,
-    "dex": "pumpswap",
-    "pool_t": 1796246306.7277904
-   },
-   "accts": [
-    "K Stop -50%, out at +60%",
-    "L Out when buyers dry up"
-   ]
-  },
-  "LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf": {
-   "t0": 1796246306,
-   "w": {
-    "name": "LEAN",
+    "name": "GIGAPILL",
     "stage": "final stretch",
-    "since": 1796246306.9512804,
-    "mc0": 22987.31,
-    "deep_ok": false,
-    "deep_fails": [
-     "bundle/first-buyer wallets still hold 6% (Terminal 'Bundles %')",
-     "a holder has 5.3%",
-     "DEX paid early / at a low market cap",
-     "ticker already ran 7x before (not OG)",
-     "dev wallet has 1000+ transactions (serial launcher)"
-    ],
+    "since": 1796247941.4584417,
+    "mc0": 20962.37,
+    "deep_ok": true,
+    "deep_fails": [],
     "pool": null,
     "rug_ok": true,
     "dex": "pump-fun"
