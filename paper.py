@@ -30,7 +30,7 @@ P = {
     "stop_slip": 0.03,  # a stop is a market sell into a falling 1-min candle: fill ~3% under the stop line
 }
 EXITS = {"stop": 0.20, "tp1": 0.50, "tp1_part": 0.5, "tp2": 1.00, "be_after": 0.10, "time_stop_min": 60}
-ACCOUNTS = {  # 2026-11-30: owner wants MANY trades to learn which coins are good (fake money)
+STOPPED_2026_12_02 = {  # 2026-11-30: owner wants MANY trades to learn which coins are good (fake money)
     "A All checks, buy now": {"size_pct": 0.05, "max_open": 10, "mode": "now", "strict": True, "confirm": False, **EXITS},
     "B RugCheck only, buy now": {"size_pct": 0.05, "max_open": 10, "mode": "now", "strict": False, "confirm": False, **EXITS},
     "C Dip entries": {"size_pct": 0.05, "max_open": 10, "mode": "dip", "strict": False, "confirm": False, **EXITS},
@@ -73,6 +73,12 @@ ACCOUNTS = {  # 2026-11-30: owner wants MANY trades to learn which coins are goo
                               "trail": 0.10, "trail_arm": 0.10},
 }
 
+# 2026-12-02: ALL paper accounts stopped (owner: "rethink"). Every one lost money. Base rates of 655 checked coins:
+# 1 h after the check the median coin is -67%, only 16% are up, 6% are 2x+, 33% are -80% or worse, and no check or
+# feature (stage, MC, holders, socials, meta) picked the risers. The checks only cut rugs (dead 10% vs 49%).
+# load() moves the old accounts to the archive. New tests start here once there is a new idea worth testing.
+ACCOUNTS = {}
+
 
 def now():
     return datetime.now(timezone.utc)
@@ -104,7 +110,7 @@ def void_bad_trades(s):
     # The fake win also inflated the balance, so later trades were sized on money that never existed. Replay every
     # trade of the hit accounts in entry order at its real size (size_pct of the real balance), same % result.
     for name, a in s.get("accounts", {}).items():
-        R = ACCOUNTS.get(name, {})
+        R = ACCOUNTS.get(name) or STOPPED_2026_12_02.get(name) or {}
         if not a.get("void") or not R.get("size_pct") or s.get("start_sol") is None:
             continue
         eq = s["start_sol"]
@@ -132,6 +138,7 @@ def load():
             s["accounts"]["A Baseline"] = {**new_account(), **old}
     if "A 10%" in s["accounts"] and "A Baseline" not in s["accounts"]:
         s["accounts"]["A Baseline"] = s["accounts"].pop("A 10%")
+    void_bad_trades(s)  # before stopped accounts move to the archive
     for name in [n for n in s["accounts"] if n not in ACCOUNTS]:
         old = s["accounts"].pop(name)  # earlier tests are kept in "archive" (shown at the bottom of PAPER.md)
         for t in list(old["open"]):  # close what was still open at the last known price, so the archive balance is real
@@ -145,7 +152,6 @@ def load():
             s.setdefault("archive", {})[name] = old
     for name in ACCOUNTS:
         s["accounts"].setdefault(name, new_account())
-    void_bad_trades(s)
     for a in s["accounts"].values():  # trades saved by the first version
         for t in a["open"] + a["closed"]:
             t.setdefault("qty", t.get("qty_sol_at_entry", 0))

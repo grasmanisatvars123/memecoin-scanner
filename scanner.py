@@ -157,6 +157,8 @@ WATCH = {}  # every new pump.fun coin seen in the last 45 min: ca -> (created_is
 MIGRATED = {}  # coins the live feed saw move to PumpSwap: ca -> unix time (kept 60 min)
 SOL_USD = [0.0]  # from DexScreener pairs (priceUsd / priceNative): turns live market caps in SOL into USD
 LIVE = [False]
+OBSERVE = {}  # ca -> {"t": check time, "pools": SOL PumpSwap pools, "rx": last recorded}: every checked coin, 60 min
+TICKS_DIR = os.path.join(HERE, "ticks")  # uploaded as a run artifact (not committed: too big for git)
 LAST_FIND = 0.0
 LAST_TREND = [0.0]
 
@@ -998,17 +1000,20 @@ def main():
     pstate = paper.load() if PAPER else None
     last_p = [0.0]
     LIVE[0] = os.environ.get("LIVE", "1") == "1" and live.start()
+    OBSERVE.update({k: {**v, "rx": 0.0} for k, v in (state.get("observe") or {}).items() if time.time() - v["t"] < 3600})
     print(f"{now():%H:%M:%S} live feed: {'on' if LIVE[0] else 'off (pip install websockets)'}", flush=True)
     last_live = [0.0]
 
     def live_step():
-        """Paper exits on every live trade (~2-10 s behind the chain) instead of 1-min candles every 150 s."""
-        if not (LIVE[0] and PAPER) or time.time() - last_live[0] < 2:
+        """Follow open paper trades first, then every coin checked in the last 60 min (newest first); paper exits run
+        on every live trade (~2-10 s behind the chain) instead of 1-min candles every 150 s."""
+        if not LIVE[0] or time.time() - last_live[0] < 2:
             return
         last_live[0] = time.time()
         try:
-            live.want(paper.live_mints(pstate))
-            if paper.live_step(pstate, live.trades_since, SOL_USD[0], notify):
+            obs = [ca for ca, o in sorted(OBSERVE.items(), key=lambda kv: -kv[1]["t"]) if time.time() - o["t"] < 3600]
+            live.want((paper.live_mints(pstate) if PAPER else []) + obs)
+            if PAPER and paper.live_step(pstate, live.trades_since, SOL_USD[0], notify):
                 paper.save(pstate)
         except Exception as e:
             print("live paper error", repr(e), flush=True)
@@ -1054,6 +1059,8 @@ def main():
             paper.add_candidate(pstate, pc, info, tier_fails if rug_ok else fails, notify, fmt, hard_fails=hard,
                                 rug_ok=rug_ok)
         record_coin(state, c, info or {}, feats, fails, rug_ok)
+        OBSERVE.setdefault(c["ca"], {"t": time.time(), "rx": 0.0,
+                                     "pools": [a for d, a in c.get("pools") or [] if d == "pumpswap" and a]})
         counter[0] += 1
         state["stats"]["checked"] += 1
         for fr in fails:
@@ -1079,7 +1086,30 @@ def main():
                    + f". {info.get('launch', '')}. Click to open in Terminal and check the community.",
                    f"https://trade.padre.gg/trade/solana/{c['ca']}")
 
+    def record_ticks():
+        """Every trade (with its wallet) of every followed coin -> ticks/<ca>.jsonl, one row per trade:
+        [chain ts, market cap in SOL, SOL amount, buy 1/0, wallet, dex, pool]. Honest data for backtests (1-min candles
+        missed the rug wicks) and for finding wallets that buy early into coins that run."""
+        if not LIVE[0]:
+            return
+        os.makedirs(TICKS_DIR, exist_ok=True)
+        with open(os.path.join(TICKS_DIR, "_sol_usd.jsonl"), "a", encoding="utf-8") as fh:
+            fh.write(json.dumps([round(time.time()), round(SOL_USD[0], 3)]) + "\n")
+        for ca, o in list(OBSERVE.items()):
+            evs = live.trades_after_rx(ca, o["rx"])
+            if evs:
+                o["rx"] = evs[-1]["rx"]
+                rows = [[e["ts"], round(e["mc_sol"], 4), round(e["sol"], 4), int(e["buy"]), e["user"], e["dex"], e["pool"]]
+                        for e in evs if e["dex"] == "pump-fun" or not o["pools"] or e["pool"] in o["pools"]]
+                if rows:
+                    with open(os.path.join(TICKS_DIR, f"{ca}.jsonl"), "a", encoding="utf-8") as fh:
+                        fh.write("".join(json.dumps(r, separators=(",", ":")) + "\n" for r in rows))
+            if time.time() - o["t"] > 3900:
+                del OBSERVE[ca]
+        state["observe"] = OBSERVE
+
     def save_all():
+        record_ticks()
         try:
             write_dashboard(state, pstate if PAPER else None)
         except Exception as e:

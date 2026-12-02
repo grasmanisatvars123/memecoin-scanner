@@ -21,7 +21,7 @@ MINT_AUTH = "TSLvdd1pWpHVjahSpsvCXUbgwsL3JAcvokwaKt1eokM"   # pump.fun mint auth
 MIGRATION = "39azUYFWPz3VHgKCf3VChUwbpURdCHRxjWVowf5jUJjg"  # pump.fun migration wallet: in every migration tx
 WSOL = "So11111111111111111111111111111111111111112"
 PER_CONN = 8   # coins per trade connection (25 on one connection got it dropped)
-MAX_CONN = 2   # trade connections
+MAX_CONN = 4   # trade connections (32 coins: every checked coin is followed for 60 min)
 
 B58 = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
 
@@ -290,6 +290,12 @@ def drain(q):
         out = list(q)
         q.clear()
     return out
+
+
+def trades_after_rx(mint, rx):
+    """Trades of a followed coin received after rx (local time), oldest first: for recording without gaps or repeats."""
+    with LOCK:
+        return [e for e in TICKS.get(mint, ()) if e["rx"] > rx]
 
 
 def trades_since(mint, ts):
