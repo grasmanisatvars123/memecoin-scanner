@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-03 21:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-03 21:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 96.38** (1.485 SOL) | 9 | 4/9 = 44% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 96.39** (1.485 SOL) | 11 | 5/11 = 45% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,10 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 21:49 | [RSABOSS](https://trade.padre.gg/trade/solana/998Tg16WQRimYXs5s7VevAUAJBJ2j8TJJkg2LyqJpump) | LIVE +15s | failed: a holder has 7.4%; top 10 hold 47% | $29.4k | – | open |
+| 21:48 | [BULLISH](https://trade.padre.gg/trade/solana/HqbUu8RXuS3zDQwdNGJMEEyyoK6ooJoi82SyoDPJpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $26.6k | – | open |
+| 21:48 | [RETARDMAXXING](https://trade.padre.gg/trade/solana/4KapidyJjA2tqeP1sh1ftSrEQtErtLLJJqXWP686pump) | LIVE +15s | failed: a holder has 4.0%; 10 insider-network wallets | $28.7k | 21:50:24 target +60% (live) @ $45.9k | +56% (+0.0407 SOL) |
+| 21:44 | [2F1D](https://trade.padre.gg/trade/solana/2f1dJYq55v4eaPUFU9zcfS8473LsuBx4TEgrzysULhJv) | LIVE +15s | failed: 7 wallets bought in the launch block (bundle) | $12.4k | 21:47:18 stop (live) @ $6.0k | -54% (-0.0399 SOL) |
 | 21:19 | [HEAROOR](https://trade.padre.gg/trade/solana/6hGjpHrLKF6SpbqZwRXP4nqeMLt7519CSrhW1KAJpump) | LIVE +15s | failed: a holder has 6.2%; top 10 hold 41% | $30.8k | 21:21:32 stop (live) @ $14.5k | -54% (-0.0412 SOL) |
 | 21:12 | [DELL](https://trade.padre.gg/trade/solana/85hrTH5tPvGx19zGUznr6EyZJZC5banKp2Ax4t76pump) | LIVE +15s | failed: a holder has 8.0%; top 10 hold 38% | $20.9k | 21:15:29 gap through stop (live) @ $9.1k | -58% (-0.0453 SOL) |
 | 21:05 | [PqSC](https://trade.padre.gg/trade/solana/HAid3YxhGS6tLgvSWQyVRiyA1jrz1H47PUaVnLtHpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $49.9k | 21:10:39 stop (live) @ $23.6k | -54% (-0.0436 SOL) |
@@ -46,27 +50,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- JH-Hearing (migrated, deep checks failed) – not checked yet
-- 2FA (final stretch, deep checks failed) – not checked yet
-- TANYA (final stretch, deep checks failed) – not checked yet
-- QRL (migrated, deep checks failed) – not checked yet
-- FORTNITE (migrated, deep checks failed) – not checked yet
-- - (final stretch, deep checks failed) – not checked yet
-- SEYONG (migrated, deep checks failed) – not checked yet
-- Haaland (migrated, deep checks failed) – not checked yet
-- SEYONG (migrated, deep checks failed) – not checked yet
-- SEYONG (migrated, deep checks failed) – not checked yet
-- SEYONGPARK (migrated, deep checks failed) – not checked yet
-- QWOG (final stretch, deep checks failed) – not checked yet
-- QC (migrated, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- QUANTCUM (final stretch, deep checks failed) – not checked yet
-- SEYONG (migrated, deep checks failed) – not checked yet
-- ACR (migrated, deep checks failed) – not checked yet
-- SEYONG (migrated, deep checks failed) – not checked yet
-- QEPE (migrated, deep checks failed) – not checked yet
-- NOTHINGBURGER (migrated, deep checks failed) – not checked yet
-- SEYONG (migrated, deep checks failed) – not checked yet
 - FOVEA (final stretch, deep checks failed) – not checked yet
 - PRUNCE (migrated, deep checks failed) – not checked yet
 - JH-Hearing (migrated, deep checks failed) – not checked yet
@@ -109,3 +92,20 @@ Lessons: none yet
 - HEAROOR (migrated, deep checks failed) – not checked yet
 - QRT (final stretch, deep checks failed) – not checked yet
 - OP_CAT (final stretch, deep checks failed) – not checked yet
+- ARBOR (final stretch, deep checks failed) – not checked yet
+- OPCAT (final stretch, deep checks ok) – not checked yet
+- THINGS (final stretch, deep checks failed) – not checked yet
+- qOMPUTE (migrated, deep checks failed) – not checked yet
+- USPR (migrated, deep checks failed) – not checked yet
+- UHI (migrated, deep checks failed) – not checked yet
+- AAA (final stretch, deep checks failed) – not checked yet
+- qOMPUTE (migrated, deep checks failed) – not checked yet
+- RAP (final stretch, deep checks failed) – not checked yet
+- SHOT (final stretch, deep checks failed) – not checked yet
+- Rise (final stretch, deep checks failed) – not checked yet
+- 2F1D (final stretch, deep checks failed) – not checked yet
+- V3 (final stretch, deep checks failed) – not checked yet
+- RETARDMAXXING (migrated, deep checks failed) – not checked yet
+- BULLISH (migrated, deep checks failed) – not checked yet
+- ZCOIN (final stretch, deep checks failed) – not checked yet
+- RSABOSS (migrated, deep checks failed) – not checked yet

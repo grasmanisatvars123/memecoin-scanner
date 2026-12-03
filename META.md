@@ -1,39 +1,38 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-03 21:21 UTC · from 36 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-03 21:50 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **quantum** | PQS, PqSC, QEPE, QRL, QSOL |
-| **trench** | TRENCHMODE, trench |
-| **frog** | FROGLOVE, frogpro |
-| **post** | PQS, PqSC |
-| **american** | ACR |
-| **reserve** | ACR |
+| **quantum** | PQS, QAPE, QEPE, QRL, QSOL |
 | **crypto** | ACR |
-| **ledger** | QRL |
+| **reserve** | ACR |
+| **american** | ACR |
 | **resistant** | QRL |
+| **ledger** | QRL |
+| **qepe** | QEPE |
+| **pepe** | QEPE |
 | **claudia** | CLAUDIA |
 | **cate** | CATE |
-| **mihao** | mihao |
 | **ansem** | ANSEM |
+| **mihao** | mihao |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| ACR | American Crypto Reserve | $390.87M |
-| ACR | American Crypto Reserve | $98.60M |
-| QRL | Quantum Resistant Ledger | $98.45M |
+| ACR | American Crypto Reserve | $2246.40M |
+| ACR | American Crypto Reserve | $396.12M |
+| QRL | Quantum Resistant Ledger | $100.76M |
+| ACR | American Crypto Reserve | $100.50M |
 | ACR | American Crypto Reserve | $97.13M |
-| QRL | QRL | $90.80M |
-| CATE | CATE | $18.80M |
-| ANSEM | ANSEM | $17.21M |
-| CLAUDIA | CLAUDIA | $9.92M |
+| QRL | QRL | $93.35M |
+| ANSEM | ANSEM | $20.27M |
+| CATE | CATE | $19.38M |
+| CLAUDIA | CLAUDIA | $10.36M |
 | ACR | American Crypto Reserve | $9.58M |
-| JOB | JOB | $6.10M |
-| mihao | mihao | $3.63M |
-| QI | QI | $1.62M |
-| QEPE | Quantum Pepe | $987.7k |
-| FIONA | FIONA | $525.8k |
-| PQC | PQC | $475.6k |
+| JOB | JOB | $5.94M |
+| mihao | mihao | $3.89M |
+| QEPE | Quantum Pepe | $1.62M |
+| QI | QI | $1.45M |
+| FIONA | FIONA | $576.8k |
