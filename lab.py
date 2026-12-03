@@ -144,7 +144,7 @@ def score_coin(rows, smart=0):
         if fn(f):
             for eid, (_, p) in EXITS.items():
                 res[f"{fid}+{eid}"] = round(simulate(rows, i, p), 4)
-    return {"t": rows[0][0], "f": {k: (round(v, 3) if isinstance(v, float) else v) for k, v in f.items()}, "r": res}
+    return {"t": rows[0][0], "te": rows[i][0], "f": {k: (round(v, 3) if isinstance(v, float) else v) for k, v in f.items()}, "r": res}
 
 
 def _mc(b, s):
@@ -265,7 +265,36 @@ def leaderboard(R):
     return {"updated": R["updated"], "rules_added": RULES_ADDED, "coins": len(R["coins"]),
             "coins_traded": len(scored), "coins_forward": sum(c["t"] >= t_add for c in scored),
             "smart_wallets": sum(1 for w in R["wallets"].values() if w[1] >= SMART_MIN and w[0] / w[1] >= SMART_RATE),
-            "rules": rows, "newborn": nb, "launches": len(R["newborn"])}
+            "rules": rows, "newborn": nb, "launches": len(R["newborn"]), "reality": reality(R)}
+
+
+def reality(R):
+    """Check the simulation against the paper accounts' real fills (live prices, real stop gaps). On the same coin
+    and the same entry (within 30 s), is the lab's K result close to what paper K got? And which entry filters
+    pick better trades by the paper outcome itself? First check (2026-12-03, 85 matched K trades): lab -17.4%,
+    paper -11.5% per trade, so the simulation is not rosier than live paper."""
+    try:
+        S = json.load(open(os.path.join(HERE, "paper", "state.json"), encoding="utf-8"))
+    except Exception:
+        return {}
+    out = {}
+    for name, a in S["accounts"].items():
+        pairs, by = [], {}
+        for t in a["closed"]:
+            c = R["coins"].get(t["ca"])
+            if not c or c.get("dead") or "all+K" not in c["r"]:
+                continue
+            if abs(t["entry_ts"] - c.get("te", c["t"] + 15)) > 30:  # paper entered on a later check of the coin
+                continue
+            pairs.append((t["pnl_pct"], c["r"]["all+K"]))
+            for fid, (_, fn) in FILTERS.items():
+                if fn(c["f"]):
+                    by.setdefault(fid, []).append(t["pnl_pct"])
+        if pairs:
+            out[name.split()[0]] = {"n": len(pairs), "paper": round(st.mean(p for p, _ in pairs), 4),
+                                    "lab": round(st.mean(x for _, x in pairs), 4),
+                                    "filters": {f: stats(v) for f, v in by.items()}}
+    return out
 
 
 def morning_ping(b):
@@ -327,6 +356,15 @@ def write_md(b, R):
         f, a = r["forward"], r["all"]
         L.append(f"| {r['id']} | {r['entry']} | {f['n']} | {_p(f.get('mean'))} | {_p(f.get('median'))} | "
                  f"{'-' if not f['n'] else format(f['win'], '.0%')} | {a['n']} | {_p(a.get('mean'))} |")
+    for acc, x in b.get("reality", {}).items():
+        L += ["", f"## Reality check: paper {acc} vs the lab", "",
+              f"{x['n']} paper {acc} trades on coins the lab also scored, same entry (within 30 s): paper got "
+              f"{_p(x['paper'])} per trade, the lab's K simulation {_p(x['lab'])}. The lab is too rosy if its number "
+              "is much higher. Below: the paper trades' real results, split by the lab's entry filters.", "",
+              "| Filter | Paper trades | Mean | Median | Wins |", "|---|---|---|---|---|"]
+        for fid, f in x["filters"].items():
+            L.append(f"| {fid} | {f['n']} | {_p(f.get('mean'))} | {_p(f.get('median'))} | "
+                     f"{'-' if not f['n'] else format(f['win'], '.0%')} |")
     L += ["", "Made by lab.py (.github/workflows/lab.yml, every 2 hours)."]
     open(os.path.join(OUT, "LAB.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
 
