@@ -319,6 +319,9 @@ def morning_ping(b):
                              f"{sum(t['pnl_sol'] for t in c):+.3f} SOL")
     except Exception as e:
         print("paper summary error", repr(e))
+    k = b.get("reality", {}).get("K")
+    if k and k["n"] >= 10:
+        lines.append(f"Reality check ({k['n']} paper K trades): paper {k['paper']:+.1%}, lab {k['lab']:+.1%}/trade")
     if not fw:
         lines.insert(0, f"Not enough new coins yet ({b['coins_forward']} since the rules froze).")
     lines.append("Nothing is proven until a rule stays positive over 100+ new coins. Paper only.")
