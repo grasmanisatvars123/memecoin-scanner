@@ -1,23 +1,23 @@
 # Scanner learning: which checks predict a rug?
 
-Updated 2026-12-03 08:49 UTC · coins with a 1-hour result: **1198** · rug = market cap 1 h later < 30% of the check MC · up = > +20% after 1 h
+Updated 2026-12-03 09:23 UTC · coins with a 1-hour result: **1208** · rug = market cap 1 h later < 30% of the check MC · up = > +20% after 1 h
 
-Overall: **513/1198 rugged (43%)**, 135 went up > 20%.
+Overall: **517/1208 rugged (43%)**, 137 went up > 20%.
 Coins that passed **every** check: 6, rugged 2, up > 20%: 2.
 
 | Failed check | Coins | Rugged | Up > 20% |
 |---|---|---|---|
-| dev wallet has N+ transactions (serial launcher) | 406 | 103 (25%) | 34 |
-| only N holders | 396 | 101 (26%) | 49 |
-| a holder has N% | 372 | 191 (51%) | 56 |
-| N wallets bought in the launch block (bundle) | 264 | 86 (33%) | 25 |
-| top N hold N% | 229 | 141 (62%) | 42 |
-| dev holds N% | 172 | 82 (48%) | 23 |
-| N insider-network wallets | 158 | 94 (59%) | 18 |
+| dev wallet has N+ transactions (serial launcher) | 409 | 104 (25%) | 34 |
+| only N holders | 398 | 101 (25%) | 50 |
+| a holder has N% | 375 | 192 (51%) | 57 |
+| N wallets bought in the launch block (bundle) | 266 | 87 (33%) | 25 |
+| top N hold N% | 231 | 142 (61%) | 43 |
+| dev holds N% | 174 | 83 (48%) | 23 |
+| N insider-network wallets | 159 | 94 (59%) | 19 |
 | first buyers took N% of supply (snipe/bundle) | 152 | 52 (34%) | 16 |
-| already dumped N% from its high in the last N min | 149 | 23 (15%) | 12 |
-| bonded in N min (one-candle bundle launch) | 139 | 98 (71%) | 15 |
-| RugCheck danger: Single holder ownership | 82 | 55 (67%) | 13 |
+| already dumped N% from its high in the last N min | 150 | 23 (15%) | 13 |
+| bonded in N min (one-candle bundle launch) | 141 | 99 (70%) | 15 |
+| RugCheck danger: Single holder ownership | 83 | 56 (67%) | 13 |
 | ticker already ran Nx before (not OG) | 81 | 27 (33%) | 4 |
 | DEX paid early / at a low market cap | 64 | 26 (41%) | 4 |
 | fell N% while being checked | 62 | 2 (3%) | 2 |
