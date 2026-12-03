@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-03 20:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-03 21:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 107.52** (1.657 SOL) | 5 | 4/5 = 80% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 96.38** (1.485 SOL) | 9 | 4/9 = 44% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,10 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 20:44 | [Lucy](https://trade.padre.gg/trade/solana/J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump) | LIVE +15s | failed: 7 wallets bought in the launch block (bundle); Rug | $13.4k | – | open |
+| 21:19 | [HEAROOR](https://trade.padre.gg/trade/solana/6hGjpHrLKF6SpbqZwRXP4nqeMLt7519CSrhW1KAJpump) | LIVE +15s | failed: a holder has 6.2%; top 10 hold 41% | $30.8k | 21:21:32 stop (live) @ $14.5k | -54% (-0.0412 SOL) |
+| 21:12 | [DELL](https://trade.padre.gg/trade/solana/85hrTH5tPvGx19zGUznr6EyZJZC5banKp2Ax4t76pump) | LIVE +15s | failed: a holder has 8.0%; top 10 hold 38% | $20.9k | 21:15:29 gap through stop (live) @ $9.1k | -58% (-0.0453 SOL) |
+| 21:05 | [PqSC](https://trade.padre.gg/trade/solana/HAid3YxhGS6tLgvSWQyVRiyA1jrz1H47PUaVnLtHpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $49.9k | 21:10:39 stop (live) @ $23.6k | -54% (-0.0436 SOL) |
+| 20:44 | [Lucy](https://trade.padre.gg/trade/solana/J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump) | LIVE +15s | failed: 7 wallets bought in the launch block (bundle); Rug | $13.4k | 20:56:18 stop (live) @ $6.4k | -54% (-0.0427 SOL) |
 | 20:52 | [PQS](https://trade.padre.gg/trade/solana/3Fy1Knj7uppPGQRUWxQeZdTHSH3uWT1K9X6BnWrPpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $320.1k | 20:52:02 gap through stop (live) @ $102.3k | -69% (-0.0591 SOL) |
 | 20:44 | [QSOL](https://trade.padre.gg/trade/solana/3eJnqLAhnDXzt8dowTKuDzoUfPRsL5mUgt43eqZHpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $20.8k | 20:49:45 target +60% (live) @ $33.2k | +56% (+0.0446 SOL) |
 | 20:34 | [QPAD](https://trade.padre.gg/trade/solana/8GG8S9iVQtjSzTjzNNjq72pKwTkfj19swVf7AiNHpump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $28.9k | 20:48:12 target +60% (live) @ $46.3k | +56% (+0.0447 SOL) |
@@ -43,20 +46,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Swan (final stretch, deep checks failed) – not checked yet
-- IGNORE (final stretch, deep checks failed) – not checked yet
-- fork (final stretch, deep checks failed) – not checked yet
-- Coupe (migrated, deep checks failed) – not checked yet
-- QOGE (migrated, deep checks failed) – not checked yet
-- mememine (final stretch, deep checks failed) – not checked yet
-- BUFFVAULT (migrated, deep checks failed) – not checked yet
-- BLOCKBACK (final stretch, deep checks failed) – not checked yet
-- ISFO (migrated, deep checks failed) – not checked yet
-- AI (migrated, deep checks failed) – not checked yet
-- Rockstar (migrated, deep checks failed) – not checked yet
-- RED (final stretch, deep checks failed) – not checked yet
-- SLIT (final stretch, deep checks failed) – not checked yet
-- QRL (migrated, deep checks failed) – not checked yet
 - JH-Hearing (migrated, deep checks failed) – not checked yet
 - 2FA (final stretch, deep checks failed) – not checked yet
 - TANYA (final stretch, deep checks failed) – not checked yet
@@ -103,3 +92,20 @@ Lessons: none yet
 - PQS (migrated, deep checks failed) – not checked yet
 - bunker (migrated, deep checks failed) – not checked yet
 - bcat (final stretch, deep checks failed) – not checked yet
+- TIMMY (migrated, deep checks failed) – not checked yet
+- SANTA (final stretch, deep checks failed) – not checked yet
+- GYATT (final stretch, deep checks failed) – not checked yet
+- PqSC (migrated, deep checks failed) – not checked yet
+- QB (final stretch, deep checks failed) – not checked yet
+- CUCKSEM (migrated, deep checks failed) – not checked yet
+- BUFFVAULT (final stretch, deep checks failed) – not checked yet
+- ELF (final stretch, deep checks failed) – not checked yet
+- INO (final stretch, deep checks failed) – not checked yet
+- DELL (migrated, deep checks failed) – not checked yet
+- Sentinel (final stretch, deep checks failed) – not checked yet
+- PQS (final stretch, deep checks failed) – not checked yet
+- WUDOLPH (final stretch, deep checks failed) – not checked yet
+- OPCAT (final stretch, deep checks failed) – not checked yet
+- HEAROOR (migrated, deep checks failed) – not checked yet
+- QRT (final stretch, deep checks failed) – not checked yet
+- OP_CAT (final stretch, deep checks failed) – not checked yet
