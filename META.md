@@ -1,32 +1,31 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-03 09:56 UTC · from 20 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-03 10:26 UTC · from 20 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **quantum** | IQT, q/acc |
 | **claudia** | CLAUDIA, S-CLAUDIA |
 | **cate** | CATE |
 | **ansem** | ANSEM |
-| **mihao** | mihao |
 | **troll** | TROLL |
+| **mihao** | mihao |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| TROLL | TROLL | $19.68M |
-| CATE | CATE | $17.48M |
-| ANSEM | ANSEM | $15.86M |
-| CLAUDIA | CLAUDIA | $9.27M |
-| JOB | JOB | $4.95M |
-| mihao | mihao | $3.30M |
-| S-CLAUDIA | S-CLAUDIA | $1.78M |
-| QI | QI | $1.06M |
-| PQC | PQC | $458.4k |
-| q/acc | Quantum Accelerationism | $318.6k |
-| PQC | PQC | $310.4k |
-| Jellykit | Jellykit | $239.3k |
-| WEIRDCORE | WEIRDCORE | $176.1k |
+| TROLL | TROLL | $19.65M |
+| CATE | CATE | $16.90M |
+| ANSEM | ANSEM | $16.04M |
+| CLAUDIA | CLAUDIA | $9.38M |
+| JOB | JOB | $5.05M |
+| mihao | mihao | $3.40M |
+| S-CLAUDIA | S-CLAUDIA | $1.86M |
+| QI | QI | $1.32M |
+| PQC | PQC | $362.2k |
+| PQC | PQC | $332.1k |
+| Jellykit | Jellykit | $231.2k |
+| WEIRDCORE | WEIRDCORE | $181.8k |
 | IQT | INU QUANTUM | $74.4k |
-| QAL | Quantlana | $58.6k |
+| Suki | Sukicoin | $69.8k |
+| $AURA | huang time | $68.1k |
