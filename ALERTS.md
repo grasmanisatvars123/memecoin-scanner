@@ -1,12 +1,12 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-12-03 19:21 UTC
+updated: 2026-12-03 19:55 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-12-03 19:21 UTC** · checked so far: 2814 coins · passed: 76
+Last scan: **2026-12-03 19:55 UTC** · checked so far: 2830 coins · passed: 76
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -91,20 +91,20 @@ Last scan: **2026-12-03 19:21 UTC** · checked so far: 2814 coins · passed: 76
 
 | Reason | Coins |
 |---|---|
-| a holder has N% | 861 |
-| dev wallet has N+ transactions (serial launcher) | 784 |
-| only N holders | 716 |
-| top N hold N% | 542 |
-| N wallets bought in the launch block (bundle) | 518 |
-| bonded in N min (one-candle bundle launch) | 448 |
+| a holder has N% | 864 |
+| dev wallet has N+ transactions (serial launcher) | 788 |
+| only N holders | 717 |
+| top N hold N% | 543 |
+| N wallets bought in the launch block (bundle) | 522 |
+| bonded in N min (one-candle bundle launch) | 455 |
 | N insider-network wallets | 404 |
-| dev holds N% | 352 |
-| already dumped N% from its high in the last N min | 340 |
-| first buyers took N% of supply (snipe/bundle) | 296 |
-| RugCheck danger: Single holder ownership | 180 |
-| DEX paid early / at a low market cap | 147 |
+| dev holds N% | 353 |
+| already dumped N% from its high in the last N min | 342 |
+| first buyers took N% of supply (snipe/bundle) | 299 |
+| RugCheck danger: Single holder ownership | 182 |
+| DEX paid early / at a low market cap | 148 |
 | RugCheck danger: Creator history of rugged tokens | 128 |
-| ticker already ran Nx before (not OG) | 125 |
+| ticker already ran Nx before (not OG) | 126 |
 | fell N% while being checked | 89 |
 
 Passed coins are also followed in [[Coin Tracker]]. Script: `05 Bot/memecoin_bt/scanner.py`.
