@@ -2,137 +2,6 @@
  "sol_eur": 64.9,
  "start_sol": 1.5408320493066254,
  "watch": {
-  "EHvkGqRkuxhF4TQVeCF1rZEkNXhbXbsYWJVgXLJqpump": {
-   "name": "MUSKCLAW",
-   "stage": "migrated",
-   "since": 1796297757.0325708,
-   "mc0": 32602.0,
-   "deep_ok": false,
-   "deep_fails": [
-    "bonded in 0 min (one-candle bundle launch)"
-   ],
-   "pool": "7NStRHp7WFvECDjjpHhpzJc7uPzU1BJVjeiSYZC3mb61",
-   "rug_ok": false,
-   "dex": "pumpswap",
-   "pool_t": 1796297757.032581
-  },
-  "Gqnq57DZ1MDkPpHHJLwLUB1mqR8Y4yn9L5UCsP4ae7R": {
-   "name": "QAL",
-   "stage": "migrated",
-   "since": 1796297759.0777986,
-   "mc0": 15636.0,
-   "deep_ok": false,
-   "deep_fails": [
-    "already dumped 63% from its high in the last 15 min",
-    "bonded in 0 min (one-candle bundle launch)"
-   ],
-   "pool": "yhuNCVkwGewz6BQDK8cWijP3YGY7NjDeWrVoEFFjJGN",
-   "rug_ok": false,
-   "dex": "pumpswap",
-   "pool_t": 1796297759.0778072
-  },
-  "3AevkpxaGGe7nXQsaJveKwXChZ6LpitduTFp6RMopump": {
-   "name": "PRUNCE",
-   "stage": "migrated",
-   "since": 1796298072.480462,
-   "mc0": 38934.0,
-   "deep_ok": false,
-   "deep_fails": [
-    "bonded in 0 min (one-candle bundle launch)"
-   ],
-   "pool": "EhGS3pTt4T6Brki6qyGnmziZVhfnUXcshXXtRMT9iqxi",
-   "rug_ok": false,
-   "dex": "pumpswap",
-   "pool_t": 1796298072.48047
-  },
-  "CrZsrTxeCbeVwywVoDAF7wWJfGYkj9dvk3pjCgRcpump": {
-   "name": "BUFFETT",
-   "stage": "migrated",
-   "since": 1796298074.644938,
-   "mc0": 29472.0,
-   "deep_ok": false,
-   "deep_fails": [
-    "dev holds 11.2%",
-    "a holder has 6.5%"
-   ],
-   "pool": "hxZAnbTYAJwHeh5q5h9UdzMJn7uiWPdYywtNCEkfFjZ",
-   "rug_ok": false,
-   "dex": "pumpswap",
-   "pool_t": 1796298074.644946
-  },
-  "pN9hp23yNW5vBG9pvKe8mA2iKbd9gvCDb3STX5Upump": {
-   "name": "QTC",
-   "stage": "migrated",
-   "since": 1796298231.7974665,
-   "mc0": 605263672.0,
-   "deep_ok": false,
-   "deep_fails": [
-    "RugCheck danger: Top 10 holders high ownership",
-    "RugCheck danger: Single holder ownership",
-    "dev holds 79.3%",
-    "only 20 holders"
-   ],
-   "pool": "7bcgk2KVJtewNig6y2DsqqB2g2jrHhTCYW6dTCnApjsV",
-   "rug_ok": false,
-   "dex": "pumpswap",
-   "pool_t": 1796298231.7974749
-  },
-  "5JQqcJqt6KX1NoFkEHkpeNPZ55DNZqGgLJixv2msWK9U": {
-   "name": "YOYO",
-   "stage": "final stretch",
-   "since": 1796298232.02627,
-   "mc0": 4719.17,
-   "deep_ok": false,
-   "deep_fails": [
-    "already dumped 54% from its high in the last 15 min",
-    "bundle check could not run (Solana RPC busy): retry later"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "AV3g86Xw21SZws8vn4TU7V7p4EwH2wQxst9cDeYSpump": {
-   "name": "BUFFETT",
-   "stage": "final stretch",
-   "since": 1796298236.0650945,
-   "mc0": 5496.04,
-   "deep_ok": false,
-   "deep_fails": [
-    "dev holds 11.1%",
-    "a holder has 4.7%",
-    "only 28 holders"
-   ],
-   "pool": null,
-   "rug_ok": false,
-   "dex": "pump-fun"
-  },
-  "DBVskaf4roGibL9pyQWjWA2AwkTSQh5i1LN9fxEcunew": {
-   "name": "Q",
-   "stage": "final stretch",
-   "since": 1796298688.0490212,
-   "mc0": 8575.65,
-   "deep_ok": false,
-   "deep_fails": [
-    "8 wallets bought in the launch block (bundle)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "H6swumviff6bC7937LUMnJxYZQaAAt1F6kxySybmJXuJ": {
-   "name": "qGlow",
-   "stage": "final stretch",
-   "since": 1796298910.3509219,
-   "mc0": 2665.68,
-   "deep_ok": false,
-   "deep_fails": [
-    "already dumped 69% from its high in the last 15 min",
-    "5 wallets bought in the launch block (bundle)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
   "SQNTdrMAUfyocQNgAzFR1aGn7sutMtvSYvTPqcR27bX": {
    "name": "SQNT",
    "stage": "final stretch",
@@ -479,52 +348,320 @@
    "rug_ok": false,
    "dex": "pumpswap",
    "pool_t": 1796302682.4675791
+  },
+  "C2mToQUM83bxuSgQu7kDyYcBPXjsAWB9cyzCj8jcpump": {
+   "name": "HEHE",
+   "stage": "final stretch",
+   "since": 1796303031.7361975,
+   "mc0": 1763.96,
+   "deep_ok": false,
+   "deep_fails": [
+    "already dumped 85% from its high in the last 15 min"
+   ],
+   "pool": null,
+   "rug_ok": false,
+   "dex": "pump-fun"
+  },
+  "3mPcvNxEhi8qoGuAKhTTY4kCiioUrR3uCFUptXJg5eaM": {
+   "name": "cashcoin",
+   "stage": "final stretch",
+   "since": 1796303155.8663604,
+   "mc0": 6571.59,
+   "deep_ok": false,
+   "deep_fails": [
+    "fell 52% while being checked",
+    "already dumped 62% from its high in the last 15 min"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "D35TVS1C2uiKLGDH5SUJgka7boQRV35BfNdx6WqBpump": {
+   "name": "stampd",
+   "stage": "final stretch",
+   "since": 1796303207.0171313,
+   "mc0": 1776.17,
+   "deep_ok": false,
+   "deep_fails": [
+    "9 wallets bought in the launch block (bundle)",
+    "first buyers took 35% of supply (snipe/bundle)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "81MTwGtQppzmuvZ7X3yjRRPsuTnVX35HT6oBWtdKpump": {
+   "name": "QuPad",
+   "stage": "final stretch",
+   "since": 1796303207.2361503,
+   "mc0": 3053.16,
+   "deep_ok": false,
+   "deep_fails": [
+    "already dumped 72% from its high in the last 15 min",
+    "4 wallets bought in the launch block (bundle)",
+    "DEX paid early / at a low market cap",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "BY3bhTDMmtxePGuvv4UeW7znc23wCqbzjHGE9pirpump": {
+   "name": "qBTC",
+   "stage": "final stretch",
+   "since": 1796303211.5045972,
+   "mc0": 8746.04,
+   "deep_ok": false,
+   "deep_fails": [
+    "4 wallets bought in the launch block (bundle)",
+    "first buyers took 35% of supply (snipe/bundle)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "73GPvQwe4uBLmG5YELop2Bfo5ej7SwgYgzDn48Dipump": {
+   "name": "MIAU",
+   "stage": "migrated",
+   "since": 1796303387.630604,
+   "mc0": 24894.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "RugCheck danger: Top 10 holders high ownership",
+    "RugCheck danger: Single holder ownership",
+    "a holder has 48.5%",
+    "top 10 hold 78%"
+   ],
+   "pool": "2CWHnTTX3fM96NfTDS37buKeuoryjG4wFCoRjwVst5q5",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796303387.6306121
+  },
+  "BRV7KoxvePv2z3TkLKPZjvpycCqGif6VNKn3qzrpump": {
+   "name": "HEHE",
+   "stage": "migrated",
+   "since": 1796303387.8555856,
+   "mc0": 30481.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "bonded in 0 min (one-candle bundle launch)"
+   ],
+   "pool": "2avxUjzkn8uRKWTENsgUfTSp3aE7pdBBUUQym9Lm243A",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796303387.8555944
+  },
+  "n7dRPUKL92SSDAzd5TWEWCJxEgcyg4tiPR796b6pump": {
+   "name": "HEHE",
+   "stage": "migrated",
+   "since": 1796303531.1785605,
+   "mc0": 30164.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "dev holds 11.2%",
+    "a holder has 4.2%"
+   ],
+   "pool": "DmXLSiEHPBpHpqwY2bDT2pAuzvZL7yyN5vnMdTn59MUq",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796303531.1785698
+  },
+  "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m": {
+   "name": "QI",
+   "stage": "migrated",
+   "since": 1796303537.1997862,
+   "mc0": 71804.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "bonded in 0 min (one-candle bundle launch)"
+   ],
+   "pool": "5P8yrZ2oTj95dQ6G7A983obDNUY3mXFNvN3pbtJ38uwq",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796303537.199793
+  },
+  "DCH3Zye6AfeWgY2SVYVASxh12PuwGy2v1QdXXzxVpump": {
+   "name": "PERPES",
+   "stage": "final stretch",
+   "since": 1796303711.3021064,
+   "mc0": 11908.93,
+   "deep_ok": false,
+   "deep_fails": [
+    "8 wallets bought in the launch block (bundle)",
+    "first buyers took 65% of supply (snipe/bundle)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "9n4wD6W32n8mcKQRyeaYiLuwthZ954dQE6rUyXiopump": {
+   "name": "Rockstar",
+   "stage": "final stretch",
+   "since": 1796303853.114212,
+   "mc0": 23741.82,
+   "deep_ok": false,
+   "deep_fails": [
+    "RugCheck danger: Top 10 holders high ownership",
+    "RugCheck danger: Single holder ownership",
+    "a holder has 75.1%",
+    "top 10 hold 76%",
+    "only 34 holders"
+   ],
+   "pool": null,
+   "rug_ok": false,
+   "dex": "pump-fun"
+  },
+  "AEiXfXaFRw49rW7umkeMXSuSjcgbP1k6AmDZkxquTbfv": {
+   "name": "qBTC",
+   "stage": "final stretch",
+   "since": 1796303853.1144085,
+   "mc0": 10973.4,
+   "deep_ok": true,
+   "deep_fails": [],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg": {
+   "name": "INO",
+   "stage": "migrated",
+   "since": 1796303855.1654277,
+   "mc0": 51512.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "16 insider-network wallets"
+   ],
+   "pool": "6dXAMkXM7WEpafmoJfoEQ8T33Y8uw4MmNoUveneQwdBW",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796303855.165437
+  },
+  "EhZUAUZgZnPkytrfnPSUBXxdt5qSoRk3RGnVazaMpump": {
+   "name": "NINO",
+   "stage": "migrated",
+   "since": 1796304107.2050686,
+   "mc0": 7646.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "bonded in 0 min (one-candle bundle launch)"
+   ],
+   "pool": "2XvDLjd2KT8rCZHW4vW29zRenxUznNV12ZKRFWMbuV5N",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796304107.2050765
+  },
+  "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump": {
+   "name": "Vague",
+   "stage": "final stretch",
+   "since": 1796304107.2052345,
+   "mc0": 9515.78,
+   "deep_ok": true,
+   "deep_fails": [],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "FEyoJeVHcSWnsctjSk1ARTDaSmeiKxxvkr9Ljya5pump": {
+   "name": "DIPF",
+   "stage": "migrated",
+   "since": 1796304372.9606245,
+   "mc0": 2605.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "RugCheck danger: Single holder ownership",
+    "a holder has 46.2%",
+    "top 10 hold 49%",
+    "280 insider-network wallets"
+   ],
+   "pool": "B9oWkiBmxJ4wrWJAT2YTBUHM6AZUs4D3U4U9JG1Zrmab",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796304372.9606357
+  },
+  "ChM81h957BbozsTwmkV8QeJjCDvNtwRwtvAKS6Azpump": {
+   "name": "EVRLOBBY",
+   "stage": "migrated",
+   "since": 1796304373.1844468,
+   "mc0": 30356.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "a holder has 5.8%",
+    "top 10 hold 30%",
+    "8 insider-network wallets"
+   ],
+   "pool": "J7VNRz6wQQtwfyUX7VpeCkDJypjXDZtku46hEW6biCux",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796304373.1844552
+  },
+  "4HxNizDppT1Zhjust9PUBQsFW6EER5LVU8DkvnZ8iy37": {
+   "name": "qGlow",
+   "stage": "migrated",
+   "since": 1796304528.4408996,
+   "mc0": 26799.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "bonded in 0 min (one-candle bundle launch)"
+   ],
+   "pool": "BNPAwhK6zz5KDqQ6GHASTQRBfb1bdo7YZkUfPFoVdkGv",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796304528.4409072
+  },
+  "oPrtfZWeq2iTUuhGAigDiYBLsrBCewXJUNw97zjpump": {
+   "name": "FIGHT",
+   "stage": "final stretch",
+   "since": 1796304528.441059,
+   "mc0": 1780.78,
+   "deep_ok": false,
+   "deep_fails": [
+    "fell 91% while being checked",
+    "already dumped 91% from its high in the last 15 min",
+    "only 29 holders",
+    "ticker already ran 4x before (not OG)",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "kGoPSoTUFezEEbQEAb6XFPX8qZ2jHgm5a2zCutapump": {
+   "name": "HEHE",
+   "stage": "migrated",
+   "since": 1796304528.877677,
+   "mc0": 28890.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "dev holds 11.3%",
+    "a holder has 17.1%",
+    "top 10 hold 39%"
+   ],
+   "pool": "CW4QoP6WRFmrR1geDtrSfmqZo64vXi7w4kxuGuQXz3a5",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1796304528.8776853
+  },
+  "44k82vZzSrKcMJvtX2YhvkVEqCAcww7SUzS6kTJwpump": {
+   "name": "QPROOF",
+   "stage": "final stretch",
+   "since": 1796304529.1240954,
+   "mc0": 2865.47,
+   "deep_ok": false,
+   "deep_fails": [
+    "5 wallets bought in the launch block (bundle)",
+    "first buyers took 51% of supply (snipe/bundle)",
+    "only 90 holders",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
   }
  },
  "accounts": {
   "K Stop -50%, out at +60%": {
-   "cash_sol": 0.7655678427762868,
+   "cash_sol": 0.5885321076872763,
    "open": [
-    {
-     "ca": "HCXUT4nEQ9FBCLhf6QNQu2qKirkGFvoYuw8WuQkpump",
-     "name": "QRL",
-     "setup": "LIVE +15s",
-     "deep_ok": false,
-     "deep_fails": [
-      "RugCheck danger: Top 10 holders high ownership",
-      "RugCheck danger: Single holder ownership",
-      "RugCheck danger: High ownership",
-      "dev holds 79.3%",
-      "a holder has 18.6%",
-      "only 92 holders"
-     ],
-     "entry_ts": 1796300811,
-     "last_ts": 1796302800,
-     "entry_mc": 2625176.2202213635,
-     "entry_t": "12:26",
-     "qty": 0.048709991132175466,
-     "cost": 0.048956560814619327,
-     "dex": "pumpswap",
-     "stop_mc": 1312588.1101106817,
-     "tp1_done": false,
-     "left": 1.0,
-     "proceeds": 0.0,
-     "exits": [],
-     "w": {
-      "name": "QRL",
-      "pool": "2pWKdk2pgsQWuYs47hXBShckGt1L5PjdBppd1hoT5zxp",
-      "dex": "pumpswap",
-      "pool_t": 1796302792.193105
-     },
-     "live_ts": 1796302842,
-     "flow15": {
-      "net_sol": 0.909,
-      "buyers": 13,
-      "trades": 14
-     },
-     "now_mc": 2664749.4789588824,
-     "live": true
-    },
     {
      "ca": "3mNZUYNz8KoDwYBDbNLSKnfTvfgrVcewYYuGDZ42pump",
      "name": "crackcoin",
@@ -535,7 +672,7 @@
       "7 insider-network wallets"
      ],
      "entry_ts": 1796301642,
-     "last_ts": 1796302620,
+     "last_ts": 1796303700,
      "entry_mc": 3207.896682049082,
      "entry_t": "12:41",
      "qty": 0.04679605283559891,
@@ -550,123 +687,233 @@
       "name": "crackcoin",
       "pool": "3XMAQeDASpHbJfCcGnYrx3gsGBgtZMryHAW1XSVXgEoX",
       "dex": "pump-fun",
-      "pool_t": 1796302524.3527615
+      "pool_t": 1796304534.211012
      },
-     "live_ts": 1796302656,
+     "live_ts": 1796303745,
      "flow15": {
       "net_sol": -0.019,
       "buyers": 0,
       "trades": 2
      },
-     "now_mc": 1890.059167624221,
+     "now_mc": 1914.9764042014365,
      "live": true
     },
     {
-     "ca": "HeHrPXGGCPTNws3BvqqEsYZzm8JNLohozrDwcsTp4XGy",
-     "name": "Pear",
+     "ca": "C2mToQUM83bxuSgQu7kDyYcBPXjsAWB9cyzCj8jcpump",
+     "name": "HEHE",
      "setup": "LIVE +15s",
      "deep_ok": false,
      "deep_fails": [
-      "first buyers took 29% of supply (snipe/bundle)"
+      "already dumped 85% from its high in the last 15 min"
      ],
-     "entry_ts": 1796301887,
-     "last_ts": 1796302800,
-     "entry_mc": 12862.700854898181,
-     "entry_t": "12:45",
-     "qty": 0.0439658944063084,
-     "cost": 0.044622424715249014,
+     "entry_ts": 1796303192,
+     "last_ts": 1796303192,
+     "entry_mc": 1802.4582325190968,
+     "entry_t": "13:06",
+     "qty": 0.050704184869516236,
+     "cost": 0.051446009994446824,
      "dex": "pump-fun",
-     "stop_mc": 6431.350427449091,
+     "stop_mc": 901.2291162595484,
      "tp1_done": false,
      "left": 1.0,
      "proceeds": 0.0,
      "exits": [],
      "w": {
-      "name": "Pear",
-      "pool": "DvrRzQeSvwZkKQ2zvk2P6hcLCjnbRnRVMYJTtJGJerRn",
+      "name": "HEHE",
+      "pool": "9a6PXUGer93bjK4Dkp8qKyJww6y3zmGiYZQDDS2iZTni",
       "dex": "pump-fun",
-      "pool_t": 1796302830.8588948
+      "pool_t": 1796304682.458655
      },
-     "live_ts": 1796302835,
+     "live_ts": 1796303192,
      "flow15": {
-      "net_sol": -0.71,
-      "buyers": 4,
-      "trades": 6
+      "net_sol": 0,
+      "buyers": 0,
+      "trades": 0
      },
-     "now_mc": 12075.527092982644,
-     "live": true
+     "live": true,
+     "now_mc": 1785.1083582279628
     },
     {
-     "ca": "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump",
-     "name": "jobcat",
+     "ca": "81MTwGtQppzmuvZ7X3yjRRPsuTnVX35HT6oBWtdKpump",
+     "name": "QuPad",
      "setup": "LIVE +15s",
      "deep_ok": false,
      "deep_fails": [
-      "6 wallets bought in the launch block (bundle)"
+      "already dumped 72% from its high in the last 15 min",
+      "4 wallets bought in the launch block (bundle)",
+      "DEX paid early / at a low market cap",
+      "dev wallet has 1000+ transactions (serial launcher)"
      ],
-     "entry_ts": 1796302331,
-     "last_ts": 1796302560,
-     "entry_mc": 23656.68391080557,
-     "entry_t": "12:52",
-     "qty": 0.04642728180421567,
-     "cost": 0.047114968915661436,
+     "entry_ts": 1796303240,
+     "last_ts": 1796304660,
+     "entry_mc": 2760.8058311404584,
+     "entry_t": "13:07",
+     "qty": 0.05066755725397279,
+     "cost": 0.05140891873820029,
      "dex": "pump-fun",
-     "stop_mc": 11828.341955402784,
+     "stop_mc": 1380.4029155702292,
      "tp1_done": false,
      "left": 1.0,
      "proceeds": 0.0,
      "exits": [],
      "w": {
-      "name": "jobcat",
-      "pool": "GrQaE7nYQNCx6t7uscgyZcYoDVjgjCYwuTtjknzEVLVY",
+      "name": "QuPad",
+      "pool": "JudaJCVcotbYSb4EMVBVm65GyNiy1Ecagzqu5JXLHRy",
       "dex": "pump-fun",
-      "pool_t": 1796302615.3411326
+      "pool_t": 1796304196.311049
      },
-     "live_ts": 1796302601,
+     "live_ts": 1796304694,
      "flow15": {
-      "net_sol": -0.55,
-      "buyers": 16,
-      "trades": 28
+      "net_sol": -0.888,
+      "buyers": 0,
+      "trades": 4
      },
-     "now_mc": 24995.606216125187,
+     "now_mc": 3788.50157521209,
      "live": true
     },
     {
-     "ca": "CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump",
-     "name": "goldcoin",
+     "ca": "BRV7KoxvePv2z3TkLKPZjvpycCqGif6VNKn3qzrpump",
+     "name": "HEHE",
      "setup": "LIVE +15s",
      "deep_ok": false,
      "deep_fails": [
-      "a holder has 9.2%",
-      "top 10 hold 64%",
-      "12 insider-network wallets",
-      "only 52 holders"
+      "bonded in 0 min (one-candle bundle launch)"
      ],
-     "entry_ts": 1796302417,
-     "last_ts": 1796302800,
-     "entry_mc": 20239.425718503237,
-     "entry_t": "12:54",
-     "qty": 0.04808626332379781,
-     "cost": 0.04833095619237494,
+     "entry_ts": 1796303408,
+     "last_ts": 1796304720,
+     "entry_mc": 21206.598295588905,
+     "entry_t": "13:10",
+     "qty": 0.05238701153237504,
+     "cost": 0.052644645468781386,
      "dex": "pumpswap",
-     "stop_mc": 10119.712859251618,
+     "stop_mc": 10603.299147794452,
      "tp1_done": false,
      "left": 1.0,
      "proceeds": 0.0,
      "exits": [],
      "w": {
-      "name": "goldcoin",
-      "pool": "wnJCuNH4G4BSSkW3gUg2fKVAqx3tDVja85k1Pevsu1L",
+      "name": "HEHE",
+      "pool": "2avxUjzkn8uRKWTENsgUfTSp3aE7pdBBUUQym9Lm243A",
       "dex": "pumpswap",
-      "pool_t": 1796302400.5802834
+      "pool_t": 1796304228.7433872
      },
-     "live_ts": 1796302843,
+     "live_ts": 1796304756,
      "flow15": {
-      "net_sol": 0.731,
-      "buyers": 2,
-      "trades": 2
+      "net_sol": 0.72,
+      "buyers": 1,
+      "trades": 1
      },
-     "now_mc": 33439.83036741268,
+     "live": true,
+     "now_mc": 18204.27700497151
+    },
+    {
+     "ca": "DCH3Zye6AfeWgY2SVYVASxh12PuwGy2v1QdXXzxVpump",
+     "name": "PERPES",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "8 wallets bought in the launch block (bundle)",
+      "first buyers took 65% of supply (snipe/bundle)"
+     ],
+     "entry_ts": 1796303727,
+     "last_ts": 1796304780,
+     "entry_mc": 13205.781955206632,
+     "entry_t": "13:15",
+     "qty": 0.049381851743788674,
+     "cost": 0.05010693847472271,
+     "dex": "pump-fun",
+     "stop_mc": 6602.890977603316,
+     "tp1_done": false,
+     "left": 1.0,
+     "proceeds": 0.0,
+     "exits": [],
+     "w": {
+      "name": "PERPES",
+      "pool": "6n91q89rJNcr6Huv8o6EQybvTGQuvT6F5dCUL7eamhkR",
+      "dex": "pump-fun",
+      "pool_t": 1796304753.631455
+     },
+     "live_ts": 1796304786,
+     "flow15": {
+      "net_sol": 1.53,
+      "buyers": 1,
+      "trades": 1
+     },
+     "live": true,
+     "now_mc": 9005.686135900232
+    },
+    {
+     "ca": "ChM81h957BbozsTwmkV8QeJjCDvNtwRwtvAKS6Azpump",
+     "name": "EVRLOBBY",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "a holder has 5.8%",
+      "top 10 hold 30%",
+      "8 insider-network wallets"
+     ],
+     "entry_ts": 1796304388,
+     "last_ts": 1796304780,
+     "entry_mc": 26706.990937764505,
+     "entry_t": "13:26",
+     "qty": 0.049685534362983806,
+     "cost": 0.04993503948142809,
+     "dex": "pumpswap",
+     "stop_mc": 13353.495468882253,
+     "tp1_done": false,
+     "left": 1.0,
+     "proceeds": 0.0,
+     "exits": [],
+     "w": {
+      "name": "EVRLOBBY",
+      "pool": "J7VNRz6wQQtwfyUX7VpeCkDJypjXDZtku46hEW6biCux",
+      "dex": "pumpswap",
+      "pool_t": 1796304373.1844552
+     },
+     "live_ts": 1796304791,
+     "flow15": {
+      "net_sol": -0.02,
+      "buyers": 40,
+      "trades": 91
+     },
+     "now_mc": 25711.53082526697,
+     "live": true
+    },
+    {
+     "ca": "kGoPSoTUFezEEbQEAb6XFPX8qZ2jHgm5a2zCutapump",
+     "name": "HEHE",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "dev holds 11.3%",
+      "a holder has 17.1%",
+      "top 10 hold 39%"
+     ],
+     "entry_ts": 1796304543,
+     "last_ts": 1796304780,
+     "entry_mc": 24495.732175572633,
+     "entry_t": "13:29",
+     "qty": 0.05087407863723498,
+     "cost": 0.05112716011758775,
+     "dex": "pumpswap",
+     "stop_mc": 12247.866087786317,
+     "tp1_done": false,
+     "left": 1.0,
+     "proceeds": 0.0,
+     "exits": [],
+     "w": {
+      "name": "HEHE",
+      "pool": "CW4QoP6WRFmrR1geDtrSfmqZo64vXi7w4kxuGuQXz3a5",
+      "dex": "pumpswap",
+      "pool_t": 1796304528.8776853
+     },
+     "live_ts": 1796304791,
+     "flow15": {
+      "net_sol": -0.036,
+      "buyers": 38,
+      "trades": 95
+     },
+     "now_mc": 32001.81962329768,
      "live": true
     }
    ],
@@ -13111,6 +13358,396 @@
      "live": true,
      "pnl_sol": 0.02662857751067744,
      "pnl_pct": 0.5610786729708995
+    },
+    {
+     "ca": "CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump",
+     "name": "goldcoin",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "a holder has 9.2%",
+      "top 10 hold 64%",
+      "12 insider-network wallets",
+      "only 52 holders"
+     ],
+     "entry_ts": 1796302417,
+     "last_ts": 1796302800,
+     "entry_mc": 20239.425718503237,
+     "entry_t": "12:54",
+     "qty": 0.04808626332379781,
+     "cost": 0.04833095619237494,
+     "dex": "pumpswap",
+     "stop_mc": 10119.712859251618,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.07545313693435113,
+     "exits": [
+      {
+       "t": "13:01:51",
+       "mc": 32383.08114960518,
+       "why": "target +60% (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796302911,
+     "flow15": {
+      "net_sol": 0.731,
+      "buyers": 2,
+      "trades": 2
+     },
+     "now_mc": 34418.48502685347,
+     "live": true,
+     "pnl_sol": 0.02712218074197619,
+     "pnl_pct": 0.5611761669688463
+    },
+    {
+     "ca": "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump",
+     "name": "jobcat",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "6 wallets bought in the launch block (bundle)"
+     ],
+     "entry_ts": 1796302331,
+     "last_ts": 1796302980,
+     "entry_mc": 23656.68391080557,
+     "entry_t": "12:52",
+     "qty": 0.04642728180421567,
+     "cost": 0.047114968915661436,
+     "dex": "pump-fun",
+     "stop_mc": 11828.341955402784,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.07214085048735959,
+     "exits": [
+      {
+       "t": "13:03",
+       "mc": 37850.69425728891,
+       "why": "target +60%",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796302601,
+     "flow15": {
+      "net_sol": -0.55,
+      "buyers": 16,
+      "trades": 28
+     },
+     "now_mc": 41434.75046558922,
+     "live": true,
+     "pnl_sol": 0.025025881571698154,
+     "pnl_pct": 0.5311662545399521
+    },
+    {
+     "ca": "73GPvQwe4uBLmG5YELop2Bfo5ej7SwgYgzDn48Dipump",
+     "name": "MIAU",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "RugCheck danger: Top 10 holders high ownership",
+      "RugCheck danger: Single holder ownership",
+      "a holder has 48.5%",
+      "top 10 hold 78%"
+     ],
+     "entry_ts": 1796303409,
+     "last_ts": 1796303520,
+     "entry_mc": 19111.152215373004,
+     "entry_t": "13:10",
+     "qty": 0.05239985651085167,
+     "cost": 0.05265752909814611,
+     "dex": "pumpswap",
+     "stop_mc": 9555.576107686502,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.002418502509422486,
+     "exits": [
+      {
+       "t": "13:13:01",
+       "mc": 935.3791260479586,
+       "why": "gap through stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796303581,
+     "flow15": {
+      "net_sol": -1.121,
+      "buyers": 2,
+      "trades": 4
+     },
+     "now_mc": 935.3791260479586,
+     "live": true,
+     "pnl_sol": -0.050239026588723625,
+     "pnl_pct": -0.9540710976978288
+    },
+    {
+     "ca": "n7dRPUKL92SSDAzd5TWEWCJxEgcyg4tiPR796b6pump",
+     "name": "HEHE",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "dev holds 11.2%",
+      "a holder has 4.2%"
+     ],
+     "entry_ts": 1796303546,
+     "last_ts": 1796303760,
+     "entry_mc": 24931.539240925253,
+     "entry_t": "13:13",
+     "qty": 0.05237416848064519,
+     "cost": 0.052631763771961076,
+     "dex": "pumpswap",
+     "stop_mc": 12465.769620462626,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.02432605077319282,
+     "exits": [
+      {
+       "t": "13:16:29",
+       "mc": 11840.600242427166,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796303789,
+     "flow15": {
+      "net_sol": 0.239,
+      "buyers": 83,
+      "trades": 305
+     },
+     "now_mc": 11840.600242427166,
+     "live": true,
+     "pnl_sol": -0.028305712998768256,
+     "pnl_pct": -0.5378066583785622
+    },
+    {
+     "ca": "AEiXfXaFRw49rW7umkeMXSuSjcgbP1k6AmDZkxquTbfv",
+     "name": "qBTC",
+     "setup": "LIVE +15s",
+     "deep_ok": true,
+     "deep_fails": [],
+     "entry_ts": 1796303870,
+     "last_ts": 1796304060,
+     "entry_mc": 12001.587298810025,
+     "entry_t": "13:18",
+     "qty": 0.04796117477464335,
+     "cost": 0.04866827825280339,
+     "dex": "pump-fun",
+     "stop_mc": 6000.793649405013,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.07452758794934504,
+     "exits": [
+      {
+       "t": "13:21:58",
+       "mc": 19202.53967809604,
+       "why": "target +60% (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796304118,
+     "flow15": {
+      "net_sol": -1.852,
+      "buyers": 3,
+      "trades": 5
+     },
+     "now_mc": 19253.849835660632,
+     "live": true,
+     "pnl_sol": 0.025859309696541648,
+     "pnl_pct": 0.5313380835503894
+    },
+    {
+     "ca": "HCXUT4nEQ9FBCLhf6QNQu2qKirkGFvoYuw8WuQkpump",
+     "name": "QRL",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "RugCheck danger: Top 10 holders high ownership",
+      "RugCheck danger: Single holder ownership",
+      "RugCheck danger: High ownership",
+      "dev holds 79.3%",
+      "a holder has 18.6%",
+      "only 92 holders"
+     ],
+     "entry_ts": 1796300811,
+     "last_ts": 1796303820,
+     "entry_mc": 2625176.2202213635,
+     "entry_t": "12:26",
+     "qty": 0.048709991132175466,
+     "cost": 0.048956560814619327,
+     "dex": "pumpswap",
+     "stop_mc": 1312588.1101106817,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.04843150477736437,
+     "exits": [
+      {
+       "t": "13:25:05",
+       "mc": 2663499.874509721,
+       "why": "time stop 55 min (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796304305,
+     "flow15": {
+      "net_sol": 0.909,
+      "buyers": 13,
+      "trades": 14
+     },
+     "now_mc": 2704060.7863042853,
+     "live": true,
+     "pnl_sol": -0.000525056037254959,
+     "pnl_pct": -0.01072493713852072
+    },
+    {
+     "ca": "HeHrPXGGCPTNws3BvqqEsYZzm8JNLohozrDwcsTp4XGy",
+     "name": "Pear",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "first buyers took 29% of supply (snipe/bundle)"
+     ],
+     "entry_ts": 1796301887,
+     "last_ts": 1796304360,
+     "entry_mc": 12862.700854898181,
+     "entry_t": "12:45",
+     "qty": 0.0439658944063084,
+     "cost": 0.044622424715249014,
+     "dex": "pump-fun",
+     "stop_mc": 6431.350427449091,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.06831093169621587,
+     "exits": [
+      {
+       "t": "13:27:14",
+       "mc": 20580.321367837092,
+       "why": "target +60% (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796304434,
+     "flow15": {
+      "net_sol": -0.71,
+      "buyers": 4,
+      "trades": 6
+     },
+     "now_mc": 21045.06374844751,
+     "live": true,
+     "pnl_sol": 0.023688506980966854,
+     "pnl_pct": 0.5308655262938161
+    },
+    {
+     "ca": "7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg",
+     "name": "INO",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "16 insider-network wallets"
+     ],
+     "entry_ts": 1796303870,
+     "last_ts": 1796304660,
+     "entry_mc": 45851.8954116741,
+     "entry_t": "13:18",
+     "qty": 0.048387324309658704,
+     "cost": 0.04863292307889539,
+     "dex": "pumpswap",
+     "stop_mc": 22925.94770583705,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.022945430948961152,
+     "exits": [
+      {
+       "t": "13:31:31",
+       "mc": 22238.169274661937,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796304691,
+     "flow15": {
+      "net_sol": 0.905,
+      "buyers": 78,
+      "trades": 193
+     },
+     "now_mc": 22685.479181035094,
+     "live": true,
+     "pnl_sol": -0.02568749212993424,
+     "pnl_pct": -0.5281914082824586
+    },
+    {
+     "ca": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m",
+     "name": "QI",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "bonded in 0 min (one-candle bundle launch)"
+     ],
+     "entry_ts": 1796303554,
+     "last_ts": 1796304720,
+     "entry_mc": 60246.80523054135,
+     "entry_t": "13:13",
+     "qty": 0.052361327355373084,
+     "cost": 0.05261888400739528,
+     "dex": "pumpswap",
+     "stop_mc": 30123.402615270676,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.023292368399589366,
+     "exits": [
+      {
+       "t": "13:32:56",
+       "mc": 27408.551342406638,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796304776,
+     "flow15": {
+      "net_sol": -1.52,
+      "buyers": 22,
+      "trades": 31
+     },
+     "now_mc": 27408.551342406638,
+     "live": true,
+     "pnl_sol": -0.02932651560780591,
+     "pnl_pct": -0.5573382286801111
+    },
+    {
+     "ca": "4HxNizDppT1Zhjust9PUBQsFW6EER5LVU8DkvnZ8iy37",
+     "name": "qGlow",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "bonded in 0 min (one-candle bundle launch)"
+     ],
+     "entry_ts": 1796304543,
+     "last_ts": 1796304720,
+     "entry_mc": 23958.22309722686,
+     "entry_t": "13:29",
+     "qty": 0.05088669664173123,
+     "cost": 0.05113981609000124,
+     "dex": "pumpswap",
+     "stop_mc": 11979.11154861343,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.024135807009557333,
+     "exits": [
+      {
+       "t": "13:32:52",
+       "mc": 11619.738202155026,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796304772,
+     "flow15": {
+      "net_sol": -2.949,
+      "buyers": 39,
+      "trades": 70
+     },
+     "now_mc": 11812.854913910127,
+     "live": true,
+     "pnl_sol": -0.027004009080443907,
+     "pnl_pct": -0.5280427491745259
     }
    ],
    "equity_log": [
@@ -14657,6 +15294,50 @@
     [
      "13:00",
      1.0128
+    ],
+    [
+     "13:03",
+     1.0182
+    ],
+    [
+     "13:05",
+     1.0197
+    ],
+    [
+     "13:09",
+     1.0422
+    ],
+    [
+     "13:11",
+     1.0358
+    ],
+    [
+     "13:14",
+     1.0094
+    ],
+    [
+     "13:16",
+     0.9946
+    ],
+    [
+     "13:21",
+     0.9856
+    ],
+    [
+     "13:25",
+     1.0013
+    ],
+    [
+     "13:28",
+     1.03
+    ],
+    [
+     "13:30",
+     1.0254
+    ],
+    [
+     "13:33",
+     0.9516
     ]
    ],
    "learn": {
@@ -14668,49 +15349,8 @@
    }
   },
   "M K + money flowing in": {
-   "cash_sol": 1.5259994282596827,
-   "open": [
-    {
-     "ca": "HCXUT4nEQ9FBCLhf6QNQu2qKirkGFvoYuw8WuQkpump",
-     "name": "QRL",
-     "setup": "LIVE +15s",
-     "deep_ok": false,
-     "deep_fails": [
-      "RugCheck danger: Top 10 holders high ownership",
-      "RugCheck danger: Single holder ownership",
-      "RugCheck danger: High ownership",
-      "dev holds 79.3%",
-      "a holder has 18.6%",
-      "only 92 holders"
-     ],
-     "entry_ts": 1796300811,
-     "last_ts": 1796302800,
-     "entry_mc": 2625176.2202213635,
-     "entry_t": "12:26",
-     "qty": 0.0839494633522981,
-     "cost": 0.08430206956098105,
-     "dex": "pumpswap",
-     "stop_mc": 1312588.1101106817,
-     "tp1_done": false,
-     "left": 1.0,
-     "proceeds": 0.0,
-     "exits": [],
-     "w": {
-      "name": "QRL",
-      "pool": "2pWKdk2pgsQWuYs47hXBShckGt1L5PjdBppd1hoT5zxp",
-      "dex": "pumpswap",
-      "pool_t": 1796300796.958124
-     },
-     "live_ts": 1796302842,
-     "flow15": {
-      "net_sol": 0.909,
-      "buyers": 13,
-      "trades": 14
-     },
-     "now_mc": 2728425.022192137,
-     "live": true
-    }
-   ],
+   "cash_sol": 1.5667566078009894,
+   "open": [],
    "closed": [
     {
      "ca": "EjAqFr9kXUviQLzN5qTft9j6ew155o4xtaLgb7g9pump",
@@ -17330,6 +17970,162 @@
      "live": true,
      "pnl_sol": -0.028856239433484712,
      "pnl_pct": -0.35130748543583656
+    },
+    {
+     "ca": "n7dRPUKL92SSDAzd5TWEWCJxEgcyg4tiPR796b6pump",
+     "name": "HEHE",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "dev holds 11.2%",
+      "a holder has 4.2%"
+     ],
+     "entry_ts": 1796303546,
+     "last_ts": 1796303760,
+     "entry_mc": 24931.539240925253,
+     "entry_t": "13:13",
+     "qty": 0.08025595224685725,
+     "cost": 0.08059744458059905,
+     "dex": "pumpswap",
+     "stop_mc": 12465.769620462626,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.03732944320265654,
+     "exits": [
+      {
+       "t": "13:16:29",
+       "mc": 11840.600242427166,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796303789,
+     "flow15": {
+      "net_sol": 0.239,
+      "buyers": 83,
+      "trades": 305
+     },
+     "now_mc": 11840.600242427166,
+     "live": true,
+     "pnl_sol": -0.043268001377942504,
+     "pnl_pct": -0.5368408589514726
+    },
+    {
+     "ca": "HCXUT4nEQ9FBCLhf6QNQu2qKirkGFvoYuw8WuQkpump",
+     "name": "QRL",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "RugCheck danger: Top 10 holders high ownership",
+      "RugCheck danger: Single holder ownership",
+      "RugCheck danger: High ownership",
+      "dev holds 79.3%",
+      "a holder has 18.6%",
+      "only 92 holders"
+     ],
+     "entry_ts": 1796300811,
+     "last_ts": 1796303820,
+     "entry_mc": 2625176.2202213635,
+     "entry_t": "12:26",
+     "qty": 0.0839494633522981,
+     "cost": 0.08430206956098105,
+     "dex": "pumpswap",
+     "stop_mc": 1312588.1101106817,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.08354185020448535,
+     "exits": [
+      {
+       "t": "13:25:05",
+       "mc": 2663499.874509721,
+       "why": "time stop 55 min (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796304305,
+     "flow15": {
+      "net_sol": 0.909,
+      "buyers": 13,
+      "trades": 14
+     },
+     "now_mc": 2704060.7863042853,
+     "live": true,
+     "pnl_sol": -0.0007602193564957005,
+     "pnl_pct": -0.009017801822122357
+    },
+    {
+     "ca": "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump",
+     "name": "Vague",
+     "setup": "LIVE +15s",
+     "deep_ok": true,
+     "deep_fails": [],
+     "entry_ts": 1796304128,
+     "last_ts": 1796304600,
+     "entry_mc": 12125.730353493624,
+     "entry_t": "13:22",
+     "qty": 0.07733832822496235,
+     "cost": 0.07841729440502516,
+     "dex": "pump-fun",
+     "stop_mc": 6062.865176746812,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.12023843871804142,
+     "exits": [
+      {
+       "t": "13:30:19",
+       "mc": 19401.1685655898,
+       "why": "target +60% (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796304619,
+     "flow15": {
+      "net_sol": 5.183,
+      "buyers": 15,
+      "trades": 23
+     },
+     "now_mc": 19432.109175073805,
+     "live": true,
+     "pnl_sol": 0.041821144313016256,
+     "pnl_pct": 0.5333153181364576
+    },
+    {
+     "ca": "7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg",
+     "name": "INO",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "16 insider-network wallets"
+     ],
+     "entry_ts": 1796303870,
+     "last_ts": 1796304660,
+     "entry_mc": 45851.8954116741,
+     "entry_t": "13:18",
+     "qty": 0.07809904237816681,
+     "cost": 0.07843404451170193,
+     "dex": "pumpswap",
+     "stop_mc": 22925.94770583705,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.037096230913449504,
+     "exits": [
+      {
+       "t": "13:31:31",
+       "mc": 22238.169274661937,
+       "why": "stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1796304691,
+     "flow15": {
+      "net_sol": 0.905,
+      "buyers": 78,
+      "trades": 193
+     },
+     "now_mc": 22685.479181035094,
+     "live": true,
+     "pnl_sol": -0.04133781359825242,
+     "pnl_pct": -0.5270391684580928
     }
    ],
    "equity_log": [
@@ -18584,6 +19380,50 @@
     [
      "13:00",
      1.6133
+    ],
+    [
+     "13:03",
+     1.6099
+    ],
+    [
+     "13:05",
+     1.6145
+    ],
+    [
+     "13:09",
+     1.6147
+    ],
+    [
+     "13:11",
+     1.6147
+    ],
+    [
+     "13:14",
+     1.6332
+    ],
+    [
+     "13:16",
+     1.5715
+    ],
+    [
+     "13:21",
+     1.5848
+    ],
+    [
+     "13:25",
+     1.5498
+    ],
+    [
+     "13:28",
+     1.6154
+    ],
+    [
+     "13:30",
+     1.6004
+    ],
+    [
+     "13:33",
+     1.5668
     ]
    ],
    "learn": {
