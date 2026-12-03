@@ -2,12 +2,12 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-03 06:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-03 06:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **K Stop -50%, out at +60%** | 5% per trade, , basic checks only | **EUR 50.17** (0.773 SOL) | 215 | 80/215 = 37% | 10 |
-| **M K + money flowing in** | 5% per trade, , basic checks only | **EUR 93.98** (1.448 SOL) | 38 | 19/38 = 50% | 1 |
+| **K Stop -50%, out at +60%** | 5% per trade, , basic checks only | **EUR 47.56** (0.733 SOL) | 222 | 82/222 = 37% | 6 |
+| **M K + money flowing in** | 5% per trade, , basic checks only | **EUR 96.79** (1.491 SOL) | 41 | 21/41 = 51% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -15,16 +15,19 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 06:10 | [NIO](https://trade.padre.gg/trade/solana/4P3P7tpnditdU6oJh2xEc6nm4jVhMSNnFrGKqezvHtb3) | LIVE +15s | failed: 12 wallets bought in the launch block (bundle); ti | $5.8k | – | open |
+| 06:43 | [Samsung](https://trade.padre.gg/trade/solana/pCuLoKcEkn9i19M2Sni4yr9dH5KdvC3zJ11E3N4pump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $26.4k | – | open |
+| 06:24 | [BURN](https://trade.padre.gg/trade/solana/3CBzkuzud7nGiS3H5x3XD1wagyMJosu4EzeuLnz2BURN) | LIVE +15s | failed: 8 wallets bought in the launch block (bundle); fir | $6.2k | – | open |
 | 06:06 | [Jellyjak](https://trade.padre.gg/trade/solana/2XAziwm5nZRYd7bA38AARuYrR9RyHM9M1XJaSqPupump) | LIVE +15s | failed: a holder has 15.5%; 101 insider-network wallets | $0.2k | – | open |
 | 06:03 | [KMS](https://trade.padre.gg/trade/solana/9QagMt2kDDe4Ra1J8Y2Y7wNUv8ignQsJiKFN6mUhpump) | LIVE +15s | failed: already dumped 54% from its high in the last 15 mi | $3.5k | – | open |
-| 05:50 | [QN](https://trade.padre.gg/trade/solana/2nEFyaoarmNoDe5t1CsTENAipABaN99gZr9D2EvPpump) | LIVE +15s | failed: already dumped 77% from its high in the last 15 mi | $3.7k | – | open |
-| 05:50 | [QI](https://trade.padre.gg/trade/solana/34RWarBQahPQm8eSXcNnMVrudvp1aNmqkGtasRuZyLVE) | LIVE +15s | failed: already dumped 57% from its high in the last 15 mi | $3.1k | – | open |
 | 05:50 | [QTARD](https://trade.padre.gg/trade/solana/j6EppSQsrePHFRH7Ffa139VEhDXYxP5FQuqZVDkpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; a  | $0.1k | – | open |
 | 05:48 | [ACT:Q](https://trade.padre.gg/trade/solana/8i6PsoRKHZokfX52BB5uJE6ikkCBYa1baVLoeq9Rpump) | LIVE +15s | failed: 10 wallets bought in the launch block (bundle); fi | $2.4k | – | open |
-| 05:31 | [PGP](https://trade.padre.gg/trade/solana/D4iQhqZZx3YQ3grQHML6cQf2op9Er9HNNnHZfCbhEAEQ) | LIVE +15s | failed: already dumped 52% from its high in the last 15 mi | $3.5k | – | open |
-| 05:30 | [QPAD](https://trade.padre.gg/trade/solana/HnzMBCVeDUeLo4ow6L6vd1tKhFHNFEMF6THyfV8Spump) | LIVE +15s | failed: 8 wallets bought in the launch block (bundle) | $3.6k | – | open |
-| 05:30 | [Wheel](https://trade.padre.gg/trade/solana/5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump) | LIVE +15s | failed: 11 wallets bought in the launch block (bundle); fi | $15.2k | – | open |
+| 05:50 | [QN](https://trade.padre.gg/trade/solana/2nEFyaoarmNoDe5t1CsTENAipABaN99gZr9D2EvPpump) | LIVE +15s | failed: already dumped 77% from its high in the last 15 mi | $3.7k | 06:46:42 time stop 55 min (live) @ $2.1k | -46% (-0.0178 SOL) |
+| 05:50 | [QI](https://trade.padre.gg/trade/solana/34RWarBQahPQm8eSXcNnMVrudvp1aNmqkGtasRuZyLVE) | LIVE +15s | failed: already dumped 57% from its high in the last 15 mi | $3.1k | 06:45:26 time stop 55 min (live) @ $2.0k | -37% (-0.0141 SOL) |
+| 06:38 | [REKEY](https://trade.padre.gg/trade/solana/BoGRrBkWnUuZgdCqav9WS9yV8hf8z54dxEHwGCtpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $20.3k | 06:41:47 target +60% (live) @ $32.5k | +56% (+0.0214 SOL) |
+| 06:10 | [NIO](https://trade.padre.gg/trade/solana/4P3P7tpnditdU6oJh2xEc6nm4jVhMSNnFrGKqezvHtb3) | LIVE +15s | failed: 12 wallets bought in the launch block (bundle); ti | $5.8k | 06:39:23 stop (live) @ $2.8k | -54% (-0.0209 SOL) |
+| 05:31 | [PGP](https://trade.padre.gg/trade/solana/D4iQhqZZx3YQ3grQHML6cQf2op9Er9HNNnHZfCbhEAEQ) | LIVE +15s | failed: already dumped 52% from its high in the last 15 mi | $3.5k | 06:35 time stop 55 min (no trades since) @ $2.2k | -39% (-0.0162 SOL) |
+| 05:30 | [QPAD](https://trade.padre.gg/trade/solana/HnzMBCVeDUeLo4ow6L6vd1tKhFHNFEMF6THyfV8Spump) | LIVE +15s | failed: 8 wallets bought in the launch block (bundle) | $3.6k | 06:34 time stop 55 min (no trades since) @ $2.3k | -40% (-0.0166 SOL) |
+| 05:30 | [Wheel](https://trade.padre.gg/trade/solana/5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump) | LIVE +15s | failed: 11 wallets bought in the launch block (bundle); fi | $15.2k | 06:21:01 target +60% (live) @ $24.3k | +53% (+0.0213 SOL) |
 | 05:03 | [BTCAT](https://trade.padre.gg/trade/solana/HGgD8BQzp112C4ZnEZAPygEyjj1tbNHj6tULxapmpump) | LIVE +15s | failed: 5 wallets bought in the launch block (bundle); fir | $2.2k | 06:06 time stop 55 min (no trades since) @ $2.0k | -15% (-0.0065 SOL) |
 | 06:03 | [P=BQP](https://trade.padre.gg/trade/solana/H4iY6LGmdKhL1eVfoB6qsYuABZLBKMseUoTmvmzApump) | LIVE +15s | failed: 8 insider-network wallets | $4.9k | 06:05:38 target +60% (live) @ $7.9k | +53% (+0.0202 SOL) |
 | 04:57 | [Offchain](https://trade.padre.gg/trade/solana/2BnYMyxGYYvXCidr4wfJqdoZKyekRwXXdgLcGpZcpump) | LIVE +15s | failed: already dumped 62% from its high in the last 15 mi | $2.1k | 06:00 time stop 55 min (no trades since) @ $2.0k | -9% (-0.0042 SOL) |
@@ -247,7 +250,10 @@ Lessons: none yet
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 06:10 | [NIO](https://trade.padre.gg/trade/solana/4P3P7tpnditdU6oJh2xEc6nm4jVhMSNnFrGKqezvHtb3) | LIVE +15s | failed: 12 wallets bought in the launch block (bundle); ti | $5.8k | – | open |
+| 06:43 | [Samsung](https://trade.padre.gg/trade/solana/pCuLoKcEkn9i19M2Sni4yr9dH5KdvC3zJ11E3N4pump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $26.4k | – | open |
+| 06:20 | [SLOP](https://trade.padre.gg/trade/solana/SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump) | LIVE +15s | failed: a holder has 8.9%; top 10 hold 42% | $38.3k | 06:46:52 target +60% (live) @ $61.3k | +56% (+0.0408 SOL) |
+| 06:38 | [REKEY](https://trade.padre.gg/trade/solana/BoGRrBkWnUuZgdCqav9WS9yV8hf8z54dxEHwGCtpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $20.3k | 06:41:47 target +60% (live) @ $32.5k | +56% (+0.0408 SOL) |
+| 06:10 | [NIO](https://trade.padre.gg/trade/solana/4P3P7tpnditdU6oJh2xEc6nm4jVhMSNnFrGKqezvHtb3) | LIVE +15s | failed: 12 wallets bought in the launch block (bundle); ti | $5.8k | 06:39:23 stop (live) @ $2.8k | -54% (-0.0389 SOL) |
 | 06:03 | [P=BQP](https://trade.padre.gg/trade/solana/H4iY6LGmdKhL1eVfoB6qsYuABZLBKMseUoTmvmzApump) | LIVE +15s | failed: 8 insider-network wallets | $4.9k | 06:05:38 target +60% (live) @ $7.9k | +53% (+0.0377 SOL) |
 | 05:21 | [Pixel](https://trade.padre.gg/trade/solana/AmwfTUgQ7w4BDiJFPZqapCFZJJP6z87Ruuh6HHDjpump) | LIVE +15s | failed: 12 wallets bought in the launch block (bundle); fi | $9.1k | 05:26:28 target +60% (live) @ $14.6k | +53% (+0.0367 SOL) |
 | 05:02 | [Edward](https://trade.padre.gg/trade/solana/FoPTrPxLge5QWs3WA4u2GeXWxUw85cxE9hu2YyjUpump) | LIVE +15s | failed: 6 insider-network wallets | $18.5k | 05:05 stop @ $9.0k | -54% (-0.0379 SOL) |
@@ -307,20 +313,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PqSC (final stretch, deep checks failed) – not checked yet
-- Buppnut (final stretch, deep checks failed) – not checked yet
-- Hooks (final stretch, deep checks failed) – not checked yet
-- Offchain (final stretch, deep checks failed) – not checked yet
-- INSIDER (migrated, deep checks failed) – not checked yet
-- BTCAT (final stretch, deep checks failed) – not checked yet
-- PQI (final stretch, deep checks failed) – not checked yet
-- Edward (final stretch, deep checks failed) – not checked yet
-- QC (final stretch, deep checks failed) – not checked yet
-- BUFFETT (final stretch, deep checks failed) – not checked yet
-- QCash (final stretch, deep checks failed) – not checked yet
-- BUFFETT (final stretch, deep checks failed) – not checked yet
-- BUFFETT (final stretch, deep checks failed) – not checked yet
-- AMOR (migrated, deep checks failed) – not checked yet
 - qcoin (final stretch, deep checks failed) – not checked yet
 - Pixel (final stretch, deep checks failed) – not checked yet
 - PQC (final stretch, deep checks failed) – not checked yet
@@ -350,3 +342,20 @@ Lessons: none yet
 - NIO (final stretch, deep checks failed) – not checked yet
 - BUFFETT (final stretch, deep checks failed) – not checked yet
 - QTARD (migrated, deep checks failed) – not checked yet
+- SLOP (migrated, deep checks failed) – not checked yet
+- speculate (final stretch, deep checks failed) – not checked yet
+- BURN (final stretch, deep checks failed) – not checked yet
+- FODF (migrated, deep checks failed) – not checked yet
+- QLM (migrated, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- SFC (final stretch, deep checks failed) – not checked yet
+- richrimp (final stretch, deep checks failed) – not checked yet
+- Rockstar (migrated, deep checks failed) – not checked yet
+- SFC (final stretch, deep checks failed) – not checked yet
+- SAFE (final stretch, deep checks failed) – not checked yet
+- SDQC (final stretch, deep checks failed) – not checked yet
+- REKEY (migrated, deep checks failed) – not checked yet
+- PANIC (final stretch, deep checks failed) – not checked yet
+- PQB (final stretch, deep checks ok) – not checked yet
+- Samsung (migrated, deep checks failed) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
