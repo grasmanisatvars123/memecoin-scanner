@@ -1,11 +1,11 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-03 04:01 UTC · from 27 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-03 04:34 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **terminus** | TERMINUS |
 | **terminuscoin** | TERMINUS |
+| **terminus** | TERMINUS |
 | **claudia** | CLAUDIA |
 | **cate** | CATE |
 | **ansem** | ANSEM |
@@ -16,18 +16,18 @@ Updated 2026-12-03 04:01 UTC · from 27 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| TROLL | TROLL | $23.80M |
-| CATE | CATE | $21.49M |
-| ANSEM | ANSEM | $19.11M |
-| CLAUDIA | CLAUDIA | $12.08M |
-| JOB | JOB | $6.51M |
-| TERMINUS | TERMINUSCOIN | $4.88M |
-| mihao | mihao | $4.00M |
-| Jellykit | Jellykit | $552.4k |
-| FIONA | FIONA | $420.8k |
-| WEIRDCORE | WEIRDCORE | $263.2k |
-| JIMMY | JIMMY | $194.9k |
+| TROLL | TROLL | $24.15M |
+| CATE | CATE | $21.47M |
+| ANSEM | ANSEM | $19.17M |
+| CLAUDIA | CLAUDIA | $12.58M |
+| JOB | JOB | $6.31M |
+| TERMINUS | TERMINUSCOIN | $5.76M |
+| mihao | mihao | $4.23M |
+| MARS | Marscoin | $981.3k |
+| Jellykit | Jellykit | $530.2k |
+| FIONA | FIONA | $460.6k |
+| WEIRDCORE | WEIRDCORE | $294.0k |
+| PQC | Post-Quantum Cat | $261.5k |
 | WRAPPED | WRAPPED GTA | $140.6k |
-| PUMPCHAN | PUMPCHAN | $123.6k |
-| LEYS | Laser Eye Shiba | $79.3k |
-| AUDIOTWIN | Find My Audio Twin (Official) | $72.2k |
+| GrenCAT | green cat | $135.8k |
+| PUMPCHAN | PUMPCHAN | $105.8k |
