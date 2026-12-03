@@ -234,11 +234,18 @@ def main(d):
     R["coins"] = {m: v for m, v in R["coins"].items() if v["t"] > time.time() - 30 * 86400}  # ~400 a day
     R["newborn"] = {m: v for m, v in R["newborn"].items() if v["t"] > time.time() - 7 * 86400}  # ~14,000 a day
     R["updated"] = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())
+    # one morning ping a day: the first run at or after 04 UTC (GitHub starts scheduled runs late, often by hours:
+    # 2026-12-03 the "04:17" run never came, the runs were 02:35 and 06:34, so "hour == 4" sent nothing)
+    today = time.strftime("%Y-%m-%d", time.gmtime())
+    ping = os.environ.get("NTFY_TOPIC") and (os.environ.get("FORCE_PING") or
+                                             (time.gmtime().tm_hour >= 4 and R.get("pinged") != today))
+    if ping:
+        R["pinged"] = today
     json.dump(R, open(RES, "w", encoding="utf-8"), separators=(",", ":"))
     board = leaderboard(R)
     write_md(board, R)
     json.dump(board, open(os.path.join(HERE, "docs", "lab.json"), "w", encoding="utf-8"), separators=(",", ":"))
-    if os.environ.get("NTFY_TOPIC") and (time.gmtime().tm_hour == 4 or os.environ.get("FORCE_PING")):
+    if ping:
         morning_ping(board)
     print(f"lab: {added} new coins scored ({len(R['coins'])} kept), {nb_added} new launches ({len(R['newborn'])} kept)")
 
@@ -298,15 +305,15 @@ def reality(R):
 
 
 def morning_ping(b):
-    """One phone message a day (~06:17 Riga): the lab's best forward rules and the paper accounts."""
+    """One phone message a day (first lab run after 04 UTC, ~06:00+ Riga): the lab's best forward rules and the paper accounts."""
     import urllib.request
     fw = [r for r in b["rules"] if r["forward"]["n"] >= 10]
     lines = []
     for r in fw[:3]:
         f = r["forward"]
         ok = f["n"] >= 100 and f["lo"] > 0 and (f["no_top3"] or 0) > 0
-        lines.append(f"{'PROVEN ' if ok else ''}{r['entry']} -> {r['exit']}: {f['mean']:+.1%}/trade, {f['n']} coins, "
-                     f"wins {f['win']:.0%}")
+        lines.append(f"{'PROVEN ' if ok else 'not proven yet: '}{r['entry']} -> {r['exit']}: {f['mean']:+.1%}/trade, {f['n']} coins, "
+                     f"wins {f['win']:.0%}, low {f['lo']:+.1%}")
     base = next((r for r in b["rules"] if r["id"] == "all+hold"), None)
     if base and base["forward"]["n"]:
         lines.append(f"Buy everything and hold: {base['forward']['mean']:+.1%}")

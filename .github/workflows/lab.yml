@@ -52,7 +52,7 @@ jobs:
 
       - name: Score
         env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}   # one morning summary a day (04 UTC run)
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}   # one morning summary a day (first run after 04 UTC)
         run: python lab.py dl
 
       - name: Save lab results
