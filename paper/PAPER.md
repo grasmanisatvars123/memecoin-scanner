@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-03 22:19 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-03 22:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 101.85** (1.569 SOL) | 15 | 8/15 = 53% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 104.73** (1.614 SOL) | 18 | 10/18 = 56% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,10 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 22:44 | [MAGICCAT](https://trade.padre.gg/trade/solana/2QBibKuQxZd2ekEeTnEQWpsUMXhUbprtJA5GvmjApump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $29.1k | – | open |
+| 22:41 | [WORSE](https://trade.padre.gg/trade/solana/GvLRoNNDpR5D8BnQtbJEQgYuqj46hPa9hD6RxFndpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $18.1k | 22:45:37 target +60% (live) @ $29.0k | +56% (+0.0431 SOL) |
+| 22:40 | [WORSE](https://trade.padre.gg/trade/solana/7nrMnNUatrnxP86jh7cUW74RV9S4k1KSyWTevjJtpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $51.0k | 22:43:15 target +60% (live) @ $81.5k | +56% (+0.0431 SOL) |
+| 22:32 | [PQL](https://trade.padre.gg/trade/solana/5kzMYps1QqG8mxEZNG5AM7sn1HYAedcdvLjPvwH5pump) | LIVE +15s | failed: 6 wallets bought in the launch block (bundle) | $7.5k | 22:35:19 stop (live) @ $3.6k | -53% (-0.0414 SOL) |
 | 22:09 | [ELON](https://trade.padre.gg/trade/solana/23TD9AQSZfjGwwQgoCjF6tqUouDDEYGqCTMgao2npump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $30.0k | 22:18:12 target +60% (live) @ $47.9k | +56% (+0.0430 SOL) |
 | 21:49 | [RSABOSS](https://trade.padre.gg/trade/solana/998Tg16WQRimYXs5s7VevAUAJBJ2j8TJJkg2LyqJpump) | LIVE +15s | failed: a holder has 7.4%; top 10 hold 47% | $29.4k | 22:02:34 target +60% (live) @ $47.0k | +56% (+0.0407 SOL) |
 | 21:58 | [QCOIN](https://trade.padre.gg/trade/solana/EZ7te6HMyT2SfirjjvoeEgmFenFKvjQxWRwr8DUzpump) | LIVE +15s | failed: 10 insider-network wallets | $21.1k | 22:00:51 stop (live) @ $10.2k | -54% (-0.0410 SOL) |
@@ -52,24 +56,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PqSC (migrated, deep checks failed) – not checked yet
-- Um (final stretch, deep checks failed) – not checked yet
-- PQS (migrated, deep checks failed) – not checked yet
-- bunker (migrated, deep checks failed) – not checked yet
-- bcat (final stretch, deep checks failed) – not checked yet
-- TIMMY (migrated, deep checks failed) – not checked yet
-- SANTA (final stretch, deep checks failed) – not checked yet
-- GYATT (final stretch, deep checks failed) – not checked yet
-- PqSC (migrated, deep checks failed) – not checked yet
-- QB (final stretch, deep checks failed) – not checked yet
-- CUCKSEM (migrated, deep checks failed) – not checked yet
-- BUFFVAULT (final stretch, deep checks failed) – not checked yet
-- ELF (final stretch, deep checks failed) – not checked yet
-- INO (final stretch, deep checks failed) – not checked yet
-- DELL (migrated, deep checks failed) – not checked yet
-- Sentinel (final stretch, deep checks failed) – not checked yet
-- PQS (final stretch, deep checks failed) – not checked yet
-- WUDOLPH (final stretch, deep checks failed) – not checked yet
 - OPCAT (final stretch, deep checks failed) – not checked yet
 - HEAROOR (migrated, deep checks failed) – not checked yet
 - QRT (final stretch, deep checks failed) – not checked yet
@@ -117,3 +103,29 @@ Lessons: none yet
 - ZCOIN (final stretch, deep checks failed) – not checked yet
 - CRYPTOGRAPHY (final stretch, deep checks failed) – not checked yet
 - Anthropic (final stretch, deep checks failed) – not checked yet
+- OPCAT (migrated, deep checks failed) – not checked yet
+- Hoverboard (migrated, deep checks failed) – not checked yet
+- Rise (final stretch, deep checks failed) – not checked yet
+- FALQ (final stretch, deep checks failed) – not checked yet
+- HAPPENS (final stretch, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- MARCUS (final stretch, deep checks ok) – not checked yet
+- QBTC (final stretch, deep checks failed) – not checked yet
+- PQL (migrated, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- ZOD (final stretch, deep checks failed) – not checked yet
+- FLOKIMAS (final stretch, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- *** (final stretch, deep checks failed) – not checked yet
+- PQBVault (final stretch, deep checks ok) – not checked yet
+- WORSE (migrated, deep checks failed) – not checked yet
+- MIC (final stretch, deep checks failed) – not checked yet
+- WORSE (migrated, deep checks failed) – not checked yet
+- MagicCat (final stretch, deep checks failed) – not checked yet
+- MIC (final stretch, deep checks ok) – not checked yet
+- MIC (final stretch, deep checks failed) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
+- MAGICCAT (migrated, deep checks failed) – not checked yet
+- PPRX (migrated, deep checks failed) – not checked yet
+- HashCash (final stretch, deep checks failed) – not checked yet
