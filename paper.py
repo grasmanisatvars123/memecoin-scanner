@@ -121,36 +121,53 @@ VOID_CAS = {"71CoU7PbaTVvgznGCdyN7CBmneM6JUVoVodpehMUc1QD", "6EvkkC3nhgq2ncb784X
             "BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump", "EnvgNkJwKFY2FGXsQmyA9RHYdUynAseJRRqnBT3Mpump"}
 
 
+# 2026-12-03: PumpSwap pools with almost no SOL in them (coins launched straight onto PumpSwap, "bonded in 0 min").
+# The live feed priced them from the pool reserves at ~1-13 SOL market cap, GeckoTerminal's candles at 10-20x more.
+# K bought at the live price and sold at the candle price: QTARD +1145%, STARKNET +1730%, GROKIA +1322%, 17 trades and
+# +1.6 SOL that never existed. A real migrated coin has ~85 SOL in its pool and starts near 410 SOL market cap.
+MIN_SWAP_MC_SOL = 20
+VOID_FIXES = [
+    ("void_fix_1", lambda t: t["ca"] in VOID_CAS, "PumpSwap pool not quoted in SOL: the live prices were wrong",
+     "2026-12-02: sizes replayed after voiding the non-SOL pool trades"),
+    ("void_fix_2", lambda t: t.get("dex") == "pumpswap" and t["entry_mc"] < 1500,
+     "PumpSwap pool with almost no SOL in it: live price and candles disagreed 10-20x",
+     "2026-12-03: sizes replayed after voiding the thin PumpSwap pool trades"),
+]
+
+
 def void_bad_trades(s):
-    if s.get("void_fix_1"):
-        return
-    for a in list(s.get("accounts", {}).values()) + list(s.get("archive", {}).values()):
-        for lst in ("open", "closed"):
-            for t in [t for t in a[lst] if t["ca"] in VOID_CAS]:
-                a[lst].remove(t)
-                if a.get("cash_sol") is not None:
-                    a["cash_sol"] += t["cost"] - t["proceeds"]
-                t["void"] = "PumpSwap pool not quoted in SOL: the live prices were wrong"
-                a.setdefault("void", []).append(t)
-    # The fake win also inflated the balance, so later trades were sized on money that never existed. Replay every
-    # trade of the hit accounts in entry order at its real size (size_pct of the real balance), same % result.
-    for name, a in s.get("accounts", {}).items():
-        R = ACCOUNTS.get(name) or STOPPED_2026_12_02.get(name) or {}
-        if not a.get("void") or not R.get("size_pct") or s.get("start_sol") is None:
+    for flag, bad, why, note in VOID_FIXES:
+        if s.get(flag):
             continue
-        eq = s["start_sol"]
-        for t in sorted(a["closed"], key=lambda t: t["entry_ts"]):
-            k = eq * R["size_pct"] / t["cost"] if t["cost"] else 0
-            t["cost"], t["qty"], t["proceeds"] = t["cost"] * k, t["qty"] * k, t["proceeds"] * k
-            t["pnl_sol"] = t["proceeds"] - t["cost"]
-            eq += t["pnl_sol"]
-        for t in a["open"]:
-            k = eq * R["size_pct"] / t["cost"] if t["cost"] else 0
-            t["cost"], t["qty"], t["proceeds"] = t["cost"] * k, t["qty"] * k, t["proceeds"] * k
-        a["cash_sol"] = eq - sum(t["cost"] - t["proceeds"] for t in a["open"])
-        a["equity_log"] = []
-        a["replayed"] = "2026-12-02: sizes replayed after voiding the non-SOL pool trades"
-    s["void_fix_1"] = True
+        hit = set()
+        for name, a in list(s.get("accounts", {}).items()) + list(s.get("archive", {}).items()):
+            for lst in ("open", "closed"):
+                for t in [t for t in a[lst] if bad(t)]:
+                    a[lst].remove(t)
+                    if a.get("cash_sol") is not None:
+                        a["cash_sol"] += t["cost"] - t["proceeds"]
+                    t["void"] = why
+                    a.setdefault("void", []).append(t)
+                    hit.add(name)
+        # The fake wins also inflated the balance, so later trades were sized on money that never existed. Replay
+        # every trade of the hit accounts in entry order at its real size (size_pct of the real balance), same % result.
+        for name, a in s.get("accounts", {}).items():
+            R = ACCOUNTS.get(name) or STOPPED_2026_12_02.get(name) or {}
+            if name not in hit or not R.get("size_pct") or s.get("start_sol") is None:
+                continue
+            eq = s["start_sol"]
+            for t in sorted(a["closed"], key=lambda t: t["entry_ts"]):
+                k = eq * R["size_pct"] / t["cost"] if t["cost"] else 0
+                t["cost"], t["qty"], t["proceeds"] = t["cost"] * k, t["qty"] * k, t["proceeds"] * k
+                t["pnl_sol"] = t["proceeds"] - t["cost"]
+                eq += t["pnl_sol"]
+            for t in a["open"]:
+                k = eq * R["size_pct"] / t["cost"] if t["cost"] else 0
+                t["cost"], t["qty"], t["proceeds"] = t["cost"] * k, t["qty"] * k, t["proceeds"] * k
+            a["cash_sol"] = eq - sum(t["cost"] - t["proceeds"] for t in a["open"])
+            a["equity_log"] = []
+            a["replayed"] = note
+        s[flag] = True
 
 
 def load():
@@ -516,6 +533,9 @@ def _live_entries(s, trades_since, sol_usd, notify):
                 del s["pending"][ca]
             continue
         del s["pending"][ca]
+        if ev["dex"] == "pumpswap" and ev["mc_sol"] < MIN_SWAP_MC_SOL:
+            print(f"paper: skip {w['name']}: PumpSwap pool at {ev['mc_sol']:.1f} SOL market cap (too thin)", flush=True)
+            continue
         # money flow between the check and the entry (what a watcher sees in those 15 s)
         pre = [e for e in trades_since(ca, p["t0"] - 1) if e["ts"] < ev["ts"]
                and (e["dex"] == "pump-fun" or (pool and e["pool"] == pool))]
