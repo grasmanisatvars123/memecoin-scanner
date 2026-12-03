@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-03 21:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-03 22:19 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 96.39** (1.485 SOL) | 11 | 5/11 = 45% | 2 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 101.85** (1.569 SOL) | 15 | 8/15 = 53% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,8 +14,10 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 21:49 | [RSABOSS](https://trade.padre.gg/trade/solana/998Tg16WQRimYXs5s7VevAUAJBJ2j8TJJkg2LyqJpump) | LIVE +15s | failed: a holder has 7.4%; top 10 hold 47% | $29.4k | – | open |
-| 21:48 | [BULLISH](https://trade.padre.gg/trade/solana/HqbUu8RXuS3zDQwdNGJMEEyyoK6ooJoi82SyoDPJpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $26.6k | – | open |
+| 22:09 | [ELON](https://trade.padre.gg/trade/solana/23TD9AQSZfjGwwQgoCjF6tqUouDDEYGqCTMgao2npump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $30.0k | 22:18:12 target +60% (live) @ $47.9k | +56% (+0.0430 SOL) |
+| 21:49 | [RSABOSS](https://trade.padre.gg/trade/solana/998Tg16WQRimYXs5s7VevAUAJBJ2j8TJJkg2LyqJpump) | LIVE +15s | failed: a holder has 7.4%; top 10 hold 47% | $29.4k | 22:02:34 target +60% (live) @ $47.0k | +56% (+0.0407 SOL) |
+| 21:58 | [QCOIN](https://trade.padre.gg/trade/solana/EZ7te6HMyT2SfirjjvoeEgmFenFKvjQxWRwr8DUzpump) | LIVE +15s | failed: 10 insider-network wallets | $21.1k | 22:00:51 stop (live) @ $10.2k | -54% (-0.0410 SOL) |
+| 21:48 | [BULLISH](https://trade.padre.gg/trade/solana/HqbUu8RXuS3zDQwdNGJMEEyyoK6ooJoi82SyoDPJpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $26.6k | 21:53:22 target +60% (live) @ $42.5k | +56% (+0.0407 SOL) |
 | 21:48 | [RETARDMAXXING](https://trade.padre.gg/trade/solana/4KapidyJjA2tqeP1sh1ftSrEQtErtLLJJqXWP686pump) | LIVE +15s | failed: a holder has 4.0%; 10 insider-network wallets | $28.7k | 21:50:24 target +60% (live) @ $45.9k | +56% (+0.0407 SOL) |
 | 21:44 | [2F1D](https://trade.padre.gg/trade/solana/2f1dJYq55v4eaPUFU9zcfS8473LsuBx4TEgrzysULhJv) | LIVE +15s | failed: 7 wallets bought in the launch block (bundle) | $12.4k | 21:47:18 stop (live) @ $6.0k | -54% (-0.0399 SOL) |
 | 21:19 | [HEAROOR](https://trade.padre.gg/trade/solana/6hGjpHrLKF6SpbqZwRXP4nqeMLt7519CSrhW1KAJpump) | LIVE +15s | failed: a holder has 6.2%; top 10 hold 41% | $30.8k | 21:21:32 stop (live) @ $14.5k | -54% (-0.0412 SOL) |
@@ -50,26 +52,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FOVEA (final stretch, deep checks failed) – not checked yet
-- PRUNCE (migrated, deep checks failed) – not checked yet
-- JH-Hearing (migrated, deep checks failed) – not checked yet
-- ClownFlare (migrated, deep checks failed) – not checked yet
-- Jensen (final stretch, deep checks failed) – not checked yet
-- LUCY (final stretch, deep checks failed) – not checked yet
-- WIFSANTA (final stretch, deep checks failed) – not checked yet
-- QPAD (migrated, deep checks failed) – not checked yet
-- Rise (final stretch, deep checks failed) – not checked yet
-- NEIGHBORS (final stretch, deep checks failed) – not checked yet
-- BTC (final stretch, deep checks failed) – not checked yet
-- WSB (migrated, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks ok) – not checked yet
-- QHOTT (final stretch, deep checks failed) – not checked yet
-- qPsyop (final stretch, deep checks failed) – not checked yet
-- REMUS (final stretch, deep checks failed) – not checked yet
-- Lucy (final stretch, deep checks failed) – not checked yet
-- QSOL (migrated, deep checks failed) – not checked yet
-- JUJO (final stretch, deep checks failed) – not checked yet
-- SON (migrated, deep checks failed) – not checked yet
 - PqSC (migrated, deep checks failed) – not checked yet
 - Um (final stretch, deep checks failed) – not checked yet
 - PQS (migrated, deep checks failed) – not checked yet
@@ -109,3 +91,29 @@ Lessons: none yet
 - BULLISH (migrated, deep checks failed) – not checked yet
 - ZCOIN (final stretch, deep checks failed) – not checked yet
 - RSABOSS (migrated, deep checks failed) – not checked yet
+- JOBLESS (final stretch, deep checks failed) – not checked yet
+- GSTR (final stretch, deep checks failed) – not checked yet
+- RETARDMAXXING (final stretch, deep checks failed) – not checked yet
+- QCOIN (final stretch, deep checks failed) – not checked yet
+- HILLHOUSE (final stretch, deep checks failed) – not checked yet
+- SAFE (migrated, deep checks failed) – not checked yet
+- IRIS (final stretch, deep checks failed) – not checked yet
+- ZOG (final stretch, deep checks failed) – not checked yet
+- GCM (migrated, deep checks failed) – not checked yet
+- MEOWL (final stretch, deep checks failed) – not checked yet
+- Ax (final stretch, deep checks failed) – not checked yet
+- OPCAT (migrated, deep checks failed) – not checked yet
+- qlarity (final stretch, deep checks failed) – not checked yet
+- LARP PQC (final stretch, deep checks failed) – not checked yet
+- ELON (final stretch, deep checks failed) – not checked yet
+- DOOMO (final stretch, deep checks failed) – not checked yet
+- ELON (migrated, deep checks failed) – not checked yet
+- ELF (final stretch, deep checks failed) – not checked yet
+- QCOIN (final stretch, deep checks failed) – not checked yet
+- CRYPTOGRAPHY (migrated, deep checks failed) – not checked yet
+- PVE (migrated, deep checks failed) – not checked yet
+- TIMA (final stretch, deep checks failed) – not checked yet
+- ZCOIN (final stretch, deep checks failed) – not checked yet
+- ZCOIN (final stretch, deep checks failed) – not checked yet
+- CRYPTOGRAPHY (final stretch, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
