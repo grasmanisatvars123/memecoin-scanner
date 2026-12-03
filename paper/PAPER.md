@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-03 22:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-03 23:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 104.73** (1.614 SOL) | 18 | 10/18 = 56% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 94.33** (1.454 SOL) | 23 | 11/23 = 48% | 3 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,14 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 22:44 | [MAGICCAT](https://trade.padre.gg/trade/solana/2QBibKuQxZd2ekEeTnEQWpsUMXhUbprtJA5GvmjApump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $29.1k | – | open |
+| 23:15 | [QLESS](https://trade.padre.gg/trade/solana/7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump) | LIVE +15s | failed: dev holds 78.1%; a holder has 6.1%; only 53 holder | $273.7k | – | open |
+| 23:08 | [SI](https://trade.padre.gg/trade/solana/9UXw3sXsMBjrwZXbNLaa76tqqCNfkFDTDkvATxuJpump) | LIVE +15s | failed: a holder has 7.5%; top 10 hold 35% | $21.7k | – | open |
+| 23:07 | [BUFFVAULT](https://trade.padre.gg/trade/solana/AXprSUbByX6KNqa647ugbyRoYnaKCYKJHtCYL1mwpump) | LIVE +15s | failed: a holder has 4.7%; top 10 hold 33% | $31.1k | – | open |
+| 22:52 | [Tinfoil](https://trade.padre.gg/trade/solana/ArFtgnMitw7zpQhSVuNhRueCPAiy7bpbNsQmoRDMpump) | LIVE +15s | failed: 5 wallets bought in the launch block (bundle) | $8.4k | 23:14:57 stop (live) @ $4.1k | -54% (-0.0445 SOL) |
+| 23:11 | [MAGICCAT](https://trade.padre.gg/trade/solana/CMdDuTRwynVakfFRekHS5Ecu1X6UCnUhqX9MuHh5pump) | LIVE +15s | failed: dev holds 11.2%; a holder has 6.5%; top 10 hold 41 | $14.6k | 23:14:36 stop (live) @ $7.0k | -53% (-0.0411 SOL) |
+| 22:59 | [SELLCANO](https://trade.padre.gg/trade/solana/D5E6Ve1SGvpBpAt14y4ys8iXHerjKtiYYiQjfp9tpump) | LIVE +15s | failed: a holder has 10.6%; top 10 hold 39%; 9 insider-net | $30.5k | 23:07:25 stop (live) @ $14.7k | -53% (-0.0419 SOL) |
+| 22:51 | [SI](https://trade.padre.gg/trade/solana/6V1A7vpT5ZD7Jv7AeSGsWQvKpLBvxboBXDckz2aqpump) | LIVE +15s | failed: a holder has 7.1%; top 10 hold 40% | $38.9k | 22:57:25 gap through stop (live) @ $2.5k | -94% (-0.0758 SOL) |
+| 22:44 | [MAGICCAT](https://trade.padre.gg/trade/solana/2QBibKuQxZd2ekEeTnEQWpsUMXhUbprtJA5GvmjApump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $29.1k | 22:51:54 target +60% (live) @ $46.6k | +56% (+0.0443 SOL) |
 | 22:41 | [WORSE](https://trade.padre.gg/trade/solana/GvLRoNNDpR5D8BnQtbJEQgYuqj46hPa9hD6RxFndpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $18.1k | 22:45:37 target +60% (live) @ $29.0k | +56% (+0.0431 SOL) |
 | 22:40 | [WORSE](https://trade.padre.gg/trade/solana/7nrMnNUatrnxP86jh7cUW74RV9S4k1KSyWTevjJtpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $51.0k | 22:43:15 target +60% (live) @ $81.5k | +56% (+0.0431 SOL) |
 | 22:32 | [PQL](https://trade.padre.gg/trade/solana/5kzMYps1QqG8mxEZNG5AM7sn1HYAedcdvLjPvwH5pump) | LIVE +15s | failed: 6 wallets bought in the launch block (bundle) | $7.5k | 22:35:19 stop (live) @ $3.6k | -53% (-0.0414 SOL) |
@@ -56,23 +63,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- OPCAT (final stretch, deep checks failed) – not checked yet
-- HEAROOR (migrated, deep checks failed) – not checked yet
-- QRT (final stretch, deep checks failed) – not checked yet
-- OP_CAT (final stretch, deep checks failed) – not checked yet
-- ARBOR (final stretch, deep checks failed) – not checked yet
-- OPCAT (final stretch, deep checks ok) – not checked yet
-- THINGS (final stretch, deep checks failed) – not checked yet
-- qOMPUTE (migrated, deep checks failed) – not checked yet
-- USPR (migrated, deep checks failed) – not checked yet
-- UHI (migrated, deep checks failed) – not checked yet
-- AAA (final stretch, deep checks failed) – not checked yet
-- qOMPUTE (migrated, deep checks failed) – not checked yet
-- RAP (final stretch, deep checks failed) – not checked yet
-- SHOT (final stretch, deep checks failed) – not checked yet
-- Rise (final stretch, deep checks failed) – not checked yet
-- 2F1D (final stretch, deep checks failed) – not checked yet
-- V3 (final stretch, deep checks failed) – not checked yet
 - RETARDMAXXING (migrated, deep checks failed) – not checked yet
 - BULLISH (migrated, deep checks failed) – not checked yet
 - ZCOIN (final stretch, deep checks failed) – not checked yet
@@ -129,3 +119,35 @@ Lessons: none yet
 - MAGICCAT (migrated, deep checks failed) – not checked yet
 - PPRX (migrated, deep checks failed) – not checked yet
 - HashCash (final stretch, deep checks failed) – not checked yet
+- FINE (migrated, deep checks failed) – not checked yet
+- GETPAID (migrated, deep checks failed) – not checked yet
+- ZCOIN (final stretch, deep checks failed) – not checked yet
+- ZCOIN (final stretch, deep checks failed) – not checked yet
+- SCARCITY (final stretch, deep checks failed) – not checked yet
+- SI (migrated, deep checks failed) – not checked yet
+- Tinfoil (final stretch, deep checks failed) – not checked yet
+- MrBeast (migrated, deep checks failed) – not checked yet
+- qOMPUTE (migrated, deep checks failed) – not checked yet
+- SC (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- SELLCANO (migrated, deep checks failed) – not checked yet
+- MagiCat (migrated, deep checks failed) – not checked yet
+- Schrödinger (final stretch, deep checks failed) – not checked yet
+- Endora (final stretch, deep checks failed) – not checked yet
+- PQM (final stretch, deep checks failed) – not checked yet
+- UNPAIR (final stretch, deep checks failed) – not checked yet
+- QDOGE (final stretch, deep checks failed) – not checked yet
+- BUFFVAULT (migrated, deep checks failed) – not checked yet
+- FOVEA (migrated, deep checks failed) – not checked yet
+- postq (final stretch, deep checks failed) – not checked yet
+- s/acc (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- HOPE (migrated, deep checks failed) – not checked yet
+- qOMPUTE (migrated, deep checks failed) – not checked yet
+- MAGICCAT (migrated, deep checks failed) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
+- #D11947 (final stretch, deep checks failed) – not checked yet
+- Valigator (final stretch, deep checks failed) – not checked yet
+- QLESS (migrated, deep checks failed) – not checked yet
+- s/acc (final stretch, deep checks failed) – not checked yet
+- s/acc (final stretch, deep checks failed) – not checked yet

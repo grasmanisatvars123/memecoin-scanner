@@ -1,19 +1,14 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-03 22:47 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-03 23:16 UTC · from 42 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **quantum** | PQS, QAPE, QBIT |
-| **crypto** | ACR, CRYPTOGRAPHY |
-| **reserve** | ACR, USPR |
-| **bitcoin** | ELON, QBIT |
-| **trench** | TCLAUS, TRENCHMODE |
+| **quantum** | QAPE, QBIT |
+| **reserve** | ACR |
 | **american** | ACR |
-| **united** | USPR |
-| **uspr** | USPR |
-| **states** | USPR |
-| **power** | USPR |
+| **crypto** | ACR |
+| **usff** | USFF |
 | **claudia** | CLAUDIA |
 | **ansem** | ANSEM |
 | **cate** | CATE |
@@ -23,18 +18,18 @@ Updated 2026-12-03 22:47 UTC · from 34 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| ACR | American Crypto Reserve | $2294.67M |
-| ACR | American Crypto Reserve | $142.16M |
-| ACR | American Crypto Reserve | $100.50M |
-| CATE | CATE | $19.64M |
-| ANSEM | ANSEM | $19.11M |
-| CLAUDIA | CLAUDIA | $10.31M |
-| JOB | JOB | $5.75M |
-| USPR | United States Power Reserve | $4.82M |
-| mihao | mihao | $3.86M |
-| QI | QI | $1.24M |
-| FIONA | FIONA | $495.2k |
-| PQC | PQC | $395.7k |
-| GCM | Goy Capital Markets | $356.0k |
-| JIMMY | JIMMY | $147.0k |
+| ACR | American Crypto Reserve | $2286.68M |
+| ACR | American Crypto Reserve | $491.83M |
+| USFF | USFF | $100.31M |
+| CATE | CATE | $19.35M |
+| ANSEM | ANSEM | $18.31M |
+| CLAUDIA | CLAUDIA | $9.90M |
+| JOB | JOB | $5.83M |
+| mihao | mihao | $3.89M |
+| QI | QI | $1.14M |
+| FIONA | FIONA | $485.4k |
+| GCM | Goy Capital Markets | $477.7k |
+| PQC | PQC | $344.8k |
 | BILLI | BILLIon | $146.8k |
+| FROGLOVE | Hopeless Romantic  | $140.0k |
+| TRUMP | WRAPPED TRUMP | $137.0k |
