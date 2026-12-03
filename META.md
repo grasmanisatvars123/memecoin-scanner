@@ -1,14 +1,10 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-02 23:50 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-03 00:19 UTC · from 21 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **national** | NOF |
-| **fund** | NOF |
 | **gotf** | GOTF |
-| **warren** | Warren |
-| **currency** | Warren |
 | **claudia** | CLAUDIA |
 | **cate** | CATE |
 | **mihao** | mihao |
@@ -19,18 +15,18 @@ Updated 2026-12-02 23:50 UTC · from 25 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| Warren | Warren Currency | $103.66M |
-| TROLL | TROLL | $23.07M |
-| NOF | National Oil Fund | $20.39M |
-| CATE | CATE | $20.14M |
-| ANSEM | ANSEM | $17.85M |
-| CLAUDIA | CLAUDIA | $11.64M |
+| TROLL | TROLL | $23.08M |
+| CATE | CATE | $19.95M |
+| ANSEM | ANSEM | $18.00M |
+| CLAUDIA | CLAUDIA | $11.49M |
 | GOTF | GOTF | $9.46M |
-| JOB | JOB | $6.00M |
-| mihao | mihao | $4.13M |
-| Jellykit | Jellykit | $578.5k |
-| FIONA | FIONA | $429.6k |
-| JIMMY | JIMMY | $227.3k |
-| CatBoy | CatBoy | $202.0k |
-| $SI | SOLANA INU | $139.7k |
-| GIGAPILL | GIGAPILL | $117.7k |
+| JOB | JOB | $5.93M |
+| mihao | mihao | $4.05M |
+| Jellykit | Jellykit | $518.8k |
+| JIMMY | JIMMY | $228.3k |
+| GIGA | GIGACHAD | $143.0k |
+| CatBoy | CatBoy | $132.2k |
+| Warren | Warren Currency | $117.0k |
+| JEW | The Jew | $71.1k |
+| SOLANA | Vamp69LarpPairFeesDrill | $64.9k |
+| $SQSHY | Squisshy | $50.8k |
