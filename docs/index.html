@@ -273,7 +273,8 @@ async function loadLab() {
           <div class="d num">${s.n} coins · median ${p(s.median)} · wins ${s.n ? (s.win * 100).toFixed(0) + "%" : "–"} · without top 3 ${p(s.no_top3)} · low ${p(s.lo)}</div></div>`; };
       $("labList").innerHTML = `<div class="empty" style="text-align:left">${fw.length ? "Forward results (coins after the rules froze)." : "Not enough new coins yet: showing all-time (includes the coins the rules were picked on, so too rosy)."} A rule counts only when its low stays above 0 over 100+ coins. Paper only.</div>`
         + show.map(row).join("") + (base ? `<div class="d dim" style="padding-top:8px">Buy every coin and hold: ${p((fw.length ? base.forward : base.all).mean)}</div>` : "")
-        + (b.newborn || []).map(x => { const s = fw.length ? x.forward : x.all; return `<div class="row"><div class="t" style="white-space:normal">New launch: ${esc(x.entry)}</div><div class="r">${p(s.mean)}</div><div class="d num">${s.n} launches · wins ${s.n ? (s.win * 100).toFixed(0) + "%" : "–"}</div></div>`; }).join("");
+        + (b.newborn || []).map(x => { const s = fw.length ? x.forward : x.all; return `<div class="row"><div class="t" style="white-space:normal">New launch: ${esc(x.entry)}</div><div class="r">${p(s.mean)}</div><div class="d num">${s.n} launches · wins ${s.n ? (s.win * 100).toFixed(0) + "%" : "–"}</div></div>`; }).join("")
+        + Object.entries(b.reality || {}).filter(([, x]) => x.n >= 10).map(([a, x]) => `<div class="d dim" style="padding-top:8px">Reality check: on ${x.n} of paper ${esc(a)}'s trades (same coin, same entry) paper got ${p(x.paper)}/trade, the lab's simulation ${p(x.lab)}. If the lab's number were much higher, it would be too rosy.</div>`).join("");
       return;
     } catch (e) {}
   }
