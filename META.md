@@ -1,34 +1,30 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-03 17:09 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-03 17:43 UTC · from 36 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **quantum** | QLM, QMEOW, QRL |
-| **meow** | LMEOW, QMEOW |
+| **quantum** | QBTC, QLM, QMEOW, SQI |
 | **claudia** | CLAUDIA, S-CLAUDIA |
-| **resistant** | QRL |
-| **ledger** | QRL |
 | **cate** | CATE |
-| **troll** | TROLL |
 | **intelligence** |  |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| ACR | ACR | $683.23M |
-| ACR | ACR | $165.25M |
-| TROLL | TROLL | $22.51M |
-| CATE | CATE | $19.18M |
-| QRL | Quantum Resistant Ledger | $12.67M |
-| CLAUDIA | CLAUDIA | $10.04M |
-| QI | Quantum Intelligence | $5.57M |
-| JOB | JOB | $5.33M |
-| QI | QI | $1.37M |
-| FIONA | FIONA | $496.2k |
-| PQC | PQC | $424.2k |
-| QMEOW | Quantum Meow | $382.0k |
-| BTC | Buttcoin | $279.9k |
-| LMEOW | LMEOW | $221.1k |
-| PQC Panic | PQC Panic | $187.6k |
+| ACR | ACR | $2789.39M |
+| ACR | ACR | $163.51M |
+| CATE | CATE | $18.69M |
+| CLAUDIA | CLAUDIA | $10.00M |
+| QI | Quantum Intelligence | $6.46M |
+| JOB | JOB | $5.17M |
+| QI | QI | $1.70M |
+| PQC | PQC | $523.6k |
+| QMEOW | Quantum Meow | $482.7k |
+| FIONA | FIONA | $460.3k |
+| Jellykit | Jellykit | $205.1k |
+| PQC | PQC | $148.0k |
+| S-CLAUDIA | S-CLAUDIA | $138.3k |
+| XMASBULL | WRAPPED ANSEM XMASBULL | $131.6k |
+| QBTC | Quantum Bitcoin | $128.5k |
