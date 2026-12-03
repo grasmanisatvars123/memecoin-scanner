@@ -1,6 +1,6 @@
 # Strategy lab
 
-Updated 2026-12-03 00:06 UTC. Paper only: nothing is bought. Rules frozen since 2026-12-02T22:00:00Z; "forward" = coins checked after that (the rule never saw them). 242 checked coins scored (19 forward), 5399 brand-new launches. Smart wallets known: 133.
+Updated 2026-12-03 00:11 UTC. Paper only: nothing is bought. Rules frozen since 2026-12-02T22:00:00Z; "forward" = coins checked after that (the rule never saw them). 242 checked coins scored (19 forward), 5399 brand-new launches. Smart wallets known: 133.
 
 Read it with care: with 49 rules, the best one beats the rest by luck alone. A rule is worth real money only if its forward mean stays above zero over 100+ coins AND its "low" (mean minus 2 standard errors) is above zero AND it still wins without its 3 best coins.
 
@@ -63,5 +63,30 @@ Read it with care: with 49 rules, the best one beats the rest by luck alone. A r
 | nb_all | every launch, buy at 60 s | 1518 | -7.8% | -5.0% | 3% | 5399 | -8.5% |
 | nb_1_15 | launch with 1-15 SOL in the curve at 60 s | 150 | -17.9% | -17.9% | 5% | 698 | -17.7% |
 | nb_15_85 | launch with 15-85 SOL in the curve at 60 s (big early buys) | 74 | -26.8% | -16.0% | 18% | 378 | -22.5% |
+
+## Reality check: paper K vs the lab
+
+74 paper K trades on coins the lab also scored, same entry (within 30 s): paper got -9.9% per trade, the lab's K simulation -14.8%. The lab is too rosy if its number is much higher. Below: the paper trades' real results, split by the lab's entry filters.
+
+| Filter | Paper trades | Mean | Median | Wins |
+|---|---|---|---|---|
+| all | 74 | -9.9% | -37.6% | 38% |
+| notdump | 62 | -1.9% | -22.0% | 45% |
+| flow | 27 | +10.0% | +53.3% | 59% |
+| swap | 34 | +3.6% | +32.3% | 53% |
+| swapflow | 21 | +18.6% | +56.1% | 67% |
+| busy | 26 | +7.1% | +53.3% | 58% |
+| smart | 14 | +7.8% | +53.3% | 57% |
+
+## Reality check: paper M vs the lab
+
+2 paper M trades on coins the lab also scored, same entry (within 30 s): paper got -0.1% per trade, the lab's K simulation -18.5%. The lab is too rosy if its number is much higher. Below: the paper trades' real results, split by the lab's entry filters.
+
+| Filter | Paper trades | Mean | Median | Wins |
+|---|---|---|---|---|
+| all | 2 | -0.1% | -0.1% | 50% |
+| flow | 1 | -53.6% | -53.6% | 0% |
+| busy | 1 | -53.6% | -53.6% | 0% |
+| notdump | 2 | -0.1% | -0.1% | 50% |
 
 Made by lab.py (.github/workflows/lab.yml, every 2 hours).
