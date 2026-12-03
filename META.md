@@ -1,11 +1,12 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-03 03:27 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-03 04:01 UTC · from 27 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **claudia** | CLAUDIA, S-CLAUDIA |
-| **santa** | S-CLAUDIA |
+| **terminus** | TERMINUS |
+| **terminuscoin** | TERMINUS |
+| **claudia** | CLAUDIA |
 | **cate** | CATE |
 | **ansem** | ANSEM |
 | **mihao** | mihao |
@@ -15,18 +16,18 @@ Updated 2026-12-03 03:27 UTC · from 28 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| NOF | NOF | $430.20M |
-| TROLL | TROLL | $23.88M |
-| CATE | CATE | $21.37M |
-| ANSEM | ANSEM | $18.94M |
-| CLAUDIA | CLAUDIA | $11.55M |
-| JOB | JOB | $6.77M |
-| mihao | mihao | $3.91M |
-| S-CLAUDIA | Santa Claudia | $1.66M |
-| Jellykit | Jellykit | $609.3k |
-| FIONA | FIONA | $450.9k |
-| JIMMY | JIMMY | $195.2k |
-| PUMPCHAN | PUMPCHAN | $134.4k |
-| XRPEE | XRPEE | $88.0k |
+| TROLL | TROLL | $23.80M |
+| CATE | CATE | $21.49M |
+| ANSEM | ANSEM | $19.11M |
+| CLAUDIA | CLAUDIA | $12.08M |
+| JOB | JOB | $6.51M |
+| TERMINUS | TERMINUSCOIN | $4.88M |
+| mihao | mihao | $4.00M |
+| Jellykit | Jellykit | $552.4k |
+| FIONA | FIONA | $420.8k |
+| WEIRDCORE | WEIRDCORE | $263.2k |
+| JIMMY | JIMMY | $194.9k |
+| WRAPPED | WRAPPED GTA | $140.6k |
+| PUMPCHAN | PUMPCHAN | $123.6k |
 | LEYS | Laser Eye Shiba | $79.3k |
-| DELIA | DELIA | $76.8k |
+| AUDIOTWIN | Find My Audio Twin (Official) | $72.2k |
