@@ -36,8 +36,12 @@ FILTERS = {
     # this coin's check (2+ early buys, 2/3 of them in coins that went on to 2x). First look (165 coins, tiny
     # samples): coins with such a buyer reached 2x 60% of the time vs 29%.
     "smart": ("a smart wallet bought in the 15 s before entry", lambda f: f.get("smart", 0) >= 1),
+    # added 2026-12-03 20:15 UTC = paper account M2's entry: positive on the study coins, the forward coins and K's
+    # real paper fills (+6% / +4% / +10%), but picked after seeing all three. Forward from here only.
+    "m2": ("M2: 15+ buyers, net SOL in, price not down 10%+", lambda f: f["buyers"] >= 15 and f["net"] >= 0
+           and f["trend"] >= 0.9),
 }
-FILTER_ADDED = {"smart": "2026-12-02T22:30:00Z"}
+FILTER_ADDED = {"smart": "2026-12-02T22:30:00Z", "m2": "2026-12-03T20:15:00Z"}
 SMART_MIN, SMART_RATE = 2, 0.66
 EXITS = {
     "hold": ("hold 55 min", {"kind": "hold"}),

@@ -78,6 +78,21 @@ STOPPED_2026_12_02 = {  # 2026-11-30: owner wants MANY trades to learn which coi
 # feature (stage, MC, holders, socials, meta) picked the risers. The checks only cut rugs (dead 10% vs 49%).
 # load() moves the old accounts to the archive. New tests start here once there is a new idea worth testing.
 ACCOUNTS = {
+    # M2 (owner 2026-12-03: "delete K, put everything that works into M"). K and M stopped 2026-12-03 ~20:10 UTC:
+    #   K (every coin): 438 trades, -12.7% per trade (after voiding the thin-pool trades), ~EUR 5 left of 100.
+    #   M (net SOL in + 5+ buyers): 107 trades, about -1% per trade, ~EUR 92.
+    # What held up in all three views (study coins before 2026-12-02 22:00, forward coins after, K's real paper fills):
+    #   15+ different buyers AND net SOL in (and the price not down 10%+) in the 15 s before entry, K's exit:
+    #   study +6.3% (n=41), forward +4.4% (n=78), real paper fills +9.5% (n=63). Few buyers is the worst group:
+    #   K's trades with <5 buyers lost 18% per trade. Exits tried on the same coins: stop -50% / out at +60% stays best
+    #   (tighter stops, trailing and holding all did worse). Thin PumpSwap pools (<20 SOL market cap) are skipped.
+    # Picked after seeing the data, and the lower bounds are still below 0: only M2's own forward trades count.
+    "M2 15+ buyers + money in": {"size_pct": 0.05, "max_open": 10, "mode": "live15", "strict": False,
+                                 "confirm": False, "any_check": True, "all_coins": True, "no_learn": True, **EXITS,
+                                 "stop": 0.50, "tp1": None, "tp2": 0.60, "be_after": None, "time_stop_min": 55,
+                                 "flow_filter": {"net_sol_min": 0.0, "buyers_min": 15, "trend_min": 0.9}},
+}
+STOPPED_2026_12_03 = {  # moved to the archive by load()
     # 2026-12-02 tick study (107 checked coins, every trade recorded, ~3 h): entry = first trade 15 s after the check
     # (click delay), exit 10 s after the signal, 3% costs. Holding 55 min: -2% mean, median -44%. Two exits did best
     # among 46 tried (so expect some luck in these numbers):
@@ -152,7 +167,7 @@ def void_bad_trades(s):
         # The fake wins also inflated the balance, so later trades were sized on money that never existed. Replay
         # every trade of the hit accounts in entry order at its real size (size_pct of the real balance), same % result.
         for name, a in s.get("accounts", {}).items():
-            R = ACCOUNTS.get(name) or STOPPED_2026_12_02.get(name) or {}
+            R = ACCOUNTS.get(name) or STOPPED_2026_12_03.get(name) or STOPPED_2026_12_02.get(name) or {}
             if name not in hit or not R.get("size_pct") or s.get("start_sol") is None:
                 continue
             eq = s["start_sol"]
@@ -540,11 +555,13 @@ def _live_entries(s, trades_since, sol_usd, notify):
         pre = [e for e in trades_since(ca, p["t0"] - 1) if e["ts"] < ev["ts"]
                and (e["dex"] == "pump-fun" or (pool and e["pool"] == pool))]
         flow = {"net_sol": round(sum(e["sol"] if e["buy"] else -e["sol"] for e in pre), 3),
-                "buyers": len({e["user"] for e in pre if e["buy"]}), "trades": len(pre)}
+                "buyers": len({e["user"] for e in pre if e["buy"]}), "trades": len(pre),
+                "trend": round(ev["mc_sol"] / pre[0]["mc_sol"], 3) if pre and pre[0]["mc_sol"] else 1.0}
         bought = []
         for n in p["accts"]:
             F = ACCOUNTS.get(n, {}).get("flow_filter")
-            if F and (flow["net_sol"] < F["net_sol_min"] or flow["buyers"] < F["buyers_min"]):
+            if F and (flow["net_sol"] < F["net_sol_min"] or flow["buyers"] < F["buyers_min"]
+                      or flow["trend"] < F.get("trend_min", 0)):
                 continue
             if n in ACCOUNTS and n in s["accounts"]:
                 t = open_trade(s, n, ca, w, "LIVE +15s", ev["mc_sol"] * sol_usd, ev["ts"])
