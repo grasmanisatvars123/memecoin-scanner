@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 15:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 16:05 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 97.39** (1.501 SOL) | 104 | 53/104 = 51% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 92.28** (1.422 SOL) | 106 | 53/106 = 50% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 15:35 | [0Block](https://trade.padre.gg/trade/solana/Ar9XGmw5jKXP2YDnoE4c2Wx3muPrQJsKwc9xGcjZjXGD) | LIVE +15s | failed: 103 insider-network wallets | $6.5k | – | open |
+| 15:57 | [SANTAHAT](https://trade.padre.gg/trade/solana/Bp8sbDoCHbxy2aDn1gCNJD5uf1QHzDBwtnrADkD5pump) | LIVE +15s | failed: 13 wallets bought in the launch block (bundle); fi | $17.9k | – | open |
+| 15:53 | [STARE](https://trade.padre.gg/trade/solana/MbuQtEGtEaT7dZUoYi1jpNG6sirXBWBuQALb5xUpump) | LIVE +15s | failed: a holder has 7.5%; top 10 hold 38% | $35.8k | 15:54:58 stop (live) @ $17.4k | -53% (-0.0386 SOL) |
+| 15:35 | [0Block](https://trade.padre.gg/trade/solana/Ar9XGmw5jKXP2YDnoE4c2Wx3muPrQJsKwc9xGcjZjXGD) | LIVE +15s | failed: 103 insider-network wallets | $6.5k | 15:37 stop @ $3.1k | -54% (-0.0403 SOL) |
 | 15:28 | [WINNER](https://trade.padre.gg/trade/solana/6VKuGfDW869rG8Lx6qYWcktXFkkbuStRu3mz36NTpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $61.1k | 15:30:35 target +60% (live) @ $97.8k | +56% (+0.0422 SOL) |
 | 15:12 | [Warren](https://trade.padre.gg/trade/solana/DYCozSBywSmxntsiPJetf2myKcipSDfZDQyWaQiPpump) | LIVE +15s | failed: a holder has 21.9%; top 10 hold 43% | $24.9k | 15:28:52 gap through stop (live) @ $11.0k | -57% (-0.0395 SOL) |
 | 15:17 | [Seter](https://trade.padre.gg/trade/solana/6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $34.0k | 15:21:49 target +60% (live) @ $54.4k | +56% (+0.0389 SOL) |
@@ -142,22 +144,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Anthropic (migrated, deep checks failed) – not checked yet
-- Pois (migrated, deep checks failed) – not checked yet
-- AI (migrated, deep checks failed) – not checked yet
-- Tiaotiao (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks ok) – not checked yet
-- WBTC (final stretch, deep checks failed) – not checked yet
-- QRC (final stretch, deep checks ok) – not checked yet
-- SIDAURA (final stretch, deep checks failed) – not checked yet
-- Warren (migrated, deep checks failed) – not checked yet
-- Jesus (migrated, deep checks failed) – not checked yet
-- DOF (migrated, deep checks failed) – not checked yet
-- TikTok US (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- Sushi (final stretch, deep checks failed) – not checked yet
-- Lift (final stretch, deep checks failed) – not checked yet
-- Seg (migrated, deep checks failed) – not checked yet
 - PVE (final stretch, deep checks ok) – not checked yet
 - QuantumPad (final stretch, deep checks failed) – not checked yet
 - Swan (final stretch, deep checks failed) – not checked yet
@@ -196,3 +182,23 @@ Lessons: none yet
 - SPOT (final stretch, deep checks failed) – not checked yet
 - 0Block (final stretch, deep checks failed) – not checked yet
 - dogemas (final stretch, deep checks failed) – not checked yet
+- MRV (migrated, deep checks failed) – not checked yet
+- DOGEMAS (migrated, deep checks failed) – not checked yet
+- Warren (migrated, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- ELUN (migrated, deep checks failed) – not checked yet
+- NICHUD (final stretch, deep checks failed) – not checked yet
+- RSABOSS (migrated, deep checks failed) – not checked yet
+- Inumas (final stretch, deep checks failed) – not checked yet
+- Mei (final stretch, deep checks failed) – not checked yet
+- BTCX (final stretch, deep checks ok) – not checked yet
+- SUZY (migrated, deep checks failed) – not checked yet
+- STARE (migrated, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- SANTAHAT (final stretch, deep checks failed) – not checked yet
+- MRV (final stretch, deep checks failed) – not checked yet
+- GOAT (migrated, deep checks failed) – not checked yet
+- VERD (final stretch, deep checks ok) – not checked yet
+- LIWO (migrated, deep checks failed) – not checked yet
+- SANTAHAT (final stretch, deep checks failed) – not checked yet
+- NIP (final stretch, deep checks failed) – not checked yet
