@@ -1,14 +1,20 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-04 19:23 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-04 19:52 UTC · from 33 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
+| **jesus** | JESUSINU, Jesus, Jesusinu |
 | **pois** | POCAT, Pois |
-| **jesus** | JESUSINU, Jesus |
+| **jesusinu** | JESUSINU, Jesusinu |
+| **american** | ACR |
 | **reserve** | ACR |
 | **crypto** | ACR |
-| **american** | ACR |
+| **vida** | VIDA |
+| **project** | VIDA |
+| **quantum** | QRL |
+| **ledger** | QRL |
+| **resistant** | QRL |
 | **ansem** | ANSEM |
 | **mihao** | mihao |
 | **claudia** | CLAUDIA |
@@ -17,18 +23,18 @@ Updated 2026-12-04 19:23 UTC · from 30 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| ACR | American Crypto Reserve | $598.65M |
+| ACR | American Crypto Reserve | $596.57M |
+| QRL | Quantum Resistant Ledger | $90.56M |
 | DOF | DOF | $89.41M |
-| ANSEM | ANSEM | $16.52M |
-| CLAUDIA | CLAUDIA | $8.32M |
-| mihao | mihao | $2.98M |
-| QI | QI | $2.79M |
-| Pois | Pois | $1.98M |
-| QI | QI | $880.8k |
-| Jesus | Jesus | $838.1k |
-| QEPE | QEPE | $681.5k |
-| FIONA | FIONA | $628.1k |
-| JESUSINU | Jesus Inu | $506.1k |
-| PQC | PQC | $268.0k |
-| 2X | 2x Callinu | $249.4k |
-| POCAT | Pois Cat | $187.1k |
+| ANSEM | ANSEM | $16.81M |
+| CLAUDIA | CLAUDIA | $8.22M |
+| VIDA | PROJECT VIDA | $4.62M |
+| QI | QI | $3.05M |
+| mihao | mihao | $2.92M |
+| Pois | Pois | $1.93M |
+| QI | QI | $861.4k |
+| Jesus | Jesus | $840.4k |
+| QEPE | QEPE | $630.7k |
+| FIONA | FIONA | $617.3k |
+| JESUSINU | Jesus Inu | $311.8k |
+| PQC | PQC | $271.3k |

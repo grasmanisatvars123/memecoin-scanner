@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 19:23 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 19:52 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 65.71** (1.012 SOL) | 127 | 58/127 = 46% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 66.90** (1.031 SOL) | 130 | 60/130 = 46% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,11 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 19:21 | [Pois](https://trade.padre.gg/trade/solana/8McZfsDDy4Ahg9pqRzdTHwLAF68cesRxkd13nP74pump) | LIVE +15s | failed: dev holds 11.2%; a holder has 18.3%; top 10 hold 3 | $24.4k | – | open |
+| 19:52 | [CATE](https://trade.padre.gg/trade/solana/3qmw4hME4a3GwKZGLGbfWsc1Gd5WVoxNkNv7v2Ctpump) | LIVE +15s | failed: dev holds 11.2%; a holder has 18.0%; top 10 hold 3 | $25.5k | – | open |
+| 19:51 | [CYBERGEDDON](https://trade.padre.gg/trade/solana/6bSdBwQ3AjqqdN5hJ84ZYVkDv7yvLjx8oiSzCbfTpump) | LIVE +15s | failed: RugCheck danger: Symbol Mismatch; a holder has 6.2 | $58.7k | – | open |
+| 19:46 | [COKE](https://trade.padre.gg/trade/solana/7KUy5nbNhwfxJKMLZFJG9rKAkDR9T8M9UQTQHdAmpump) | LIVE +15s | failed: 6 wallets bought in the launch block (bundle) | $4.4k | 19:49:48 target +60% (live) @ $7.0k | +53% (+0.0268 SOL) |
+| 19:21 | [Pois](https://trade.padre.gg/trade/solana/8McZfsDDy4Ahg9pqRzdTHwLAF68cesRxkd13nP74pump) | LIVE +15s | failed: dev holds 11.2%; a holder has 18.3%; top 10 hold 3 | $24.4k | 19:37:43 gap through stop (live) @ $7.0k | -72% (-0.0365 SOL) |
+| 19:35 | [/GOAL](https://trade.padre.gg/trade/solana/Bbtv4rerioJJkhSpUgEP1Jp5KGTC67QZhugioRhbpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $30.2k | 19:36:35 target +60% (live) @ $48.3k | +56% (+0.0285 SOL) |
 | 18:54 | [QI](https://trade.padre.gg/trade/solana/3RTTVUZkFrJXX6qFkNW1LVhEGD8SYVKq6eXDjHMwpump) | LIVE +15s | failed: a holder has 18.7%; top 10 hold 39% | $25.3k | 19:05:20 stop (live) @ $12.3k | -53% (-0.0275 SOL) |
 | 18:43 | [Jesus](https://trade.padre.gg/trade/solana/55cdEQXwmDwzon5K8GYb6AAtiX4pDUXcYrUBG9p3pump) | LIVE +15s | failed: already dumped 57% from its high in the last 15 mi | $16.5k | 18:50:23 stop (live) @ $7.8k | -55% (-0.0304 SOL) |
 | 18:47 | [JESUSINU](https://trade.padre.gg/trade/solana/EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $361.2k | 18:46:43 stop (live) @ $168.1k | -55% (-0.0301 SOL) |
@@ -165,24 +169,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ACR (migrated, deep checks failed) – not checked yet
-- chartup (final stretch, deep checks failed) – not checked yet
-- POINTLESS (migrated, deep checks failed) – not checked yet
-- BDOG (migrated, deep checks failed) – not checked yet
-- 2X (migrated, deep checks failed) – not checked yet
-- MYRON (migrated, deep checks failed) – not checked yet
-- CALLOUT (final stretch, deep checks failed) – not checked yet
-- MOHAMMAD (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- QI (final stretch, deep checks failed) – not checked yet
-- gBTC (final stretch, deep checks failed) – not checked yet
-- HANUKKOIN (migrated, deep checks failed) – not checked yet
-- Wall (final stretch, deep checks failed) – not checked yet
-- PVE (final stretch, deep checks failed) – not checked yet
-- GELT (final stretch, deep checks failed) – not checked yet
-- HANUKKOIN (final stretch, deep checks failed) – not checked yet
-- ICG (final stretch, deep checks failed) – not checked yet
-- WAGIES (final stretch, deep checks failed) – not checked yet
 - HANUKKOIN (final stretch, deep checks failed) – not checked yet
 - Chatul (final stretch, deep checks failed) – not checked yet
 - CALL (final stretch, deep checks failed) – not checked yet
@@ -226,3 +212,32 @@ Lessons: none yet
 - HN (final stretch, deep checks ok) – not checked yet
 - Pois (migrated, deep checks failed) – not checked yet
 - MRDN (final stretch, deep checks failed) – not checked yet
+- Burger (final stretch, deep checks failed) – not checked yet
+- BOOTYHOLE (final stretch, deep checks failed) – not checked yet
+- Gates (migrated, deep checks failed) – not checked yet
+- Zbee (final stretch, deep checks failed) – not checked yet
+- goy (final stretch, deep checks failed) – not checked yet
+- PPV (final stretch, deep checks failed) – not checked yet
+- Santahat (final stretch, deep checks failed) – not checked yet
+- CIVIC (final stretch, deep checks failed) – not checked yet
+- SPERM (migrated, deep checks failed) – not checked yet
+- /GOAL (migrated, deep checks failed) – not checked yet
+- Rabbi (final stretch, deep checks failed) – not checked yet
+- PQC (final stretch, deep checks failed) – not checked yet
+- Rabbi (final stretch, deep checks ok) – not checked yet
+- MrBeast (migrated, deep checks failed) – not checked yet
+- DIP (final stretch, deep checks failed) – not checked yet
+- HEDGE (final stretch, deep checks failed) – not checked yet
+- Viking (migrated, deep checks failed) – not checked yet
+- WISH (final stretch, deep checks failed) – not checked yet
+- JOURNEY (final stretch, deep checks failed) – not checked yet
+- PINKJAK6900 (migrated, deep checks failed) – not checked yet
+- Evi (final stretch, deep checks failed) – not checked yet
+- Decembear (final stretch, deep checks failed) – not checked yet
+- COKE (final stretch, deep checks failed) – not checked yet
+- MIRACLE (final stretch, deep checks failed) – not checked yet
+- HERMANO (final stretch, deep checks failed) – not checked yet
+- CYBERGEDDON (migrated, deep checks failed) – not checked yet
+- Liquidated (final stretch, deep checks failed) – not checked yet
+- CATE (migrated, deep checks failed) – not checked yet
+- CHAD (final stretch, deep checks failed) – not checked yet
