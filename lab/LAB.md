@@ -1,89 +1,89 @@
 # Strategy lab
 
-Updated 2026-12-04 02:31 UTC. Paper only: nothing is bought. Rules frozen since 2026-12-02T22:00:00Z; "forward" = coins checked after that (the rule never saw them). 876 checked coins scored (653 forward), 27600 brand-new launches. Smart wallets known: 629.
+Updated 2026-12-04 05:25 UTC. Paper only: nothing is bought. Rules frozen since 2026-12-02T22:00:00Z; "forward" = coins checked after that (the rule never saw them). 961 checked coins scored (738 forward), 30383 brand-new launches. Smart wallets known: 702.
 
 Read it with care: with 56 rules, the best one beats the rest by luck alone. A rule is worth real money only if its forward mean stays above zero over 100+ coins AND its "low" (mean minus 2 standard errors) is above zero AND it still wins without its 3 best coins.
 
 | Rule | Entry | Exit | Forward n | Mean | Median | Wins | No top 3 | Low | All-time n | All-time mean |
 |---|---|---|---|---|---|---|---|---|---|---|
-| swap+hold | already migrated (PumpSwap) | hold 55 min | 301 | +13220.3% | -88.3% | 21% | -30.4% | -13219.7% | 408 | +9748.1% |
-| swap+K | already migrated (PumpSwap) | stop -50%, out at +60% | 301 | +13156.2% | -5.0% | 42% | -10.0% | -13122.2% | 408 | +9704.8% |
-| swap+s50t100 | already migrated (PumpSwap) | stop -50%, out at 2x | 301 | +13156.1% | -17.7% | 34% | -11.0% | -13122.4% | 408 | +9704.2% |
-| swap+s20t30 | already migrated (PumpSwap) | stop -20%, out at +30% | 301 | +13154.6% | -5.0% | 41% | -11.5% | -13123.9% | 408 | +9702.3% |
-| swap+buyers8 | already migrated (PumpSwap) | out when <8 buyers in 60 s, stop -50% | 301 | +13154.1% | -9.0% | 29% | -17.7% | -13135.1% | 408 | +9702.8% |
-| swap+s35t30 | already migrated (PumpSwap) | stop -35%, out at +30% | 301 | +13152.9% | -5.0% | 44% | -13.2% | -13125.6% | 408 | +9702.0% |
-| swap+trail25 | already migrated (PumpSwap) | trail 25% from the top, stop -50% | 301 | +13148.8% | -13.0% | 24% | -19.6% | -13140.4% | 408 | +9698.4% |
-| all+hold | every checked coin | hold 55 min | 653 | +6089.2% | -57.9% | 19% | -21.8% | -6109.2% | 876 | +4535.4% |
-| all+buyers8 | every checked coin | out when <8 buyers in 60 s, stop -50% | 653 | +6068.5% | -9.0% | 27% | -5.9% | -6060.3% | 876 | +4524.9% |
-| all+s20t30 | every checked coin | stop -20%, out at +30% | 653 | +6063.0% | -9.2% | 36% | -7.4% | -6060.9% | 876 | +4519.4% |
-| all+K | every checked coin | stop -50%, out at +60% | 653 | +6062.7% | -12.8% | 36% | -7.7% | -6061.2% | 876 | +4519.4% |
-| all+s50t100 | every checked coin | stop -50%, out at 2x | 653 | +6061.8% | -25.7% | 30% | -8.6% | -6062.2% | 876 | +4518.2% |
-| all+s35t30 | every checked coin | stop -35%, out at +30% | 653 | +6061.2% | -6.1% | 40% | -9.2% | -6062.8% | 876 | +4518.6% |
-| all+trail25 | every checked coin | trail 25% from the top, stop -50% | 653 | +6059.5% | -16.0% | 23% | -13.3% | -6069.4% | 876 | +4515.9% |
-| m2+hold | M2: 15+ buyers, net SOL in, price not down 10%+ | hold 55 min | 36 | +20.2% | -99.6% | 19% | -77.9% | -143.8% | 46 | +6.2% |
-| m2+K | M2: 15+ buyers, net SOL in, price not down 10%+ | stop -50%, out at +60% | 36 | +17.9% | +24.7% | 58% | -1.6% | -15.5% | 46 | +21.1% |
-| m2+s50t100 | M2: 15+ buyers, net SOL in, price not down 10%+ | stop -50%, out at 2x | 36 | +16.8% | -5.2% | 50% | -2.8% | -19.7% | 46 | +11.5% |
-| swapflow+K | PumpSwap + net SOL in | stop -50%, out at +60% | 163 | +5.9% | -4.5% | 47% | -4.1% | -13.7% | 222 | +3.6% |
-| busy+K | 15+ different buyers in the 15 s before entry | stop -50%, out at +60% | 217 | +4.3% | +18.4% | 57% | +0.5% | -5.4% | 301 | +2.7% |
-| flow+K | net SOL in and 5+ buyers in the 15 s before entry | stop -50%, out at +60% | 190 | +3.0% | +5.8% | 52% | -1.8% | -7.6% | 256 | +2.3% |
-| m2+buyers8 | M2: 15+ buyers, net SOL in, price not down 10%+ | out when <8 buyers in 60 s, stop -50% | 36 | +2.9% | -25.3% | 39% | -27.3% | -36.6% | 46 | +1.5% |
-| busy+s50t100 | 15+ different buyers in the 15 s before entry | stop -50%, out at 2x | 217 | +2.7% | -6.9% | 46% | -1.9% | -9.3% | 301 | +1.2% |
-| m2+s35t30 | M2: 15+ buyers, net SOL in, price not down 10%+ | stop -35%, out at +30% | 36 | +1.7% | +16.9% | 67% | -2.1% | -9.9% | 46 | +5.3% |
-| swapflow+s50t100 | PumpSwap + net SOL in | stop -50%, out at 2x | 163 | +1.5% | -6.9% | 37% | -9.6% | -19.6% | 222 | -0.4% |
-| m2+s20t30 | M2: 15+ buyers, net SOL in, price not down 10%+ | stop -20%, out at +30% | 36 | +0.5% | +5.8% | 56% | -2.7% | -9.2% | 46 | +4.0% |
-| m2+trail25 | M2: 15+ buyers, net SOL in, price not down 10%+ | trail 25% from the top, stop -50% | 36 | +0.4% | -10.8% | 28% | -18.3% | -26.1% | 46 | +1.2% |
-| swapflow+s20t30 | PumpSwap + net SOL in | stop -20%, out at +30% | 163 | +0.3% | -4.7% | 45% | -9.2% | -18.1% | 222 | -2.3% |
-| smart+K | a smart wallet bought in the 15 s before entry | stop -50%, out at +60% | 144 | -0.2% | -1.8% | 49% | -6.0% | -12.5% | 165 | +0.2% |
-| swapflow+s35t30 | PumpSwap + net SOL in | stop -35%, out at +30% | 163 | -1.0% | -0.4% | 49% | -10.5% | -19.6% | 222 | -2.5% |
-| flow+buyers8 | net SOL in and 5+ buyers in the 15 s before entry | out when <8 buyers in 60 s, stop -50% | 190 | -1.8% | -9.3% | 40% | -8.4% | -14.5% | 256 | +1.9% |
-| notdump+buyers8 | price not down 10%+ in the 15 s before entry | out when <8 buyers in 60 s, stop -50% | 566 | -2.2% | -7.6% | 28% | -7.3% | -10.7% | 763 | -1.1% |
-| busy+s20t30 | 15+ different buyers in the 15 s before entry | stop -20%, out at +30% | 217 | -2.5% | +8.1% | 55% | -3.8% | -8.1% | 301 | -3.3% |
-| notdump+K | price not down 10%+ in the 15 s before entry | stop -50%, out at +60% | 566 | -2.6% | -10.2% | 36% | -8.6% | -11.9% | 763 | -1.8% |
-| notdump+s20t30 | price not down 10%+ in the 15 s before entry | stop -20%, out at +30% | 566 | -2.9% | -8.1% | 37% | -8.9% | -11.4% | 763 | -2.7% |
-| busy+buyers8 | 15+ different buyers in the 15 s before entry | out when <8 buyers in 60 s, stop -50% | 217 | -3.0% | -22.5% | 39% | -12.6% | -19.7% | 301 | -3.0% |
-| busy+s35t30 | 15+ different buyers in the 15 s before entry | stop -35%, out at +30% | 217 | -3.4% | +16.6% | 59% | -4.9% | -9.6% | 301 | -2.9% |
-| smart+s50t100 | a smart wallet bought in the 15 s before entry | stop -50%, out at 2x | 144 | -3.5% | -28.3% | 39% | -9.2% | -17.6% | 165 | -4.8% |
-| flow+s50t100 | net SOL in and 5+ buyers in the 15 s before entry | stop -50%, out at 2x | 190 | -3.6% | -20.8% | 41% | -8.3% | -15.8% | 256 | -3.9% |
-| notdump+s50t100 | price not down 10%+ in the 15 s before entry | stop -50%, out at 2x | 566 | -4.3% | -22.5% | 30% | -10.3% | -14.1% | 763 | -3.7% |
-| flow+s20t30 | net SOL in and 5+ buyers in the 15 s before entry | stop -20%, out at +30% | 190 | -4.3% | -0.4% | 50% | -5.7% | -9.9% | 256 | -4.3% |
-| notdump+s35t30 | price not down 10%+ in the 15 s before entry | stop -35%, out at +30% | 566 | -4.6% | -5.6% | 41% | -10.6% | -13.2% | 763 | -3.4% |
-| smart+buyers8 | a smart wallet bought in the 15 s before entry | out when <8 buyers in 60 s, stop -50% | 144 | -5.2% | -13.4% | 38% | -13.5% | -19.4% | 165 | -7.4% |
-| smart+s20t30 | a smart wallet bought in the 15 s before entry | stop -20%, out at +30% | 144 | -5.4% | -3.2% | 49% | -7.2% | -12.0% | 165 | -6.5% |
-| smart+hold | a smart wallet bought in the 15 s before entry | hold 55 min | 144 | -5.8% | -75.1% | 26% | -33.5% | -51.0% | 165 | -7.4% |
-| flow+s35t30 | net SOL in and 5+ buyers in the 15 s before entry | stop -35%, out at +30% | 190 | -6.0% | +7.4% | 54% | -7.3% | -12.1% | 256 | -5.2% |
-| smart+s35t30 | a smart wallet bought in the 15 s before entry | stop -35%, out at +30% | 144 | -6.4% | +7.5% | 54% | -8.6% | -13.7% | 165 | -5.9% |
-| notdump+trail25 | price not down 10%+ in the 15 s before entry | trail 25% from the top, stop -50% | 566 | -11.2% | -15.2% | 24% | -15.4% | -18.1% | 763 | -9.6% |
-| swapflow+buyers8 | PumpSwap + net SOL in | out when <8 buyers in 60 s, stop -50% | 163 | -11.6% | -6.6% | 33% | -17.7% | -23.2% | 222 | -9.4% |
-| flow+trail25 | net SOL in and 5+ buyers in the 15 s before entry | trail 25% from the top, stop -50% | 190 | -11.7% | -12.0% | 27% | -16.5% | -20.9% | 256 | -11.1% |
-| busy+hold | 15+ different buyers in the 15 s before entry | hold 55 min | 217 | -12.5% | -99.3% | 25% | -34.4% | -46.7% | 301 | -17.9% |
-| smart+trail25 | a smart wallet bought in the 15 s before entry | trail 25% from the top, stop -50% | 144 | -12.6% | -13.5% | 31% | -17.6% | -22.4% | 165 | -13.2% |
-| notdump+hold | price not down 10%+ in the 15 s before entry | hold 55 min | 566 | -13.8% | -56.6% | 19% | -24.3% | -30.3% | 763 | -12.6% |
-| busy+trail25 | 15+ different buyers in the 15 s before entry | trail 25% from the top, stop -50% | 217 | -14.1% | -11.7% | 31% | -18.5% | -23.1% | 301 | -11.7% |
-| swapflow+trail25 | PumpSwap + net SOL in | trail 25% from the top, stop -50% | 163 | -17.6% | -11.2% | 24% | -21.0% | -25.9% | 222 | -15.8% |
-| flow+hold | net SOL in and 5+ buyers in the 15 s before entry | hold 55 min | 190 | -19.6% | -79.3% | 22% | -41.7% | -54.8% | 256 | -11.9% |
-| swapflow+hold | PumpSwap + net SOL in | hold 55 min | 163 | -27.3% | -92.3% | 21% | -42.9% | -51.8% | 222 | -18.5% |
+| swap+hold | already migrated (PumpSwap) | hold 55 min | 334 | +15696.8% | -82.0% | 23% | -20.3% | -9279.6% | 441 | +11883.6% |
+| swap+s50t100 | already migrated (PumpSwap) | stop -50%, out at 2x | 334 | +15637.5% | -9.8% | 34% | -6.7% | -9200.2% | 441 | +11841.9% |
+| swap+K | already migrated (PumpSwap) | stop -50%, out at +60% | 334 | +15636.6% | -5.0% | 42% | -7.6% | -9201.1% | 441 | +11841.6% |
+| swap+s20t30 | already migrated (PumpSwap) | stop -20%, out at +30% | 334 | +15634.0% | -5.0% | 42% | -10.2% | -9203.7% | 441 | +11838.5% |
+| swap+s35t30 | already migrated (PumpSwap) | stop -35%, out at +30% | 334 | +15632.7% | -4.7% | 45% | -11.5% | -9205.0% | 441 | +11838.4% |
+| swap+trail25 | already migrated (PumpSwap) | trail 25% from the top, stop -50% | 334 | +15630.2% | -11.3% | 25% | -15.6% | -9216.8% | 441 | +11835.9% |
+| swap+buyers8 | already migrated (PumpSwap) | out when <8 buyers in 60 s, stop -50% | 334 | +11852.2% | -8.5% | 29% | -18.3% | -11843.5% | 441 | +8975.1% |
+| all+hold | every checked coin | hold 55 min | 738 | +7100.0% | -56.0% | 20% | -15.2% | -4218.4% | 961 | +5449.1% |
+| all+K | every checked coin | stop -50%, out at +60% | 738 | +7076.3% | -11.3% | 36% | -3.8% | -4179.2% | 961 | +5434.3% |
+| all+s20t30 | every checked coin | stop -20%, out at +30% | 738 | +7076.3% | -8.8% | 37% | -3.9% | -4179.2% | 961 | +5434.1% |
+| all+s50t100 | every checked coin | stop -50%, out at 2x | 738 | +7076.0% | -23.7% | 31% | -4.1% | -4179.5% | 961 | +5433.6% |
+| all+s35t30 | every checked coin | stop -35%, out at +30% | 738 | +7074.7% | -5.9% | 40% | -5.5% | -4180.8% | 961 | +5433.4% |
+| all+trail25 | every checked coin | trail 25% from the top, stop -50% | 738 | +7073.8% | -15.2% | 24% | -8.7% | -4185.9% | 961 | +5431.4% |
+| all+buyers8 | every checked coin | out when <8 buyers in 60 s, stop -50% | 738 | +5369.0% | -8.4% | 27% | -5.7% | -5363.8% | 961 | +4124.3% |
+| notdump+K | price not down 10%+ in the 15 s before entry | stop -50%, out at +60% | 645 | +1956.5% | -9.2% | 37% | -4.5% | -1954.4% | 842 | +1498.9% |
+| notdump+s20t30 | price not down 10%+ in the 15 s before entry | stop -20%, out at +30% | 645 | +1955.9% | -7.2% | 38% | -5.2% | -1955.1% | 842 | +1497.8% |
+| notdump+s50t100 | price not down 10%+ in the 15 s before entry | stop -50%, out at 2x | 645 | +1955.6% | -20.3% | 31% | -5.5% | -1955.3% | 842 | +1497.6% |
+| notdump+s35t30 | price not down 10%+ in the 15 s before entry | stop -35%, out at +30% | 645 | +1954.5% | -5.4% | 41% | -6.6% | -1956.4% | 842 | +1497.2% |
+| notdump+trail25 | price not down 10%+ in the 15 s before entry | trail 25% from the top, stop -50% | 645 | +1949.3% | -14.7% | 24% | -11.0% | -1961.6% | 842 | +1492.1% |
+| notdump+hold | price not down 10%+ in the 15 s before entry | hold 55 min | 645 | +1947.0% | -55.3% | 20% | -17.1% | -1964.0% | 842 | +1489.3% |
+| m2+s50t100 | M2: 15+ buyers, net SOL in, price not down 10%+ | stop -50%, out at 2x | 52 | +5.6% | -19.4% | 44% | -8.3% | -22.3% | 62 | +3.5% |
+| swapflow+K | PumpSwap + net SOL in | stop -50%, out at +60% | 181 | +4.8% | -4.7% | 46% | -4.2% | -13.1% | 240 | +2.9% |
+| m2+K | M2: 15+ buyers, net SOL in, price not down 10%+ | stop -50%, out at +60% | 52 | +4.5% | -2.2% | 50% | -9.7% | -21.2% | 62 | +9.0% |
+| m2+hold | M2: 15+ buyers, net SOL in, price not down 10%+ | hold 55 min | 52 | +4.2% | -93.7% | 19% | -67.3% | -111.3% | 62 | -3.5% |
+| busy+s50t100 | 15+ different buyers in the 15 s before entry | stop -50%, out at 2x | 242 | +3.9% | -6.6% | 46% | -1.0% | -7.6% | 326 | +2.2% |
+| busy+K | 15+ different buyers in the 15 s before entry | stop -50%, out at +60% | 242 | +3.7% | +18.0% | 56% | +0.3% | -5.4% | 326 | +2.4% |
+| flow+K | net SOL in and 5+ buyers in the 15 s before entry | stop -50%, out at +60% | 217 | +1.5% | -0.3% | 50% | -2.7% | -8.3% | 283 | +1.2% |
+| swapflow+s50t100 | PumpSwap + net SOL in | stop -50%, out at 2x | 181 | +0.7% | -5.7% | 36% | -9.3% | -18.6% | 240 | -0.9% |
+| smart+K | a smart wallet bought in the 15 s before entry | stop -50%, out at +60% | 167 | +0.4% | -2.8% | 48% | -5.2% | -11.3% | 188 | +0.7% |
+| swapflow+s20t30 | PumpSwap + net SOL in | stop -20%, out at +30% | 181 | -0.0% | -4.7% | 44% | -8.6% | -16.6% | 240 | -2.4% |
+| smart+s50t100 | a smart wallet bought in the 15 s before entry | stop -50%, out at 2x | 167 | -0.8% | -33.1% | 40% | -7.4% | -14.7% | 188 | -2.2% |
+| swapflow+s35t30 | PumpSwap + net SOL in | stop -35%, out at +30% | 181 | -1.4% | -3.6% | 48% | -10.0% | -18.2% | 240 | -2.7% |
+| busy+s20t30 | 15+ different buyers in the 15 s before entry | stop -20%, out at +30% | 242 | -1.8% | +9.2% | 55% | -3.2% | -7.2% | 326 | -2.8% |
+| notdump+buyers8 | price not down 10%+ in the 15 s before entry | out when <8 buyers in 60 s, stop -50% | 645 | -2.4% | -7.3% | 28% | -6.8% | -10.1% | 842 | -1.3% |
+| smart+s20t30 | a smart wallet bought in the 15 s before entry | stop -20%, out at +30% | 167 | -2.5% | -0.3% | 50% | -5.8% | -9.7% | 188 | -3.8% |
+| flow+buyers8 | net SOL in and 5+ buyers in the 15 s before entry | out when <8 buyers in 60 s, stop -50% | 217 | -2.7% | -11.1% | 39% | -8.5% | -14.7% | 283 | +0.9% |
+| busy+s35t30 | 15+ different buyers in the 15 s before entry | stop -35%, out at +30% | 242 | -3.1% | +16.2% | 60% | -4.6% | -8.9% | 326 | -2.7% |
+| m2+s20t30 | M2: 15+ buyers, net SOL in, price not down 10%+ | stop -20%, out at +30% | 52 | -3.1% | +0.4% | 52% | -5.7% | -12.4% | 62 | +0.1% |
+| m2+s35t30 | M2: 15+ buyers, net SOL in, price not down 10%+ | stop -35%, out at +30% | 52 | -3.5% | +9.6% | 60% | -6.5% | -14.1% | 62 | +0.1% |
+| flow+s20t30 | net SOL in and 5+ buyers in the 15 s before entry | stop -20%, out at +30% | 217 | -3.9% | -3.1% | 48% | -5.7% | -9.3% | 283 | -4.0% |
+| smart+s35t30 | a smart wallet bought in the 15 s before entry | stop -35%, out at +30% | 167 | -4.1% | +8.0% | 54% | -7.4% | -11.8% | 188 | -4.0% |
+| flow+s50t100 | net SOL in and 5+ buyers in the 15 s before entry | stop -50%, out at 2x | 217 | -4.3% | -22.6% | 40% | -8.5% | -15.6% | 283 | -4.4% |
+| smart+buyers8 | a smart wallet bought in the 15 s before entry | out when <8 buyers in 60 s, stop -50% | 167 | -4.5% | -13.2% | 40% | -11.7% | -17.6% | 188 | -6.5% |
+| busy+buyers8 | 15+ different buyers in the 15 s before entry | out when <8 buyers in 60 s, stop -50% | 242 | -5.0% | -23.0% | 39% | -13.7% | -20.3% | 326 | -4.5% |
+| m2+trail25 | M2: 15+ buyers, net SOL in, price not down 10%+ | trail 25% from the top, stop -50% | 52 | -5.1% | -13.1% | 27% | -18.8% | -25.3% | 62 | -3.5% |
+| flow+s35t30 | net SOL in and 5+ buyers in the 15 s before entry | stop -35%, out at +30% | 217 | -5.3% | +5.1% | 54% | -7.1% | -11.3% | 283 | -4.8% |
+| smart+hold | a smart wallet bought in the 15 s before entry | hold 55 min | 167 | -7.5% | -73.9% | 25% | -31.4% | -47.2% | 188 | -8.7% |
+| flow+trail25 | net SOL in and 5+ buyers in the 15 s before entry | trail 25% from the top, stop -50% | 217 | -9.7% | -13.1% | 27% | -15.1% | -19.4% | 283 | -9.6% |
+| smart+trail25 | a smart wallet bought in the 15 s before entry | trail 25% from the top, stop -50% | 167 | -9.9% | -13.9% | 31% | -15.3% | -20.0% | 188 | -10.8% |
+| m2+buyers8 | M2: 15+ buyers, net SOL in, price not down 10%+ | out when <8 buyers in 60 s, stop -50% | 52 | -10.1% | -35.7% | 36% | -31.3% | -39.4% | 62 | -9.1% |
+| busy+hold | 15+ different buyers in the 15 s before entry | hold 55 min | 242 | -10.6% | -94.5% | 26% | -30.1% | -41.9% | 326 | -16.0% |
+| busy+trail25 | 15+ different buyers in the 15 s before entry | trail 25% from the top, stop -50% | 242 | -12.3% | -11.3% | 32% | -16.2% | -20.7% | 326 | -10.5% |
+| swapflow+buyers8 | PumpSwap + net SOL in | out when <8 buyers in 60 s, stop -50% | 181 | -13.7% | -7.1% | 32% | -19.2% | -24.4% | 240 | -11.2% |
+| swapflow+trail25 | PumpSwap + net SOL in | trail 25% from the top, stop -50% | 181 | -15.0% | -7.2% | 24% | -18.2% | -23.2% | 240 | -13.9% |
+| flow+hold | net SOL in and 5+ buyers in the 15 s before entry | hold 55 min | 217 | -16.0% | -79.2% | 22% | -35.3% | -48.0% | 283 | -9.8% |
+| swapflow+hold | PumpSwap + net SOL in | hold 55 min | 181 | -21.3% | -88.3% | 22% | -35.2% | -45.1% | 240 | -14.6% |
 
 ## Brand-new launches (bought 60 s after birth)
 
 | Rule | Entry | Forward n | Mean | Median | Wins | All-time n | All-time mean |
 |---|---|---|---|---|---|---|---|
-| nb_all | every launch, buy at 60 s | 23719 | -8.8% | -5.0% | 3% | 27600 | -8.8% |
-| nb_1_15 | launch with 1-15 SOL in the curve at 60 s | 3596 | -18.0% | -18.1% | 7% | 4144 | -18.0% |
-| nb_15_85 | launch with 15-85 SOL in the curve at 60 s (big early buys) | 1258 | -33.4% | -59.5% | 21% | 1562 | -31.1% |
+| nb_all | every launch, buy at 60 s | 26502 | -8.7% | -5.0% | 3% | 30383 | -8.7% |
+| nb_1_15 | launch with 1-15 SOL in the curve at 60 s | 3894 | -18.0% | -17.9% | 7% | 4442 | -18.0% |
+| nb_15_85 | launch with 15-85 SOL in the curve at 60 s (big early buys) | 1387 | -32.6% | -58.9% | 22% | 1691 | -30.6% |
 
 ## Reality check: paper M2 vs the lab
 
-34 paper M2 trades on coins the lab also scored, same entry (within 30 s): paper got +1.8% per trade, the lab's K simulation +1.2%. The lab is too rosy if its number is much higher. Below: the paper trades' real results, split by the lab's entry filters.
+46 paper M2 trades on coins the lab also scored, same entry (within 30 s): paper got -9.1% per trade, the lab's K simulation -8.4%. The lab is too rosy if its number is much higher. Below: the paper trades' real results, split by the lab's entry filters.
 
 | Filter | Paper trades | Mean | Median | Wins |
 |---|---|---|---|---|
-| all | 34 | +1.8% | +53.3% | 53% |
-| flow | 30 | +3.0% | +54.8% | 53% |
-| busy | 34 | +1.8% | +53.3% | 53% |
-| swap | 27 | +8.3% | +56.3% | 59% |
-| swapflow | 24 | +12.7% | +56.3% | 62% |
-| notdump | 33 | +0.3% | +53.3% | 52% |
-| m2 | 30 | +3.0% | +54.8% | 53% |
-| smart | 16 | -10.0% | -52.8% | 44% |
+| all | 46 | -9.1% | -53.1% | 44% |
+| flow | 42 | -9.3% | -53.1% | 43% |
+| busy | 46 | -9.1% | -53.1% | 44% |
+| swap | 35 | -1.0% | +56.2% | 51% |
+| swapflow | 32 | +1.5% | +56.2% | 53% |
+| notdump | 45 | -10.5% | -53.3% | 42% |
+| m2 | 42 | -9.3% | -53.1% | 43% |
+| smart | 21 | -21.8% | -53.6% | 33% |
 
 Made by lab.py (.github/workflows/lab.yml, every 2 hours).
