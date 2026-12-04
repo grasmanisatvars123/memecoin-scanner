@@ -1,39 +1,31 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-04 01:10 UTC · from 43 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-04 01:48 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **quantum** | QBIT, QLESS, Schrodinger, qOMPUTE |
-| **reserve** | ACR, USPR |
-| **crypto** | ACR |
-| **american** | ACR |
+| **black** | BetOnBlak, WOLF |
 | **usff** | USFF |
-| **united** | USPR |
-| **power** | USPR |
-| **uspr** | USPR |
-| **states** | USPR |
 | **claudia** | CLAUDIA |
 | **ansem** | ANSEM |
 | **cate** | CATE |
-| **mihao** | mihao |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| ACR | American Crypto Reserve | $4527.04M |
-| USFF | USFF | $143.25M |
-| CATE | CATE | $18.77M |
-| ANSEM | ANSEM | $17.46M |
-| USPR | United States Power Reserve | $15.40M |
-| CLAUDIA | CLAUDIA | $9.85M |
-| JOB | JOB | $6.95M |
-| mihao | mihao | $3.52M |
-| QI | QI | $1.81M |
-| qOMPUTE | Quantum Compute | $857.2k |
-| FIONA | FIONA | $514.1k |
-| PQC | PQC | $490.5k |
-| Schrodinger | Quantum Cat | $319.1k |
-| OPCAT | OPCAT | $311.8k |
-| Mmmmmmm | Mr. Mmmmmmm | $268.6k |
+| USFF | USFF | $142.58M |
+| CATE | CATE | $18.32M |
+| ANSEM | ANSEM | $17.62M |
+| CLAUDIA | CLAUDIA | $9.61M |
+| JOB | JOB | $6.35M |
+| QI | QI | $1.60M |
+| FIONA | FIONA | $496.1k |
+| PQC | PQC | $477.4k |
+| Jordglob | Jordglob | $227.9k |
+| OPCAT | OPCAT | $187.8k |
+| GROKTIMUS | Groktimus | $156.8k |
+| Jellykit | Jellykit | $141.6k |
+| STENKS | STENKS | $134.3k |
+| BetOnBlak | BetOnBlack | $132.9k |
+| Schrodinger | Quantum Cat | $109.6k |
