@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 06:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 06:33 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 78.63** (1.212 SOL) | 64 | 29/64 = 45% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 74.36** (1.146 SOL) | 66 | 29/66 = 44% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,10 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 06:21 | [FIGHT](https://trade.padre.gg/trade/solana/H7Xgo6TZjX8nnE3smRecidZ6aCJmpMrDR1ykVDeLpump) | LIVE +15s | failed: dev holds 11.2%; a holder has 14.0%; top 10 hold 3 | $25.8k | – | open |
 | 05:52 | [ACR](https://trade.padre.gg/trade/solana/rPH7j4AvsaxUFWW7t5z1r9SCzBE8X1ZmWMcb2qipump) | LIVE +15s | failed: dev holds 99.3%; only 54 holders | $26.77M | – | open |
+| 06:19 | [KAKA](https://trade.padre.gg/trade/solana/14Sipi6YUKmEjAbfKAZCaAVUEjifGehwyp4pSLpPpump) | LIVE +15s | failed: 5 top wallets first used in the same 10 min (walle | $24.7k | 06:26 stop @ $12.0k | -54% (-0.0326 SOL) |
+| 06:23 | [Warren](https://trade.padre.gg/trade/solana/3ZghsX91pfyuF8S8Z2k1Tn7q2VS1VG3EDZTW9z7Dpump) | LIVE +15s | failed: a holder has 19.9%; top 10 hold 38% | $26.2k | 06:28:50 stop (live) @ $12.3k | -54% (-0.0329 SOL) |
 | 05:57 | [WOULDN'T](https://trade.padre.gg/trade/solana/HN1Tfm6Czvgfj1s5zEDyNtAuTFuFSQuxdRCDxC2Kpump) | LIVE +15s | failed: 7 insider-network wallets | $19.0k | 06:00:15 stop (live) @ $9.1k | -54% (-0.0339 SOL) |
 | 05:52 | [psyop](https://trade.padre.gg/trade/solana/CD1sZakVyYNzcSVL8V9nGAsnxb5Y9bu2bqzdofTnJ4FM) | LIVE +15s | ok | $13.9k | 05:55:37 gap through stop (live) @ $5.7k | -61% (-0.0401 SOL) |
 | 05:52 | [QW](https://trade.padre.gg/trade/solana/6q3KFP4uFuFxHppjyyrqmEsbJ1BSJ8cyVfA69SJnpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $27.2k | 05:53:56 stop (live) @ $13.1k | -53% (-0.0351 SOL) |
@@ -102,13 +105,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- GM (final stretch, deep checks failed) – not checked yet
-- ONE (final stretch, deep checks failed) – not checked yet
-- KEYNU (final stretch, deep checks failed) – not checked yet
-- GTA 6 (migrated, deep checks failed) – not checked yet
-- Ballsack (final stretch, deep checks failed) – not checked yet
-- DOOMINU (migrated, deep checks failed) – not checked yet
-- ZAM (final stretch, deep checks failed) – not checked yet
 - qPUMP (final stretch, deep checks failed) – not checked yet
 - Codes (final stretch, deep checks failed) – not checked yet
 - BUFFETT (migrated, deep checks failed) – not checked yet
@@ -146,3 +142,18 @@ Lessons: none yet
 - WOULDN'T (final stretch, deep checks failed) – not checked yet
 - PeFloor (migrated, deep checks failed) – not checked yet
 - NEVER (final stretch, deep checks failed) – not checked yet
+- Samsung (migrated, deep checks failed) – not checked yet
+- ELF (final stretch, deep checks failed) – not checked yet
+- ATX (migrated, deep checks failed) – not checked yet
+- PQP (final stretch, deep checks failed) – not checked yet
+- MOOCHASU (final stretch, deep checks failed) – not checked yet
+- MONK (final stretch, deep checks failed) – not checked yet
+- PUNDPAD (final stretch, deep checks ok) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
+- KAKA (final stretch, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- notch (final stretch, deep checks failed) – not checked yet
+- Warren (migrated, deep checks failed) – not checked yet
+- BI (final stretch, deep checks failed) – not checked yet
+- Rockstar (final stretch, deep checks failed) – not checked yet
+- KROOBERT (final stretch, deep checks failed) – not checked yet
