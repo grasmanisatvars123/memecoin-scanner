@@ -1,22 +1,23 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-04 03:12 UTC · from 33 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-04 03:41 UTC · from 39 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **united** | USPR |
-| **states** | USPR |
+| **reserve** | AMOR, USPR |
 | **power** | USPR |
-| **reserve** | USPR |
+| **states** | USPR |
+| **united** | USPR |
 | **uspr** | USPR |
-| **fund** | NOAF |
-| **noaf** | NOAF |
-| **asset** | NOAF |
 | **national** | NOAF |
+| **noaf** | NOAF |
+| **fund** | NOAF |
+| **asset** | NOAF |
 | **jordglob** | Jordglob |
+| **american** | AMOR |
+| **amor** | AMOR |
 | **claudia** | CLAUDIA |
 | **ansem** | ANSEM |
-| **cate** | CATE |
 | **qepe** | QEPE |
 | **accelerationism** |  |
 | **quantum** |  |
@@ -26,18 +27,18 @@ Updated 2026-12-04 03:12 UTC · from 33 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| NOAF | National Oil Asset Fund | $99.27M |
-| USPR | United States Power Reserve | $36.91M |
+| NOAF | National Oil Asset Fund | $99.26M |
+| USPR | United States Power Reserve | $36.74M |
 | q/acc | Quantum Accelerationism | $35.89M |
-| CATE | CATE | $17.86M |
-| ANSEM | ANSEM | $17.70M |
-| CLAUDIA | CLAUDIA | $9.34M |
-| JOB | JOB | $6.13M |
-| Jordglob | Jordglob | $5.17M |
-| QI | Quantum Intelligence | $2.81M |
-| QEPE | QEPE | $2.54M |
-| QI | QI | $1.61M |
-| FIONA | FIONA | $426.0k |
-| PQC | PQC | $414.3k |
-| Jordglob | Jordglob | $331.9k |
-| ZCOIN | ZeroCoin | $328.4k |
+| ANSEM | ANSEM | $17.93M |
+| AMOR | American Oil Reserve | $16.34M |
+| CLAUDIA | CLAUDIA | $9.43M |
+| Jordglob | Jordglob | $6.06M |
+| JOB | JOB | $5.84M |
+| QEPE | QEPE | $2.51M |
+| QI | Quantum Intelligence | $2.17M |
+| QI | QI | $1.59M |
+| PQC | PQC | $434.8k |
+| FIONA | FIONA | $423.8k |
+| MOOSUZY | Moo Suzy | $244.5k |
+| Jellykit | Jellykit | $148.6k |
