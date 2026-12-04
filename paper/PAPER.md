@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 20:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 20:49 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 59.99** (0.924 SOL) | 137 | 62/137 = 45% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 56.76** (0.875 SOL) | 139 | 62/139 = 45% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 20:44 | [luticoin](https://trade.padre.gg/trade/solana/9F3cYEdZSw3BeNerZafSsDoqBoefRg5QTAPos2vjpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $21.1k | 20:47:15 stop (live) @ $9.7k | -55% (-0.0249 SOL) |
+| 20:42 | [Luti](https://trade.padre.gg/trade/solana/BmHtq33EkhjvKyQfr32nqoWMbFRKaX79kKnSmBjGvG2o) | LIVE +15s | failed: 6 insider-network wallets | $17.3k | 20:43:35 stop (live) @ $8.4k | -54% (-0.0249 SOL) |
 | 20:15 | [CHAIR](https://trade.padre.gg/trade/solana/GDKgbwK174pF8qitMJ7LwuDU1qzu6Rm1eeiE7CWQpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $83.2k | 20:16:30 target +60% (live) @ $133.1k | +56% (+0.0260 SOL) |
 | 20:03 | [QFUD](https://trade.padre.gg/trade/solana/DjoK4ehbubiQNpTkVtDzCuPg6hM6r5R3qk2SHBZYpump) | LIVE +15s | failed: a holder has 7.2%; top 10 hold 51% | $21.2k | 20:15:27 stop (live) @ $10.3k | -53% (-0.0258 SOL) |
 | 19:52 | [CATE](https://trade.padre.gg/trade/solana/3qmw4hME4a3GwKZGLGbfWsc1Gd5WVoxNkNv7v2Ctpump) | LIVE +15s | failed: dev holds 11.2%; a holder has 18.0%; top 10 hold 3 | $25.5k | 20:12:06 gap through stop (live) @ $0.1k | -100% (-0.0516 SOL) |
@@ -174,29 +176,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CALLINU (final stretch, deep checks failed) – not checked yet
-- QI (migrated, deep checks failed) – not checked yet
-- JEWISH (final stretch, deep checks failed) – not checked yet
-- GOY (final stretch, deep checks failed) – not checked yet
-- JESUS (migrated, deep checks failed) – not checked yet
-- Merchant (final stretch, deep checks failed) – not checked yet
-- Jesusinu (migrated, deep checks failed) – not checked yet
-- VIDA (migrated, deep checks failed) – not checked yet
-- Jesus (final stretch, deep checks failed) – not checked yet
-- IFO (final stretch, deep checks failed) – not checked yet
-- HANUKKOIN (final stretch, deep checks failed) – not checked yet
-- YOGO (final stretch, deep checks failed) – not checked yet
-- pls (final stretch, deep checks failed) – not checked yet
-- Warren (migrated, deep checks failed) – not checked yet
-- allot (final stretch, deep checks failed) – not checked yet
-- JEW (final stretch, deep checks ok) – not checked yet
-- AFK (final stretch, deep checks failed) – not checked yet
-- QRL (migrated, deep checks failed) – not checked yet
-- MRDN (final stretch, deep checks failed) – not checked yet
-- ruxytrace (final stretch, deep checks failed) – not checked yet
-- HI (final stretch, deep checks failed) – not checked yet
-- B0W (final stretch, deep checks failed) – not checked yet
-- HI (final stretch, deep checks failed) – not checked yet
 - HN (final stretch, deep checks ok) – not checked yet
 - Pois (migrated, deep checks failed) – not checked yet
 - MRDN (final stretch, deep checks failed) – not checked yet
@@ -247,3 +226,17 @@ Lessons: none yet
 - LENT (final stretch, deep checks failed) – not checked yet
 - KERNEL (final stretch, deep checks failed) – not checked yet
 - CHAD (final stretch, deep checks failed) – not checked yet
+- ZRC (migrated, deep checks failed) – not checked yet
+- WORTHLESS (final stretch, deep checks failed) – not checked yet
+- SQLANA (final stretch, deep checks failed) – not checked yet
+- QFUD (migrated, deep checks failed) – not checked yet
+- fear (final stretch, deep checks failed) – not checked yet
+- Unemployed (final stretch, deep checks failed) – not checked yet
+- FI (final stretch, deep checks failed) – not checked yet
+- rope (final stretch, deep checks failed) – not checked yet
+- Luti (final stretch, deep checks failed) – not checked yet
+- luticoin (migrated, deep checks failed) – not checked yet
+- WALL (migrated, deep checks failed) – not checked yet
+- ZERO (final stretch, deep checks failed) – not checked yet
+- never (final stretch, deep checks failed) – not checked yet
+- QIF (final stretch, deep checks failed) – not checked yet
