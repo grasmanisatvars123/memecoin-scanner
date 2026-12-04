@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 14:09 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 14:38 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 87.28** (1.345 SOL) | 96 | 47/96 = 49% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 84.98** (1.309 SOL) | 97 | 47/97 = 48% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 14:22 | [Jesus](https://trade.padre.gg/trade/solana/DCVewg5k2np9mcgHqk9uCpQtH4D35nhgjYBzoaCnpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $30.8k | 14:24:29 stop (live) @ $14.9k | -53% (-0.0355 SOL) |
 | 13:54 | [Cutebob](https://trade.padre.gg/trade/solana/J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; a  | $50.2k | 14:02:35 target +60% (live) @ $80.4k | +56% (+0.0368 SOL) |
 | 13:34 | [Blindbench](https://trade.padre.gg/trade/solana/4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $23.2k | 13:45:54 stop (live) @ $10.9k | -54% (-0.0345 SOL) |
 | 13:34 | [MRV](https://trade.padre.gg/trade/solana/8Uj5AbimqmE5HxYamj5QyBJ3JtjiPEefeQVNKff1pump) | LIVE +15s | failed: dev holds 11.2%; a holder has 14.0%; top 10 hold 4 | $25.2k | 13:46 target +60% @ $40.4k | +56% (+0.0358 SOL) |
@@ -133,14 +134,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Pois (migrated, deep checks failed) – not checked yet
-- OPSEC (final stretch, deep checks ok) – not checked yet
-- G0TF (migrated, deep checks failed) – not checked yet
-- FULCRUM (final stretch, deep checks failed) – not checked yet
-- Suzy (final stretch, deep checks failed) – not checked yet
-- dickdog (final stretch, deep checks failed) – not checked yet
-- MetaMask (migrated, deep checks failed) – not checked yet
-- JEW (final stretch, deep checks failed) – not checked yet
 - Suzy (final stretch, deep checks failed) – not checked yet
 - Bloxpair (final stretch, deep checks failed) – not checked yet
 - dog (final stretch, deep checks failed) – not checked yet
@@ -173,3 +166,18 @@ Lessons: none yet
 - Quantum (final stretch, deep checks failed) – not checked yet
 - Anthropic (migrated, deep checks failed) – not checked yet
 - Pois (migrated, deep checks failed) – not checked yet
+- AI (migrated, deep checks failed) – not checked yet
+- Tiaotiao (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks ok) – not checked yet
+- WBTC (final stretch, deep checks failed) – not checked yet
+- QRC (final stretch, deep checks ok) – not checked yet
+- SIDAURA (final stretch, deep checks failed) – not checked yet
+- Warren (migrated, deep checks failed) – not checked yet
+- Jesus (migrated, deep checks failed) – not checked yet
+- DOF (migrated, deep checks failed) – not checked yet
+- TikTok US (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- Sushi (final stretch, deep checks failed) – not checked yet
+- Lift (final stretch, deep checks failed) – not checked yet
+- Seg (migrated, deep checks failed) – not checked yet
+- PVE (final stretch, deep checks ok) – not checked yet
