@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 23:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 23:43 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 59.66** (0.919 SOL) | 145 | 66/145 = 46% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 61.23** (0.943 SOL) | 146 | 67/146 = 46% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 23:42 | [SHKRELI](https://trade.padre.gg/trade/solana/9Ggvcfk1WU4AssWB3C2HVJAxrZP36iK7NbTyW29Vpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $25.4k | – | open |
+| 23:21 | [Jesus](https://trade.padre.gg/trade/solana/5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump) | LIVE +15s | failed: 7 insider-network wallets | $19.5k | 23:23 target +60% @ $31.3k | +53% (+0.0245 SOL) |
 | 22:43 | [Hero](https://trade.padre.gg/trade/solana/EpzYpVXRoY7kiicohMb8uoVSGQrq91Ggnmxy6ZYXpump) | LIVE +15s | failed: 10 wallets bought in the launch block (bundle) | $8.4k | 22:48:22 gap through stop (live) @ $3.6k | -60% (-0.0283 SOL) |
 | 22:23 | [Jeff](https://trade.padre.gg/trade/solana/9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump) | LIVE +15s | ok | $19.5k | 22:28 target +60% @ $31.3k | +53% (+0.0246 SOL) |
 | 21:34 | [FLOG](https://trade.padre.gg/trade/solana/Bmo9dZ9Jm28MWUnACAEap6Hjo5VxfUKjCCmb4PiLpump) | LIVE +15s | failed: 4 top wallets first used in the same 10 min (walle | $10.2k | 21:40:25 stop (live) @ $4.7k | -56% (-0.0267 SOL) |
@@ -182,22 +184,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- qCAT (migrated, deep checks failed) – not checked yet
-- qBTC (final stretch, deep checks failed) – not checked yet
-- SRC (final stretch, deep checks failed) – not checked yet
-- BLOCK (final stretch, deep checks failed) – not checked yet
-- psa10 (final stretch, deep checks failed) – not checked yet
-- Q/ACC (final stretch, deep checks failed) – not checked yet
-- P2Q (final stretch, deep checks failed) – not checked yet
-- Tardigrade (final stretch, deep checks failed) – not checked yet
-- mutthew (migrated, deep checks failed) – not checked yet
-- CARD (final stretch, deep checks failed) – not checked yet
-- MQIM (final stretch, deep checks failed) – not checked yet
-- FIFI (final stretch, deep checks failed) – not checked yet
-- SRC (final stretch, deep checks failed) – not checked yet
-- PDOG (final stretch, deep checks failed) – not checked yet
-- PVE (final stretch, deep checks failed) – not checked yet
-- FIFI (final stretch, deep checks failed) – not checked yet
 - QUANTUMGUY (final stretch, deep checks failed) – not checked yet
 - JEWPPETS (final stretch, deep checks failed) – not checked yet
 - SUPER (final stretch, deep checks failed) – not checked yet
@@ -233,3 +219,20 @@ Lessons: none yet
 - USDC (final stretch, deep checks failed) – not checked yet
 - mykola (final stretch, deep checks failed) – not checked yet
 - KMS (final stretch, deep checks failed) – not checked yet
+- P=BQP (migrated, deep checks failed) – not checked yet
+- Jesus (final stretch, deep checks failed) – not checked yet
+- MrBeast (migrated, deep checks failed) – not checked yet
+- SOL (final stretch, deep checks failed) – not checked yet
+-  $PUFFS (final stretch, deep checks failed) – not checked yet
+- LAND (final stretch, deep checks failed) – not checked yet
+- PEGCOIN (final stretch, deep checks failed) – not checked yet
+- BFC (final stretch, deep checks failed) – not checked yet
+- FEAR (final stretch, deep checks failed) – not checked yet
+- APE (final stretch, deep checks failed) – not checked yet
+- ANANTA (final stretch, deep checks failed) – not checked yet
+- PEGCOIN (final stretch, deep checks failed) – not checked yet
+- peg (migrated, deep checks failed) – not checked yet
+- ILY (migrated, deep checks failed) – not checked yet
+- table (final stretch, deep checks failed) – not checked yet
+- SOLANGEL (final stretch, deep checks failed) – not checked yet
+- SHKRELI (migrated, deep checks failed) – not checked yet
