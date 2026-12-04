@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 18:55 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 19:23 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 67.49** (1.040 SOL) | 126 | 58/126 = 46% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 65.71** (1.012 SOL) | 127 | 58/127 = 46% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 18:54 | [QI](https://trade.padre.gg/trade/solana/3RTTVUZkFrJXX6qFkNW1LVhEGD8SYVKq6eXDjHMwpump) | LIVE +15s | failed: a holder has 18.7%; top 10 hold 39% | $25.3k | – | open |
+| 19:21 | [Pois](https://trade.padre.gg/trade/solana/8McZfsDDy4Ahg9pqRzdTHwLAF68cesRxkd13nP74pump) | LIVE +15s | failed: dev holds 11.2%; a holder has 18.3%; top 10 hold 3 | $24.4k | – | open |
+| 18:54 | [QI](https://trade.padre.gg/trade/solana/3RTTVUZkFrJXX6qFkNW1LVhEGD8SYVKq6eXDjHMwpump) | LIVE +15s | failed: a holder has 18.7%; top 10 hold 39% | $25.3k | 19:05:20 stop (live) @ $12.3k | -53% (-0.0275 SOL) |
 | 18:43 | [Jesus](https://trade.padre.gg/trade/solana/55cdEQXwmDwzon5K8GYb6AAtiX4pDUXcYrUBG9p3pump) | LIVE +15s | failed: already dumped 57% from its high in the last 15 mi | $16.5k | 18:50:23 stop (live) @ $7.8k | -55% (-0.0304 SOL) |
 | 18:47 | [JESUSINU](https://trade.padre.gg/trade/solana/EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $361.2k | 18:46:43 stop (live) @ $168.1k | -55% (-0.0301 SOL) |
 | 18:38 | [juhn](https://trade.padre.gg/trade/solana/FHtqz7Djr9cedN6syyU5SgXoNMizT5rCjCA9Lh2Xpump) | LIVE +15s | failed: a holder has 7.0%; top 10 hold 38% | $25.4k | 18:38:43 gap through stop (live) @ $10.9k | -58% (-0.0331 SOL) |
@@ -164,25 +165,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Falcon (final stretch, deep checks failed) – not checked yet
-- PVE (migrated, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- FALCON (final stretch, deep checks failed) – not checked yet
-- PVE (final stretch, deep checks failed) – not checked yet
-- Tesla (migrated, deep checks failed) – not checked yet
-- taxcat (final stretch, deep checks ok) – not checked yet
-- FALCON (migrated, deep checks failed) – not checked yet
-- Dmas (final stretch, deep checks failed) – not checked yet
-- Satoshi (final stretch, deep checks failed) – not checked yet
-- DAMIEN (migrated, deep checks failed) – not checked yet
-- POCAT (migrated, deep checks failed) – not checked yet
-- BUY (migrated, deep checks failed) – not checked yet
-- PHIL (migrated, deep checks failed) – not checked yet
-- BUFFVAULT (migrated, deep checks failed) – not checked yet
-- Bobina (migrated, deep checks failed) – not checked yet
-- Hope (final stretch, deep checks failed) – not checked yet
-- uinhim (final stretch, deep checks failed) – not checked yet
-- FALCON (final stretch, deep checks failed) – not checked yet
 - ACR (migrated, deep checks failed) – not checked yet
 - chartup (final stretch, deep checks failed) – not checked yet
 - POINTLESS (migrated, deep checks failed) – not checked yet
@@ -223,3 +205,24 @@ Lessons: none yet
 - JEWISH (final stretch, deep checks failed) – not checked yet
 - GOY (final stretch, deep checks failed) – not checked yet
 - JESUS (migrated, deep checks failed) – not checked yet
+- Merchant (final stretch, deep checks failed) – not checked yet
+- Jesusinu (migrated, deep checks failed) – not checked yet
+- VIDA (migrated, deep checks failed) – not checked yet
+- Jesus (final stretch, deep checks failed) – not checked yet
+- IFO (final stretch, deep checks failed) – not checked yet
+- HANUKKOIN (final stretch, deep checks failed) – not checked yet
+- YOGO (final stretch, deep checks failed) – not checked yet
+- pls (final stretch, deep checks failed) – not checked yet
+- Warren (migrated, deep checks failed) – not checked yet
+- allot (final stretch, deep checks failed) – not checked yet
+- JEW (final stretch, deep checks ok) – not checked yet
+- AFK (final stretch, deep checks failed) – not checked yet
+- QRL (migrated, deep checks failed) – not checked yet
+- MRDN (final stretch, deep checks failed) – not checked yet
+- ruxytrace (final stretch, deep checks failed) – not checked yet
+- HI (final stretch, deep checks failed) – not checked yet
+- B0W (final stretch, deep checks failed) – not checked yet
+- HI (final stretch, deep checks failed) – not checked yet
+- HN (final stretch, deep checks ok) – not checked yet
+- Pois (migrated, deep checks failed) – not checked yet
+- MRDN (final stretch, deep checks failed) – not checked yet
