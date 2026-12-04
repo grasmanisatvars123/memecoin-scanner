@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 04:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 04:38 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 81.40** (1.254 SOL) | 53 | 24/53 = 45% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 76.96** (1.186 SOL) | 55 | 24/55 = 44% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 04:33 | [Haru](https://trade.padre.gg/trade/solana/3mBp6xfpGS3Qrmnh31de435p3H9bMjXmor13kjk1pump) | LIVE +15s | failed: bundle/first-buyer wallets still hold 8% (Terminal | $11.3k | 04:35:28 stop (live) @ $5.5k | -54% (-0.0328 SOL) |
+| 04:18 | [GTAVI](https://trade.padre.gg/trade/solana/GmGugrhs84pNw5Y5uEhMSWTudT8qZV9W577q1sghpump) | LIVE +15s | failed: a holder has 9.6%; top 10 hold 42% | $30.5k | 04:22:11 gap through stop (live) @ $13.5k | -57% (-0.0356 SOL) |
 | 03:59 | [PYGME](https://trade.padre.gg/trade/solana/43nNqPpwqbgoiHpsCwg71KneX83Xq4o1Yh4gYFpBpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $34.5k | 04:02:20 target +60% (live) @ $55.2k | +56% (+0.0344 SOL) |
 | 03:46 | [SATOSHI](https://trade.padre.gg/trade/solana/pF9jhLHXmjUoxAtER5sAJHgdCgx9aa4Vhisg8Zipump) | LIVE +15s | ok | $15.2k | 03:50:13 stop (live) @ $7.4k | -54% (-0.0347 SOL) |
 | 03:47 | [Emmy](https://trade.padre.gg/trade/solana/4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $387.3k | 03:47:55 gap through stop (live) @ $163.7k | -59% (-0.0381 SOL) |
@@ -90,25 +92,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- QUBITS (migrated, deep checks failed) – not checked yet
-- SLOPCOIN (migrated, deep checks failed) – not checked yet
-- PINK (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- Warren (migrated, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- VIRUS (final stretch, deep checks failed) – not checked yet
-- jinglecat (final stretch, deep checks failed) – not checked yet
-- BOB (final stretch, deep checks ok) – not checked yet
-- PJ.2.1 (migrated, deep checks failed) – not checked yet
-- BOB (final stretch, deep checks failed) – not checked yet
-- Suzy (final stretch, deep checks failed) – not checked yet
-- Warren (migrated, deep checks failed) – not checked yet
-- AMOR (migrated, deep checks failed) – not checked yet
-- MOOSUZY (final stretch, deep checks failed) – not checked yet
-- BC (final stretch, deep checks failed) – not checked yet
-- SUZY (final stretch, deep checks failed) – not checked yet
-- MOOCHASHU (final stretch, deep checks failed) – not checked yet
-- SUZY (final stretch, deep checks failed) – not checked yet
 - CJ (final stretch, deep checks failed) – not checked yet
 - MOOSUZY (final stretch, deep checks ok) – not checked yet
 - SafeForNow (final stretch, deep checks failed) – not checked yet
@@ -145,3 +128,17 @@ Lessons: none yet
 - Uniframe (final stretch, deep checks failed) – not checked yet
 - ZP (migrated, deep checks failed) – not checked yet
 - BACKQ (final stretch, deep checks failed) – not checked yet
+- VAULT (final stretch, deep checks failed) – not checked yet
+- Darla (migrated, deep checks failed) – not checked yet
+- GTAVI (migrated, deep checks failed) – not checked yet
+- VAULT (final stretch, deep checks failed) – not checked yet
+- FORGE (final stretch, deep checks failed) – not checked yet
+- Cyberdiner (final stretch, deep checks failed) – not checked yet
+- VAEL (final stretch, deep checks failed) – not checked yet
+- ELON (final stretch, deep checks failed) – not checked yet
+- 2FA (final stretch, deep checks failed) – not checked yet
+- MERIDIAN (final stretch, deep checks failed) – not checked yet
+- MALDJAK (migrated, deep checks failed) – not checked yet
+- Haru (final stretch, deep checks failed) – not checked yet
+- GM (final stretch, deep checks failed) – not checked yet
+- ONE (final stretch, deep checks failed) – not checked yet

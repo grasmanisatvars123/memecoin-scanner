@@ -1,42 +1,39 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-04 04:10 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-04 04:38 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **noaf** | NOAF |
-| **asset** | NOAF |
-| **fund** | NOAF |
-| **national** | NOAF |
-| **quantum** | Emmy |
 | **jordglob** | Jordglob |
+| **quantum** | Emmy |
 | **american** | AMOR |
-| **amor** | AMOR |
 | **reserve** | AMOR |
-| **project** | VIDA |
+| **amor** | AMOR |
 | **vida** | VIDA |
+| **project** | VIDA |
+| **quantumdog** | Emmy |
+| **emmy** | Emmy |
 | **claudia** | CLAUDIA |
-| **ansem** | ANSEM |
 | **qepe** | QEPE |
-| **accelerationism** |  |
+| **ansem** | ANSEM |
 | **intelligence** |  |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| NOAF | National Oil Asset Fund | $99.26M |
-| q/acc | Quantum Accelerationism | $35.89M |
-| ANSEM | ANSEM | $17.75M |
+| ANSEM | ANSEM | $17.40M |
 | AMOR | American Oil Reserve | $16.54M |
-| CLAUDIA | CLAUDIA | $9.40M |
-| Jordglob | Jordglob | $7.00M |
-| JOB | JOB | $5.86M |
-| VIDA | PROJECT VIDA🔥 | $4.63M |
-| QEPE | QEPE | $2.66M |
-| QI | Quantum Intelligence | $2.03M |
-| QI | QI | $1.39M |
-| PQC | PQC | $424.6k |
-| FIONA | FIONA | $423.2k |
-| Jordglob | Jordglob | $296.0k |
-| Bob | Bob | $249.1k |
+| CLAUDIA | CLAUDIA | $9.41M |
+| Jordglob | Jordglob | $7.69M |
+| JOB | JOB | $5.64M |
+| VIDA | PROJECT VIDA🔥 | $4.55M |
+| QEPE | QEPE | $2.53M |
+| QI | Quantum Intelligence | $2.22M |
+| Emmy | Emmy the QuantumDog | $1.85M |
+| QI | QI | $1.38M |
+| FIONA | FIONA | $446.0k |
+| PQC | PQC | $395.0k |
+| Bob | Bob | $311.3k |
+| Jordglob | Jordglob | $169.8k |
+| MOOSUZY | Moo Suzy | $165.6k |
