@@ -1,30 +1,31 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-04 12:44 UTC · from 26 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-04 13:12 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **digital** | DOF |
 | **fund** | DOF |
+| **digital** | DOF |
 | **qepe** | QEPE |
 | **ansem** | ANSEM |
+| **pois** | Pois |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| ANSEM | ANSEM | $17.43M |
-| DOF | Digital Oil Fund | $15.69M |
-| JOB | JOB | $5.86M |
-| QEPE | QEPE | $1.96M |
-| QI | QI | $1.09M |
-| FIONA | FIONA | $482.4k |
-| Jesus | Jesus | $378.9k |
-| PQC | PQC | $294.4k |
-| Jellykit | Jellykit | $210.8k |
-| OPCAT | OPCAT | $160.3k |
-| SQI | SQI | $155.0k |
-| CHIMP | $CHIMPSHOT | $118.4k |
-| SOLQueen | Solana Queen | $109.8k |
-| GOTH | Gotham Cash | $108.7k |
-| Jordglob | Jordglob | $72.9k |
+| ANSEM | ANSEM | $17.26M |
+| DOF | Digital Oil Fund | $15.70M |
+| JOB | JOB | $5.84M |
+| Pois | Pois | $2.77M |
+| QEPE | QEPE | $1.70M |
+| QI | QI | $1.07M |
+| FIONA | FIONA | $495.8k |
+| Suzy | หมูชาซู | $385.1k |
+| Jesus | Jesus | $335.4k |
+| PQC | PQC | $294.6k |
+| Jellykit | Jellykit | $222.5k |
+| OPCAT | OPCAT | $163.9k |
+| SQI | SQI | $133.2k |
+| EVIL | EVILcoin | $128.5k |
+| CHIMP | $CHIMPSHOT | $117.2k |
