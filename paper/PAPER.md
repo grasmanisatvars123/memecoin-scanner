@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 16:05 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 16:33 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 92.28** (1.422 SOL) | 106 | 53/106 = 50% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 87.22** (1.344 SOL) | 110 | 54/110 = 49% | 3 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,13 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 15:57 | [SANTAHAT](https://trade.padre.gg/trade/solana/Bp8sbDoCHbxy2aDn1gCNJD5uf1QHzDBwtnrADkD5pump) | LIVE +15s | failed: 13 wallets bought in the launch block (bundle); fi | $17.9k | – | open |
+| 16:32 | [ANSEM](https://trade.padre.gg/trade/solana/DqCzv3b83Kw2K4syM3RMuBx67SC61tGvvKWvgyDKpump) | LIVE +15s | failed: a holder has 7.5%; top 10 hold 64%; only 43 holder | $124.6k | – | open |
+| 16:27 | [inumas](https://trade.padre.gg/trade/solana/UzrJoTSXpAvWaZwwmWvEAxNJbcpQGWFbtG5rSpWpump) | LIVE +15s | failed: 9 wallets bought in the launch block (bundle); fir | $9.2k | – | open |
+| 16:07 | [QI](https://trade.padre.gg/trade/solana/GX5MF3i2pm1KCYFahikXB9H6fMpQwQ1w8bz22zDhpump) | LIVE +15s | failed: dev holds 11.2%; a holder has 17.9%; top 10 hold 3 | $25.4k | – | open |
+| 16:24 | [Tesla Throne](https://trade.padre.gg/trade/solana/8zuhrgVqD2cX6tBsrvZMQp48YeTThTSWV46bdsnNpump) | LIVE +15s | failed: a holder has 5.4%; top 10 hold 35% | $25.9k | 16:27:19 stop (live) @ $12.6k | -53% (-0.0365 SOL) |
+| 16:17 | [MERRY](https://trade.padre.gg/trade/solana/3qnzfVVSgPCNJzxpevddknhiXdumthn7Gvd6pSHPpump) | LIVE +15s | failed: already dumped 58% from its high in the last 15 mi | $5.0k | 16:18:33 stop (live) @ $2.3k | -55% (-0.0403 SOL) |
+| 16:13 | [GOONER](https://trade.padre.gg/trade/solana/CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $63.1k | 16:17:39 stop (live) @ $30.6k | -53% (-0.0385 SOL) |
+| 15:57 | [SANTAHAT](https://trade.padre.gg/trade/solana/Bp8sbDoCHbxy2aDn1gCNJD5uf1QHzDBwtnrADkD5pump) | LIVE +15s | failed: 13 wallets bought in the launch block (bundle); fi | $17.9k | 16:05 target +60% @ $28.6k | +53% (+0.0380 SOL) |
 | 15:53 | [STARE](https://trade.padre.gg/trade/solana/MbuQtEGtEaT7dZUoYi1jpNG6sirXBWBuQALb5xUpump) | LIVE +15s | failed: a holder has 7.5%; top 10 hold 38% | $35.8k | 15:54:58 stop (live) @ $17.4k | -53% (-0.0386 SOL) |
 | 15:35 | [0Block](https://trade.padre.gg/trade/solana/Ar9XGmw5jKXP2YDnoE4c2Wx3muPrQJsKwc9xGcjZjXGD) | LIVE +15s | failed: 103 insider-network wallets | $6.5k | 15:37 stop @ $3.1k | -54% (-0.0403 SOL) |
 | 15:28 | [WINNER](https://trade.padre.gg/trade/solana/6VKuGfDW869rG8Lx6qYWcktXFkkbuStRu3mz36NTpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $61.1k | 15:30:35 target +60% (live) @ $97.8k | +56% (+0.0422 SOL) |
@@ -144,21 +150,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PVE (final stretch, deep checks ok) – not checked yet
-- QuantumPad (final stretch, deep checks failed) – not checked yet
-- Swan (final stretch, deep checks failed) – not checked yet
-- Danielle (final stretch, deep checks failed) – not checked yet
-- Mametchi (final stretch, deep checks failed) – not checked yet
-- Gate (final stretch, deep checks failed) – not checked yet
-- FEPE (final stretch, deep checks failed) – not checked yet
-- CopySol (migrated, deep checks failed) – not checked yet
-- jewdog (final stretch, deep checks failed) – not checked yet
-- BONKTATO (final stretch, deep checks failed) – not checked yet
-- cooked (final stretch, deep checks ok) – not checked yet
-- WORTHLESS (final stretch, deep checks failed) – not checked yet
-- ASH10K (final stretch, deep checks failed) – not checked yet
-- SLOPCOIN (final stretch, deep checks failed) – not checked yet
-- balistik (final stretch, deep checks failed) – not checked yet
 - HUT (final stretch, deep checks failed) – not checked yet
 - PROMISED (final stretch, deep checks failed) – not checked yet
 - KITTY (final stretch, deep checks failed) – not checked yet
@@ -202,3 +193,27 @@ Lessons: none yet
 - LIWO (migrated, deep checks failed) – not checked yet
 - SANTAHAT (final stretch, deep checks failed) – not checked yet
 - NIP (final stretch, deep checks failed) – not checked yet
+- QI (migrated, deep checks failed) – not checked yet
+- Jjaemu (final stretch, deep checks failed) – not checked yet
+- Trencher (migrated, deep checks failed) – not checked yet
+- WAGMI (final stretch, deep checks failed) – not checked yet
+- Seg (migrated, deep checks failed) – not checked yet
+- BULLSTARE (final stretch, deep checks failed) – not checked yet
+- GOONER (migrated, deep checks failed) – not checked yet
+- miao (final stretch, deep checks failed) – not checked yet
+- MERRY (final stretch, deep checks failed) – not checked yet
+- PUFF (migrated, deep checks failed) – not checked yet
+- Swan (migrated, deep checks failed) – not checked yet
+- Pean (migrated, deep checks failed) – not checked yet
+- Key (final stretch, deep checks failed) – not checked yet
+- PQSB (final stretch, deep checks failed) – not checked yet
+- Tesla Throne (migrated, deep checks failed) – not checked yet
+- CI (final stretch, deep checks failed) – not checked yet
+- Gemini (final stretch, deep checks failed) – not checked yet
+- POINTLESS (migrated, deep checks failed) – not checked yet
+- inumas (final stretch, deep checks failed) – not checked yet
+- FEPE (final stretch, deep checks failed) – not checked yet
+- Mametchi (final stretch, deep checks failed) – not checked yet
+- REDACTED (final stretch, deep checks failed) – not checked yet
+- ZAT (final stretch, deep checks ok) – not checked yet
+- ANSEM (migrated, deep checks failed) – not checked yet
