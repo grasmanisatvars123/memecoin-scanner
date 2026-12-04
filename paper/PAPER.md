@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 09:52 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 10:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 78.86** (1.215 SOL) | 80 | 37/80 = 46% | 2 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 81.03** (1.249 SOL) | 83 | 39/83 = 47% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,8 +14,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 09:47 | [PerpsCard](https://trade.padre.gg/trade/solana/8PjmXn5dVhTMczc7YWicWd6ZBsQHbrzdRtsLL5VUpump) | LIVE +15s | failed: 5 top wallets first used in the same 10 min (walle | $6.0k | – | open |
-| 09:19 | [Warren](https://trade.padre.gg/trade/solana/6XCXiWLmJ8N5cX7PtNg1f9wdzTfkamhrTy6PLaKrpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 21.1%; top 10 hold 4 | $25.9k | – | open |
+| 10:07 | [HI](https://trade.padre.gg/trade/solana/4q11M6jJGnRESAvaQiDEvMohM3wXyezphyWFJFisebSF) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle); onl | $8.2k | 10:09:30 stop (live) @ $4.0k | -54% (-0.0345 SOL) |
+| 09:47 | [PerpsCard](https://trade.padre.gg/trade/solana/8PjmXn5dVhTMczc7YWicWd6ZBsQHbrzdRtsLL5VUpump) | LIVE +15s | failed: 5 top wallets first used in the same 10 min (walle | $6.0k | 09:56:58 target +60% (live) @ $9.6k | +53% (+0.0324 SOL) |
+| 09:19 | [Warren](https://trade.padre.gg/trade/solana/6XCXiWLmJ8N5cX7PtNg1f9wdzTfkamhrTy6PLaKrpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 21.1%; top 10 hold 4 | $25.9k | 09:53 target +60% @ $41.5k | +56% (+0.0343 SOL) |
 | 08:59 | [Warren](https://trade.padre.gg/trade/solana/BHWQmQ5UvC7e3bgdjie9UPLRvWKQV771SZ8t92ukpump) | LIVE +15s | failed: a holder has 21.8%; top 10 hold 39% | $25.9k | 09:11:18 gap through stop (live) @ $4.6k | -83% (-0.0527 SOL) |
 | 08:52 | [Nabi](https://trade.padre.gg/trade/solana/BJN1eL634otGAczjb68nKdxVaxhFbewiJsaUYEZxpump) | LIVE +15s | failed: 15 wallets bought in the launch block (bundle); fi | $10.0k | 08:55:31 stop (live) @ $4.8k | -54% (-0.0353 SOL) |
 | 08:31 | [Pois](https://trade.padre.gg/trade/solana/CraShGkiqiR58Dp6gmth7kbsxXV8D9E1myfZFenipump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $26.2k | 08:33:12 target +60% (live) @ $41.9k | +56% (+0.0348 SOL) |
@@ -119,17 +120,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- MOGMAS (migrated, deep checks failed) – not checked yet
-- BTC2 (final stretch, deep checks failed) – not checked yet
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- Pois (migrated, deep checks failed) – not checked yet
-- WFB (final stretch, deep checks failed) – not checked yet
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- AGENDA (final stretch, deep checks failed) – not checked yet
-- PoWHCoin (final stretch, deep checks failed) – not checked yet
-- VAMPOOR (final stretch, deep checks failed) – not checked yet
-- Warren (final stretch, deep checks failed) – not checked yet
-- Slopmas (final stretch, deep checks failed) – not checked yet
 - Nabi (final stretch, deep checks failed) – not checked yet
 - Warren (migrated, deep checks failed) – not checked yet
 - CuCa (final stretch, deep checks failed) – not checked yet
@@ -156,3 +146,16 @@ Lessons: none yet
 - PerpsCard (final stretch, deep checks failed) – not checked yet
 - KEYINU (final stretch, deep checks failed) – not checked yet
 - CI (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- TIE (final stretch, deep checks failed) – not checked yet
+- HI (migrated, deep checks failed) – not checked yet
+- HEART (final stretch, deep checks failed) – not checked yet
+- Mitchiko (final stretch, deep checks failed) – not checked yet
+- חתול (final stretch, deep checks failed) – not checked yet
+- JOLLYFICATION (migrated, deep checks failed) – not checked yet
+- HI (final stretch, deep checks failed) – not checked yet
+- חתול (final stretch, deep checks failed) – not checked yet
+- PERPFUNDS (final stretch, deep checks failed) – not checked yet
+- Claude AI (final stretch, deep checks failed) – not checked yet
+- UP (final stretch, deep checks failed) – not checked yet
+- Warren (final stretch, deep checks failed) – not checked yet
