@@ -1,11 +1,17 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-04 13:40 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-04 14:09 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **fund** | DOF |
 | **digital** | DOF |
+| **reserve** | USAR |
+| **asset** | USAR |
+| **usar** | USAR |
+| **united** | USAR |
+| **states** | USAR |
+| **gotf** | GOTF |
 | **qepe** | QEPE |
 | **ansem** | ANSEM |
 | **pois** | Pois |
@@ -14,18 +20,18 @@ Updated 2026-12-04 13:40 UTC · from 28 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| ANSEM | ANSEM | $17.25M |
+| ANSEM | ANSEM | $17.31M |
 | DOF | Digital Oil Fund | $15.68M |
-| JOB | JOB | $5.88M |
-| Pois | Pois | $3.06M |
-| QEPE | QEPE | $1.78M |
-| QI | QI | $1.13M |
-| G0TF | G0TF | $851.6k |
-| FIONA | FIONA | $510.7k |
-| Jesus | Jesus | $461.0k |
-| Suzy | หมูชาซู | $303.9k |
-| PQC | PQC | $283.3k |
-| Jellykit | Jellykit | $209.9k |
-| OPCAT | OPCAT | $151.7k |
-| $CCOW | cat cow | $130.8k |
-| SQI | SQI | $130.0k |
+| USAR | United States Asset Reserve | $15.65M |
+| GOTF | GOTF | $15.62M |
+| JOB | JOB | $5.80M |
+| Pois | Pois | $2.72M |
+| QEPE | QEPE | $1.28M |
+| QI | QI | $1.07M |
+| G0TF | G0TF | $854.9k |
+| FIONA | FIONA | $516.8k |
+| Jesus | Jesus | $413.6k |
+| PQC | PQC | $316.9k |
+| Suzy | หมูชาซู | $294.2k |
+| Jellykit | Jellykit | $182.0k |
+| OPCAT | OPCAT | $132.5k |
