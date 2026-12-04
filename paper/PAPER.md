@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 02:44 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 03:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 86.36** (1.331 SOL) | 43 | 20/43 = 47% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 81.90** (1.262 SOL) | 47 | 21/47 = 45% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,11 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 02:41 | [QUBITS](https://trade.padre.gg/trade/solana/2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $17.0k | – | open |
+| 02:58 | [Warren](https://trade.padre.gg/trade/solana/CJj1QFxQhtShHt4yowRw4cRtk6A2ceGM9QFdL7hHpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 20.1%; top 10 hold 3 | $25.4k | – | open |
+| 02:50 | [Anthropic](https://trade.padre.gg/trade/solana/y9ymNt4PF5aAk6eW3MepzJ4C3MBbAhUA1rLKdjdpump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $25.5k | 03:13 target +60% @ $40.9k | +56% (+0.0375 SOL) |
+| 02:53 | [VIRUS](https://trade.padre.gg/trade/solana/CJ67QC8GSoWYq9yNG7tw3F9ERGmBPV2cqFubKiVtVRUS) | LIVE +15s | failed: 5 wallets bought in the launch block (bundle); DEX | $15.0k | 02:55:24 stop (live) @ $7.3k | -54% (-0.0348 SOL) |
+| 02:41 | [QUBITS](https://trade.padre.gg/trade/solana/2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $17.0k | 02:53:50 stop (live) @ $8.2k | -53% (-0.0351 SOL) |
+| 02:46 | [Warren](https://trade.padre.gg/trade/solana/GRdbaSY19G2iD8c32H1UXmrFdS6DF7NdjtQ26qtMpump) | LIVE +15s | failed: a holder has 20.3%; top 10 hold 40% | $26.7k | 02:51:58 stop (live) @ $12.4k | -55% (-0.0364 SOL) |
 | 02:04 | [Jarvis](https://trade.padre.gg/trade/solana/BYUpPVGDxbCvdJucKkJ6PJ2Vt1EhwMq9688DUE1Kpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $28.4k | 02:04:54 target +60% (live) @ $45.5k | +56% (+0.0365 SOL) |
 | 01:54 | [Unfazed](https://trade.padre.gg/trade/solana/A5mKei36jd51PpqmsVSbVsYiEwVhrzuKMuwiWTfpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $39.5k | 01:58:09 gap through stop (live) @ $13.0k | -68% (-0.0456 SOL) |
 | 01:43 | [QBIT](https://trade.padre.gg/trade/solana/6maAJLxiSxgu3z9CgsgVPrka5J4U4qh1xyKNBPx6pump) | LIVE +15s | failed: dev holds 76.7%; a holder has 11.3%; only 79 holde | $285.5k | 01:43:27 gap through stop (live) @ $110.8k | -62% (-0.0443 SOL) |
@@ -81,19 +85,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- WOLF (migrated, deep checks failed) – not checked yet
-- Jordgubb (final stretch, deep checks failed) – not checked yet
-- USPR (migrated, deep checks failed) – not checked yet
-- Jordglob (final stretch, deep checks ok) – not checked yet
-- CLIFFHORSE (final stretch, deep checks failed) – not checked yet
-- LAC (migrated, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- L&C (migrated, deep checks failed) – not checked yet
-- BI (final stretch, deep checks failed) – not checked yet
-- Bunda (final stretch, deep checks failed) – not checked yet
-- QCraft (final stretch, deep checks ok) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- QBIT (migrated, deep checks failed) – not checked yet
 - LAC (migrated, deep checks failed) – not checked yet
 - GIFTMAS (migrated, deep checks failed) – not checked yet
 - QUART (final stretch, deep checks ok) – not checked yet
@@ -137,3 +128,21 @@ Lessons: none yet
 - SLOPCOIN (migrated, deep checks failed) – not checked yet
 - PINK (final stretch, deep checks failed) – not checked yet
 - FIGHT (final stretch, deep checks failed) – not checked yet
+- Warren (migrated, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- VIRUS (final stretch, deep checks failed) – not checked yet
+- jinglecat (final stretch, deep checks failed) – not checked yet
+- BOB (final stretch, deep checks ok) – not checked yet
+- PJ.2.1 (migrated, deep checks failed) – not checked yet
+- BOB (final stretch, deep checks failed) – not checked yet
+- Suzy (final stretch, deep checks failed) – not checked yet
+- Warren (migrated, deep checks failed) – not checked yet
+- AMOR (migrated, deep checks failed) – not checked yet
+- MOOSUZY (final stretch, deep checks failed) – not checked yet
+- BC (final stretch, deep checks failed) – not checked yet
+- SUZY (final stretch, deep checks failed) – not checked yet
+- MOOCHASHU (final stretch, deep checks failed) – not checked yet
+- SUZY (final stretch, deep checks failed) – not checked yet
+- CJ (final stretch, deep checks failed) – not checked yet
+- MOOSUZY (final stretch, deep checks ok) – not checked yet
+- SafeForNow (final stretch, deep checks failed) – not checked yet
