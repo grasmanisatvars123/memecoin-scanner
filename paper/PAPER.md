@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 01:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 02:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 86.97** (1.340 SOL) | 41 | 19/41 = 46% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 86.38** (1.331 SOL) | 43 | 20/43 = 47% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 02:04 | [Jarvis](https://trade.padre.gg/trade/solana/BYUpPVGDxbCvdJucKkJ6PJ2Vt1EhwMq9688DUE1Kpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $28.4k | 02:04:54 target +60% (live) @ $45.5k | +56% (+0.0365 SOL) |
+| 01:54 | [Unfazed](https://trade.padre.gg/trade/solana/A5mKei36jd51PpqmsVSbVsYiEwVhrzuKMuwiWTfpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $39.5k | 01:58:09 gap through stop (live) @ $13.0k | -68% (-0.0456 SOL) |
 | 01:43 | [QBIT](https://trade.padre.gg/trade/solana/6maAJLxiSxgu3z9CgsgVPrka5J4U4qh1xyKNBPx6pump) | LIVE +15s | failed: dev holds 76.7%; a holder has 11.3%; only 79 holde | $285.5k | 01:43:27 gap through stop (live) @ $110.8k | -62% (-0.0443 SOL) |
 | 01:39 | [QCraft](https://trade.padre.gg/trade/solana/JAw3qk8zipbLm3P7zPdJcUQERSRU3WPxwvpU4vYJpump) | LIVE +15s | ok | $8.6k | 01:43:15 stop (live) @ $4.0k | -55% (-0.0395 SOL) |
 | 01:33 | [L&C](https://trade.padre.gg/trade/solana/FFbCM6zi8q6u3PbA5pcyTF7WDdabhjVMRviyzSS2pump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $40.7k | 01:37:53 gap through stop (live) @ $14.1k | -66% (-0.0489 SOL) |
@@ -78,30 +80,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- WOLF (final stretch, deep checks failed) – not checked yet
-- slopnald (final stretch, deep checks failed) – not checked yet
-- Ibex (migrated, deep checks failed) – not checked yet
-- ZP (final stretch, deep checks failed) – not checked yet
-- SLOPCOIN (migrated, deep checks failed) – not checked yet
-- SPARK (final stretch, deep checks failed) – not checked yet
-- WOLF (final stretch, deep checks failed) – not checked yet
-- Holdyear (final stretch, deep checks failed) – not checked yet
-- Hillip (final stretch, deep checks failed) – not checked yet
-- SLOPCOIN (final stretch, deep checks failed) – not checked yet
-- minigame (migrated, deep checks failed) – not checked yet
-- qPUPS (final stretch, deep checks failed) – not checked yet
-- Nala (final stretch, deep checks failed) – not checked yet
-- minigame (final stretch, deep checks failed) – not checked yet
-- XD (final stretch, deep checks failed) – not checked yet
-- USPR (migrated, deep checks failed) – not checked yet
-- MOPCAT (final stretch, deep checks failed) – not checked yet
-- RAIL (final stretch, deep checks failed) – not checked yet
-- OPCAT (final stretch, deep checks ok) – not checked yet
-- FKC (final stretch, deep checks failed) – not checked yet
-- Jesus (final stretch, deep checks failed) – not checked yet
-- Ibex (migrated, deep checks failed) – not checked yet
-- qXRP (migrated, deep checks failed) – not checked yet
-- ATH (final stretch, deep checks failed) – not checked yet
 - IBEX (migrated, deep checks failed) – not checked yet
 - SAFU (final stretch, deep checks failed) – not checked yet
 - OFFC (migrated, deep checks failed) – not checked yet
@@ -130,3 +108,20 @@ Lessons: none yet
 - LAC (migrated, deep checks failed) – not checked yet
 - GIFTMAS (migrated, deep checks failed) – not checked yet
 - QUART (final stretch, deep checks ok) – not checked yet
+- GTA 6 (final stretch, deep checks failed) – not checked yet
+- iPad (final stretch, deep checks failed) – not checked yet
+- Unfazed (migrated, deep checks failed) – not checked yet
+- Nomoji (migrated, deep checks failed) – not checked yet
+- Rise (final stretch, deep checks failed) – not checked yet
+- monke (final stretch, deep checks failed) – not checked yet
+- JAKEY (final stretch, deep checks failed) – not checked yet
+- s/acc (migrated, deep checks failed) – not checked yet
+- NORESTOCK (migrated, deep checks failed) – not checked yet
+- Jarvis (migrated, deep checks failed) – not checked yet
+- LAC (migrated, deep checks failed) – not checked yet
+- QLOOT (final stretch, deep checks failed) – not checked yet
+- Darla (final stretch, deep checks failed) – not checked yet
+- Jarvis (final stretch, deep checks failed) – not checked yet
+- BI (final stretch, deep checks ok) – not checked yet
+- SOLJAKEY (final stretch, deep checks failed) – not checked yet
+- q/acc (migrated, deep checks failed) – not checked yet
