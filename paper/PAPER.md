@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 21:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 21:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 59.98** (0.924 SOL) | 141 | 64/141 = 45% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 59.90** (0.923 SOL) | 143 | 65/143 = 45% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 21:03 | [QI](https://trade.padre.gg/trade/solana/B2t337HPPfWpDAPkuCqBtJbdXbPYpCyiyysGn7Aapump) | LIVE +15s | failed: dev holds 11.2%; a holder has 11.7%; top 10 hold 5 | $23.5k | – | open |
+| 21:34 | [FLOG](https://trade.padre.gg/trade/solana/Bmo9dZ9Jm28MWUnACAEap6Hjo5VxfUKjCCmb4PiLpump) | LIVE +15s | failed: 4 top wallets first used in the same 10 min (walle | $10.2k | 21:40:25 stop (live) @ $4.7k | -56% (-0.0267 SOL) |
+| 21:03 | [QI](https://trade.padre.gg/trade/solana/B2t337HPPfWpDAPkuCqBtJbdXbPYpCyiyysGn7Aapump) | LIVE +15s | failed: dev holds 11.2%; a holder has 11.7%; top 10 hold 5 | $23.5k | 21:19 target +60% @ $37.5k | +56% (+0.0253 SOL) |
 | 21:17 | [MQIM](https://trade.padre.gg/trade/solana/B4vzhX872TgMqKkAotBjE7Bsu3AAUDnFTjvjm7nUpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $17.7k | 21:18:25 target +60% (live) @ $28.3k | +56% (+0.0253 SOL) |
 | 20:54 | [hackcat](https://trade.padre.gg/trade/solana/GXpd7VTqg9eXe4yTzHi8KiKdkD2uYcYn23f1QXo5pump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $94.1k | 21:02:05 target +60% (live) @ $150.6k | +56% (+0.0246 SOL) |
 | 20:44 | [luticoin](https://trade.padre.gg/trade/solana/9F3cYEdZSw3BeNerZafSsDoqBoefRg5QTAPos2vjpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $21.1k | 20:47:15 stop (live) @ $9.7k | -55% (-0.0249 SOL) |
@@ -179,25 +180,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CYBERGEDDON (migrated, deep checks failed) – not checked yet
-- Liquidated (final stretch, deep checks failed) – not checked yet
-- CATE (migrated, deep checks failed) – not checked yet
-- CHAD (final stretch, deep checks failed) – not checked yet
-- ZKAT (migrated, deep checks failed) – not checked yet
-- BCAT (final stretch, deep checks failed) – not checked yet
-- Bill Gates (final stretch, deep checks failed) – not checked yet
-- SNIFFER (final stretch, deep checks failed) – not checked yet
-- GI (migrated, deep checks failed) – not checked yet
-- BITCOIN (migrated, deep checks failed) – not checked yet
-- QFUD (migrated, deep checks failed) – not checked yet
-- QCAT (final stretch, deep checks failed) – not checked yet
-- P=BQP (migrated, deep checks failed) – not checked yet
-- MATH (migrated, deep checks failed) – not checked yet
-- CLICKY (final stretch, deep checks failed) – not checked yet
-- Doomsday (migrated, deep checks failed) – not checked yet
-- ELSA (final stretch, deep checks failed) – not checked yet
-- OJ (final stretch, deep checks failed) – not checked yet
-- CHAIR (migrated, deep checks failed) – not checked yet
 - LENT (final stretch, deep checks failed) – not checked yet
 - KERNEL (final stretch, deep checks failed) – not checked yet
 - CHAD (final stretch, deep checks failed) – not checked yet
@@ -234,3 +216,12 @@ Lessons: none yet
 - FI (final stretch, deep checks failed) – not checked yet
 - JONESY (final stretch, deep checks failed) – not checked yet
 - MQIM (migrated, deep checks failed) – not checked yet
+- OBLOCK (final stretch, deep checks failed) – not checked yet
+- USDC (final stretch, deep checks failed) – not checked yet
+- FEAR (final stretch, deep checks failed) – not checked yet
+- FLOG (final stretch, deep checks failed) – not checked yet
+- $Aureus (final stretch, deep checks failed) – not checked yet
+- Schrödinger (final stretch, deep checks failed) – not checked yet
+- GOAT (final stretch, deep checks failed) – not checked yet
+- qCAT (migrated, deep checks failed) – not checked yet
+- qBTC (final stretch, deep checks failed) – not checked yet
