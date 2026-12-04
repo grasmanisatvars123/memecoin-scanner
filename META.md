@@ -1,26 +1,24 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-04 03:41 UTC · from 39 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-04 04:10 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **reserve** | AMOR, USPR |
-| **power** | USPR |
-| **states** | USPR |
-| **united** | USPR |
-| **uspr** | USPR |
-| **national** | NOAF |
 | **noaf** | NOAF |
-| **fund** | NOAF |
 | **asset** | NOAF |
+| **fund** | NOAF |
+| **national** | NOAF |
+| **quantum** | Emmy |
 | **jordglob** | Jordglob |
 | **american** | AMOR |
 | **amor** | AMOR |
+| **reserve** | AMOR |
+| **project** | VIDA |
+| **vida** | VIDA |
 | **claudia** | CLAUDIA |
 | **ansem** | ANSEM |
 | **qepe** | QEPE |
 | **accelerationism** |  |
-| **quantum** |  |
 | **intelligence** |  |
 
 ## Biggest runners
@@ -28,17 +26,17 @@ Updated 2026-12-04 03:41 UTC · from 39 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | NOAF | National Oil Asset Fund | $99.26M |
-| USPR | United States Power Reserve | $36.74M |
 | q/acc | Quantum Accelerationism | $35.89M |
-| ANSEM | ANSEM | $17.93M |
-| AMOR | American Oil Reserve | $16.34M |
-| CLAUDIA | CLAUDIA | $9.43M |
-| Jordglob | Jordglob | $6.06M |
-| JOB | JOB | $5.84M |
-| QEPE | QEPE | $2.51M |
-| QI | Quantum Intelligence | $2.17M |
-| QI | QI | $1.59M |
-| PQC | PQC | $434.8k |
-| FIONA | FIONA | $423.8k |
-| MOOSUZY | Moo Suzy | $244.5k |
-| Jellykit | Jellykit | $148.6k |
+| ANSEM | ANSEM | $17.75M |
+| AMOR | American Oil Reserve | $16.54M |
+| CLAUDIA | CLAUDIA | $9.40M |
+| Jordglob | Jordglob | $7.00M |
+| JOB | JOB | $5.86M |
+| VIDA | PROJECT VIDA🔥 | $4.63M |
+| QEPE | QEPE | $2.66M |
+| QI | Quantum Intelligence | $2.03M |
+| QI | QI | $1.39M |
+| PQC | PQC | $424.6k |
+| FIONA | FIONA | $423.2k |
+| Jordglob | Jordglob | $296.0k |
+| Bob | Bob | $249.1k |

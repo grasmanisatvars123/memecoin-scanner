@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 03:41 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 04:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 83.89** (1.293 SOL) | 50 | 23/50 = 46% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 81.40** (1.254 SOL) | 53 | 24/53 = 45% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 03:59 | [PYGME](https://trade.padre.gg/trade/solana/43nNqPpwqbgoiHpsCwg71KneX83Xq4o1Yh4gYFpBpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $34.5k | 04:02:20 target +60% (live) @ $55.2k | +56% (+0.0344 SOL) |
+| 03:46 | [SATOSHI](https://trade.padre.gg/trade/solana/pF9jhLHXmjUoxAtER5sAJHgdCgx9aa4Vhisg8Zipump) | LIVE +15s | ok | $15.2k | 03:50:13 stop (live) @ $7.4k | -54% (-0.0347 SOL) |
+| 03:47 | [Emmy](https://trade.padre.gg/trade/solana/4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $387.3k | 03:47:55 gap through stop (live) @ $163.7k | -59% (-0.0381 SOL) |
 | 03:38 | [Emmy](https://trade.padre.gg/trade/solana/8T896ySBVrafGFhFeVWHVk4rn8GLCc2Y2WEMGAK7pump) | LIVE +15s | failed: dev holds 74.8%; only 77 holders; serial dev (29 c | $338.3k | 03:38:34 gap through stop (live) @ $136.6k | -61% (-0.0405 SOL) |
 | 03:24 | [Bob](https://trade.padre.gg/trade/solana/93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $80.5k | 03:36:25 target +60% (live) @ $128.9k | +56% (+0.0365 SOL) |
 | 02:58 | [Warren](https://trade.padre.gg/trade/solana/CJj1QFxQhtShHt4yowRw4cRtk6A2ceGM9QFdL7hHpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 20.1%; top 10 hold 3 | $25.4k | 03:14 target +60% @ $40.7k | +56% (+0.0345 SOL) |
@@ -87,28 +90,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BI (final stretch, deep checks ok) – not checked yet
-- SOLJAKEY (final stretch, deep checks failed) – not checked yet
-- q/acc (migrated, deep checks failed) – not checked yet
-- ZCOIN (migrated, deep checks failed) – not checked yet
-- CI (final stretch, deep checks failed) – not checked yet
-- MAXXAURAPEPE (final stretch, deep checks failed) – not checked yet
-- ZCOIN (migrated, deep checks failed) – not checked yet
-- ZCOIN (final stretch, deep checks failed) – not checked yet
-- ZCOIN (final stretch, deep checks failed) – not checked yet
-- ZCOIN (final stretch, deep checks failed) – not checked yet
-- ZCOIN (final stretch, deep checks failed) – not checked yet
-- $SRC (final stretch, deep checks failed) – not checked yet
-- Jesus (final stretch, deep checks failed) – not checked yet
-- MOOCHASU (migrated, deep checks failed) – not checked yet
-- SUZY (migrated, deep checks failed) – not checked yet
-- Jordglob (migrated, deep checks failed) – not checked yet
-- HPM (final stretch, deep checks failed) – not checked yet
-- Warren (final stretch, deep checks failed) – not checked yet
-- QI (migrated, deep checks failed) – not checked yet
-- GTAVI (migrated, deep checks failed) – not checked yet
-- TIP (final stretch, deep checks failed) – not checked yet
-- PARCEL (final stretch, deep checks failed) – not checked yet
 - QUBITS (migrated, deep checks failed) – not checked yet
 - SLOPCOIN (migrated, deep checks failed) – not checked yet
 - PINK (final stretch, deep checks failed) – not checked yet
@@ -148,3 +129,19 @@ Lessons: none yet
 - FSD (final stretch, deep checks failed) – not checked yet
 - Emmy (migrated, deep checks failed) – not checked yet
 - CR7 (migrated, deep checks failed) – not checked yet
+- postq (migrated, deep checks failed) – not checked yet
+- Rise (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- FSD (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks ok) – not checked yet
+- Emmy (migrated, deep checks failed) – not checked yet
+- QMF (final stretch, deep checks failed) – not checked yet
+- octopussy (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- NICK (final stretch, deep checks failed) – not checked yet
+- pengi (final stretch, deep checks failed) – not checked yet
+- PYGME (migrated, deep checks failed) – not checked yet
+- NET (final stretch, deep checks failed) – not checked yet
+- Uniframe (final stretch, deep checks failed) – not checked yet
+- ZP (migrated, deep checks failed) – not checked yet
+- BACKQ (final stretch, deep checks failed) – not checked yet
