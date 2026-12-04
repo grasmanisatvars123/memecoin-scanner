@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 11:17 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 11:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 83.42** (1.285 SOL) | 86 | 41/86 = 48% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 80.19** (1.236 SOL) | 87 | 41/87 = 47% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 11:35 | [Claude AI](https://trade.padre.gg/trade/solana/HdBK8TwVdnTnAdkUv52pQKoQ3hbmfzVfszLV7gUspump) | LIVE +15s | failed: a holder has 18.9%; top 10 hold 40% | $27.4k | 11:38:17 gap through stop (live) @ $6.4k | -77% (-0.0497 SOL) |
 | 11:12 | [Pillgeon](https://trade.padre.gg/trade/solana/4aUVEyvDMnvoFz7V6imCXQVaCWtdgaTKPLPt3jwypump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $32.0k | 11:17:39 target +60% (live) @ $51.2k | +56% (+0.0352 SOL) |
 | 10:35 | [FIGHT](https://trade.padre.gg/trade/solana/47H2H37T2qszRy3KjfVN8y77CT9ctnEFFdK73hmspump) | LIVE +15s | failed: dev holds 11.2%; a holder has 14.0%; top 10 hold 3 | $26.8k | 10:49:22 target +60% (live) @ $43.0k | +56% (+0.0352 SOL) |
 | 10:37 | [ATOMINA](https://trade.padre.gg/trade/solana/EnWYUFubnZF2ywdZ9iubpjUoPrrAnVPPe1PpL3JDpump) | LIVE +15s | failed: 10 top wallets first used in the same 10 min (wall | $14.1k | 10:38:19 stop (live) @ $6.8k | -54% (-0.0335 SOL) |
@@ -123,19 +124,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- KEYINU (final stretch, deep checks failed) – not checked yet
-- CI (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- TIE (final stretch, deep checks failed) – not checked yet
-- HI (migrated, deep checks failed) – not checked yet
-- HEART (final stretch, deep checks failed) – not checked yet
-- Mitchiko (final stretch, deep checks failed) – not checked yet
-- חתול (final stretch, deep checks failed) – not checked yet
-- JOLLYFICATION (migrated, deep checks failed) – not checked yet
-- HI (final stretch, deep checks failed) – not checked yet
-- חתול (final stretch, deep checks failed) – not checked yet
-- PERPFUNDS (final stretch, deep checks failed) – not checked yet
-- Claude AI (final stretch, deep checks failed) – not checked yet
 - UP (final stretch, deep checks failed) – not checked yet
 - Warren (final stretch, deep checks failed) – not checked yet
 - Dating (final stretch, deep checks failed) – not checked yet
@@ -169,3 +157,23 @@ Lessons: none yet
 - Doge (final stretch, deep checks ok) – not checked yet
 - LDoge (final stretch, deep checks failed) – not checked yet
 - OFFATLAS (final stretch, deep checks failed) – not checked yet
+- BYSON (final stretch, deep checks failed) – not checked yet
+- Quantum (final stretch, deep checks failed) – not checked yet
+- Blindbench (final stretch, deep checks failed) – not checked yet
+- HEHE (migrated, deep checks failed) – not checked yet
+- SIP (final stretch, deep checks failed) – not checked yet
+- PerpsCard (final stretch, deep checks failed) – not checked yet
+- CI (final stretch, deep checks failed) – not checked yet
+- Claude AI (final stretch, deep checks failed) – not checked yet
+- SIP (final stretch, deep checks failed) – not checked yet
+- Bandit (final stretch, deep checks failed) – not checked yet
+- Claude AI (migrated, deep checks failed) – not checked yet
+- HI (migrated, deep checks failed) – not checked yet
+- CALMME  (final stretch, deep checks failed) – not checked yet
+- Boogie (final stretch, deep checks failed) – not checked yet
+- JAM (migrated, deep checks failed) – not checked yet
+- Open AI (migrated, deep checks failed) – not checked yet
+- LeanPad (final stretch, deep checks failed) – not checked yet
+- BOOGIE (final stretch, deep checks failed) – not checked yet
+- Claude AI (migrated, deep checks failed) – not checked yet
+- Suzy (final stretch, deep checks failed) – not checked yet
