@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 05:35 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 06:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 79.12** (1.219 SOL) | 58 | 26/58 = 45% | 3 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 78.63** (1.212 SOL) | 64 | 29/64 = 45% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,9 +14,13 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 05:34 | [0X10⁰ˣᶜ](https://trade.padre.gg/trade/solana/ECSNe9bZZdA8g2TpFJyiFaibtMAn7ZjaXJDDtF1LAZZr) | LIVE +15s | failed: 24 insider-network wallets | $33.8k | – | open |
-| 05:34 | [Jesus](https://trade.padre.gg/trade/solana/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $15.3k | – | open |
-| 05:19 | [Warren](https://trade.padre.gg/trade/solana/J9mN3gerRD9CzHw7wbmttKpRCCZ1LqxPzfnoSJ98pump) | LIVE +15s | failed: a holder has 19.8%; top 10 hold 42% | $25.8k | – | open |
+| 05:52 | [ACR](https://trade.padre.gg/trade/solana/rPH7j4AvsaxUFWW7t5z1r9SCzBE8X1ZmWMcb2qipump) | LIVE +15s | failed: dev holds 99.3%; only 54 holders | $26.77M | – | open |
+| 05:57 | [WOULDN'T](https://trade.padre.gg/trade/solana/HN1Tfm6Czvgfj1s5zEDyNtAuTFuFSQuxdRCDxC2Kpump) | LIVE +15s | failed: 7 insider-network wallets | $19.0k | 06:00:15 stop (live) @ $9.1k | -54% (-0.0339 SOL) |
+| 05:52 | [psyop](https://trade.padre.gg/trade/solana/CD1sZakVyYNzcSVL8V9nGAsnxb5Y9bu2bqzdofTnJ4FM) | LIVE +15s | ok | $13.9k | 05:55:37 gap through stop (live) @ $5.7k | -61% (-0.0401 SOL) |
+| 05:52 | [QW](https://trade.padre.gg/trade/solana/6q3KFP4uFuFxHppjyyrqmEsbJ1BSJ8cyVfA69SJnpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $27.2k | 05:53:56 stop (live) @ $13.1k | -53% (-0.0351 SOL) |
+| 05:34 | [Jesus](https://trade.padre.gg/trade/solana/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $15.3k | 05:51:21 target +60% (live) @ $24.5k | +56% (+0.0334 SOL) |
+| 05:19 | [Warren](https://trade.padre.gg/trade/solana/J9mN3gerRD9CzHw7wbmttKpRCCZ1LqxPzfnoSJ98pump) | LIVE +15s | failed: a holder has 19.8%; top 10 hold 42% | $25.8k | 05:39:06 target +60% (live) @ $41.3k | +56% (+0.0343 SOL) |
+| 05:34 | [0X10⁰ˣᶜ](https://trade.padre.gg/trade/solana/ECSNe9bZZdA8g2TpFJyiFaibtMAn7ZjaXJDDtF1LAZZr) | LIVE +15s | failed: 24 insider-network wallets | $33.8k | 05:37:02 target +60% (live) @ $54.1k | +56% (+0.0334 SOL) |
 | 05:26 | [FIGHT](https://trade.padre.gg/trade/solana/5fWnL3b4MF79Srha47bFRkWo3NZTC2pz3S53gRUJpump) | LIVE +15s | failed: dev holds 11.2%; a holder has 9.1%; top 10 hold 31 | $26.2k | 05:35:05 target +60% (live) @ $41.9k | +56% (+0.0334 SOL) |
 | 05:13 | [q-pad](https://trade.padre.gg/trade/solana/AJd45AWijXBYkcjpp62g8UuLEaQcU1UfmhgrRYmCqpad) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle) | $14.6k | 05:23:39 stop (live) @ $7.1k | -54% (-0.0328 SOL) |
 | 04:46 | [GTA 6](https://trade.padre.gg/trade/solana/2bGMg5hmEzEF1qQwBK6yb8m4ZtArBk8SxUmMKUfYpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $27.1k | 05:06:56 target +60% (live) @ $43.4k | +56% (+0.0334 SOL) |
@@ -98,19 +102,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BACKQ (final stretch, deep checks failed) – not checked yet
-- VAULT (final stretch, deep checks failed) – not checked yet
-- Darla (migrated, deep checks failed) – not checked yet
-- GTAVI (migrated, deep checks failed) – not checked yet
-- VAULT (final stretch, deep checks failed) – not checked yet
-- FORGE (final stretch, deep checks failed) – not checked yet
-- Cyberdiner (final stretch, deep checks failed) – not checked yet
-- VAEL (final stretch, deep checks failed) – not checked yet
-- ELON (final stretch, deep checks failed) – not checked yet
-- 2FA (final stretch, deep checks failed) – not checked yet
-- MERIDIAN (final stretch, deep checks failed) – not checked yet
-- MALDJAK (migrated, deep checks failed) – not checked yet
-- Haru (final stretch, deep checks failed) – not checked yet
 - GM (final stretch, deep checks failed) – not checked yet
 - ONE (final stretch, deep checks failed) – not checked yet
 - KEYNU (final stretch, deep checks failed) – not checked yet
@@ -137,3 +128,21 @@ Lessons: none yet
 - PROMISED (final stretch, deep checks failed) – not checked yet
 - Jesus (migrated, deep checks failed) – not checked yet
 - 0X10⁰ˣᶜ (migrated, deep checks failed) – not checked yet
+- 0x10ᶜ (final stretch, deep checks failed) – not checked yet
+- JEW (final stretch, deep checks failed) – not checked yet
+- AEROLIEN (migrated, deep checks failed) – not checked yet
+- ELON (migrated, deep checks failed) – not checked yet
+- HANUKKAH (final stretch, deep checks failed) – not checked yet
+- REFUND (final stretch, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- QW (migrated, deep checks failed) – not checked yet
+- psyop (final stretch, deep checks ok) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
+- GTAVI (final stretch, deep checks failed) – not checked yet
+- ELON (migrated, deep checks failed) – not checked yet
+- Suzy (final stretch, deep checks failed) – not checked yet
+- WOULDN'T (final stretch, deep checks failed) – not checked yet
+- WOULDN'T (final stretch, deep checks failed) – not checked yet
+- WOULDN'T (final stretch, deep checks failed) – not checked yet
+- PeFloor (migrated, deep checks failed) – not checked yet
+- NEVER (final stretch, deep checks failed) – not checked yet
