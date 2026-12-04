@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 00:41 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 01:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 105.61** (1.627 SOL) | 35 | 19/35 = 54% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 98.59** (1.519 SOL) | 37 | 19/37 = 51% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 00:38 | [FKC](https://trade.padre.gg/trade/solana/BSUqayTUUEz5XaFPSKR1mmu13FWLAXRBU8U3AWSQpump) | LIVE +15s | failed: a holder has 13.5%; top 10 hold 48% | $20.9k | – | open |
+| 00:38 | [FKC](https://trade.padre.gg/trade/solana/BSUqayTUUEz5XaFPSKR1mmu13FWLAXRBU8U3AWSQpump) | LIVE +15s | failed: a holder has 13.5%; top 10 hold 48% | $20.9k | 00:40 stop @ $10.1k | -54% (-0.0437 SOL) |
+| 00:44 | [qXRP](https://trade.padre.gg/trade/solana/D8QBwfJkHsBT41asrq5i9vEnrxjXbBDT7UiFMrjspump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $30.3k | 00:48:40 gap through stop (live) @ $6.1k | -80% (-0.0655 SOL) |
 | 00:28 | [SLOPCOIN](https://trade.padre.gg/trade/solana/D8XhnNrGDWm5JkgTdmAA99uj156WFBuSFiFuGXidpump) | LIVE +15s | failed: 6 wallets bought in the launch block (bundle); fir | $6.4k | 00:37:34 stop (live) @ $3.1k | -54% (-0.0425 SOL) |
 | 00:16 | [KROG](https://trade.padre.gg/trade/solana/7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump) | LIVE +15s | failed: a holder has 12.3%; top 10 hold 30% | $17.0k | 00:30:45 target +60% (live) @ $27.2k | +53% (+0.0412 SOL) |
 | 00:05 | [JENSEN](https://trade.padre.gg/trade/solana/BRFiu7ispZ9nABwpg3szPX1rTfqSgLLRgZfm5aCMpump) | LIVE +15s | failed: dev holds 11.2%; a holder has 6.8%; top 10 hold 42 | $24.5k | 00:31:15 target +60% (live) @ $39.2k | +56% (+0.0435 SOL) |
@@ -73,22 +74,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Valigator (final stretch, deep checks failed) – not checked yet
-- QLESS (migrated, deep checks failed) – not checked yet
-- s/acc (final stretch, deep checks failed) – not checked yet
-- s/acc (final stretch, deep checks failed) – not checked yet
-- CATHOLDEM (migrated, deep checks failed) – not checked yet
-- SQL (migrated, deep checks failed) – not checked yet
-- BBNC (final stretch, deep checks failed) – not checked yet
-- Gemini (final stretch, deep checks failed) – not checked yet
-- JAKEY (final stretch, deep checks failed) – not checked yet
-- grunt (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- if (migrated, deep checks failed) – not checked yet
-- PQPAD (final stretch, deep checks failed) – not checked yet
-- WUDOLPH (migrated, deep checks failed) – not checked yet
-- STJUDE (final stretch, deep checks failed) – not checked yet
 - hope (final stretch, deep checks failed) – not checked yet
 - USFF (migrated, deep checks failed) – not checked yet
 - Gigapump (final stretch, deep checks failed) – not checked yet
@@ -138,3 +123,17 @@ Lessons: none yet
 - FKC (final stretch, deep checks failed) – not checked yet
 - Jesus (final stretch, deep checks failed) – not checked yet
 - Ibex (migrated, deep checks failed) – not checked yet
+- qXRP (migrated, deep checks failed) – not checked yet
+- ATH (final stretch, deep checks failed) – not checked yet
+- IBEX (migrated, deep checks failed) – not checked yet
+- SAFU (final stretch, deep checks failed) – not checked yet
+- OFFC (migrated, deep checks failed) – not checked yet
+- IBEX (final stretch, deep checks failed) – not checked yet
+- SOMETHING (final stretch, deep checks failed) – not checked yet
+- WOLF (migrated, deep checks failed) – not checked yet
+- PQD (final stretch, deep checks failed) – not checked yet
+- Jordglob (final stretch, deep checks failed) – not checked yet
+- QRCoin (final stretch, deep checks failed) – not checked yet
+- PQD (final stretch, deep checks failed) – not checked yet
+- Rise (final stretch, deep checks failed) – not checked yet
+- Celly (final stretch, deep checks failed) – not checked yet
