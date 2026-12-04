@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 02:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 02:44 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 86.38** (1.331 SOL) | 43 | 20/43 = 47% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 86.36** (1.331 SOL) | 43 | 20/43 = 47% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 02:41 | [QUBITS](https://trade.padre.gg/trade/solana/2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $17.0k | – | open |
 | 02:04 | [Jarvis](https://trade.padre.gg/trade/solana/BYUpPVGDxbCvdJucKkJ6PJ2Vt1EhwMq9688DUE1Kpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $28.4k | 02:04:54 target +60% (live) @ $45.5k | +56% (+0.0365 SOL) |
 | 01:54 | [Unfazed](https://trade.padre.gg/trade/solana/A5mKei36jd51PpqmsVSbVsYiEwVhrzuKMuwiWTfpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $39.5k | 01:58:09 gap through stop (live) @ $13.0k | -68% (-0.0456 SOL) |
 | 01:43 | [QBIT](https://trade.padre.gg/trade/solana/6maAJLxiSxgu3z9CgsgVPrka5J4U4qh1xyKNBPx6pump) | LIVE +15s | failed: dev holds 76.7%; a holder has 11.3%; only 79 holde | $285.5k | 01:43:27 gap through stop (live) @ $110.8k | -62% (-0.0443 SOL) |
@@ -80,18 +81,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- IBEX (migrated, deep checks failed) – not checked yet
-- SAFU (final stretch, deep checks failed) – not checked yet
-- OFFC (migrated, deep checks failed) – not checked yet
-- IBEX (final stretch, deep checks failed) – not checked yet
-- SOMETHING (final stretch, deep checks failed) – not checked yet
-- WOLF (migrated, deep checks failed) – not checked yet
-- PQD (final stretch, deep checks failed) – not checked yet
-- Jordglob (final stretch, deep checks failed) – not checked yet
-- QRCoin (final stretch, deep checks failed) – not checked yet
-- PQD (final stretch, deep checks failed) – not checked yet
-- Rise (final stretch, deep checks failed) – not checked yet
-- Celly (final stretch, deep checks failed) – not checked yet
 - WOLF (migrated, deep checks failed) – not checked yet
 - Jordgubb (final stretch, deep checks failed) – not checked yet
 - USPR (migrated, deep checks failed) – not checked yet
@@ -125,3 +114,26 @@ Lessons: none yet
 - BI (final stretch, deep checks ok) – not checked yet
 - SOLJAKEY (final stretch, deep checks failed) – not checked yet
 - q/acc (migrated, deep checks failed) – not checked yet
+- ZCOIN (migrated, deep checks failed) – not checked yet
+- CI (final stretch, deep checks failed) – not checked yet
+- MAXXAURAPEPE (final stretch, deep checks failed) – not checked yet
+- ZCOIN (migrated, deep checks failed) – not checked yet
+- ZCOIN (final stretch, deep checks failed) – not checked yet
+- ZCOIN (final stretch, deep checks failed) – not checked yet
+- ZCOIN (final stretch, deep checks failed) – not checked yet
+- ZCOIN (final stretch, deep checks failed) – not checked yet
+- $SRC (final stretch, deep checks failed) – not checked yet
+- Jesus (final stretch, deep checks failed) – not checked yet
+- MOOCHASU (migrated, deep checks failed) – not checked yet
+- SUZY (migrated, deep checks failed) – not checked yet
+- Jordglob (migrated, deep checks failed) – not checked yet
+- HPM (final stretch, deep checks failed) – not checked yet
+- Warren (final stretch, deep checks failed) – not checked yet
+- QI (migrated, deep checks failed) – not checked yet
+- GTAVI (migrated, deep checks failed) – not checked yet
+- TIP (final stretch, deep checks failed) – not checked yet
+- PARCEL (final stretch, deep checks failed) – not checked yet
+- QUBITS (migrated, deep checks failed) – not checked yet
+- SLOPCOIN (migrated, deep checks failed) – not checked yet
+- PINK (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
