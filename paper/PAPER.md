@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 11:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 12:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 80.19** (1.236 SOL) | 87 | 41/87 = 47% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 80.30** (1.237 SOL) | 89 | 42/89 = 47% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 12:02 | [ILY](https://trade.padre.gg/trade/solana/G5V5sUVz7wupYbK4oajaUrvzesDuono4aJ2WXgmxpump) | LIVE +15s | ok | $11.8k | 12:07:35 stop (live) @ $5.7k | -54% (-0.0332 SOL) |
+| 11:51 | [MUSK](https://trade.padre.gg/trade/solana/DZ23m3Vv9e3N6hEitRyCiRGuyB1tC5J9zY3sLeRCpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; a  | $56.4k | 12:07:17 target +60% (live) @ $90.2k | +56% (+0.0348 SOL) |
 | 11:35 | [Claude AI](https://trade.padre.gg/trade/solana/HdBK8TwVdnTnAdkUv52pQKoQ3hbmfzVfszLV7gUspump) | LIVE +15s | failed: a holder has 18.9%; top 10 hold 40% | $27.4k | 11:38:17 gap through stop (live) @ $6.4k | -77% (-0.0497 SOL) |
 | 11:12 | [Pillgeon](https://trade.padre.gg/trade/solana/4aUVEyvDMnvoFz7V6imCXQVaCWtdgaTKPLPt3jwypump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $32.0k | 11:17:39 target +60% (live) @ $51.2k | +56% (+0.0352 SOL) |
 | 10:35 | [FIGHT](https://trade.padre.gg/trade/solana/47H2H37T2qszRy3KjfVN8y77CT9ctnEFFdK73hmspump) | LIVE +15s | failed: dev holds 11.2%; a holder has 14.0%; top 10 hold 3 | $26.8k | 10:49:22 target +60% (live) @ $43.0k | +56% (+0.0352 SOL) |
@@ -124,20 +126,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- UP (final stretch, deep checks failed) – not checked yet
-- Warren (final stretch, deep checks failed) – not checked yet
-- Dating (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- JEW (final stretch, deep checks failed) – not checked yet
-- JEW (final stretch, deep checks failed) – not checked yet
-- SUZY (final stretch, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- Cutebob (final stretch, deep checks failed) – not checked yet
-- ELON (final stretch, deep checks failed) – not checked yet
-- ATOMINA (final stretch, deep checks failed) – not checked yet
-- Elon (final stretch, deep checks failed) – not checked yet
-- RIZZMAS3 (final stretch, deep checks failed) – not checked yet
 - MUSK (final stretch, deep checks ok) – not checked yet
 - PSI (final stretch, deep checks failed) – not checked yet
 - Buffett (final stretch, deep checks failed) – not checked yet
@@ -177,3 +165,20 @@ Lessons: none yet
 - BOOGIE (final stretch, deep checks failed) – not checked yet
 - Claude AI (migrated, deep checks failed) – not checked yet
 - Suzy (final stretch, deep checks failed) – not checked yet
+- WORTHLESS (final stretch, deep checks failed) – not checked yet
+- MUSK (migrated, deep checks failed) – not checked yet
+- SUZY (final stretch, deep checks failed) – not checked yet
+- SPEECHLESS (final stretch, deep checks failed) – not checked yet
+- Claude AI (final stretch, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- DOF (migrated, deep checks failed) – not checked yet
+- JewPad (final stretch, deep checks failed) – not checked yet
+- FOMOGLOBIN (final stretch, deep checks failed) – not checked yet
+- ILY (final stretch, deep checks ok) – not checked yet
+- O (final stretch, deep checks failed) – not checked yet
+- Claude AI (migrated, deep checks failed) – not checked yet
+- LEVERAGED (migrated, deep checks failed) – not checked yet
+- PQP (final stretch, deep checks ok) – not checked yet
+- Jesus (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- Doomo (final stretch, deep checks failed) – not checked yet
