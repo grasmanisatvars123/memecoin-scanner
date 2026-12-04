@@ -1,11 +1,9 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-04 09:24 UTC · from 22 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-04 09:51 UTC · from 23 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **dcty** | DCTY |
-| **dacitycoin** | DCTY |
 | **qepe** | QEPE |
 | **claudia** | CLAUDIA |
 | **ansem** | ANSEM |
@@ -14,18 +12,18 @@ Updated 2026-12-04 09:24 UTC · from 22 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| ANSEM | ANSEM | $16.96M |
-| DCTY | DacityCoin | $9.33M |
-| CLAUDIA | CLAUDIA | $9.03M |
-| JOB | JOB | $5.37M |
-| QEPE | QEPE | $3.18M |
-| QI | QI | $1.49M |
-| FIONA | FIONA | $531.4k |
-| PQC | PQC | $373.1k |
-| SQI | SQI | $190.9k |
-| Jellykit | Jellykit | $164.9k |
-| OPCAT | OPCAT | $137.2k |
+| ANSEM | ANSEM | $17.05M |
+| CLAUDIA | CLAUDIA | $8.98M |
+| JOB | JOB | $5.15M |
+| QEPE | QEPE | $3.27M |
+| QI | QI | $1.69M |
+| FIONA | FIONA | $529.7k |
+| PQC | PQC | $382.7k |
+| OPCAT | OPCAT | $194.7k |
+| Jellykit | Jellykit | $173.4k |
+| SQI | SQI | $170.8k |
 | Pois | Pois | $128.9k |
 | $UP | UP | $128.6k |
 | FOMOCAT | 🐈‍⬛ Fomo Cat 🐈‍⬛ | $123.1k |
-| Jordglob | Jordglob | $97.8k |
+| 100001 | 100000 | $100.3k |
+| Jordglob | Jordglob | $80.0k |
