@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 08:27 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 08:55 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 77.90** (1.200 SOL) | 75 | 34/75 = 45% | 2 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 82.36** (1.269 SOL) | 79 | 37/79 = 47% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,8 +14,10 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 08:11 | [Rockstar](https://trade.padre.gg/trade/solana/DvqacbxTUbn9WnFbST1WV3k7aWhwap4iDsnSSrNRpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $52.4k | – | open |
-| 07:56 | [Suzy](https://trade.padre.gg/trade/solana/35tFqjkqF7v2zMqJSJSA15EPusNTSdL7appKiX5upump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $25.0k | – | open |
+| 08:52 | [Nabi](https://trade.padre.gg/trade/solana/BJN1eL634otGAczjb68nKdxVaxhFbewiJsaUYEZxpump) | LIVE +15s | failed: 15 wallets bought in the launch block (bundle); fi | $10.0k | 08:55:31 stop (live) @ $4.8k | -54% (-0.0353 SOL) |
+| 08:31 | [Pois](https://trade.padre.gg/trade/solana/CraShGkiqiR58Dp6gmth7kbsxXV8D9E1myfZFenipump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $26.2k | 08:33:12 target +60% (live) @ $41.9k | +56% (+0.0348 SOL) |
+| 08:11 | [Rockstar](https://trade.padre.gg/trade/solana/DvqacbxTUbn9WnFbST1WV3k7aWhwap4iDsnSSrNRpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $52.4k | 08:31:44 target +60% (live) @ $83.8k | +56% (+0.0338 SOL) |
+| 07:56 | [Suzy](https://trade.padre.gg/trade/solana/35tFqjkqF7v2zMqJSJSA15EPusNTSdL7appKiX5upump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $25.0k | 08:28 target +60% @ $40.0k | +56% (+0.0348 SOL) |
 | 07:35 | [NAEST](https://trade.padre.gg/trade/solana/9bGVLG2wB1zPE1kynkMe5McMLgqTK17ZESr4otZRpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $22.8k | 08:00:10 stop (live) @ $11.1k | -53% (-0.0345 SOL) |
 | 07:51 | [QCLIENT](https://trade.padre.gg/trade/solana/8HDFtUVBFbNfXVhs3EJanR6GWMFJkfpGA9UFPocCpump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $5.0k | 07:53:23 stop (live) @ $2.4k | -54% (-0.0350 SOL) |
 | 07:50 | [Schrödinger](https://trade.padre.gg/trade/solana/4D4HLfSVC7HYcCCUHAGtG6QMuqnJyww2BjZP6xRGpump) | LIVE +15s | failed: 7 insider-network wallets | $22.5k | 07:52:42 stop (live) @ $10.9k | -54% (-0.0351 SOL) |
@@ -114,16 +116,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Buju (final stretch, deep checks failed) – not checked yet
-- DCTY (migrated, deep checks failed) – not checked yet
-- Postgent (final stretch, deep checks failed) – not checked yet
-- SC (final stretch, deep checks failed) – not checked yet
-- ALLPASS (final stretch, deep checks failed) – not checked yet
-- Qrog (final stretch, deep checks failed) – not checked yet
-- Suzy (final stretch, deep checks failed) – not checked yet
-- JEW (final stretch, deep checks failed) – not checked yet
-- P-2 (final stretch, deep checks failed) – not checked yet
-- QPAD (final stretch, deep checks failed) – not checked yet
 - Banger (final stretch, deep checks failed) – not checked yet
 - eˣ (migrated, deep checks failed) – not checked yet
 - eˣ (final stretch, deep checks failed) – not checked yet
@@ -167,3 +159,12 @@ Lessons: none yet
 - MOGMAS (migrated, deep checks failed) – not checked yet
 - BTC2 (final stretch, deep checks failed) – not checked yet
 - Claude AI (final stretch, deep checks failed) – not checked yet
+- Pois (migrated, deep checks failed) – not checked yet
+- WFB (final stretch, deep checks failed) – not checked yet
+- Claude AI (final stretch, deep checks failed) – not checked yet
+- AGENDA (final stretch, deep checks failed) – not checked yet
+- PoWHCoin (final stretch, deep checks failed) – not checked yet
+- VAMPOOR (final stretch, deep checks failed) – not checked yet
+- Warren (final stretch, deep checks failed) – not checked yet
+- Slopmas (final stretch, deep checks failed) – not checked yet
+- Nabi (final stretch, deep checks failed) – not checked yet
