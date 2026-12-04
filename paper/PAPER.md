@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 21:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-04 22:17 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -180,22 +180,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- LENT (final stretch, deep checks failed) – not checked yet
-- KERNEL (final stretch, deep checks failed) – not checked yet
-- CHAD (final stretch, deep checks failed) – not checked yet
-- ZRC (migrated, deep checks failed) – not checked yet
-- WORTHLESS (final stretch, deep checks failed) – not checked yet
-- SQLANA (final stretch, deep checks failed) – not checked yet
-- QFUD (migrated, deep checks failed) – not checked yet
-- fear (final stretch, deep checks failed) – not checked yet
-- Unemployed (final stretch, deep checks failed) – not checked yet
-- FI (final stretch, deep checks failed) – not checked yet
-- rope (final stretch, deep checks failed) – not checked yet
-- Luti (final stretch, deep checks failed) – not checked yet
-- luticoin (migrated, deep checks failed) – not checked yet
-- WALL (migrated, deep checks failed) – not checked yet
-- ZERO (final stretch, deep checks failed) – not checked yet
-- never (final stretch, deep checks failed) – not checked yet
 - QIF (final stretch, deep checks failed) – not checked yet
 - massive (migrated, deep checks failed) – not checked yet
 - hackcat (migrated, deep checks failed) – not checked yet
@@ -225,3 +209,20 @@ Lessons: none yet
 - GOAT (final stretch, deep checks failed) – not checked yet
 - qCAT (migrated, deep checks failed) – not checked yet
 - qBTC (final stretch, deep checks failed) – not checked yet
+- SRC (final stretch, deep checks failed) – not checked yet
+- BLOCK (final stretch, deep checks failed) – not checked yet
+- psa10 (final stretch, deep checks failed) – not checked yet
+- Q/ACC (final stretch, deep checks failed) – not checked yet
+- P2Q (final stretch, deep checks failed) – not checked yet
+- Tardigrade (final stretch, deep checks failed) – not checked yet
+- mutthew (migrated, deep checks failed) – not checked yet
+- CARD (final stretch, deep checks failed) – not checked yet
+- MQIM (final stretch, deep checks failed) – not checked yet
+- FIFI (final stretch, deep checks failed) – not checked yet
+- SRC (final stretch, deep checks failed) – not checked yet
+- PDOG (final stretch, deep checks failed) – not checked yet
+- PVE (final stretch, deep checks failed) – not checked yet
+- FIFI (final stretch, deep checks failed) – not checked yet
+- QUANTUMGUY (final stretch, deep checks failed) – not checked yet
+- JEWPPETS (final stretch, deep checks failed) – not checked yet
+- SUPER (final stretch, deep checks failed) – not checked yet
