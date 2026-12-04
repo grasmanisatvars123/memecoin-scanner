@@ -1,11 +1,13 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-04 17:58 UTC · from 35 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-04 18:27 UTC · from 40 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **pois** | Pean, Pois |
-| **queen** | $Queen, SOLQUEEN |
+| **pois** | POCAT, Pean, Pois |
+| **american** | ACR |
+| **crypto** | ACR |
+| **reserve** | ACR |
 | **qepe** | QEPE |
 | **jesus** | Jesus |
 | **ansem** | ANSEM |
@@ -15,18 +17,18 @@ Updated 2026-12-04 17:58 UTC · from 35 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| ANSEM | ANSEM | $16.85M |
-| mihao | mihao | $3.00M |
-| Pois | Pois | $2.32M |
-| QEPE | QEPE | $1.38M |
-| Jesus | Jesus | $1.06M |
-| QI | QI | $957.8k |
-| FIONA | FIONA | $700.6k |
-| PQC | PQC | $284.8k |
-| GOONER | GoonerTube | $173.3k |
+| ACR | American Crypto Reserve | $603.95M |
+| ANSEM | ANSEM | $16.42M |
+| mihao | mihao | $2.90M |
+| QI | QI | $2.68M |
+| Pois | Pois | $1.92M |
+| Jesus | Jesus | $1.18M |
+| QEPE | QEPE | $1.11M |
+| QI | QI | $1.05M |
+| FIONA | FIONA | $616.4k |
+| PQC | PQC | $288.6k |
+| POINTLESS | Pointless Coin | $230.3k |
 | SOLQUEEN | Solana Queen | $163.5k |
-| Pean | Pois Bean | $162.9k |
-| Jellykit | Jellykit | $144.5k |
+| DAMIEN | 3D Damien | $156.0k |
+| Jellykit | Jellykit | $154.0k |
 | SOLQUEEN | Solana Queen | $134.1k |
-| chartup | chartup | $133.1k |
-| OPCAT | OPCAT | $128.7k |
