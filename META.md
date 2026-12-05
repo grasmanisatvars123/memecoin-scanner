@@ -1,10 +1,12 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-05 00:11 UTC · from 21 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-05 00:41 UTC · from 21 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **jesus** | Jesus |
+| **ledger** | QRL |
+| **quantum** | QRL |
+| **resistant** | QRL |
 | **pois** | Pois |
 | **ansem** | ANSEM |
 | **mihao** | mihao |
@@ -15,18 +17,18 @@ Updated 2026-12-05 00:11 UTC · from 21 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| TROLL | TROLL | $19.39M |
-| ANSEM | ANSEM | $14.76M |
-| CLAUDIA | CLAUDIA | $7.81M |
-| Jesus | So Did Jesus | $4.07M |
-| QI | QI | $3.15M |
+| TROLL | TROLL | $19.54M |
+| ANSEM | ANSEM | $15.00M |
+| CLAUDIA | CLAUDIA | $7.97M |
+| QRL | Quantum Resistant Ledger | $7.83M |
+| QI | QI | $3.36M |
 | mihao | mihao | $2.46M |
-| Pois | Pois | $1.98M |
-| NIO | NIO | $1.33M |
-| QI | QI | $887.7k |
-| FIONA | FIONA | $469.9k |
-| Jesus | Jesus | $391.6k |
-| Suzy | Suzy | $219.7k |
-| Jesus | So Did Jesus | $216.0k |
-| SQI | SQI | $118.8k |
-| SHKRELI | JAIL MARTIN SHKRELI | $80.1k |
+| Pois | Pois | $2.11M |
+| NIO | NIO | $1.22M |
+| QI | QI | $865.2k |
+| Jesus | Jesus | $463.4k |
+| FIONA | FIONA | $450.3k |
+| Suzy | Suzy | $240.8k |
+| SQI | SQI | $132.2k |
+| WINNER | WINNER | $106.7k |
+| Jesus | So Did Jesus | $99.6k |

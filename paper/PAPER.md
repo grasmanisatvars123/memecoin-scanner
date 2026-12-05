@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 00:12 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 00:41 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 66.41** (1.023 SOL) | 149 | 70/149 = 47% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 62.92** (0.969 SOL) | 151 | 70/151 = 46% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 00:34 | [P=ENIS](https://trade.padre.gg/trade/solana/UPVjhTdo29jkccHdr1eSNm6sk6AG7sTVVwQuTkJpump) | LIVE +15s | failed: 10 wallets bought in the launch block (bundle) | $20.4k | 00:36:48 stop (live) @ $9.9k | -54% (-0.0268 SOL) |
+| 00:15 | [Homeless](https://trade.padre.gg/trade/solana/DY4AidJai15buYfsJSA8gHPR8K5dEDRLmv5XwXjmpump) | LIVE +15s | failed: a holder has 22.3%; top 10 hold 42%; 8 insider-net | $28.4k | 00:20:36 stop (live) @ $13.8k | -53% (-0.0271 SOL) |
 | 23:48 | [fomo](https://trade.padre.gg/trade/solana/Dgkyst3MWYVRpBLbraYakcUAebbgEevFZVh9r618pump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $23.9k | 00:07:27 target +60% (live) @ $38.3k | +56% (+0.0273 SOL) |
 | 23:48 | [MURTIN](https://trade.padre.gg/trade/solana/AY4YmeRncieZCeBnUXxDm4CgL5hp5vKtZ6RzDZNAmanX) | LIVE +15s | ok | $23.1k | 23:49 target +60% @ $36.9k | +53% (+0.0258 SOL) |
 | 23:42 | [SHKRELI](https://trade.padre.gg/trade/solana/9Ggvcfk1WU4AssWB3C2HVJAxrZP36iK7NbTyW29Vpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $25.4k | 23:44 target +60% @ $40.6k | +56% (+0.0265 SOL) |
@@ -186,23 +188,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Hero (final stretch, deep checks failed) – not checked yet
-- Hypergrade (final stretch, deep checks failed) – not checked yet
-- QTP (final stretch, deep checks failed) – not checked yet
-- Boer (final stretch, deep checks failed) – not checked yet
-- BUCKAZOIDS (final stretch, deep checks failed) – not checked yet
-- TOY (final stretch, deep checks failed) – not checked yet
-- APPLEFORK (final stretch, deep checks ok) – not checked yet
-- 12/4 (migrated, deep checks failed) – not checked yet
-- deadcoin (final stretch, deep checks ok) – not checked yet
-- 0ⁿ|U^†Z (final stretch, deep checks ok) – not checked yet
-- ily (final stretch, deep checks failed) – not checked yet
-- P=BQP (migrated, deep checks failed) – not checked yet
-- DUVAL (final stretch, deep checks failed) – not checked yet
-- Jesus (migrated, deep checks failed) – not checked yet
-- BNKPD (final stretch, deep checks failed) – not checked yet
-- Swan (final stretch, deep checks failed) – not checked yet
-- USDC (final stretch, deep checks failed) – not checked yet
 - mykola (final stretch, deep checks failed) – not checked yet
 - KMS (final stretch, deep checks failed) – not checked yet
 - P=BQP (migrated, deep checks failed) – not checked yet
@@ -237,3 +222,22 @@ Lessons: none yet
 - MOONBASE (final stretch, deep checks failed) – not checked yet
 - POVERTY (final stretch, deep checks failed) – not checked yet
 - Holders (final stretch, deep checks failed) – not checked yet
+- SpaceX (migrated, deep checks failed) – not checked yet
+- Homeless (migrated, deep checks failed) – not checked yet
+- RUGSEM (final stretch, deep checks failed) – not checked yet
+- DOGE (final stretch, deep checks failed) – not checked yet
+- Perry42 (final stretch, deep checks failed) – not checked yet
+- WORTHLESS (final stretch, deep checks failed) – not checked yet
+- FEAR (final stretch, deep checks failed) – not checked yet
+- Tom (migrated, deep checks failed) – not checked yet
+- BANANA (final stretch, deep checks failed) – not checked yet
+- IRR (migrated, deep checks failed) – not checked yet
+- BUFFETT (final stretch, deep checks failed) – not checked yet
+- P=ENIS (final stretch, deep checks failed) – not checked yet
+- KSB (final stretch, deep checks failed) – not checked yet
+- BOB (final stretch, deep checks failed) – not checked yet
+- Tom (migrated, deep checks failed) – not checked yet
+- Haven1 (final stretch, deep checks failed) – not checked yet
+- SIMPS (migrated, deep checks failed) – not checked yet
+- P=NIS (migrated, deep checks ok) – not checked yet
+- RETARDMAXXING (migrated, deep checks failed) – not checked yet
