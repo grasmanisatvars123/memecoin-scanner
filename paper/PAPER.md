@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 06:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 07:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 59.36** (0.915 SOL) | 178 | 82/178 = 46% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 60.94** (0.939 SOL) | 179 | 83/179 = 46% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 07:04 | [P=3N15](https://trade.padre.gg/trade/solana/BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump) | LIVE +15s | failed: 12 insider-network wallets | $19.5k | 07:06 target +60% @ $31.3k | +53% (+0.0243 SOL) |
 | 06:06 | [KNDL](https://trade.padre.gg/trade/solana/3Tyi3RTWCcTReJFiSoeiSJyuZ4YrScET6A5wXmoJpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $30.4k | 06:07:59 target +60% (live) @ $48.6k | +56% (+0.0250 SOL) |
 | 05:54 | [KINDELIA](https://trade.padre.gg/trade/solana/4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2) | LIVE +15s | failed: 6 insider-network wallets | $62.8k | 05:55:12 target +60% (live) @ $100.4k | +56% (+0.0250 SOL) |
 | 05:52 | [CTC](https://trade.padre.gg/trade/solana/C13Y7nzi15dfEeWxszZYzmSmktiKCyanvh2yWeocpump) | LIVE +15s | failed: 8 insider-network wallets | $10.4k | 05:54:50 stop (live) @ $4.9k | -55% (-0.0245 SOL) |
@@ -215,22 +216,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BvS (final stretch, deep checks failed) – not checked yet
-- Topless (migrated, deep checks failed) – not checked yet
-- FEPE (final stretch, deep checks failed) – not checked yet
-- VALUABLE (final stretch, deep checks failed) – not checked yet
-- FRYDOO (final stretch, deep checks failed) – not checked yet
-- BELIEVE (final stretch, deep checks failed) – not checked yet
-- Duvepad (migrated, deep checks failed) – not checked yet
-- CRIME (final stretch, deep checks failed) – not checked yet
-- QRL (migrated, deep checks failed) – not checked yet
-- DUVE (final stretch, deep checks failed) – not checked yet
-- BTC (final stretch, deep checks failed) – not checked yet
-- ACR (migrated, deep checks failed) – not checked yet
-- HHH (final stretch, deep checks failed) – not checked yet
-- QEEP (final stretch, deep checks ok) – not checked yet
-- DOGE (final stretch, deep checks failed) – not checked yet
-- HOPELESS (final stretch, deep checks failed) – not checked yet
 - CTC (final stretch, deep checks failed) – not checked yet
 - KINDELIA (migrated, deep checks failed) – not checked yet
 - Gentlemen (final stretch, deep checks failed) – not checked yet
@@ -257,3 +242,22 @@ Lessons: none yet
 - HOPE (migrated, deep checks failed) – not checked yet
 - QTC (final stretch, deep checks failed) – not checked yet
 - ORANG (final stretch, deep checks ok) – not checked yet
+- SOLSCAN (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- SOLITA (final stretch, deep checks failed) – not checked yet
+- WARNS (final stretch, deep checks failed) – not checked yet
+- PlanB (final stretch, deep checks ok) – not checked yet
+- Woundcoin (migrated, deep checks failed) – not checked yet
+- P=3N15 (final stretch, deep checks failed) – not checked yet
+- QPANIC (migrated, deep checks failed) – not checked yet
+- P=U55Y (final stretch, deep checks failed) – not checked yet
+- QUANTPAID (final stretch, deep checks failed) – not checked yet
+- DMI (final stretch, deep checks failed) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
+- P=U55Y (final stretch, deep checks failed) – not checked yet
+- D33P (final stretch, deep checks failed) – not checked yet
+- S3X (final stretch, deep checks failed) – not checked yet
+- Planck (final stretch, deep checks failed) – not checked yet
+- WOJORB (migrated, deep checks failed) – not checked yet
+- LAST5 (final stretch, deep checks failed) – not checked yet
+- boopsei (final stretch, deep checks failed) – not checked yet
