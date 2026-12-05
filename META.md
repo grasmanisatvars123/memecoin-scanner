@@ -1,9 +1,15 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-05 07:21 UTC · from 17 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-05 07:49 UTC · from 23 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
+| **reserve** | ACR |
+| **crypto** | ACR |
+| **american** | ACR |
+| **panic** | QPANIC |
+| **qpanic** | QPANIC |
+| **quantum** | QPANIC |
 | **pois** | Pois |
 | **mihao** | mihao |
 | **troll** | TROLL |
@@ -16,16 +22,16 @@ Updated 2026-12-05 07:21 UTC · from 17 coins running at $30k+ in the last 2 hou
 |---|---|---|
 | ACR | ACR | $85.39M |
 | QRL | QRL | $83.45M |
-| TROLL | TROLL | $19.08M |
-| CATE | CATE | $17.05M |
-| ANSEM | ANSEM | $15.48M |
-| QI | QI | $3.43M |
-| mihao | mihao | $2.35M |
-| Pois | Pois | $1.78M |
-| QI | QI | $595.2k |
-| FIONA | FIONA | $506.1k |
-| Jesus | Jesus | $488.5k |
-| P=NIS | P=NIS | $441.0k |
-| SQI | SQI | $247.6k |
-| Suzy | Suzy | $244.5k |
-| HOPE | There is still hope | $35.3k |
+| TROLL | TROLL | $19.10M |
+| CATE | CATE | $16.72M |
+| ANSEM | ANSEM | $15.53M |
+| QPANIC | Quantum Panic | $4.48M |
+| QI | QI | $3.94M |
+| ACR | American Crypto Reserve | $2.99M |
+| mihao | mihao | $2.34M |
+| Pois | Pois | $1.70M |
+| QI | QI | $592.6k |
+| Jesus | Jesus | $511.6k |
+| P=NIS | P=NIS | $507.2k |
+| FIONA | FIONA | $504.0k |
+| Suzy | Suzy | $286.5k |
