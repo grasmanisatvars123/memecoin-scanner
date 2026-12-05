@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 18:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 18:44 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 44.25** (0.682 SOL) | 232 | 104/232 = 45% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 44.19** (0.681 SOL) | 234 | 105/234 = 45% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,10 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 18:22 | [BUFFVAULT](https://trade.padre.gg/trade/solana/26GMd6w6KG32mthxBHG8MWo83nBoPfQvBki7QMgApump) | LIVE +15s | failed: a holder has 29.8%; top 10 hold 41% | $22.0k | – | open |
 | 18:03 | [P=syop](https://trade.padre.gg/trade/solana/Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump) | LIVE +15s | failed: a holder has 7.5%; top 10 hold 64%; only 66 holder | $96.0k | – | open |
+| 18:30 | [QTC](https://trade.padre.gg/trade/solana/G5Uef5B4ge28tRUCxC5iY7fZSBuxyRotkGr8g1Xxpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $5.7k | 18:36:10 target +60% (live) @ $9.1k | +53% (+0.0176 SOL) |
+| 18:28 | [Kweebo](https://trade.padre.gg/trade/solana/AMnaeGwhK6pCVcQSiNMwEoyXf9knM1RuTHP7BjXMuEHj) | LIVE +15s | failed: 7 wallets bought in the launch block (bundle) | $11.1k | 18:29:40 stop (live) @ $5.4k | -54% (-0.0184 SOL) |
 | 18:02 | [fomo](https://trade.padre.gg/trade/solana/DzCPCdPY9gNsgsw4JFYtGemzo2fzR8rQCEXUfTZfpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $5.8k | 18:12:28 stop (live) @ $2.8k | -54% (-0.0194 SOL) |
 | 17:56 | [Survive](https://trade.padre.gg/trade/solana/8JHGcUhf5rBxCgYtL5PXGFQji9r5qBrggTmKsn85pump) | LIVE +15s | failed: a holder has 7.8%; top 10 hold 64%; only 51 holder | $128.5k | 18:03:55 stop (live) @ $62.3k | -53% (-0.0186 SOL) |
 | 17:57 | [maxi](https://trade.padre.gg/trade/solana/3RA2PRP9D8QRPyTfmLaTLKsCK5s1gdJkieScV4fbpump) | LIVE +15s | failed: 5 wallets bought in the launch block (bundle); a h | $13.6k | 17:58:20 target +60% (live) @ $21.8k | +53% (+0.0186 SOL) |
@@ -270,32 +273,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BADGER (final stretch, deep checks failed) – not checked yet
-- Blep (final stretch, deep checks failed) – not checked yet
-- Trev (final stretch, deep checks failed) – not checked yet
-- LAURA (final stretch, deep checks ok) – not checked yet
-- BUFFVAULT (migrated, deep checks failed) – not checked yet
-- DDDUMP (final stretch, deep checks failed) – not checked yet
-- PERP (migrated, deep checks failed) – not checked yet
-- SOMETHING (final stretch, deep checks failed) – not checked yet
-- JONESY (final stretch, deep checks failed) – not checked yet
-- WAGIE (final stretch, deep checks failed) – not checked yet
-- Jesus (final stretch, deep checks failed) – not checked yet
-- Trev (migrated, deep checks failed) – not checked yet
-- GOLD (final stretch, deep checks failed) – not checked yet
-- BLISS (final stretch, deep checks ok) – not checked yet
-- Claudia (final stretch, deep checks failed) – not checked yet
-- WSI (final stretch, deep checks failed) – not checked yet
-- QUANTONK (migrated, deep checks failed) – not checked yet
-- JOB (migrated, deep checks failed) – not checked yet
-- QRL (final stretch, deep checks failed) – not checked yet
-- QROK (migrated, deep checks failed) – not checked yet
-- P=PE (migrated, deep checks failed) – not checked yet
-- LAURA (final stretch, deep checks failed) – not checked yet
-- REKTREE (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- Bithope (final stretch, deep checks failed) – not checked yet
-- Talos (final stretch, deep checks failed) – not checked yet
 - ㅤ (final stretch, deep checks failed) – not checked yet
 - sherk (final stretch, deep checks failed) – not checked yet
 - JOB (migrated, deep checks failed) – not checked yet
@@ -343,3 +320,24 @@ Lessons: none yet
 - RATED/c (final stretch, deep checks failed) – not checked yet
 - UNCLE (final stretch, deep checks failed) – not checked yet
 - LEGSWORTH (final stretch, deep checks failed) – not checked yet
+- POLYBEAR (final stretch, deep checks failed) – not checked yet
+- Blep (migrated, deep checks failed) – not checked yet
+- BUFFVAULT (migrated, deep checks failed) – not checked yet
+- GTA 6 (final stretch, deep checks failed) – not checked yet
+- OVERFLOW (final stretch, deep checks failed) – not checked yet
+- Rise (final stretch, deep checks failed) – not checked yet
+- QINU (final stretch, deep checks failed) – not checked yet
+- INO (migrated, deep checks failed) – not checked yet
+- TURTLES (final stretch, deep checks failed) – not checked yet
+- Kweebo (final stretch, deep checks failed) – not checked yet
+- LAURA (final stretch, deep checks ok) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- SpaceX (final stretch, deep checks failed) – not checked yet
+- LOR (migrated, deep checks failed) – not checked yet
+- NAUGHTY  (migrated, deep checks failed) – not checked yet
+- Zazu (final stretch, deep checks failed) – not checked yet
+- PRIMIS (final stretch, deep checks failed) – not checked yet
+- Apocalypse (final stretch, deep checks failed) – not checked yet
+- QXM (final stretch, deep checks failed) – not checked yet
+- PQM (final stretch, deep checks ok) – not checked yet
+- P=PE (migrated, deep checks failed) – not checked yet
