@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 18:44 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 19:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 44.19** (0.681 SOL) | 234 | 105/234 = 45% | 2 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 42.96** (0.662 SOL) | 235 | 105/235 = 45% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -15,7 +15,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
 | 18:22 | [BUFFVAULT](https://trade.padre.gg/trade/solana/26GMd6w6KG32mthxBHG8MWo83nBoPfQvBki7QMgApump) | LIVE +15s | failed: a holder has 29.8%; top 10 hold 41% | $22.0k | – | open |
-| 18:03 | [P=syop](https://trade.padre.gg/trade/solana/Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump) | LIVE +15s | failed: a holder has 7.5%; top 10 hold 64%; only 66 holder | $96.0k | – | open |
+| 18:03 | [P=syop](https://trade.padre.gg/trade/solana/Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump) | LIVE +15s | failed: a holder has 7.5%; top 10 hold 64%; only 66 holder | $96.0k | 18:53:24 stop (live) @ $46.6k | -53% (-0.0191 SOL) |
 | 18:30 | [QTC](https://trade.padre.gg/trade/solana/G5Uef5B4ge28tRUCxC5iY7fZSBuxyRotkGr8g1Xxpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $5.7k | 18:36:10 target +60% (live) @ $9.1k | +53% (+0.0176 SOL) |
 | 18:28 | [Kweebo](https://trade.padre.gg/trade/solana/AMnaeGwhK6pCVcQSiNMwEoyXf9knM1RuTHP7BjXMuEHj) | LIVE +15s | failed: 7 wallets bought in the launch block (bundle) | $11.1k | 18:29:40 stop (live) @ $5.4k | -54% (-0.0184 SOL) |
 | 18:02 | [fomo](https://trade.padre.gg/trade/solana/DzCPCdPY9gNsgsw4JFYtGemzo2fzR8rQCEXUfTZfpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $5.8k | 18:12:28 stop (live) @ $2.8k | -54% (-0.0194 SOL) |
@@ -273,29 +273,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ㅤ (final stretch, deep checks failed) – not checked yet
-- sherk (final stretch, deep checks failed) – not checked yet
-- JOB (migrated, deep checks failed) – not checked yet
-- PANIC (final stretch, deep checks failed) – not checked yet
-- John (final stretch, deep checks failed) – not checked yet
-- P11 (final stretch, deep checks ok) – not checked yet
-- Bingo (final stretch, deep checks failed) – not checked yet
-- MAXPAIN (final stretch, deep checks failed) – not checked yet
-- STABLEPAD (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- QP=NIS (final stretch, deep checks failed) – not checked yet
-- PERP (migrated, deep checks failed) – not checked yet
-- Tinfoil (final stretch, deep checks failed) – not checked yet
-- psyop (final stretch, deep checks failed) – not checked yet
-- AppleFork (final stretch, deep checks failed) – not checked yet
-- LAURA (final stretch, deep checks failed) – not checked yet
-- Tesla Throne (migrated, deep checks failed) – not checked yet
-- scamsem (final stretch, deep checks failed) – not checked yet
-- P=syop (final stretch, deep checks ok) – not checked yet
-- Blep (final stretch, deep checks failed) – not checked yet
-- gg (final stretch, deep checks failed) – not checked yet
-- zerq00 (final stretch, deep checks failed) – not checked yet
-- Jesus (final stretch, deep checks failed) – not checked yet
 - Jesus (final stretch, deep checks failed) – not checked yet
 - LDS (final stretch, deep checks failed) – not checked yet
 - psyop (migrated, deep checks failed) – not checked yet
@@ -341,3 +318,14 @@ Lessons: none yet
 - QXM (final stretch, deep checks failed) – not checked yet
 - PQM (final stretch, deep checks ok) – not checked yet
 - P=PE (migrated, deep checks failed) – not checked yet
+- HUANGJAK (final stretch, deep checks failed) – not checked yet
+- PQXM (final stretch, deep checks failed) – not checked yet
+- Jimmy (final stretch, deep checks failed) – not checked yet
+- Wilson  (final stretch, deep checks failed) – not checked yet
+- online (final stretch, deep checks failed) – not checked yet
+- SOYCUCK (final stretch, deep checks failed) – not checked yet
+- LAURA (final stretch, deep checks failed) – not checked yet
+- P=3N15 (migrated, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- STABLES (final stretch, deep checks failed) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
