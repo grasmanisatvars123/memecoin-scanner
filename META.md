@@ -1,17 +1,14 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-05 05:55 UTC · from 24 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-05 06:24 UTC · from 22 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **quantum** | FEPE, PQSB, QBTC, QRL |
-| **bitcoin** | PQSB, QBTC, cupbit |
-| **resistant** | QBTC, QRL |
-| **asset** | USAR |
-| **states** | USAR |
-| **united** | USAR |
-| **reserve** | USAR |
 | **usar** | USAR |
+| **reserve** | USAR |
+| **states** | USAR |
+| **asset** | USAR |
+| **united** | USAR |
 | **pois** | Pois |
 | **mihao** | mihao |
 | **troll** | TROLL |
@@ -23,17 +20,17 @@ Updated 2026-12-05 05:55 UTC · from 24 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | UOX | UOX | $114.17M |
-| TROLL | TROLL | $18.86M |
-| CATE | CATE | $16.95M |
-| ANSEM | ANSEM | $15.29M |
+| ACR | ACR | $86.00M |
+| QRL | QRL | $82.31M |
+| TROLL | TROLL | $18.90M |
+| CATE | CATE | $16.82M |
+| ANSEM | ANSEM | $15.78M |
 | USAR | United States Asset Reserve | $13.95M |
-| QI | QI | $3.69M |
-| mihao | mihao | $2.40M |
-| Pois | Pois | $1.55M |
-| Jesus | Jesus | $676.3k |
-| QBTC | Quantum Resistant Bitcoin | $646.2k |
-| QI | QI | $638.6k |
-| P=NIS | P=NIS | $550.4k |
-| FIONA | FIONA | $535.5k |
-| Suzy | Suzy | $327.1k |
-| sol | goku coin | $114.0k |
+| QI | QI | $3.54M |
+| mihao | mihao | $2.36M |
+| Pois | Pois | $1.59M |
+| QI | QI | $603.7k |
+| Jesus | Jesus | $573.1k |
+| FIONA | FIONA | $511.2k |
+| P=NIS | P=NIS | $364.3k |
+| Suzy | Suzy | $302.1k |

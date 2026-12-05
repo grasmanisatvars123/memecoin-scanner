@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 05:56 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 06:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 57.74** (0.890 SOL) | 177 | 81/177 = 46% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 59.36** (0.915 SOL) | 178 | 82/178 = 46% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 06:06 | [KNDL](https://trade.padre.gg/trade/solana/3Tyi3RTWCcTReJFiSoeiSJyuZ4YrScET6A5wXmoJpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $30.4k | 06:07:59 target +60% (live) @ $48.6k | +56% (+0.0250 SOL) |
 | 05:54 | [KINDELIA](https://trade.padre.gg/trade/solana/4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2) | LIVE +15s | failed: 6 insider-network wallets | $62.8k | 05:55:12 target +60% (live) @ $100.4k | +56% (+0.0250 SOL) |
 | 05:52 | [CTC](https://trade.padre.gg/trade/solana/C13Y7nzi15dfEeWxszZYzmSmktiKCyanvh2yWeocpump) | LIVE +15s | failed: 8 insider-network wallets | $10.4k | 05:54:50 stop (live) @ $4.9k | -55% (-0.0245 SOL) |
 | 05:37 | [Duvepad](https://trade.padre.gg/trade/solana/NF6JKQUeNBXpgBExg6qreMitA3eiPzhtPt1LzFGLEAo) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $30.8k | 05:37:59 stop (live) @ $14.1k | -55% (-0.0254 SOL) |
@@ -214,26 +215,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- QPANIC (migrated, deep checks failed) – not checked yet
-- QRCoin (final stretch, deep checks failed) – not checked yet
-- STS (final stretch, deep checks failed) – not checked yet
-- Gingerbread (final stretch, deep checks failed) – not checked yet
-- P (migrated, deep checks failed) – not checked yet
-- USAR (migrated, deep checks failed) – not checked yet
-- MSC (final stretch, deep checks failed) – not checked yet
-- SOL2 (final stretch, deep checks failed) – not checked yet
-- ADIN (final stretch, deep checks failed) – not checked yet
-- 💯 (final stretch, deep checks failed) – not checked yet
-- Cassie (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- QEPE (final stretch, deep checks failed) – not checked yet
-- PUMP2 (final stretch, deep checks failed) – not checked yet
-- SOLANO (final stretch, deep checks failed) – not checked yet
-- i=nu (migrated, deep checks failed) – not checked yet
-- QESUS (migrated, deep checks failed) – not checked yet
-- NONCE (migrated, deep checks failed) – not checked yet
-- P-ocalypse (final stretch, deep checks failed) – not checked yet
-- Goober (final stretch, deep checks ok) – not checked yet
 - SAFEMOON (final stretch, deep checks failed) – not checked yet
 - pan (migrated, deep checks failed) – not checked yet
 - QRL (migrated, deep checks failed) – not checked yet
@@ -268,3 +249,12 @@ Lessons: none yet
 - KINDELIA (migrated, deep checks failed) – not checked yet
 - Gentlemen (final stretch, deep checks failed) – not checked yet
 - Myron (migrated, deep checks failed) – not checked yet
+- KINDELIA (migrated, deep checks failed) – not checked yet
+- HOLDMAS (final stretch, deep checks failed) – not checked yet
+- QPANIC (migrated, deep checks failed) – not checked yet
+- KNDL (migrated, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- CSTONK (final stretch, deep checks failed) – not checked yet
+- q-sol (final stretch, deep checks failed) – not checked yet
+- qGlow (final stretch, deep checks failed) – not checked yet
+- PQS (final stretch, deep checks failed) – not checked yet
