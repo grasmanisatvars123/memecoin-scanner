@@ -1,11 +1,11 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-05 21:35 UTC · from 32 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-05 22:05 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **quantum** | QCHAN, QLEP, QXM |
 | **opcat** | OPCAT |
+| **memestonk** | MEMESTONK |
 | **claudia** | CLAUDIA |
 | **qaura** | QAURA |
 | **mihao** | mihao |
@@ -16,18 +16,18 @@ Updated 2026-12-05 21:35 UTC · from 32 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
+| ACR | ACR | $227.70M |
 | ACR | ACR | $196.45M |
-| OPCAT | OP_CAT | $27.54M |
-| TROLL | TROLL | $18.93M |
-| CLAUDIA | CLAUDIA | $9.53M |
-| JOB | JOB | $4.62M |
-| mihao | mihao | $2.46M |
-| QI | QI | $2.01M |
-| Pois | Pois | $1.84M |
-| QAURA | QAURA | $1.12M |
-| MEMESTONK | Memestonk | $577.4k |
-| P=NIS | P=NIS | $563.0k |
-| QI | QI | $523.8k |
-| FIONA | FIONA | $378.6k |
-| Jesus | Jesus | $253.6k |
-| QBTC | QBTC | $230.8k |
+| OPCAT | OP_CAT | $27.48M |
+| TROLL | TROLL | $19.00M |
+| CLAUDIA | CLAUDIA | $9.75M |
+| JOB | JOB | $4.72M |
+| mihao | mihao | $2.40M |
+| QI | QI | $2.07M |
+| Pois | Pois | $1.81M |
+| MEMESTONK | Memestonk | $1.72M |
+| QAURA | QAURA | $1.02M |
+| QI | QI | $607.8k |
+| P=NIS | P=NIS | $515.9k |
+| FIONA | FIONA | $376.6k |
+| Jesus | Jesus | $240.3k |
