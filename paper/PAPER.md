@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 15:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 15:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 48.44** (0.746 SOL) | 215 | 97/215 = 45% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 49.71** (0.766 SOL) | 218 | 99/218 = 45% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 15:43 | [B===D](https://trade.padre.gg/trade/solana/B1qpKpkxAW2xxGXB93yWJyVjjgPJMqyQerrUgeaopump) | LIVE +15s | failed: 7 top wallets first used in the same 10 min (walle | $13.5k | 15:47:16 target +60% (live) @ $21.5k | +53% (+0.0204 SOL) |
+| 15:43 | [Ben](https://trade.padre.gg/trade/solana/BjUWfJKq366DSB8R3yztTGcSbtuhMiwN6CHsSdNBpump) | LIVE +15s | failed: 7 of top 15 wallets are < 24h old | $7.2k | 15:45:44 stop (live) @ $3.5k | -54% (-0.0207 SOL) |
+| 15:28 | [PELOTUDO](https://trade.padre.gg/trade/solana/RmVzckU4cziTspsC46iMCaYKbyS62ri4qSLvfdjpump) | LIVE +15s | failed: a holder has 6.9%; top 10 hold 50%; only 88 holder | $18.2k | 15:31 target +60% @ $29.1k | +53% (+0.0198 SOL) |
 | 15:10 | [JEET](https://trade.padre.gg/trade/solana/6u2Gx3KLfB6N42yXdsP4Qzeg8ezJoch5oNhc1LSFpump) | LIVE +15s | failed: fell 33% while being checked; RugCheck danger: Cre | $6.4k | 15:11:58 stop (live) @ $3.1k | -54% (-0.0207 SOL) |
 | 15:01 | [Jesus](https://trade.padre.gg/trade/solana/8xPBTC2P3rtrzJMTWyUCp58MpgPcskU9pZTDfYFKpump) | LIVE +15s | failed: dev holds 10.2%; a holder has 22.6%; top 10 hold 5 | $11.7k | 15:03:16 target +60% (live) @ $18.8k | +53% (+0.0198 SOL) |
 | 14:32 | [QTC](https://trade.padre.gg/trade/solana/GzuUeCdTBC3GsqBJgRr6PuLPk7RFmJkaTXuKARotpump) | LIVE +15s | failed: a holder has 17.7%; top 10 hold 39% | $22.8k | 14:58 target +60% @ $36.5k | +56% (+0.0198 SOL) |
@@ -252,24 +255,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BQPCoin (final stretch, deep checks failed) – not checked yet
-- Fluffball (final stretch, deep checks failed) – not checked yet
-- 80085 (final stretch, deep checks failed) – not checked yet
-- GRINCHCAT (migrated, deep checks failed) – not checked yet
-- QUANTONK (migrated, deep checks failed) – not checked yet
-- Pesca (final stretch, deep checks failed) – not checked yet
-- BITCOIN (final stretch, deep checks failed) – not checked yet
-- OVERRIDE (final stretch, deep checks failed) – not checked yet
-- BOBO (final stretch, deep checks failed) – not checked yet
-- CEPE (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- Samsung (final stretch, deep checks failed) – not checked yet
-- PumpFork (final stretch, deep checks failed) – not checked yet
-- Beary (final stretch, deep checks failed) – not checked yet
-- PERPX (final stretch, deep checks failed) – not checked yet
-- HOPE (migrated, deep checks failed) – not checked yet
-- SI (final stretch, deep checks ok) – not checked yet
-- P=U55Y (migrated, deep checks failed) – not checked yet
 - LEAVING (migrated, deep checks failed) – not checked yet
 - Warren (final stretch, deep checks failed) – not checked yet
 - NFL (final stretch, deep checks ok) – not checked yet
@@ -314,3 +299,20 @@ Lessons: none yet
 - QUANTONK (migrated, deep checks failed) – not checked yet
 - QRL (final stretch, deep checks failed) – not checked yet
 - Stable (final stretch, deep checks failed) – not checked yet
+- PELOTUDO (final stretch, deep checks failed) – not checked yet
+- sat (final stretch, deep checks failed) – not checked yet
+- Fluffball (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- ORANGE (final stretch, deep checks ok) – not checked yet
+- Shovel (final stretch, deep checks ok) – not checked yet
+- ORANGE (final stretch, deep checks failed) – not checked yet
+- BDG (final stretch, deep checks failed) – not checked yet
+- Drizl (final stretch, deep checks failed) – not checked yet
+- 🚀 (final stretch, deep checks failed) – not checked yet
+- B===D (final stretch, deep checks failed) – not checked yet
+- Ben (final stretch, deep checks failed) – not checked yet
+- AppleFork (final stretch, deep checks failed) – not checked yet
+- Quanticular (final stretch, deep checks ok) – not checked yet
+- BDG (final stretch, deep checks failed) – not checked yet
+- Meowmoji (migrated, deep checks failed) – not checked yet
+- P=U55Y (migrated, deep checks failed) – not checked yet
