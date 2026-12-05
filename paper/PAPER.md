@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 03:33 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 04:02 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 67.54** (1.041 SOL) | 163 | 77/163 = 47% | 2 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 70.93** (1.093 SOL) | 167 | 80/167 = 48% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,8 +14,12 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 03:56 | [A=PE](https://trade.padre.gg/trade/solana/CvxWHcPbZGhUcVdV6hg8aZV4jH2rEu5VidKKwo2fpump) | LIVE +15s | failed: 10 wallets bought in the launch block (bundle) | $3.2k | – | open |
 | 03:20 | [OTF](https://trade.padre.gg/trade/solana/dYwLvqK7GTEsciMtPEZPULzVAqAqrm9iFStbE1Wpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $22.58M | – | open |
-| 02:38 | [FIGHT](https://trade.padre.gg/trade/solana/76JmBvZ9WAtzkwm6rdj8bDwyWJ8Jy1kya66rTxLJpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 21.5%; top 10 hold 4 | $11.3k | – | open |
+| 03:39 | [Topless](https://trade.padre.gg/trade/solana/AWJ4QXmk7yXJrU2erBq2orLbD3dPUJeXQC7RkQoNpump) | LIVE +15s | failed: 10 wallets bought in the launch block (bundle); fi | $16.4k | 03:40 target +60% @ $26.3k | +53% (+0.0276 SOL) |
+| 03:37 | [QNTA](https://trade.padre.gg/trade/solana/h8P33Qjd7vXsJrntUqheAsJ6gCQrZYBYaSYisXbpump) | LIVE +15s | failed: 6 top wallets first used in the same 10 min (walle | $14.5k | 03:50:14 target +60% (live) @ $23.1k | +53% (+0.0285 SOL) |
+| 03:37 | [QBTC](https://trade.padre.gg/trade/solana/HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $322.4k | 03:37:16 gap through stop (live) @ $135.6k | -59% (-0.0316 SOL) |
+| 02:38 | [FIGHT](https://trade.padre.gg/trade/solana/76JmBvZ9WAtzkwm6rdj8bDwyWJ8Jy1kya66rTxLJpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 21.5%; top 10 hold 4 | $11.3k | 03:30 target +60% @ $18.1k | +53% (+0.0278 SOL) |
 | 03:12 | [NONCE](https://trade.padre.gg/trade/solana/3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump) | LIVE +15s | failed: a holder has 9.0%; top 10 hold 73%; 11 insider-net | $25.2k | 03:25:46 target +60% (live) @ $40.4k | +56% (+0.0284 SOL) |
 | 03:13 | [DOOMO](https://trade.padre.gg/trade/solana/EytQXW9jKDyETgmRb5QH2YwXnzcdqyP3XC5w91Wqpump) | LIVE +15s | failed: 8 insider-network wallets | $18.4k | 03:23:15 target +60% (live) @ $29.4k | +56% (+0.0284 SOL) |
 | 03:17 | [i=nu](https://trade.padre.gg/trade/solana/Eb5rocqi7uKpfyNckxxLSmSrknRJsBbBeL65Dht2pump) | LIVE +15s | failed: 7 wallets bought in the launch block (bundle) | $9.4k | 03:19:00 stop (live) @ $4.5k | -54% (-0.0272 SOL) |
@@ -202,25 +206,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TURBO (final stretch, deep checks ok) – not checked yet
-- CUTHIEF (final stretch, deep checks failed) – not checked yet
-- QUANDOM (final stretch, deep checks failed) – not checked yet
-- Homer³ (final stretch, deep checks failed) – not checked yet
-- Potatude (final stretch, deep checks failed) – not checked yet
-- PQG (final stretch, deep checks failed) – not checked yet
-- p=nis (final stretch, deep checks failed) – not checked yet
-- N=GGER (final stretch, deep checks failed) – not checked yet
-- ONE (final stretch, deep checks failed) – not checked yet
-- bro (final stretch, deep checks failed) – not checked yet
-- Quantam (final stretch, deep checks failed) – not checked yet
-- bro (final stretch, deep checks failed) – not checked yet
-- bhtfdbw (final stretch, deep checks ok) – not checked yet
-- bro (final stretch, deep checks failed) – not checked yet
-- BRO (final stretch, deep checks failed) – not checked yet
-- BOTTOM (final stretch, deep checks ok) – not checked yet
-- bro (final stretch, deep checks failed) – not checked yet
-- QAURA (migrated, deep checks failed) – not checked yet
-- INSIDEX (final stretch, deep checks failed) – not checked yet
 - bro (final stretch, deep checks failed) – not checked yet
 - Onyx (final stretch, deep checks failed) – not checked yet
 - 奶蛙 (final stretch, deep checks failed) – not checked yet
@@ -274,3 +259,21 @@ Lessons: none yet
 - CELL (final stretch, deep checks failed) – not checked yet
 - QBTC (migrated, deep checks failed) – not checked yet
 - LIFE (final stretch, deep checks failed) – not checked yet
+- QNTA (final stretch, deep checks failed) – not checked yet
+- Caracal (final stretch, deep checks failed) – not checked yet
+- QBTC (migrated, deep checks failed) – not checked yet
+- Qarakal (final stretch, deep checks ok) – not checked yet
+- Topless (final stretch, deep checks failed) – not checked yet
+- Warren (final stretch, deep checks failed) – not checked yet
+- FREEZE (final stretch, deep checks ok) – not checked yet
+- MP=NIS (final stretch, deep checks failed) – not checked yet
+- CRYPTOGRAPHY (final stretch, deep checks failed) – not checked yet
+- 100 (final stretch, deep checks failed) – not checked yet
+- RACCOON (final stretch, deep checks failed) – not checked yet
+- A=PE (final stretch, deep checks failed) – not checked yet
+- QPANIC (migrated, deep checks failed) – not checked yet
+- VOLTAGEMS (migrated, deep checks failed) – not checked yet
+- QRL (final stretch, deep checks failed) – not checked yet
+- QCOIN (final stretch, deep checks failed) – not checked yet
+- HHH (final stretch, deep checks failed) – not checked yet
+- CARD (final stretch, deep checks failed) – not checked yet
