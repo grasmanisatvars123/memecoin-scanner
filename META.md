@@ -1,24 +1,20 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-05 04:01 UTC · from 36 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-05 04:30 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **quantum** | PQSB, QAURA, QBTC, QCOIN, QESUS, QRL |
+| **quantum** | PQSB, QAURA, QBTC, QCOIN, QPANIC, QRL |
 | **resistant** | QBTC, QRL |
-| **jesus** | Jesus, QESUS |
 | **bitcoin** | PQSB, QBTC |
-| **cate** | $CAT, CATE |
 | **safe** | PQSB, safecoin |
-| **crypto** | ACR |
-| **reserve** | ACR |
-| **american** | ACR |
-| **project** | VIDA |
-| **vida** | VIDA |
+| **cate** | $CAT, CATE |
 | **ledger** | QRL |
 | **aura** | QAURA |
 | **qaura** | QAURA |
 | **usff** | USFF |
+| **qpanic** | QPANIC |
+| **panic** | QPANIC |
 | **pois** | Pois |
 | **mihao** | mihao |
 | **ansem** | ANSEM |
@@ -30,16 +26,16 @@ Updated 2026-12-05 04:01 UTC · from 36 coins running at $30k+ in the last 2 hou
 |---|---|---|
 | USFF | USFF | $265.02M |
 | QRL | QRL | $264.01M |
-| QRL | Quantum Resistant Ledger | $116.83M |
-| VIDA | PROJECT VIDA | $94.80M |
-| OTF | OTF | $22.15M |
-| QRL | QRL | $20.44M |
-| TROLL | TROLL | $18.85M |
-| CATE | CATE | $16.65M |
-| ANSEM | ANSEM | $15.02M |
-| QI | QI | $3.50M |
-| mihao | mihao | $2.40M |
-| ACR | American Crypto Reserve | $2.35M |
-| QAURA | Quantum Aura | $2.19M |
-| Pois | Pois | $1.77M |
-| QTC | Quantus | $749.9k |
+| QRL | Quantum Resistant Ledger | $115.98M |
+| OTF | OTF | $22.19M |
+| TROLL | TROLL | $18.96M |
+| CATE | CATE | $16.92M |
+| ANSEM | ANSEM | $15.06M |
+| QPANIC | Quantum Panic | $4.18M |
+| QI | QI | $3.65M |
+| QAURA | Quantum Aura | $2.82M |
+| mihao | mihao | $2.34M |
+| Pois | Pois | $1.85M |
+| Jesus | Jesus | $855.0k |
+| P=NIS | P=NIS | $792.2k |
+| QI | QI | $676.4k |
