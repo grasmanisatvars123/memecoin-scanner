@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 19:41 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 20:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 43.30** (0.667 SOL) | 238 | 107/238 = 45% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 42.02** (0.648 SOL) | 239 | 107/239 = 45% | 3 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,10 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 20:07 | [Trump Arch](https://trade.padre.gg/trade/solana/8MUJhwkeXZ5raZ89BnLAZ1tfZPYsLyPYJLxwJBypump) | LIVE +15s | failed: a holder has 34.2%; top 10 hold 68% | $20.6k | – | open |
+| 19:56 | [Quantum](https://trade.padre.gg/trade/solana/F376GTQ1yfLD8JteFmdL9qmu3dnt72LSxbgSNC9Cpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $21.5k | – | open |
 | 19:20 | [QCHAN](https://trade.padre.gg/trade/solana/BsdVq2Ycmk2qAYbazCJ29itaedRxkw6pvSqTTXfKpump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $28.0k | – | open |
+| 19:51 | [ObeseDog](https://trade.padre.gg/trade/solana/AK6vLEkw1x9RHfwCpTXBeofzDX2QoLXfdcTh4SLDaggF) | LIVE +15s | failed: 9 insider-network wallets | $23.3k | 19:54:06 gap through stop (live) @ $10.1k | -58% (-0.0193 SOL) |
 | 19:25 | [THICC](https://trade.padre.gg/trade/solana/8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC) | LIVE +15s | failed: 14 wallets bought in the launch block (bundle) | $13.3k | 19:29:58 target +60% (live) @ $21.2k | +53% (+0.0177 SOL) |
 | 19:19 | [SATC](https://trade.padre.gg/trade/solana/HzU8QRNAw378zuBL1H43RhEWHUyt8vRxB182UbSPpump) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle); fir | $15.0k | 19:28:20 stop (live) @ $7.3k | -54% (-0.0180 SOL) |
 | 18:22 | [BUFFVAULT](https://trade.padre.gg/trade/solana/26GMd6w6KG32mthxBHG8MWo83nBoPfQvBki7QMgApump) | LIVE +15s | failed: a holder has 29.8%; top 10 hold 41% | $22.0k | 19:17:57 time stop 55 min (live) @ $26.3k | +16% (+0.0056 SOL) |
@@ -276,27 +279,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- UNCLE (final stretch, deep checks failed) – not checked yet
-- LEGSWORTH (final stretch, deep checks failed) – not checked yet
-- POLYBEAR (final stretch, deep checks failed) – not checked yet
-- Blep (migrated, deep checks failed) – not checked yet
-- BUFFVAULT (migrated, deep checks failed) – not checked yet
-- GTA 6 (final stretch, deep checks failed) – not checked yet
-- OVERFLOW (final stretch, deep checks failed) – not checked yet
-- Rise (final stretch, deep checks failed) – not checked yet
-- QINU (final stretch, deep checks failed) – not checked yet
-- INO (migrated, deep checks failed) – not checked yet
-- TURTLES (final stretch, deep checks failed) – not checked yet
-- Kweebo (final stretch, deep checks failed) – not checked yet
-- LAURA (final stretch, deep checks ok) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- SpaceX (final stretch, deep checks failed) – not checked yet
-- LOR (migrated, deep checks failed) – not checked yet
-- NAUGHTY  (migrated, deep checks failed) – not checked yet
-- Zazu (final stretch, deep checks failed) – not checked yet
-- PRIMIS (final stretch, deep checks failed) – not checked yet
-- Apocalypse (final stretch, deep checks failed) – not checked yet
-- QXM (final stretch, deep checks failed) – not checked yet
 - PQM (final stretch, deep checks ok) – not checked yet
 - P=PE (migrated, deep checks failed) – not checked yet
 - HUANGJAK (final stretch, deep checks failed) – not checked yet
@@ -328,3 +310,16 @@ Lessons: none yet
 - Cluv (final stretch, deep checks failed) – not checked yet
 - Satoshi (migrated, deep checks failed) – not checked yet
 - Entropy (final stretch, deep checks failed) – not checked yet
+- Bear (final stretch, deep checks failed) – not checked yet
+- Kweebo (final stretch, deep checks failed) – not checked yet
+- Skew (final stretch, deep checks failed) – not checked yet
+- ObeseDog (migrated, deep checks failed) – not checked yet
+- nik (final stretch, deep checks failed) – not checked yet
+- John (final stretch, deep checks failed) – not checked yet
+- Quantum (migrated, deep checks failed) – not checked yet
+- QOALA (final stretch, deep checks failed) – not checked yet
+- SOOTS (migrated, deep checks failed) – not checked yet
+- samwise (final stretch, deep checks ok) – not checked yet
+- Trump Arch (migrated, deep checks failed) – not checked yet
+- QXM (migrated, deep checks failed) – not checked yet
+- LPQC (migrated, deep checks failed) – not checked yet
