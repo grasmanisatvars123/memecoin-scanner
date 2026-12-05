@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-04 23:43 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 00:12 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 61.23** (0.943 SOL) | 146 | 67/146 = 46% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 66.41** (1.023 SOL) | 149 | 70/149 = 47% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 23:42 | [SHKRELI](https://trade.padre.gg/trade/solana/9Ggvcfk1WU4AssWB3C2HVJAxrZP36iK7NbTyW29Vpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $25.4k | – | open |
+| 23:48 | [fomo](https://trade.padre.gg/trade/solana/Dgkyst3MWYVRpBLbraYakcUAebbgEevFZVh9r618pump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $23.9k | 00:07:27 target +60% (live) @ $38.3k | +56% (+0.0273 SOL) |
+| 23:48 | [MURTIN](https://trade.padre.gg/trade/solana/AY4YmeRncieZCeBnUXxDm4CgL5hp5vKtZ6RzDZNAmanX) | LIVE +15s | ok | $23.1k | 23:49 target +60% @ $36.9k | +53% (+0.0258 SOL) |
+| 23:42 | [SHKRELI](https://trade.padre.gg/trade/solana/9Ggvcfk1WU4AssWB3C2HVJAxrZP36iK7NbTyW29Vpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $25.4k | 23:44 target +60% @ $40.6k | +56% (+0.0265 SOL) |
 | 23:21 | [Jesus](https://trade.padre.gg/trade/solana/5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump) | LIVE +15s | failed: 7 insider-network wallets | $19.5k | 23:23 target +60% @ $31.3k | +53% (+0.0245 SOL) |
 | 22:43 | [Hero](https://trade.padre.gg/trade/solana/EpzYpVXRoY7kiicohMb8uoVSGQrq91Ggnmxy6ZYXpump) | LIVE +15s | failed: 10 wallets bought in the launch block (bundle) | $8.4k | 22:48:22 gap through stop (live) @ $3.6k | -60% (-0.0283 SOL) |
 | 22:23 | [Jeff](https://trade.padre.gg/trade/solana/9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump) | LIVE +15s | ok | $19.5k | 22:28 target +60% @ $31.3k | +53% (+0.0246 SOL) |
@@ -184,22 +186,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- QUANTUMGUY (final stretch, deep checks failed) – not checked yet
-- JEWPPETS (final stretch, deep checks failed) – not checked yet
-- SUPER (final stretch, deep checks failed) – not checked yet
-- Jeff (final stretch, deep checks ok) – not checked yet
-- P=BQP (final stretch, deep checks ok) – not checked yet
-- MICEFIGHT (final stretch, deep checks failed) – not checked yet
-- jewniverse (final stretch, deep checks failed) – not checked yet
-- QI (migrated, deep checks failed) – not checked yet
-- sdc (final stretch, deep checks failed) – not checked yet
-- LTCE (final stretch, deep checks failed) – not checked yet
-- Solmama (final stretch, deep checks failed) – not checked yet
-- ANANTA (final stretch, deep checks failed) – not checked yet
-- QHOUSE (final stretch, deep checks failed) – not checked yet
-- MOONBASE (final stretch, deep checks failed) – not checked yet
-- POPE (migrated, deep checks failed) – not checked yet
-- CELCAT (migrated, deep checks failed) – not checked yet
 - Hero (final stretch, deep checks failed) – not checked yet
 - Hypergrade (final stretch, deep checks failed) – not checked yet
 - QTP (final stretch, deep checks failed) – not checked yet
@@ -236,3 +222,18 @@ Lessons: none yet
 - table (final stretch, deep checks failed) – not checked yet
 - SOLANGEL (final stretch, deep checks failed) – not checked yet
 - SHKRELI (migrated, deep checks failed) – not checked yet
+- fomo (migrated, deep checks failed) – not checked yet
+- MURTIN (final stretch, deep checks ok) – not checked yet
+- Assem (final stretch, deep checks failed) – not checked yet
+- 12/5 (final stretch, deep checks failed) – not checked yet
+- BTC (final stretch, deep checks failed) – not checked yet
+- 12/4 (final stretch, deep checks failed) – not checked yet
+- GETPAID (migrated, deep checks failed) – not checked yet
+- BEAR (final stretch, deep checks failed) – not checked yet
+- fiat (final stretch, deep checks ok) – not checked yet
+- PI (migrated, deep checks failed) – not checked yet
+- ACT:F (final stretch, deep checks failed) – not checked yet
+- LTCE (final stretch, deep checks failed) – not checked yet
+- MOONBASE (final stretch, deep checks failed) – not checked yet
+- POVERTY (final stretch, deep checks failed) – not checked yet
+- Holders (final stretch, deep checks failed) – not checked yet

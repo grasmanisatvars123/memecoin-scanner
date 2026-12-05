@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-04 23:43 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-05 00:11 UTC · from 21 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -9,23 +9,24 @@ Updated 2026-12-04 23:43 UTC · from 25 coins running at $30k+ in the last 2 hou
 | **ansem** | ANSEM |
 | **mihao** | mihao |
 | **claudia** | CLAUDIA |
+| **troll** | TROLL |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| QRL | QRL | $81.66M |
-| ANSEM | ANSEM | $15.63M |
-| CLAUDIA | CLAUDIA | $8.11M |
-| Jesus | So Did Jesus | $3.50M |
-| QI | QI | $3.34M |
-| mihao | mihao | $2.48M |
-| Pois | Pois | $1.75M |
-| NIO | NIO | $1.38M |
-| QI | QI | $958.3k |
-| Jesus | Jesus | $690.9k |
-| FIONA | FIONA | $515.1k |
-| Suzy | Suzy | $186.6k |
-| SQI | SQI | $146.7k |
-| HUSS | HUSS HUSS | $111.0k |
-| mmrich | makemerich | $50.8k |
+| TROLL | TROLL | $19.39M |
+| ANSEM | ANSEM | $14.76M |
+| CLAUDIA | CLAUDIA | $7.81M |
+| Jesus | So Did Jesus | $4.07M |
+| QI | QI | $3.15M |
+| mihao | mihao | $2.46M |
+| Pois | Pois | $1.98M |
+| NIO | NIO | $1.33M |
+| QI | QI | $887.7k |
+| FIONA | FIONA | $469.9k |
+| Jesus | Jesus | $391.6k |
+| Suzy | Suzy | $219.7k |
+| Jesus | So Did Jesus | $216.0k |
+| SQI | SQI | $118.8k |
+| SHKRELI | JAIL MARTIN SHKRELI | $80.1k |
