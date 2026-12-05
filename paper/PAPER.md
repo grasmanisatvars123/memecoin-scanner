@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 13:02 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 13:30 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 51.71** (0.797 SOL) | 198 | 90/198 = 45% | 2 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 51.65** (0.796 SOL) | 200 | 91/200 = 46% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -16,6 +16,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 |---|---|---|---|---|---|---|
 | 13:01 | [Warren](https://trade.padre.gg/trade/solana/2JiX5JWjrCfXHpeFrj1JZwK5V14SjzGEDEECuaF4pump) | LIVE +15s | failed: a holder has 21.3%; top 10 hold 46% | $38.2k | – | open |
 | 12:48 | [USAR](https://trade.padre.gg/trade/solana/GRyGCERwfvvCNNjgGhpETMNpaYwymj5GGynxmtepump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $26.76M | – | open |
+| 13:16 | [Grok AI](https://trade.padre.gg/trade/solana/5vWY89SGkH7BaqmxBtP4fGjmAKVPxLC552WSEZkzpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $5.6k | 13:23:15 target +60% (live) @ $8.9k | +53% (+0.0206 SOL) |
+| 13:11 | [GREEN](https://trade.padre.gg/trade/solana/2SLJnwFiCWf6TgaqmoWNnuCzX3KyuuXUV6FBH9qjpump) | LIVE +15s | failed: 11 insider-network wallets | $6.9k | 13:14:29 stop (live) @ $3.3k | -54% (-0.0217 SOL) |
 | 12:50 | [QI](https://trade.padre.gg/trade/solana/DEm1pM3sDu1se1B9xDjkNVkeBCxWoEQN5mvFycT9pump) | LIVE +15s | failed: dev holds 10.2%; a holder has 5.2%; top 10 hold 35 | $5.6k | 12:52:02 stop (live) @ $2.7k | -54% (-0.0222 SOL) |
 | 12:40 | [Preguntale](https://trade.padre.gg/trade/solana/Hsmw5oNzPu8TpgLvKV4UeWcPe14cN5xvxUNDd5Vhpump) | LIVE +15s | ok | $8.2k | 12:45:34 stop (live) @ $4.0k | -54% (-0.0233 SOL) |
 | 12:22 | [Rockstar](https://trade.padre.gg/trade/solana/842wykhrYEWxGaw5cjSMFvzciHtfsYF3qrZi3gwDpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $5.2k | 12:43:37 stop (live) @ $2.5k | -54% (-0.0233 SOL) |
@@ -237,20 +239,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- nic51983676 (final stretch, deep checks failed) – not checked yet
-- WLC (final stretch, deep checks failed) – not checked yet
-- nic51983676 (final stretch, deep checks failed) – not checked yet
-- QMONEY (final stretch, deep checks failed) – not checked yet
-- sats (final stretch, deep checks failed) – not checked yet
-- Gemini (final stretch, deep checks failed) – not checked yet
-- RATCOIN (final stretch, deep checks ok) – not checked yet
-- TikTok US (final stretch, deep checks failed) – not checked yet
-- Sitoshi (final stretch, deep checks failed) – not checked yet
-- BITCOIN (final stretch, deep checks ok) – not checked yet
-- QMONEY (final stretch, deep checks failed) – not checked yet
-- Bliss (final stretch, deep checks failed) – not checked yet
-- nic51983676 (final stretch, deep checks failed) – not checked yet
-- cashcat (final stretch, deep checks failed) – not checked yet
 - LPASS (final stretch, deep checks failed) – not checked yet
 - YAKAMOTO (final stretch, deep checks failed) – not checked yet
 - BARRON (final stretch, deep checks failed) – not checked yet
@@ -286,3 +274,18 @@ Lessons: none yet
 - AFK (final stretch, deep checks failed) – not checked yet
 - P11 (final stretch, deep checks failed) – not checked yet
 - Warren (migrated, deep checks failed) – not checked yet
+- BUFFETT (final stretch, deep checks failed) – not checked yet
+- Boom (final stretch, deep checks failed) – not checked yet
+- SOL (final stretch, deep checks failed) – not checked yet
+- GREEN (final stretch, deep checks failed) – not checked yet
+- Satoshi (final stretch, deep checks failed) – not checked yet
+- Diamond (final stretch, deep checks failed) – not checked yet
+- BFC (migrated, deep checks failed) – not checked yet
+- ecat (final stretch, deep checks ok) – not checked yet
+- Grok AI (final stretch, deep checks failed) – not checked yet
+- Qdex (final stretch, deep checks failed) – not checked yet
+- BFC (final stretch, deep checks failed) – not checked yet
+- qARK (final stretch, deep checks failed) – not checked yet
+- HI (final stretch, deep checks failed) – not checked yet
+- RIPCRYPTO (final stretch, deep checks failed) – not checked yet
+- OPENSTOCK (final stretch, deep checks failed) – not checked yet
