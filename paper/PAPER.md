@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 17:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 18:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 48.19** (0.743 SOL) | 227 | 103/227 = 45% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 44.25** (0.682 SOL) | 232 | 104/232 = 45% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,12 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 17:38 | [Blep](https://trade.padre.gg/trade/solana/FYmDhqhodkXmFmWUemmuPUrPtKhU2RpJWcabphRopump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 34 | $5.4k | – | open |
+| 18:03 | [P=syop](https://trade.padre.gg/trade/solana/Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump) | LIVE +15s | failed: a holder has 7.5%; top 10 hold 64%; only 66 holder | $96.0k | – | open |
+| 18:02 | [fomo](https://trade.padre.gg/trade/solana/DzCPCdPY9gNsgsw4JFYtGemzo2fzR8rQCEXUfTZfpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $5.8k | 18:12:28 stop (live) @ $2.8k | -54% (-0.0194 SOL) |
+| 17:56 | [Survive](https://trade.padre.gg/trade/solana/8JHGcUhf5rBxCgYtL5PXGFQji9r5qBrggTmKsn85pump) | LIVE +15s | failed: a holder has 7.8%; top 10 hold 64%; only 51 holder | $128.5k | 18:03:55 stop (live) @ $62.3k | -53% (-0.0186 SOL) |
+| 17:57 | [maxi](https://trade.padre.gg/trade/solana/3RA2PRP9D8QRPyTfmLaTLKsCK5s1gdJkieScV4fbpump) | LIVE +15s | failed: 5 wallets bought in the launch block (bundle); a h | $13.6k | 17:58:20 target +60% (live) @ $21.8k | +53% (+0.0186 SOL) |
+| 17:52 | [QROK](https://trade.padre.gg/trade/solana/DQYyeTngpqipsEme4WEx2TxVWtqoZLmumm4K2XHmpump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $261.4k | 17:51:56 gap through stop (live) @ $109.1k | -60% (-0.0216 SOL) |
+| 17:38 | [Blep](https://trade.padre.gg/trade/solana/FYmDhqhodkXmFmWUemmuPUrPtKhU2RpJWcabphRopump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 34 | $5.4k | 17:48 stop @ $2.6k | -54% (-0.0201 SOL) |
 | 17:34 | [Tesla Throne](https://trade.padre.gg/trade/solana/EfFEpKCNyrV6efU1bUjeC47HxjwtzgfoXkhcJqSRpump) | LIVE +15s | failed: a holder has 5.5%; top 10 hold 36% | $21.6k | 17:37:01 target +60% (live) @ $34.6k | +56% (+0.0208 SOL) |
 | 17:32 | [LAURA](https://trade.padre.gg/trade/solana/9xqpaQ6CrapDx5gRTgriWahyGLLwRhGQaHo9s4GTqBW2) | LIVE +15s | failed: a holder has 4.7%; only 64 holders; dev wallet has | $9.8k | 17:35:36 stop (live) @ $4.7k | -54% (-0.0206 SOL) |
 | 17:11 | [QTC](https://trade.padre.gg/trade/solana/5dBUE6SmBT5cTEMj9TWt8maajDEBBRNCjH3ygmhgpump) | LIVE +15s | failed: dev holds 9.0%; a holder has 5.2%; top 10 hold 35% | $5.1k | 17:32:17 stop (live) @ $2.5k | -54% (-0.0201 SOL) |
@@ -265,29 +270,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BALANCE (final stretch, deep checks failed) – not checked yet
-- AOM (migrated, deep checks failed) – not checked yet
-- HUGLOCK (migrated, deep checks failed) – not checked yet
-- AOM (migrated, deep checks failed) – not checked yet
-- DOE (final stretch, deep checks failed) – not checked yet
-- I-BUCKS (final stretch, deep checks failed) – not checked yet
-- P=U55Y (migrated, deep checks failed) – not checked yet
-- Fine (final stretch, deep checks failed) – not checked yet
-- FEAR (migrated, deep checks failed) – not checked yet
-- uolǝ (final stretch, deep checks failed) – not checked yet
-- BB (final stretch, deep checks failed) – not checked yet
-- QuantUp (final stretch, deep checks failed) – not checked yet
-- Reindeer (final stretch, deep checks failed) – not checked yet
-- Gitship (final stretch, deep checks failed) – not checked yet
-- JACKAL (migrated, deep checks failed) – not checked yet
-- HOPE (final stretch, deep checks failed) – not checked yet
-- CRUMB (migrated, deep checks failed) – not checked yet
-- Fine (final stretch, deep checks failed) – not checked yet
-- McJOB (final stretch, deep checks failed) – not checked yet
-- GG (migrated, deep checks failed) – not checked yet
-- ACR (migrated, deep checks failed) – not checked yet
-- PVP (final stretch, deep checks failed) – not checked yet
-- Blep (final stretch, deep checks failed) – not checked yet
 - BADGER (final stretch, deep checks failed) – not checked yet
 - Blep (final stretch, deep checks failed) – not checked yet
 - Trev (final stretch, deep checks failed) – not checked yet
@@ -343,3 +325,21 @@ Lessons: none yet
 - MrBeast (final stretch, deep checks failed) – not checked yet
 - ACR (migrated, deep checks failed) – not checked yet
 - MINER (final stretch, deep checks failed) – not checked yet
+- QROK (migrated, deep checks failed) – not checked yet
+- SKIPS (final stretch, deep checks failed) – not checked yet
+- MOG (final stretch, deep checks failed) – not checked yet
+- Jesus (final stretch, deep checks failed) – not checked yet
+- SpaceX (final stretch, deep checks failed) – not checked yet
+- Survive (migrated, deep checks failed) – not checked yet
+- maxi (final stretch, deep checks failed) – not checked yet
+- AFK (final stretch, deep checks failed) – not checked yet
+- BONSOIR (final stretch, deep checks ok) – not checked yet
+- Clav (migrated, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- P=syop (migrated, deep checks failed) – not checked yet
+- Worthless (final stretch, deep checks failed) – not checked yet
+- Rockstar (final stretch, deep checks failed) – not checked yet
+- BTCrn🟢 (final stretch, deep checks failed) – not checked yet
+- RATED/c (final stretch, deep checks failed) – not checked yet
+- UNCLE (final stretch, deep checks failed) – not checked yet
+- LEGSWORTH (final stretch, deep checks failed) – not checked yet
