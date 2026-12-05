@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 08:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 09:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -222,19 +222,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- boopsei (final stretch, deep checks failed) – not checked yet
-- CIVIC (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- Unrugged  (final stretch, deep checks failed) – not checked yet
-- QSCRIBE (final stretch, deep checks failed) – not checked yet
-- curlnut (final stretch, deep checks failed) – not checked yet
-- send (final stretch, deep checks failed) – not checked yet
-- Warren (final stretch, deep checks failed) – not checked yet
-- KINDELIA (migrated, deep checks failed) – not checked yet
-- BUICED (migrated, deep checks failed) – not checked yet
-- B34V3R (final stretch, deep checks failed) – not checked yet
-- A=PE (final stretch, deep checks failed) – not checked yet
-- JESUS (final stretch, deep checks failed) – not checked yet
 - Satoshi (final stretch, deep checks failed) – not checked yet
 - KNDL (migrated, deep checks failed) – not checked yet
 - curlnut (final stretch, deep checks failed) – not checked yet
@@ -270,3 +257,15 @@ Lessons: none yet
 - P=3N15 (migrated, deep checks failed) – not checked yet
 - BIP-361 (final stretch, deep checks failed) – not checked yet
 - P=U55Y (migrated, deep checks failed) – not checked yet
+- SPIDERRAT (final stretch, deep checks failed) – not checked yet
+- CASH (final stretch, deep checks ok) – not checked yet
+- BIP-361 (final stretch, deep checks failed) – not checked yet
+- Qrig (final stretch, deep checks ok) – not checked yet
+- CASH (final stretch, deep checks failed) – not checked yet
+- MSlayer (final stretch, deep checks failed) – not checked yet
+- 1 (final stretch, deep checks failed) – not checked yet
+- 𝕏 (final stretch, deep checks failed) – not checked yet
+- QSCRIBE (migrated, deep checks failed) – not checked yet
+- STABLE (final stretch, deep checks failed) – not checked yet
+- STABLE (final stretch, deep checks failed) – not checked yet
+- SCHRO (final stretch, deep checks failed) – not checked yet
