@@ -89,7 +89,11 @@ def load_ticks(d, only=None):
 def _main_pool(rows):
     """Keep the curve trades and the PumpSwap trades of the coin's busiest pool only. The live feed records every
     PumpSwap pool a coin trades in, some quoted in other tokens; mixed together they gave a fake +925,764% mean for
-    all+K (2026-12-05: one coin's ticks jumped 2,500 -> 16,000,000 -> 14 SOL market cap between pools)."""
+    all+K (2026-12-05: one coin's ticks jumped 2,500 -> 16,000,000 -> 14 SOL market cap between pools).
+    PumpSwap trades before the coin's last curve trade are dropped too: the coin had not migrated yet, so that pool
+    was someone's side pool at a made-up price (2026-12-05: a curve coin at 65 SOL showed one 13,444 SOL trade)."""
+    last_curve = max((r[0] for r in rows if not (len(r) > 5 and r[5] == "pumpswap")), default=0)
+    rows = [r for r in rows if not (len(r) > 5 and r[5] == "pumpswap" and r[0] < last_curve)]
     pools = collections.Counter(r[6] for r in rows if len(r) > 6 and r[5] == "pumpswap")
     if len(pools) < 2:
         return rows
@@ -208,8 +212,8 @@ def stats(xs):
 def main(d, only=None):
     os.makedirs(OUT, exist_ok=True)
     R = json.load(open(RES, encoding="utf-8")) if os.path.exists(RES) else {}
-    if R.get("version") != 3:  # v3 (2026-12-05): one pool per coin, thin pools skipped: rescore what the window has
-        R = {"version": 3, "coins": {}, "newborn": R.get("newborn", {}), "wallets": {}, "pending_w": [],
+    if R.get("version") != 4:  # v4 (2026-12-05): + no PumpSwap side pools before migration: rescore
+        R = {"version": 4, "coins": {}, "newborn": R.get("newborn", {}), "wallets": {}, "pending_w": [],
              "pinged": R.get("pinged")}
     ticks, newest = load_ticks(d, only)
     oldest_run_start = min((r[0][0] for r in ticks.values()), default=0)
