@@ -1,18 +1,29 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-05 01:09 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-05 01:38 UTC · from 41 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **ledger** | QRL |
+| **project** | PCB, VIDA |
 | **quantum** | QRL |
+| **ledger** | QRL |
 | **resistant** | QRL |
 | **rial** | IRR |
 | **iranian** | IRR |
-| **files** | SIMPS |
 | **simps** | SIMPS |
+| **files** | SIMPS |
 | **cyber** | PCB |
-| **project** | PCB |
+| **gotf** | GOTF |
+| **usff** | USFF |
+| **fund** | DOF |
+| **digital** | DOF |
+| **jesus** | Jesus |
+| **vida** | VIDA |
+| **states** | USAR |
+| **asset** | USAR |
+| **usar** | USAR |
+| **reserve** | USAR |
+| **united** | USAR |
 | **pois** | Pois |
 | **ansem** | ANSEM |
 | **mihao** | mihao |
@@ -23,18 +34,18 @@ Updated 2026-12-05 01:09 UTC · from 30 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| TROLL | TROLL | $19.12M |
-| ANSEM | ANSEM | $14.57M |
+| VIDA | PROJECT VIDA | $27.44M |
+| TROLL | TROLL | $18.57M |
+| USAR | United States Asset Reserve | $15.93M |
+| ANSEM | ANSEM | $14.79M |
 | QRL | Quantum Resistant Ledger | $7.79M |
-| CLAUDIA | CLAUDIA | $7.65M |
-| QI | QI | $3.38M |
+| CLAUDIA | CLAUDIA | $7.49M |
+| Jesus | So Did Jesus | $3.88M |
+| QI | QI | $3.13M |
+| USFF | USFF | $2.80M |
+| GOTF | GOTF | $2.80M |
 | ACR | ACR | $2.43M |
+| USFF | USFF | $2.33M |
 | mihao | mihao | $2.30M |
 | PCB | Project Cyber | $1.85M |
-| Pois | Pois | $1.73M |
-| IRR | Iranian Rial | $1.35M |
-| SIMPS | SIMPS FILES | $1.32M |
-| NIO | NIO | $1.25M |
-| QI | QI | $834.8k |
-| P=NIS | p=nis | $682.3k |
-| FIONA | FIONA | $446.5k |
+| Pois | Pois | $1.74M |
