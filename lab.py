@@ -141,6 +141,10 @@ def simulate(rows, i, p):
             fire = mc <= peak * (1 - p["tr"]) or mc <= entry * (1 - p["sl"])
         else:  # buyers
             fire = ts - te > p["w"] and (len({r[4] for r in win if r[3]}) < p["k"] or mc <= entry * (1 - p["sl"]))
+        if k == "stop_tp" and mc >= entry * (1 + p["tp"]):
+            # a take-profit is a limit sell: it fills AT the target. Selling "10 s later" sometimes landed far above
+            # it (+500%) and made every K rule look ~13% per trade better than paper ever got (2026-12-05).
+            return p["tp"] - COST
         if fire:
             x = _first_at(rows, ts + 10, j)
             return (rows[x][1] if x is not None else rows[-1][1]) / entry - 1 - COST
@@ -212,8 +216,8 @@ def stats(xs):
 def main(d, only=None):
     os.makedirs(OUT, exist_ok=True)
     R = json.load(open(RES, encoding="utf-8")) if os.path.exists(RES) else {}
-    if R.get("version") != 4:  # v4 (2026-12-05): + no PumpSwap side pools before migration: rescore
-        R = {"version": 4, "coins": {}, "newborn": R.get("newborn", {}), "wallets": {}, "pending_w": [],
+    if R.get("version") != 5:  # v5 (2026-12-05): + take-profits fill at the target: rescore
+        R = {"version": 5, "coins": {}, "newborn": R.get("newborn", {}), "wallets": {}, "pending_w": [],
              "pinged": R.get("pinged")}
     ticks, newest = load_ticks(d, only)
     oldest_run_start = min((r[0][0] for r in ticks.values()), default=0)
