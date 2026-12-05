@@ -1,51 +1,51 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-05 01:38 UTC · from 41 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-05 02:06 UTC · from 40 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
+| **quantum** | QESUS, QPANIC, QRL |
 | **project** | PCB, VIDA |
-| **quantum** | QRL |
-| **ledger** | QRL |
+| **jesus** | Jesus, QESUS |
+| **panic** | PANIC, QPANIC |
 | **resistant** | QRL |
-| **rial** | IRR |
+| **ledger** | QRL |
 | **iranian** | IRR |
-| **simps** | SIMPS |
+| **rial** | IRR |
 | **files** | SIMPS |
+| **simps** | SIMPS |
 | **cyber** | PCB |
 | **gotf** | GOTF |
 | **usff** | USFF |
-| **fund** | DOF |
 | **digital** | DOF |
-| **jesus** | Jesus |
+| **fund** | DOF |
 | **vida** | VIDA |
-| **states** | USAR |
 | **asset** | USAR |
 | **usar** | USAR |
-| **reserve** | USAR |
 | **united** | USAR |
+| **reserve** | USAR |
+| **states** | USAR |
 | **pois** | Pois |
 | **ansem** | ANSEM |
 | **mihao** | mihao |
 | **claudia** | CLAUDIA |
-| **troll** | TROLL |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| VIDA | PROJECT VIDA | $27.44M |
-| TROLL | TROLL | $18.57M |
-| USAR | United States Asset Reserve | $15.93M |
-| ANSEM | ANSEM | $14.79M |
+| VIDA | PROJECT VIDA | $26.97M |
+| TROLL | TROLL | $18.11M |
+| USAR | United States Asset Reserve | $16.37M |
+| ANSEM | ANSEM | $14.89M |
 | QRL | Quantum Resistant Ledger | $7.79M |
-| CLAUDIA | CLAUDIA | $7.49M |
-| Jesus | So Did Jesus | $3.88M |
-| QI | QI | $3.13M |
-| USFF | USFF | $2.80M |
+| CLAUDIA | CLAUDIA | $7.45M |
+| Jesus | So Did Jesus | $4.51M |
+| QI | QI | $2.98M |
 | GOTF | GOTF | $2.80M |
+| USFF | USFF | $2.74M |
 | ACR | ACR | $2.43M |
-| USFF | USFF | $2.33M |
-| mihao | mihao | $2.30M |
+| USFF | USFF | $2.31M |
+| mihao | mihao | $2.27M |
 | PCB | Project Cyber | $1.85M |
-| Pois | Pois | $1.74M |
+| Pois | Pois | $1.62M |
