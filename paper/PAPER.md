@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 00:41 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 01:09 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 62.92** (0.969 SOL) | 151 | 70/151 = 46% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 62.84** (0.968 SOL) | 153 | 71/153 = 46% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,10 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 01:05 | [PANIC](https://trade.padre.gg/trade/solana/6wPEUXUKEA8YYpLrk3Gda6hRHGwj7p4GRQQcV1rBpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $18.9k | – | open |
+| 00:52 | [SOL2.0](https://trade.padre.gg/trade/solana/AMrDd9wPXcpUcV5pFJyvm8f2JnqmammD5EgkChrdpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $25.3k | – | open |
+| 00:45 | [P](https://trade.padre.gg/trade/solana/DACG6aXqzSb5FisWPAKbaDwDonpBhCW7q41hsQ96pump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $30.1k | 00:45:47 target +60% (live) @ $48.2k | +56% (+0.0265 SOL) |
+| 00:44 | [QESUS](https://trade.padre.gg/trade/solana/9SLH3TAMzgEKFc93ujF4Xpk14n6YDhtWaCkcYxvvpump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $215.2k | 00:43:52 stop (live) @ $97.3k | -56% (-0.0272 SOL) |
 | 00:34 | [P=ENIS](https://trade.padre.gg/trade/solana/UPVjhTdo29jkccHdr1eSNm6sk6AG7sTVVwQuTkJpump) | LIVE +15s | failed: 10 wallets bought in the launch block (bundle) | $20.4k | 00:36:48 stop (live) @ $9.9k | -54% (-0.0268 SOL) |
 | 00:15 | [Homeless](https://trade.padre.gg/trade/solana/DY4AidJai15buYfsJSA8gHPR8K5dEDRLmv5XwXjmpump) | LIVE +15s | failed: a holder has 22.3%; top 10 hold 42%; 8 insider-net | $28.4k | 00:20:36 stop (live) @ $13.8k | -53% (-0.0271 SOL) |
 | 23:48 | [fomo](https://trade.padre.gg/trade/solana/Dgkyst3MWYVRpBLbraYakcUAebbgEevFZVh9r618pump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $23.9k | 00:07:27 target +60% (live) @ $38.3k | +56% (+0.0273 SOL) |
@@ -188,22 +192,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- mykola (final stretch, deep checks failed) – not checked yet
-- KMS (final stretch, deep checks failed) – not checked yet
-- P=BQP (migrated, deep checks failed) – not checked yet
-- Jesus (final stretch, deep checks failed) – not checked yet
-- MrBeast (migrated, deep checks failed) – not checked yet
-- SOL (final stretch, deep checks failed) – not checked yet
--  $PUFFS (final stretch, deep checks failed) – not checked yet
-- LAND (final stretch, deep checks failed) – not checked yet
-- PEGCOIN (final stretch, deep checks failed) – not checked yet
-- BFC (final stretch, deep checks failed) – not checked yet
-- FEAR (final stretch, deep checks failed) – not checked yet
-- APE (final stretch, deep checks failed) – not checked yet
-- ANANTA (final stretch, deep checks failed) – not checked yet
-- PEGCOIN (final stretch, deep checks failed) – not checked yet
-- peg (migrated, deep checks failed) – not checked yet
-- ILY (migrated, deep checks failed) – not checked yet
 - table (final stretch, deep checks failed) – not checked yet
 - SOLANGEL (final stretch, deep checks failed) – not checked yet
 - SHKRELI (migrated, deep checks failed) – not checked yet
@@ -241,3 +229,21 @@ Lessons: none yet
 - SIMPS (migrated, deep checks failed) – not checked yet
 - P=NIS (migrated, deep checks ok) – not checked yet
 - RETARDMAXXING (migrated, deep checks failed) – not checked yet
+- QESUS (migrated, deep checks failed) – not checked yet
+- P (migrated, deep checks failed) – not checked yet
+- TEB (migrated, deep checks failed) – not checked yet
+- BIKINISEM (final stretch, deep checks failed) – not checked yet
+- GOTF (migrated, deep checks failed) – not checked yet
+- MRV (final stretch, deep checks failed) – not checked yet
+- QI (final stretch, deep checks failed) – not checked yet
+- SOL2.0 (migrated, deep checks failed) – not checked yet
+- Jesus (migrated, deep checks failed) – not checked yet
+- DOF (migrated, deep checks failed) – not checked yet
+- VIDA (migrated, deep checks failed) – not checked yet
+- USAR (migrated, deep checks failed) – not checked yet
+- QPANIC (migrated, deep checks failed) – not checked yet
+- PNIS (final stretch, deep checks failed) – not checked yet
+- PANIC (migrated, deep checks failed) – not checked yet
+- OFUDA (final stretch, deep checks failed) – not checked yet
+- crying (final stretch, deep checks failed) – not checked yet
+- QRL (migrated, deep checks failed) – not checked yet
