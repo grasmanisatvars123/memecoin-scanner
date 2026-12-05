@@ -65,10 +65,12 @@ def _ts(iso):
     return calendar.timegm(time.strptime(iso, "%Y-%m-%dT%H:%M:%SZ"))
 
 
-def load_ticks(d):
+def load_ticks(d, only=None):
     coins = collections.defaultdict(dict)
     newest = 0
     for f in glob.glob(os.path.join(d, "*", "*.jsonl")):
+        if only is not None and os.path.basename(os.path.dirname(f)) not in only:
+            continue
         m = os.path.basename(f)[:-6]
         if m.startswith("_"):
             continue
@@ -81,7 +83,18 @@ def load_ticks(d):
                 continue
             coins[m][(r[0], r[3], round(r[1], 4), r[2], r[4])] = r
             newest = max(newest, r[0])
-    return {m: sorted(v.values(), key=lambda r: r[0]) for m, v in coins.items()}, newest
+    return {m: _main_pool(sorted(v.values(), key=lambda r: r[0])) for m, v in coins.items()}, newest
+
+
+def _main_pool(rows):
+    """Keep the curve trades and the PumpSwap trades of the coin's busiest pool only. The live feed records every
+    PumpSwap pool a coin trades in, some quoted in other tokens; mixed together they gave a fake +925,764% mean for
+    all+K (2026-12-05: one coin's ticks jumped 2,500 -> 16,000,000 -> 14 SOL market cap between pools)."""
+    pools = collections.Counter(r[6] for r in rows if len(r) > 6 and r[5] == "pumpswap")
+    if len(pools) < 2:
+        return rows
+    main = pools.most_common(1)[0][0]
+    return [r for r in rows if not (len(r) > 6 and r[5] == "pumpswap" and r[6] != main)]
 
 
 def _first_at(rows, t, i0=0):
@@ -95,6 +108,8 @@ def entry_of(rows):
     i = _first_at(rows, rows[0][0] + 15)
     if i is None or rows[i][0] > rows[0][0] + 180:  # paper.py gives up after 3 min without a trade
         return None, None
+    if len(rows[i]) > 5 and rows[i][5] == "pumpswap" and rows[i][1] < 20:
+        return None, None  # thin or non-SOL PumpSwap pool: paper skips these too (MIN_SWAP_MC_SOL)
     pre = rows[:i]
     f = {"net": sum(r[2] if r[3] else -r[2] for r in pre), "buyers": len({r[4] for r in pre if r[3]}),
          "trend": rows[i][1] / rows[0][1], "dex": rows[i][5] if len(rows[i]) > 5 else "pump-fun"}
@@ -190,12 +205,13 @@ def stats(xs):
             "lo": round(st.mean(xs) - 2 * sd / len(xs) ** 0.5, 4)}  # rough lower bound of the mean (2 standard errors)
 
 
-def main(d):
+def main(d, only=None):
     os.makedirs(OUT, exist_ok=True)
     R = json.load(open(RES, encoding="utf-8")) if os.path.exists(RES) else {}
-    if R.get("version") != 2:  # v2 adds the smart-wallet table: rescore what the download window has
-        R = {"version": 2, "coins": {}, "newborn": R.get("newborn", {}), "wallets": {}, "pending_w": []}
-    ticks, newest = load_ticks(d)
+    if R.get("version") != 3:  # v3 (2026-12-05): one pool per coin, thin pools skipped: rescore what the window has
+        R = {"version": 3, "coins": {}, "newborn": R.get("newborn", {}), "wallets": {}, "pending_w": [],
+             "pinged": R.get("pinged")}
+    ticks, newest = load_ticks(d, only)
     oldest_run_start = min((r[0][0] for r in ticks.values()), default=0)
     added = 0
     W = R["wallets"]  # wallet -> [early buys in coins that went 2x, early buys]
@@ -224,6 +240,8 @@ def main(d):
         R["wallets"] = {u: w for u, w in W.items() if w[1] >= 2}
     nb_added = 0
     for f in glob.glob(os.path.join(d, "*", "newborn", "_births.jsonl")):
+        if only is not None and os.path.basename(os.path.dirname(os.path.dirname(f))) not in only:
+            continue
         for line in open(f, encoding="utf-8"):
             try:
                 b = json.loads(line)
@@ -241,7 +259,7 @@ def main(d):
     # one morning ping a day: the first run at or after 04 UTC (GitHub starts scheduled runs late, often by hours:
     # 2026-12-03 the "04:17" run never came, the runs were 02:35 and 06:34, so "hour == 4" sent nothing)
     today = time.strftime("%Y-%m-%d", time.gmtime())
-    ping = os.environ.get("NTFY_TOPIC") and (os.environ.get("FORCE_PING") or
+    ping = os.environ.get("NTFY_TOPIC") and not os.environ.get("NO_PING") and (os.environ.get("FORCE_PING") or
                                              (time.gmtime().tm_hour >= 4 and R.get("pinged") != today))
     if ping:
         R["pinged"] = today
@@ -383,5 +401,28 @@ def write_md(b, R):
     open(os.path.join(OUT, "LAB.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
 
 
+def backfill(d, runs_file, hours=14, step=12):
+    """Rescore a long history (e.g. 72 h after a scoring fix) in 14 h windows stepping 12 h, oldest first, just as
+    the 2-hourly runs saw it, so the walk-forward smart-wallet table is learned in time order."""
+    runs = sorted((_ts(c), i) for i, c in (line.split() for line in open(runs_file) if line.strip()))
+    if not runs:
+        return
+    end, last = runs[0][0] + hours * 3600, runs[-1][0]
+    while True:
+        end = min(end, last)
+        w = {i for t, i in runs if end - hours * 3600 <= t <= end and os.path.isdir(os.path.join(d, i))}
+        print(f"window up to {time.strftime('%Y-%m-%d %H:%M', time.gmtime(end))}: {len(w)} runs", flush=True)
+        if end >= last:
+            main(d, w)
+            return
+        os.environ["NO_PING"] = "1"
+        main(d, w)
+        os.environ.pop("NO_PING")
+        end += step * 3600
+
+
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "dl")
+    if len(sys.argv) > 1 and sys.argv[1] == "--backfill":
+        backfill(sys.argv[2], sys.argv[3])
+    else:
+        main(sys.argv[1] if len(sys.argv) > 1 else "dl")

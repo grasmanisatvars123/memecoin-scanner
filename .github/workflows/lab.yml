@@ -7,6 +7,10 @@ on:
   schedule:
     - cron: "17 */2 * * *"
   workflow_dispatch:
+    inputs:
+      hours:
+        description: "Hours of scan data to (re)score; over 14 = backfill in 14 h windows (after a scoring fix)"
+        default: "14"
 
 permissions:
   contents: write
@@ -19,7 +23,7 @@ concurrency:
 jobs:
   lab:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,12 +44,13 @@ jobs:
       - name: Download recent tick data
         env:
           GH_TOKEN: ${{ github.token }}
+          HOURS: ${{ inputs.hours || '14' }}
         run: |
-          since=$(date -u -d '14 hours ago' +%FT%TZ)
-          gh run list -R "$GITHUB_REPOSITORY" -w scan.yml -s completed -L 60 --json databaseId,createdAt \
-            --jq ".[] | select(.createdAt > \"$since\") | .databaseId" > runs.txt
+          since=$(date -u -d "${HOURS} hours ago" +%FT%TZ)
+          gh run list -R "$GITHUB_REPOSITORY" -w scan.yml -s completed -L 300 --json databaseId,createdAt \
+            --jq ".[] | select(.createdAt > \"$since\") | \"\(.databaseId) \(.createdAt)\"" > runs.txt
           wc -l < runs.txt
-          while read id; do
+          while read id created; do
             gh run download "$id" -R "$GITHUB_REPOSITORY" -n "ticks-$id" -D "dl/$id" 2>/dev/null || true
           done < runs.txt
           du -sh dl || true
@@ -53,7 +58,9 @@ jobs:
       - name: Score
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}   # one morning summary a day (first run after 04 UTC)
-        run: python lab.py dl
+          HOURS: ${{ inputs.hours || '14' }}
+        run: |
+          if [ "${HOURS}" -gt 14 ]; then python lab.py --backfill dl runs.txt; else python lab.py dl; fi
 
       - name: Save lab results
         if: always()
