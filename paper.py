@@ -141,6 +141,7 @@ VOID_CAS = {"71CoU7PbaTVvgznGCdyN7CBmneM6JUVoVodpehMUc1QD", "6EvkkC3nhgq2ncb784X
 # K bought at the live price and sold at the candle price: QTARD +1145%, STARKNET +1730%, GROKIA +1322%, 17 trades and
 # +1.6 SOL that never existed. A real migrated coin has ~85 SOL in its pool and starts near 410 SOL market cap.
 MIN_SWAP_MC_SOL = 20
+WAKE_MAX = 3600  # a checked coin with no trade yet stays pending this long (the recorder follows it 60 min too)
 VOID_FIXES = [
     ("void_fix_1", lambda t: t["ca"] in VOID_CAS, "PumpSwap pool not quoted in SOL: the live prices were wrong",
      "2026-12-02: sizes replayed after voiding the non-SOL pool trades"),
@@ -196,6 +197,9 @@ def load():
     if "A 10%" in s["accounts"] and "A Baseline" not in s["accounts"]:
         s["accounts"]["A Baseline"] = s["accounts"].pop("A 10%")
     void_bad_trades(s)  # before stopped accounts move to the archive
+    for ca, p in list((s.get("pending") or {}).items()):
+        if p.get("t1"):  # its 15 s window started in the last run; the restarted feed missed part of it
+            del s["pending"][ca]
     for name in [n for n in s["accounts"] if n not in ACCOUNTS]:
         old = s["accounts"].pop(name)  # earlier tests are kept in "archive" (shown at the bottom of PAPER.md)
         for t in list(old["open"]):  # close what was still open at the last known price, so the archive balance is real
@@ -536,24 +540,35 @@ def live_mints(s):
 
 
 def _live_entries(s, trades_since, sol_usd, notify):
-    """live15 accounts: buy at the first live trade 15 s after the check (the owner's click delay), at that trade's
-    price. No trade within 3 min -> no entry."""
+    """live15 accounts: the 15 s window starts at the coin's first live trade after the check; buy at the first live
+    trade 15+ s later (also the owner's click delay), at that trade's price, if it comes within 3 min.
+    2026-12-05: the window used to start at the check itself, so a coin that was quiet at the check and woke up a
+    minute later showed 0 buyers and was skipped. The lab measures from the first trade, and those skipped coins were
+    its best M2 coins (+21% per trade, n=15, against +2% for the coins both picked). Now both measure the same way."""
     for ca, p in list((s.get("pending") or {}).items()):
         w = p["w"]
         pool = w.get("pool") if w.get("dex") == "pumpswap" else None
-        ev = next((e for e in trades_since(ca, p["t0"] + 14)
-                   if e["dex"] == "pump-fun" or (pool and e["pool"] == pool)), None)
+        ok = lambda e: e["dex"] == "pump-fun" or (pool and e["pool"] == pool)
+        if not p.get("t1"):
+            first = next((e for e in trades_since(ca, p["t0"] - 1) if ok(e)), None)
+            if first is None:
+                if time.time() - p["t0"] > WAKE_MAX:
+                    del s["pending"][ca]
+                continue
+            p["t1"] = first["ts"]
+        ev = next((e for e in trades_since(ca, p["t1"] + 14) if ok(e)), None)
         if ev is None:
-            if time.time() - p["t0"] > 180:
+            if time.time() - p["t1"] > 240:
                 del s["pending"][ca]
             continue
         del s["pending"][ca]
+        if ev["ts"] > p["t1"] + 180:
+            continue  # no trade between 15 s and 3 min after the first one: no entry (the lab's rule too)
         if ev["dex"] == "pumpswap" and ev["mc_sol"] < MIN_SWAP_MC_SOL:
             print(f"paper: skip {w['name']}: PumpSwap pool at {ev['mc_sol']:.1f} SOL market cap (too thin)", flush=True)
             continue
-        # money flow between the check and the entry (what a watcher sees in those 15 s)
-        pre = [e for e in trades_since(ca, p["t0"] - 1) if e["ts"] < ev["ts"]
-               and (e["dex"] == "pump-fun" or (pool and e["pool"] == pool))]
+        # money flow from the first trade to the entry (what a watcher sees in those 15 s)
+        pre = [e for e in trades_since(ca, p["t1"] - 1) if e["ts"] < ev["ts"] and ok(e)]
         flow = {"net_sol": round(sum(e["sol"] if e["buy"] else -e["sol"] for e in pre), 3),
                 "buyers": len({e["user"] for e in pre if e["buy"]}), "trades": len(pre),
                 "trend": round(ev["mc_sol"] / pre[0]["mc_sol"], 3) if pre and pre[0]["mc_sol"] else 1.0}
