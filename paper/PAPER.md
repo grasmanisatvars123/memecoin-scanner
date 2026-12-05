@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 11:37 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 12:05 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 62.88** (0.969 SOL) | 191 | 90/191 = 47% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 57.77** (0.890 SOL) | 194 | 90/194 = 46% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 11:27 | [QMONEY](https://trade.padre.gg/trade/solana/363q8XXi1euUbEtevPvi6UAjr5Ns73428M38dExTpump) | LIVE +15s | failed: bundle/first-buyer wallets still hold 8% (Terminal | $8.4k | – | open |
+| 11:58 | [nic51983676](https://trade.padre.gg/trade/solana/88B3pefEfSUea6iDHnmL9Z1DCNEwBfx8waE1Ns2LARSe) | LIVE +15s | failed: 6 wallets bought in the launch block (bundle); fir | $10.9k | 12:04:16 stop (live) @ $5.3k | -54% (-0.0253 SOL) |
+| 11:27 | [QMONEY](https://trade.padre.gg/trade/solana/363q8XXi1euUbEtevPvi6UAjr5Ns73428M38dExTpump) | LIVE +15s | failed: bundle/first-buyer wallets still hold 8% (Terminal | $8.4k | 11:58:20 stop (live) @ $4.0k | -54% (-0.0263 SOL) |
+| 11:52 | [TikTok US](https://trade.padre.gg/trade/solana/E1WEERZdDLy9FyMNKvsrxrBaCSwYk26heJhqENg2pump) | LIVE +15s | failed: dev holds 9.9%; a holder has 5.2%; top 10 hold 35% | $5.5k | 11:52:40 gap through stop (live) @ $2.5k | -57% (-0.0278 SOL) |
 | 10:42 | [TROLLF5](https://trade.padre.gg/trade/solana/9xeeQ4bGsiT73YQ3RjVdgRMXTFDE7d9GtJ6RndNEpump) | LIVE +15s | failed: a holder has 13.2%; top 10 hold 51% | $22.2k | 10:54:30 target +60% (live) @ $35.5k | +56% (+0.0272 SOL) |
 | 10:50 | [Warren](https://trade.padre.gg/trade/solana/5Y4uNgsaFsTSFwcW8UWtsLood9uahRBYTeixw9Cbpump) | LIVE +15s | failed: dev holds 10.2%; a holder has 22.1%; top 10 hold 5 | $11.9k | 10:52:26 stop (live) @ $5.7k | -55% (-0.0265 SOL) |
 | 10:19 | [PumpFork](https://trade.padre.gg/trade/solana/4XCY7PKkg1jXYE4wNSjw3QRmAnWbnnRX5KoiGYbkpump) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle); Rug | $10.1k | 10:22:59 stop (live) @ $4.9k | -54% (-0.0268 SOL) |
@@ -229,22 +231,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Bliss (final stretch, deep checks failed) – not checked yet
-- Bliss (final stretch, deep checks failed) – not checked yet
-- QL (final stretch, deep checks failed) – not checked yet
-- NO (final stretch, deep checks failed) – not checked yet
-- HILLS (final stretch, deep checks ok) – not checked yet
-- PumpFork (final stretch, deep checks failed) – not checked yet
-- Bliss (final stretch, deep checks failed) – not checked yet
-- SCI-FI (final stretch, deep checks failed) – not checked yet
-- SCI-FI (final stretch, deep checks failed) – not checked yet
-- cashcat (final stretch, deep checks failed) – not checked yet
-- NO (migrated, deep checks failed) – not checked yet
-- Dauren (final stretch, deep checks failed) – not checked yet
-- Bill (final stretch, deep checks failed) – not checked yet
-- Dauren (final stretch, deep checks failed) – not checked yet
-- q/acc (final stretch, deep checks failed) – not checked yet
-- ACT:E (final stretch, deep checks failed) – not checked yet
 - Dauren (final stretch, deep checks failed) – not checked yet
 - QAURA (migrated, deep checks failed) – not checked yet
 - PATOSHI (final stretch, deep checks failed) – not checked yet
@@ -281,3 +267,16 @@ Lessons: none yet
 - P=NIS (migrated, deep checks failed) – not checked yet
 - nic51983676 (final stretch, deep checks failed) – not checked yet
 - WLC (final stretch, deep checks failed) – not checked yet
+- nic51983676 (final stretch, deep checks failed) – not checked yet
+- QMONEY (final stretch, deep checks failed) – not checked yet
+- sats (final stretch, deep checks failed) – not checked yet
+- Gemini (final stretch, deep checks failed) – not checked yet
+- RATCOIN (final stretch, deep checks ok) – not checked yet
+- TikTok US (final stretch, deep checks failed) – not checked yet
+- Sitoshi (final stretch, deep checks failed) – not checked yet
+- BITCOIN (final stretch, deep checks ok) – not checked yet
+- QMONEY (final stretch, deep checks failed) – not checked yet
+- Bliss (final stretch, deep checks failed) – not checked yet
+- nic51983676 (final stretch, deep checks failed) – not checked yet
+- cashcat (final stretch, deep checks failed) – not checked yet
+- LPASS (final stretch, deep checks failed) – not checked yet
