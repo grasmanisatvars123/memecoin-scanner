@@ -1,38 +1,32 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-05 17:18 UTC · from 36 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-05 17:47 UTC · from 32 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **quantum** | QRASH, QRL, QUANTONK |
-| **ledger** | QRL |
-| **resistant** | QRL |
 | **pois** | Pois |
 | **troll** | TROLL |
-| **mihao** | mihao |
 | **claudia** | CLAUDIA |
+| **mihao** | mihao |
 | **qaura** | QAURA |
 | **cate** | CATE |
-| **crypto** |  |
-| **reserve** |  |
-| **american** |  |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| ACR | American Crypto Reserve | $203.57M |
 | ACR | ACR | $81.34M |
-| QRL | Quantum Resistant Ledger | $81.20M |
-| TROLL | TROLL | $18.44M |
-| CATE | CATE | $16.24M |
-| CLAUDIA | CLAUDIA | $8.58M |
-| JOB | JOB | $3.86M |
-| QI | QI | $2.38M |
-| mihao | mihao | $2.23M |
-| QAURA | QAURA | $1.94M |
-| Pois | Pois | $1.65M |
-| P=NIS | P=NIS | $957.2k |
-| QI | QI | $548.1k |
-| P=U55Y | P=U55Y | $482.4k |
-| OPCAT | OPCAT | $414.6k |
+| TROLL | TROLL | $19.35M |
+| CATE | CATE | $17.09M |
+| CLAUDIA | CLAUDIA | $9.10M |
+| JOB | JOB | $3.77M |
+| mihao | mihao | $2.40M |
+| QI | QI | $2.37M |
+| Pois | Pois | $1.95M |
+| QAURA | QAURA | $1.91M |
+| P=NIS | P=NIS | $1.01M |
+| QI | QI | $550.8k |
+| OPCAT | OPCAT | $442.6k |
+| P=U55Y | P=U55Y | $366.3k |
+| FIONA | FIONA | $356.1k |
+| Jesus | Jesus | $328.5k |
