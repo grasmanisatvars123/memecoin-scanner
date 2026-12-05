@@ -1,17 +1,19 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-05 14:26 UTC · from 23 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-05 14:56 UTC · from 26 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **united** | USAR |
-| **asset** | USAR |
-| **reserve** | USAR |
+| **reserve** | ACR, USAR |
 | **usar** | USAR |
 | **states** | USAR |
+| **united** | USAR |
+| **asset** | USAR |
+| **crypto** | ACR |
+| **american** | ACR |
 | **pois** | Pois |
-| **mihao** | mihao |
 | **troll** | TROLL |
+| **mihao** | mihao |
 | **cate** | CATE |
 | **claudia** | CLAUDIA |
 
@@ -19,18 +21,18 @@ Updated 2026-12-05 14:26 UTC · from 23 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
+| ACR | American Crypto Reserve | $81.76M |
 | USAR | United States Asset Reserve | $79.48M |
 | USAR | United States Asset Reserve | $26.80M |
-| TROLL | TROLL | $19.13M |
-| CATE | CATE | $16.63M |
+| TROLL | TROLL | $18.69M |
+| CATE | CATE | $16.10M |
 | USAR | United States Asset Reserve | $13.16M |
-| CLAUDIA | CLAUDIA | $8.37M |
-| JOB | JOB | $3.96M |
-| QI | QI | $2.80M |
-| mihao | mihao | $2.44M |
-| Pois | Pois | $1.68M |
-| P=NIS | P=NIS | $985.7k |
-| OPCAT | OPCAT | $724.8k |
-| QI | QI | $553.5k |
-| FIONA | FIONA | $418.0k |
-| Jesus | Jesus | $338.9k |
+| CLAUDIA | CLAUDIA | $8.54M |
+| JOB | JOB | $4.05M |
+| QI | QI | $2.55M |
+| mihao | mihao | $2.31M |
+| Pois | Pois | $1.90M |
+| P=NIS | P=NIS | $802.2k |
+| OPCAT | OPCAT | $587.9k |
+| QI | QI | $555.5k |
+| FIONA | FIONA | $416.8k |
