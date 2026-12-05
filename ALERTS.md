@@ -1,15 +1,18 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-12-05 09:15 UTC
+updated: 2026-12-05 09:43 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-12-05 09:15 UTC** · checked so far: 5897 coins · passed: 179
+Last scan: **2026-12-05 09:43 UTC** · checked so far: 5931 coins · passed: 182
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 12-05 09:38 | Milton | final stretch | $5.5k | 317 | 0.0% | 3.6% | 23% | 0% | 3 wallets in launch block, first buyers took 5% and still hold 0.0%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 1/5 | … / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/7wsFhduhYCaBy7pBTpEXZ38ygKW1vFVxkLfo9yMopump) |
+| 12-05 09:30 | Satoshi | final stretch | $10.2k | 203 | 0.0% | 2.0% | 15% | 0% | 0 wallets in launch block, first buyers took 6% and still hold 1.4%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 0/2 | … / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/GUNggvoQyudvjJvSxJ5KcgTu88TEs7WXJb6Q2ACvpump) |
+| 12-05 09:20 | BIP-361 | final stretch | $7.3k | 364 | 0.0% | 3.1% | 19% | 0% | 1 wallets in launch block, first buyers took 9% and still hold 0.9%, dev holds 0.0%, dev wallet 36 txs | cluster 1, fresh 2/8 | +82% / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/DP4inLSiFLtoVV8CQA9BNKSYQCfDnbVVqiBpZSN3pump) |
 | 12-05 08:59 | Qrig | final stretch | $5.0k | 118 | 0.0% | 3.6% | 20% | 0% | 0 wallets in launch block, first buyers took 4% and still hold 0.0%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 0/8 | -42% / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/5dcjo8nx2Mt9gNus6H7BCroJgRjjhSCuRZMqEwFVpump) |
 | 12-05 08:59 | CASH | final stretch | $8.7k | 245 | 0.0% | 3.3% | 22% | 0% | 1 wallets in launch block, first buyers took 14% and still hold 0.5%, dev holds 0.0%, dev wallet 15 txs | cluster 2, fresh 1/5 | +49% / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/2AFWdkEuDnDL68Q8rfRfM6n3QaQp1SDE3wXXennFpump) |
 | 12-05 08:15 | BELIEF | final stretch | $8.0k | 211 | 0.0% | 3.7% | 24% | 0% | 1 wallets in launch block, first buyers took 16% and still hold 1.1%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 2/7 | -65% / -67% / … / … | [Terminal](https://trade.padre.gg/trade/solana/5bvtxxuxhhKYwoRgd2MVwd8vQ4ipAWnY8H9Do8w6pump) |
@@ -194,19 +197,19 @@ Last scan: **2026-12-05 09:15 UTC** · checked so far: 5897 coins · passed: 179
 
 | Reason | Coins |
 |---|---|
-| a holder has N% | 1968 |
-| dev wallet has N+ transactions (serial launcher) | 1634 |
-| only N holders | 1470 |
-| top N hold N% | 1298 |
-| N wallets bought in the launch block (bundle) | 1076 |
+| a holder has N% | 1984 |
+| dev wallet has N+ transactions (serial launcher) | 1646 |
+| only N holders | 1482 |
+| top N hold N% | 1307 |
+| N wallets bought in the launch block (bundle) | 1078 |
+| N insider-network wallets | 866 |
 | bonded in N min (one-candle bundle launch) | 863 |
-| N insider-network wallets | 857 |
-| dev holds N% | 737 |
-| first buyers took N% of supply (snipe/bundle) | 641 |
-| already dumped N% from its high in the last N min | 606 |
-| RugCheck danger: Single holder ownership | 433 |
+| dev holds N% | 739 |
+| first buyers took N% of supply (snipe/bundle) | 645 |
+| already dumped N% from its high in the last N min | 610 |
+| RugCheck danger: Single holder ownership | 437 |
 | DEX paid early / at a low market cap | 328 |
-| ticker already ran Nx before (not OG) | 285 |
+| ticker already ran Nx before (not OG) | 289 |
 | RugCheck danger: Creator history of rugged tokens | 267 |
 | RugCheck danger: Top N holders high ownership | 216 |
 

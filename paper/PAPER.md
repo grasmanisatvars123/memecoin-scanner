@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 09:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 09:43 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 59.68** (0.920 SOL) | 185 | 86/185 = 46% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 59.63** (0.919 SOL) | 185 | 86/185 = 46% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 09:30 | [QRL](https://trade.padre.gg/trade/solana/4FNS9HrMtTGx2KMbqw2P5wY3vCqKiXa4hbjkau13MC7v) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $18.6k | – | open |
 | 08:39 | [BIP-361](https://trade.padre.gg/trade/solana/Dau2opjcuq8gPbJ6YEzB4KisShdAhwoN9ZvnsYCLp23q) | LIVE +15s | failed: 5 wallets bought in the launch block (bundle) | $11.0k | 08:44:29 stop (live) @ $5.2k | -55% (-0.0260 SOL) |
 | 08:02 | [GHOSTLHQ](https://trade.padre.gg/trade/solana/iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump) | LIVE +15s | failed: bundle/first-buyer wallets still hold 9% (Terminal | $6.8k | 08:29:49 target +60% (live) @ $10.9k | +53% (+0.0245 SOL) |
 | 08:25 | [PAWS](https://trade.padre.gg/trade/solana/AzEXLumTxPpBXZCVxQW8NjH3eh8Kr7tTk9tnantxpump) | LIVE +15s | failed: a holder has 10.3%; 89 insider-network wallets | $26.4k | 08:26:56 stop (live) @ $12.4k | -54% (-0.0256 SOL) |
@@ -222,25 +223,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Satoshi (final stretch, deep checks failed) – not checked yet
-- KNDL (migrated, deep checks failed) – not checked yet
-- curlnut (final stretch, deep checks failed) – not checked yet
-- RENT (final stretch, deep checks failed) – not checked yet
-- HEDGE (final stretch, deep checks ok) – not checked yet
-- RP² (final stretch, deep checks failed) – not checked yet
-- SP3RM (final stretch, deep checks failed) – not checked yet
-- GHOSTLHQ (final stretch, deep checks failed) – not checked yet
-- MBG (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- Warren (final stretch, deep checks failed) – not checked yet
-- curlnut (final stretch, deep checks failed) – not checked yet
-- BELIEF (final stretch, deep checks failed) – not checked yet
-- QDOGE (final stretch, deep checks failed) – not checked yet
-- qMine (final stretch, deep checks failed) – not checked yet
-- CyberRat (final stretch, deep checks failed) – not checked yet
-- Warren (final stretch, deep checks failed) – not checked yet
-- QI (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
 - Warren (final stretch, deep checks failed) – not checked yet
 - curlnut (final stretch, deep checks failed) – not checked yet
 - 80085 (final stretch, deep checks failed) – not checked yet
@@ -269,3 +251,21 @@ Lessons: none yet
 - STABLE (final stretch, deep checks failed) – not checked yet
 - STABLE (final stretch, deep checks failed) – not checked yet
 - SCHRO (final stretch, deep checks failed) – not checked yet
+- Satoshi (final stretch, deep checks failed) – not checked yet
+- JesusPepe (final stretch, deep checks failed) – not checked yet
+- GIF (final stretch, deep checks failed) – not checked yet
+- Milton (final stretch, deep checks failed) – not checked yet
+- RENT (migrated, deep checks failed) – not checked yet
+- QRL (final stretch, deep checks failed) – not checked yet
+- SLOPCAT (final stretch, deep checks failed) – not checked yet
+- Satoshi (final stretch, deep checks ok) – not checked yet
+- BTC (final stretch, deep checks failed) – not checked yet
+- NO (final stretch, deep checks failed) – not checked yet
+- BTC (final stretch, deep checks failed) – not checked yet
+- BTC (final stretch, deep checks failed) – not checked yet
+- NO (migrated, deep checks failed) – not checked yet
+- GHOSTLHQ (migrated, deep checks failed) – not checked yet
+- MUBEAR (migrated, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- SIP-360 (final stretch, deep checks failed) – not checked yet
+- MMC (final stretch, deep checks failed) – not checked yet
