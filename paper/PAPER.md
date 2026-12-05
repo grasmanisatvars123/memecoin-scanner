@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 06:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 06:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -215,20 +215,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SAFEMOON (final stretch, deep checks failed) – not checked yet
-- pan (migrated, deep checks failed) – not checked yet
-- QRL (migrated, deep checks failed) – not checked yet
-- HODL (final stretch, deep checks failed) – not checked yet
-- U2FSDGVKX19DN (final stretch, deep checks failed) – not checked yet
-- QESUS (migrated, deep checks failed) – not checked yet
-- SHITCOIN (final stretch, deep checks failed) – not checked yet
-- slop (final stretch, deep checks failed) – not checked yet
-- Topless (final stretch, deep checks failed) – not checked yet
-- QTERM (migrated, deep checks failed) – not checked yet
-- Warren (migrated, deep checks failed) – not checked yet
-- fork (final stretch, deep checks failed) – not checked yet
-- PQSB (migrated, deep checks failed) – not checked yet
-- AEC (final stretch, deep checks failed) – not checked yet
 - BvS (final stretch, deep checks failed) – not checked yet
 - Topless (migrated, deep checks failed) – not checked yet
 - FEPE (final stretch, deep checks failed) – not checked yet
@@ -258,3 +244,16 @@ Lessons: none yet
 - q-sol (final stretch, deep checks failed) – not checked yet
 - qGlow (final stretch, deep checks failed) – not checked yet
 - PQS (final stretch, deep checks failed) – not checked yet
+- NO (final stretch, deep checks failed) – not checked yet
+- Shrincs (final stretch, deep checks failed) – not checked yet
+- QAURA (migrated, deep checks failed) – not checked yet
+- KI (final stretch, deep checks ok) – not checked yet
+- lockcoin (migrated, deep checks failed) – not checked yet
+- QIM (final stretch, deep checks failed) – not checked yet
+- PQC (final stretch, deep checks failed) – not checked yet
+- SENDMAS (final stretch, deep checks failed) – not checked yet
+- SHITCOIN (final stretch, deep checks failed) – not checked yet
+- HODL (final stretch, deep checks failed) – not checked yet
+- HOPE (migrated, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- ORANG (final stretch, deep checks ok) – not checked yet
