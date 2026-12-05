@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 07:49 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 08:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 59.84** (0.922 SOL) | 181 | 84/181 = 46% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 59.80** (0.921 SOL) | 181 | 84/181 = 46% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 08:02 | [GHOSTLHQ](https://trade.padre.gg/trade/solana/iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump) | LIVE +15s | failed: bundle/first-buyer wallets still hold 9% (Terminal | $6.8k | – | open |
 | 07:40 | [BUICED](https://trade.padre.gg/trade/solana/A21E4QqrDitB1DSAeJMdQfNgSzsYf4HdgcpWB9qGpump) | LIVE +15s | failed: dev holds 26.7%; a holder has 26.6%; top 10 hold 3 | $27.8k | 07:43:54 target +60% (live) @ $44.5k | +56% (+0.0252 SOL) |
 | 07:34 | [Warren](https://trade.padre.gg/trade/solana/AdqfWg2iQBJou27CT1KBbGtUPm2mRTknsQTKuoCJpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 21.6%; top 10 hold 4 | $14.9k | 07:37:01 gap through stop (live) @ $1.7k | -90% (-0.0422 SOL) |
 | 07:04 | [P=3N15](https://trade.padre.gg/trade/solana/BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump) | LIVE +15s | failed: 12 insider-network wallets | $19.5k | 07:06 target +60% @ $31.3k | +53% (+0.0243 SOL) |
@@ -218,17 +219,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- qGlow (final stretch, deep checks failed) – not checked yet
-- PQS (final stretch, deep checks failed) – not checked yet
-- NO (final stretch, deep checks failed) – not checked yet
-- Shrincs (final stretch, deep checks failed) – not checked yet
-- QAURA (migrated, deep checks failed) – not checked yet
-- KI (final stretch, deep checks ok) – not checked yet
-- lockcoin (migrated, deep checks failed) – not checked yet
-- QIM (final stretch, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- SENDMAS (final stretch, deep checks failed) – not checked yet
-- SHITCOIN (final stretch, deep checks failed) – not checked yet
 - HODL (final stretch, deep checks failed) – not checked yet
 - HOPE (migrated, deep checks failed) – not checked yet
 - QTC (final stretch, deep checks failed) – not checked yet
@@ -266,3 +256,23 @@ Lessons: none yet
 - JESUS (final stretch, deep checks failed) – not checked yet
 - Satoshi (final stretch, deep checks failed) – not checked yet
 - KNDL (migrated, deep checks failed) – not checked yet
+- curlnut (final stretch, deep checks failed) – not checked yet
+- RENT (final stretch, deep checks failed) – not checked yet
+- HEDGE (final stretch, deep checks ok) – not checked yet
+- RP² (final stretch, deep checks failed) – not checked yet
+- SP3RM (final stretch, deep checks failed) – not checked yet
+- GHOSTLHQ (final stretch, deep checks failed) – not checked yet
+- MBG (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- Warren (final stretch, deep checks failed) – not checked yet
+- curlnut (final stretch, deep checks failed) – not checked yet
+- BELIEF (final stretch, deep checks failed) – not checked yet
+- QDOGE (final stretch, deep checks failed) – not checked yet
+- qMine (final stretch, deep checks failed) – not checked yet
+- CyberRat (final stretch, deep checks failed) – not checked yet
+- Warren (final stretch, deep checks failed) – not checked yet
+- QI (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- Warren (final stretch, deep checks failed) – not checked yet
+- curlnut (final stretch, deep checks failed) – not checked yet
+- 80085 (final stretch, deep checks failed) – not checked yet
