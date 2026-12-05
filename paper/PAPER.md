@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-05 02:35 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-05 03:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 67.75** (1.044 SOL) | 158 | 75/158 = 47% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 65.63** (1.011 SOL) | 160 | 75/160 = 47% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 01:54 | [QRL](https://trade.padre.gg/trade/solana/ZEcyqgNpfWEv8uvP5UPqddA7yKbva5dkMYcE4cCpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $20.29M | – | open |
+| 02:38 | [FIGHT](https://trade.padre.gg/trade/solana/76JmBvZ9WAtzkwm6rdj8bDwyWJ8Jy1kya66rTxLJpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 21.5%; top 10 hold 4 | $11.3k | – | open |
+| 01:54 | [QRL](https://trade.padre.gg/trade/solana/ZEcyqgNpfWEv8uvP5UPqddA7yKbva5dkMYcE4cCpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $20.29M | 02:55 time stop 55 min (no trades since) @ $20.41M | -2% (-0.0010 SOL) |
+| 02:41 | [QAURA](https://trade.padre.gg/trade/solana/DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $224.1k | 02:42:23 gap through stop (live) @ $92.9k | -60% (-0.0312 SOL) |
 | 02:12 | [Potatude](https://trade.padre.gg/trade/solana/572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump) | LIVE +15s | failed: 7 top wallets first used in the same 10 min (walle | $6.9k | 02:15:47 target +60% (live) @ $11.1k | +53% (+0.0271 SOL) |
 | 01:36 | [PANIC](https://trade.padre.gg/trade/solana/8pfexYCc5N1VSBJX8vam9uZScneGhD3cW4v6g3cjpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $18.6k | 01:42:07 target +60% (live) @ $29.8k | +56% (+0.0278 SOL) |
 | 01:15 | [QPANIC](https://trade.padre.gg/trade/solana/EMNBJgNy8VFro69aqWFmRkdfNfiCqoWw8Amn3mhapump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $385.3k | 01:14:46 gap through stop (live) @ $133.8k | -66% (-0.0340 SOL) |
@@ -196,22 +198,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- crying (final stretch, deep checks failed) – not checked yet
-- QRL (migrated, deep checks failed) – not checked yet
-- Bull (final stretch, deep checks failed) – not checked yet
-- p=nis (final stretch, deep checks failed) – not checked yet
-- QPANIC (migrated, deep checks failed) – not checked yet
-- CHIP (final stretch, deep checks failed) – not checked yet
-- QESUS (migrated, deep checks failed) – not checked yet
-- POWERSOL (final stretch, deep checks failed) – not checked yet
-- UP (final stretch, deep checks failed) – not checked yet
-- P=ENIS (final stretch, deep checks failed) – not checked yet
-- P-ocalypse (final stretch, deep checks failed) – not checked yet
-- kfc (final stretch, deep checks failed) – not checked yet
-- Daniel (final stretch, deep checks failed) – not checked yet
-- P (final stretch, deep checks failed) – not checked yet
-- QBIT (final stretch, deep checks failed) – not checked yet
-- QPANIC (final stretch, deep checks failed) – not checked yet
 - PANIC (migrated, deep checks failed) – not checked yet
 - V@GINA (final stretch, deep checks failed) – not checked yet
 - QESUS (migrated, deep checks failed) – not checked yet
@@ -255,3 +241,30 @@ Lessons: none yet
 - INSIDEX (final stretch, deep checks failed) – not checked yet
 - bro (final stretch, deep checks failed) – not checked yet
 - Onyx (final stretch, deep checks failed) – not checked yet
+- 奶蛙 (final stretch, deep checks failed) – not checked yet
+- Pump pill (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- Quantam (final stretch, deep checks failed) – not checked yet
+- QESUS (migrated, deep checks failed) – not checked yet
+- PQSB (final stretch, deep checks ok) – not checked yet
+- QAURA (migrated, deep checks failed) – not checked yet
+- BRO (final stretch, deep checks failed) – not checked yet
+- bro (final stretch, deep checks failed) – not checked yet
+- PQSB (migrated, deep checks failed) – not checked yet
+- QRL (migrated, deep checks failed) – not checked yet
+- safecoin (final stretch, deep checks ok) – not checked yet
+- QPANIC (final stretch, deep checks failed) – not checked yet
+- SOL2.0 (migrated, deep checks failed) – not checked yet
+- SOLmas (final stretch, deep checks failed) – not checked yet
+- PQSB (final stretch, deep checks failed) – not checked yet
+- joe (final stretch, deep checks ok) – not checked yet
+- QWOG (final stretch, deep checks failed) – not checked yet
+- MINTHARA (final stretch, deep checks ok) – not checked yet
+- BELIEVE (final stretch, deep checks failed) – not checked yet
+- FEARLESS (final stretch, deep checks failed) – not checked yet
+- QEPE (final stretch, deep checks failed) – not checked yet
+- SQ276 (final stretch, deep checks failed) – not checked yet
+- PQSB (migrated, deep checks failed) – not checked yet
+- ████ (final stretch, deep checks ok) – not checked yet
+- IMM (final stretch, deep checks failed) – not checked yet
+- Warren (final stretch, deep checks failed) – not checked yet
