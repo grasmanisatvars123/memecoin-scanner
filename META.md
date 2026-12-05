@@ -1,46 +1,45 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-05 03:04 UTC · from 37 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-05 03:33 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **reserve** | ACR, USAR |
-| **quantum** | QAURA, QPANIC |
-| **panic** | PANIC, QPANIC |
+| **quantum** | PQSB, QAURA, QESUS, QRL, SQ276 |
 | **crypto** | ACR, PANIC |
-| **gotf** | GOTF |
-| **usff** | USFF |
-| **digital** | DOF |
-| **fund** | DOF |
+| **super** | SQ276, Si |
+| **jesus** | Jesus, QESUS |
+| **safe** | PQSB, safecoin |
+| **cate** | $CAT, CATE |
+| **american** | ACR |
+| **reserve** | ACR |
 | **project** | VIDA |
 | **vida** | VIDA |
-| **united** | USAR |
-| **states** | USAR |
-| **usar** | USAR |
-| **asset** | USAR |
-| **american** | ACR |
+| **resistant** | QRL |
+| **ledger** | QRL |
+| **qaura** | QAURA |
+| **aura** | QAURA |
+| **usff** | USFF |
 | **pois** | Pois |
 | **mihao** | mihao |
 | **ansem** | ANSEM |
 | **troll** | TROLL |
-| **claudia** | CLAUDIA |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
+| USFF | USFF | $265.02M |
 | QRL | QRL | $264.01M |
-| VIDA | PROJECT VIDA | $92.13M |
-| VIDA | PROJECT VIDA | $26.62M |
-| QRL | QRL | $20.37M |
-| TROLL | TROLL | $18.77M |
-| USAR | United States Asset Reserve | $16.59M |
-| ANSEM | ANSEM | $14.91M |
-| CLAUDIA | CLAUDIA | $7.67M |
-| QI | QI | $3.48M |
-| GOTF | GOTF | $2.80M |
-| USFF | USFF | $2.74M |
-| mihao | mihao | $2.36M |
-| USFF | USFF | $2.35M |
+| QRL | Quantum Resistant Ledger | $116.83M |
+| VIDA | PROJECT VIDA | $94.80M |
+| QRL | QRL | $20.44M |
+| TROLL | TROLL | $19.01M |
+| CATE | CATE | $16.68M |
+| ANSEM | ANSEM | $15.25M |
+| QI | QI | $3.41M |
+| mihao | mihao | $2.35M |
 | ACR | American Crypto Reserve | $2.32M |
-| Pois | Pois | $1.88M |
+| Pois | Pois | $1.93M |
+| QAURA | Quantum Aura | $1.02M |
+| QRL | Quantum Resistant Ledger | $956.0k |
+| QTC | Quantus | $749.9k |
