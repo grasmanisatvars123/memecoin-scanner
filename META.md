@@ -1,10 +1,13 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-06 07:37 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-06 08:05 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **qustream** | QST |
+| **crypto** | ACR |
+| **american** | ACR |
+| **reserve** | ACR |
 | **claudia** | CLAUDIA |
 | **mihao** | mihao |
 | **pois** | Pois |
@@ -14,18 +17,18 @@ Updated 2026-12-06 07:37 UTC · from 30 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| TROLL | TROLL | $19.53M |
-| QST | QuStream | $15.32M |
-| CLAUDIA | CLAUDIA | $9.70M |
-| JOB | JOB | $5.06M |
-| mihao | mihao | $2.55M |
-| QI | QI | $2.25M |
-| Pois | Pois | $1.61M |
-| QI | QI | $625.8k |
-| P=NIS | P=NIS | $365.4k |
-| Jesus | Jesus | $312.2k |
-| FEPE | FEPE | $214.1k |
-| QAURA | QAURA | $205.3k |
-| Blep | Blep | $183.1k |
-| JIMMY | JIMMY | $163.6k |
-| REPEAT | OUROBOROS | $116.0k |
+| ACR | American Crypto Reserve | $500.00M |
+| GEP | GEP | $85.73M |
+| TROLL | TROLL | $19.98M |
+| QST | QuStream | $15.35M |
+| CLAUDIA | CLAUDIA | $10.05M |
+| JOB | JOB | $5.34M |
+| mihao | mihao | $2.64M |
+| QI | QI | $2.26M |
+| Pois | Pois | $1.62M |
+| QI | QI | $629.1k |
+| Jesus | Jesus | $307.3k |
+| P=NIS | P=NIS | $293.0k |
+| FEPE | FEPE | $212.1k |
+| JIMMY | JIMMY | $191.9k |
+| QAURA | QAURA | $176.0k |
