@@ -1,13 +1,9 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-06 21:24 UTC · from 24 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-06 21:53 UTC · from 23 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **unaudited** | USAID |
-| **spending** | USAID |
-| **account** | USAID |
-| **usaid** | USAID |
 | **claudia** | CLAUDIA |
 | **mihao** | mihao |
 
@@ -15,18 +11,18 @@ Updated 2026-12-06 21:24 UTC · from 24 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CLAUDIA | CLAUDIA | $9.49M |
-| mihao | mihao | $2.76M |
-| USAID | Unaudited Spending Account | $1.13M |
-| QI | QI | $896.3k |
-| qrBTC | qrBTC | $735.5k |
-| MEMESTONK | MEMESTONK | $471.3k |
-| Blip | Blip | $429.8k |
-| Jesus | Jesus | $205.0k |
-| TEST | TEST | $135.9k |
-| P=NIS | P=NIS | $127.1k |
-| HKR | HKR | $101.1k |
-| GARY | Gary | $68.8k |
+| CLAUDIA | CLAUDIA | $9.67M |
+| mihao | mihao | $2.80M |
+| QI | QI | $856.8k |
+| qrBTC | qrBTC | $718.2k |
+| Blip | Blip | $449.7k |
+| MEMESTONK | MEMESTONK | $358.2k |
+| Jesus | Jesus | $198.6k |
+| TEST | TEST | $115.8k |
+| HKR | HKR | $112.8k |
+| P=NIS | P=NIS | $107.6k |
+| GARY | Gary | $70.2k |
+| GRILLBILL | Grill Bill | $66.8k |
 | Luna | Luna | $63.4k |
-| Aurum+ | Aurum + | $61.9k |
 | wind | wind | $60.7k |
+| gumby | gumby | $50.5k |

@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 21:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 21:54 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 91.50** (1.410 SOL) | 49 | 18/49 = 37% | 2 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 85.80** (1.322 SOL) | 54 | 19/54 = 35% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,8 +14,12 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 21:20 | [Xwrapped](https://trade.padre.gg/trade/solana/2yYvgZ11XdPeGh19ePknFqC9jC65978Z1LVqcF7hpump) | LIVE +15s | ok | $8.4k | – | open |
-| 20:48 | [huang](https://trade.padre.gg/trade/solana/AYg4UseSZMR6id5hHy6KHRY7NicBvLh7X4tKRzpypump) | LIVE +15s | failed: dev holds 10.6%; a holder has 21.7%; top 10 hold 4 | $24.6k | – | open |
+| 21:32 | [Tesla Throne](https://trade.padre.gg/trade/solana/F5pyxdpZJGbnkGdaf4JNUPKaLhJxg2M36NDn2exCpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $31.6k | – | open |
+| 21:53 | [WBTC](https://trade.padre.gg/trade/solana/Ci1i2Sx7Ep96iDc8KmxmVe3BDooEiHf7MnbdwvbTpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $279.7k | 21:54:12 gap through stop (live) @ $115.3k | -60% (-0.0408 SOL) |
+| 21:20 | [Xwrapped](https://trade.padre.gg/trade/solana/2yYvgZ11XdPeGh19ePknFqC9jC65978Z1LVqcF7hpump) | LIVE +15s | ok | $8.4k | 21:41:27 target +100% (live) @ $16.8k | +92% (+0.0647 SOL) |
+| 21:28 | [s/acc](https://trade.padre.gg/trade/solana/3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $27.9k | 21:31:23 stop (live) @ $13.5k | -53% (-0.0362 SOL) |
+| 21:31 | [Schrodingers](https://trade.padre.gg/trade/solana/9kmSFZe6Ut4z4ieX4oTdL5FWKjxWJEHQstx7MuwGpump) | LIVE +15s | failed: a holder has 10.0% | $6.4k | 21:30:35 stop (live) @ $3.1k | -54% (-0.0368 SOL) |
+| 20:48 | [huang](https://trade.padre.gg/trade/solana/AYg4UseSZMR6id5hHy6KHRY7NicBvLh7X4tKRzpypump) | LIVE +15s | failed: dev holds 10.6%; a holder has 21.7%; top 10 hold 4 | $24.6k | 21:28:02 stop (live) @ $11.7k | -54% (-0.0397 SOL) |
 | 20:59 | [Houseshare](https://trade.padre.gg/trade/solana/7QUQmPxBi4FkoRJELZUbn58bZ1MEbRuJakb3HCyqpump) | LIVE +15s | failed: a holder has 10.0% | $20.0k | 20:59:28 stop (live) @ $9.6k | -53% (-0.0386 SOL) |
 | 19:56 | [FROGGY](https://trade.padre.gg/trade/solana/DEdc4XS2natiKg8A2C2e7Rh1e17EdVCFEQkHi5NApump) | LIVE +15s | failed: a holder has 4.3%; dev wallet has 1000+ transactio | $2.8k | 20:53:29 time stop 55 min (live) @ $1.8k | -39% (-0.0305 SOL) |
 | 20:45 | [DOOM](https://trade.padre.gg/trade/solana/ENJWvWhje5rgKTpuQQZQq1zQG8QKVmr7mWbZSH6npump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $18.6k | 20:47:37 target +100% (live) @ $37.1k | +95% (+0.0674 SOL) |
@@ -89,22 +93,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FROGGY (final stretch, deep checks failed) – not checked yet
-- huang (migrated, deep checks failed) – not checked yet
-- ai/dec (migrated, deep checks failed) – not checked yet
-- ai/dec (final stretch, deep checks failed) – not checked yet
-- GARY (migrated, deep checks failed) – not checked yet
-- TAB (final stretch, deep checks failed) – not checked yet
-- USAID (final stretch, deep checks failed) – not checked yet
-- USAID (final stretch, deep checks failed) – not checked yet
-- USAID (final stretch, deep checks failed) – not checked yet
-- CI (final stretch, deep checks failed) – not checked yet
-- USAID (final stretch, deep checks failed) – not checked yet
-- Gemini (migrated, deep checks failed) – not checked yet
-- e/dec (final stretch, deep checks failed) – not checked yet
-- Satoshi (final stretch, deep checks failed) – not checked yet
-- GIFT (final stretch, deep checks failed) – not checked yet
-- NON (final stretch, deep checks failed) – not checked yet
 - Thesis (final stretch, deep checks failed) – not checked yet
 - ZRADAR (final stretch, deep checks failed) – not checked yet
 - WIKI (final stretch, deep checks failed) – not checked yet
@@ -137,3 +125,15 @@ Lessons: none yet
 - Xwrapped (final stretch, deep checks ok) – not checked yet
 - Pillify (final stretch, deep checks failed) – not checked yet
 - SLOP (final stretch, deep checks failed) – not checked yet
+- s/acc (migrated, deep checks failed) – not checked yet
+- 😼 (final stretch, deep checks failed) – not checked yet
+- Schrodingers (final stretch, deep checks failed) – not checked yet
+- Tesla Throne (migrated, deep checks failed) – not checked yet
+- PALLAS (final stretch, deep checks ok) – not checked yet
+- Ghost (final stretch, deep checks failed) – not checked yet
+- Qype (final stretch, deep checks failed) – not checked yet
+- QCAT (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- bottom (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- WBTC (migrated, deep checks failed) – not checked yet
