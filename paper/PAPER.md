@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 08:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 09:02 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 42.46** (0.654 SOL) | 298 | 137/298 = 46% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 40.41** (0.623 SOL) | 299 | 137/299 = 46% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 08:21 | [GTA 6](https://trade.padre.gg/trade/solana/B5jBN67btxX6Bc1boek8uAGprvr7sdXSe1SKkRgTpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $22.8k | – | open |
+| 08:21 | [GTA 6](https://trade.padre.gg/trade/solana/B5jBN67btxX6Bc1boek8uAGprvr7sdXSe1SKkRgTpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $22.8k | 08:38:07 gap through stop (live) @ $0.8k | -97% (-0.0318 SOL) |
 | 08:02 | [QuagBob](https://trade.padre.gg/trade/solana/66eru6xhuoKVvQnmEnxrZ7Vmz1XWbFHk67qq9wW1pump) | LIVE +15s | failed: 8 wallets bought in the launch block (bundle) | $10.2k | 08:05:32 stop (live) @ $4.9k | -54% (-0.0182 SOL) |
 | 07:53 | [wifmas](https://trade.padre.gg/trade/solana/39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle) | $9.8k | 07:56:27 target +60% (live) @ $15.7k | +53% (+0.0174 SOL) |
 | 07:47 | [Warren](https://trade.padre.gg/trade/solana/7b5ccr4DPLvoua4BnFGdwjtrLvMZ2EgTmFG6EX2rpump) | LIVE +15s | failed: a holder has 19.7%; top 10 hold 41% | $23.1k | 07:53:07 stop (live) @ $11.2k | -53% (-0.0184 SOL) |
@@ -336,23 +336,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- memestock (final stretch, deep checks failed) – not checked yet
-- 🎯 (final stretch, deep checks failed) – not checked yet
-- decembear (final stretch, deep checks failed) – not checked yet
-- GAYTES (final stretch, deep checks failed) – not checked yet
-- FRYQUID (final stretch, deep checks failed) – not checked yet
-- FEMINIZATION (final stretch, deep checks failed) – not checked yet
-- POGE (migrated, deep checks failed) – not checked yet
-- SCUM (final stretch, deep checks ok) – not checked yet
-- COCKS (final stretch, deep checks failed) – not checked yet
-- spatials (final stretch, deep checks ok) – not checked yet
-- scumbag (final stretch, deep checks failed) – not checked yet
-- SCUM (final stretch, deep checks ok) – not checked yet
-- wifmas (final stretch, deep checks failed) – not checked yet
-- KEK (final stretch, deep checks failed) – not checked yet
-- FRYQUID (final stretch, deep checks failed) – not checked yet
-- goldcoin (final stretch, deep checks failed) – not checked yet
-- hammer (final stretch, deep checks failed) – not checked yet
 - BASE (final stretch, deep checks failed) – not checked yet
 - Shill (final stretch, deep checks failed) – not checked yet
 - QI (migrated, deep checks failed) – not checked yet
@@ -395,3 +378,20 @@ Lessons: none yet
 - MPC (final stretch, deep checks failed) – not checked yet
 - FAG (final stretch, deep checks failed) – not checked yet
 - SCUM (migrated, deep checks failed) – not checked yet
+- Roburt (final stretch, deep checks failed) – not checked yet
+- Roburt (final stretch, deep checks failed) – not checked yet
+- WBTC (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- SOGE (final stretch, deep checks failed) – not checked yet
+- Yarl (final stretch, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- SONIC (final stretch, deep checks failed) – not checked yet
+- Warren (migrated, deep checks failed) – not checked yet
+- クマ (final stretch, deep checks failed) – not checked yet
+- クマ (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- クマ (final stretch, deep checks failed) – not checked yet
+- Picolas (final stretch, deep checks failed) – not checked yet
+- Picolas (final stretch, deep checks failed) – not checked yet
+- Pumpmas (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
