@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 10:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 10:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 33.70** (0.519 SOL) | 307 | 138/307 = 45% | 3 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 36.12** (0.556 SOL) | 312 | 142/312 = 46% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,9 +14,13 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 10:27 | [QTC](https://trade.padre.gg/trade/solana/8RKTMEF2Qqv69vVnjVzjue9Gjp75EQ88deLymePRpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $5.8k | – | open |
+| 10:48 | [Tweet](https://trade.padre.gg/trade/solana/7bShtJ9PviUorQffcUrUaFKAeDCUJ75aiMW1kmVXpump) | LIVE +15s | failed: 5 wallets bought in the launch block (bundle) | $16.0k | – | open |
 | 10:26 | [Anthropic](https://trade.padre.gg/trade/solana/DX9YEgUMsggvY1RfyAC1KysMRNwnM7RvbgBJhQigpump) | LIVE +15s | failed: a holder has 25.8%; top 10 hold 33% | $54.4k | – | open |
-| 10:23 | [Warren](https://trade.padre.gg/trade/solana/Anjn6HGZhqQZqX9x8kSxhLwUeYZhvUGxQmFbWpBtpump) | LIVE +15s | failed: a holder has 4.3%; top 10 hold 30% | $46.4k | – | open |
+| 10:56 | [Tweet](https://trade.padre.gg/trade/solana/2YhHKTJKqLvfzwpG2HqWK7mPkMQyKkBzja7s8PHNpump) | LIVE +15s | failed: 7 wallets bought in the launch block (bundle) | $7.6k | 10:57 target +60% @ $12.2k | +53% (+0.0143 SOL) |
+| 10:34 | [QTC](https://trade.padre.gg/trade/solana/3BNtoEeLik19hLeRZ3GN5ufM9nJjmNJhdFPcEQRYpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $5.4k | 10:39:11 target +60% (live) @ $8.7k | +53% (+0.0136 SOL) |
+| 10:32 | [Slurper](https://trade.padre.gg/trade/solana/4HbA2kzVxggzkUgVgxzkD7S9odMYcf9Z2JRfeMBtpump) | LIVE +15s | failed: bundle/first-buyer wallets still hold 8% (Terminal | $13.6k | 10:35:02 target +60% (live) @ $21.7k | +53% (+0.0136 SOL) |
+| 10:27 | [QTC](https://trade.padre.gg/trade/solana/8RKTMEF2Qqv69vVnjVzjue9Gjp75EQ88deLymePRpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $5.8k | 10:29:16 gap through stop (live) @ $1.7k | -73% (-0.0190 SOL) |
+| 10:23 | [Warren](https://trade.padre.gg/trade/solana/Anjn6HGZhqQZqX9x8kSxhLwUeYZhvUGxQmFbWpBtpump) | LIVE +15s | failed: a holder has 4.3%; top 10 hold 30% | $46.4k | 10:28 target +60% @ $74.3k | +56% (+0.0145 SOL) |
 | 10:01 | [MPC](https://trade.padre.gg/trade/solana/8dazv48HsfeWb25qX9LgQLmYFRaf7DfqJTqQk2pfpump) | LIVE +15s | failed: a holder has 6.4%; top 10 hold 41% | $113.7k | 10:17:08 gap through stop (live) @ $27.5k | -77% (-0.0214 SOL) |
 | 10:08 | [QTC](https://trade.padre.gg/trade/solana/4o5svQKp6XGQqB11oCpJWNPzLLuwyRuBhqE1m3mVpump) | LIVE +15s | failed: dev holds 7.9%; a holder has 5.2%; top 10 hold 35% | $5.8k | 10:14:14 stop (live) @ $2.7k | -55% (-0.0153 SOL) |
 | 09:49 | [SIMON](https://trade.padre.gg/trade/solana/BGx1cQz3p4E3dWprmiXCBk3ErJGCayDmRYFJfQDJb2cj) | LIVE +15s | failed: 5 top wallets first used in the same 10 min (walle | $9.4k | 09:58:41 stop (live) @ $4.5k | -54% (-0.0159 SOL) |
@@ -347,22 +351,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Picolas (final stretch, deep checks failed) – not checked yet
-- Picolas (final stretch, deep checks failed) – not checked yet
-- Pumpmas (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- GTAVI (final stretch, deep checks failed) – not checked yet
-- Baxter (final stretch, deep checks failed) – not checked yet
-- PONZIPAY (final stretch, deep checks failed) – not checked yet
-- ICG (final stretch, deep checks failed) – not checked yet
-- SENDMAS (final stretch, deep checks failed) – not checked yet
-- Qdash (final stretch, deep checks failed) – not checked yet
-- UBF (migrated, deep checks failed) – not checked yet
-- Spiral (final stretch, deep checks failed) – not checked yet
-- Condom (final stretch, deep checks failed) – not checked yet
-- LEAF (final stretch, deep checks failed) – not checked yet
-- PICOLAS (final stretch, deep checks failed) – not checked yet
-- PICOLAS (final stretch, deep checks failed) – not checked yet
 - SHILLO (final stretch, deep checks failed) – not checked yet
 - SI (migrated, deep checks failed) – not checked yet
 - Pilly (final stretch, deep checks failed) – not checked yet
@@ -395,3 +383,15 @@ Lessons: none yet
 - XPUMP (final stretch, deep checks failed) – not checked yet
 - Anthropic (migrated, deep checks failed) – not checked yet
 - QTC (final stretch, deep checks failed) – not checked yet
+- Slurper (final stretch, deep checks failed) – not checked yet
+- クマ (migrated, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- GTAVI (final stretch, deep checks failed) – not checked yet
+- NABI (final stretch, deep checks failed) – not checked yet
+- PQC (final stretch, deep checks failed) – not checked yet
+- W&K (final stretch, deep checks failed) – not checked yet
+- Tweet (final stretch, deep checks failed) – not checked yet
+- Zeus (final stretch, deep checks failed) – not checked yet
+- Tweet (final stretch, deep checks failed) – not checked yet
+- Tweet (final stretch, deep checks failed) – not checked yet
+- LEAF (final stretch, deep checks failed) – not checked yet

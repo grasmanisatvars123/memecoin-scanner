@@ -1,15 +1,14 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-06 10:27 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-06 10:56 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **autism** | ART, AUTISM |
 | **gorf** | GORF |
 | **claudia** | CLAUDIA |
+| **troll** | TROLL |
 | **mihao** | mihao |
 | **pois** | Pois |
-| **troll** | TROLL |
 | **memestonk** | MEMESTONK |
 
 ## Biggest runners
@@ -17,17 +16,17 @@ Updated 2026-12-06 10:27 UTC · from 29 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | UBF | UBF | $31.39M |
-| TROLL | TROLL | $20.03M |
-| CLAUDIA | CLAUDIA | $10.44M |
-| JOB | JOB | $4.68M |
+| TROLL | TROLL | $19.99M |
+| CLAUDIA | CLAUDIA | $10.39M |
+| JOB | JOB | $4.56M |
 | GORF | GORF | $3.27M |
-| MEMESTONK | MEMESTONK | $3.21M |
-| mihao | mihao | $2.77M |
+| MEMESTONK | MEMESTONK | $2.85M |
+| mihao | mihao | $2.74M |
 | Pois | Pois | $1.57M |
-| QI | QI | $599.3k |
-| P=NIS | P=NIS | $270.8k |
-| Jesus | Jesus | $255.8k |
-| QAURA | QAURA | $225.8k |
-| FEPE | FEPE | $211.5k |
-| HKR | HKR | $176.7k |
-| JIMMY | JIMMY | $174.2k |
+| QI | QI | $625.3k |
+| P=NIS | P=NIS | $277.1k |
+| Jesus | Jesus | $233.3k |
+| FEPE | FEPE | $194.1k |
+| クマ | The Odyssean Bear | $162.0k |
+| JIMMY | JIMMY | $160.8k |
+| HKR | HKR | $147.9k |
