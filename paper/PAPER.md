@@ -2,11 +2,12 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 13:19 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 13:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 32.60** (0.502 SOL) | 333 | 151/333 = 45% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 32.54** (0.501 SOL) | 335 | 152/335 = 45% | 1 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 109.19** (1.682 SOL) | 2 | 2/2 = 100% | 3 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -15,6 +16,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
 | 13:07 | [NOAF](https://trade.padre.gg/trade/solana/kvxDkEQnxcWhoDoxzpnFTuegjstDQyQp44rRAsypump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $22.78M | – | open |
+| 13:42 | [CHUDDHA](https://trade.padre.gg/trade/solana/BxQhXQ7cZNyjfEedgV8qBBbUqWY7jN77xfBQvjMApump) | LIVE +15s | failed: 4 top wallets first used in the same 10 min (walle | $9.3k | 13:45:04 target +60% (live) @ $14.9k | +53% (+0.0129 SOL) |
+| 13:27 | [MI](https://trade.padre.gg/trade/solana/AxHZ1Dj3ydnnXgQKewmg6cSsLxCPwT6CeEEas6KZpump) | LIVE +15s | failed: 10 top wallets first used in the same 10 min (wall | $10.6k | 13:29:20 stop (live) @ $5.1k | -55% (-0.0138 SOL) |
 | 12:27 | [QPANIC](https://trade.padre.gg/trade/solana/2B3DYcQfcqVgb4msbzfQcfxatUz4MzQfxGHTTHRSWekJ) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $20.5k | 13:02:51 target +60% (live) @ $32.8k | +53% (+0.0133 SOL) |
 | 13:00 | [AOM](https://trade.padre.gg/trade/solana/FZt9X8ib1KaEMLxM8Frie4Efa42iYJrfjmiDBsmpump) | LIVE +15s | failed: 9 top wallets first used in the same 10 min (walle | $9.0k | 13:01:15 stop (live) @ $4.4k | -54% (-0.0136 SOL) |
 | 12:59 | [CALIMERO](https://trade.padre.gg/trade/solana/GoKvMSYuQqeSctQLsdrT8AQ7LS9GaHVRJnEagZVZpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $31.3k | 12:59:13 target +60% (live) @ $50.1k | +56% (+0.0136 SOL) |
@@ -351,6 +354,18 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 Lessons: none yet
 
+## S Smart wallet bought
+
+| Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
+|---|---|---|---|---|---|---|
+| 13:45 | [NVIDIA](https://trade.padre.gg/trade/solana/C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $22.2k | – | open |
+| 13:42 | [CHUDDHA](https://trade.padre.gg/trade/solana/BxQhXQ7cZNyjfEedgV8qBBbUqWY7jN77xfBQvjMApump) | LIVE +15s | failed: 4 top wallets first used in the same 10 min (walle | $9.3k | – | open |
+| 13:42 | [GLOOP](https://trade.padre.gg/trade/solana/DQgUXpSMaBRUFYR68HQT2v1dhALrevDerPq8W18Qpump) | LIVE +15s | failed: 5 wallets bought in the launch block (bundle) | $5.8k | – | open |
+| 13:27 | [QCat](https://trade.padre.gg/trade/solana/4p8Kh4eXTzCJc2fEFneRFCqsAJJNYBCH3PpqPujdpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; dev hold | $6.3k | 13:37:00 target +100% (live) @ $12.6k | +92% (+0.0707 SOL) |
+| 13:28 | [FLY](https://trade.padre.gg/trade/solana/BYzzswhCGPdxyJxNSLKi1Ek11XFC7tzzpxaHgMZRkMvN) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $21.6k | 13:33:55 target +100% (live) @ $43.1k | +95% (+0.0736 SOL) |
+
+Lessons: none yet
+
 - Earlier test **A Baseline**: 2 trades, 1 wins, balance 1.541 SOL
 - Earlier test **B Quick scalp**: 2 trades, 1 wins, balance 1.541 SOL
 - Earlier test **D Setuh size (0.5 SOL)**: 2 trades, 0 wins, balance 1.131 SOL
@@ -371,28 +386,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Thanos (final stretch, deep checks ok) – not checked yet
-- Wilbur (final stretch, deep checks failed) – not checked yet
-- MRV (final stretch, deep checks failed) – not checked yet
-- MRV (final stretch, deep checks failed) – not checked yet
-- bottom (final stretch, deep checks failed) – not checked yet
-- QI (final stretch, deep checks failed) – not checked yet
-- Jesus (final stretch, deep checks failed) – not checked yet
-- Thanos (final stretch, deep checks failed) – not checked yet
-- MRV (final stretch, deep checks failed) – not checked yet
-- Kaonashi (final stretch, deep checks failed) – not checked yet
-- Thanos (migrated, deep checks failed) – not checked yet
-- 灭霸 (final stretch, deep checks failed) – not checked yet
-- Jesus (final stretch, deep checks failed) – not checked yet
-- GTAVI (final stretch, deep checks failed) – not checked yet
-- QI (final stretch, deep checks failed) – not checked yet
-- Oscar (migrated, deep checks failed) – not checked yet
-- Cat (final stretch, deep checks failed) – not checked yet
-- PQSB (final stretch, deep checks ok) – not checked yet
-- JJCL (final stretch, deep checks failed) – not checked yet
-- CUTELABA (migrated, deep checks failed) – not checked yet
-- MrBeast (migrated, deep checks failed) – not checked yet
-- 灭霸 (migrated, deep checks failed) – not checked yet
 - MRV (final stretch, deep checks failed) – not checked yet
 - BTF (final stretch, deep checks failed) – not checked yet
 - TOT (final stretch, deep checks failed) – not checked yet
@@ -421,3 +414,17 @@ Lessons: none yet
 - 쭈동이 (final stretch, deep checks failed) – not checked yet
 - 쭈동이 (final stretch, deep checks failed) – not checked yet
 - Christmax (final stretch, deep checks failed) – not checked yet
+- FLY (final stretch, deep checks failed) – not checked yet
+- QCat (final stretch, deep checks failed) – not checked yet
+- MI (final stretch, deep checks failed) – not checked yet
+- FLY (migrated, deep checks failed) – not checked yet
+- GRINCH (final stretch, deep checks ok) – not checked yet
+- Warren (final stretch, deep checks failed) – not checked yet
+- jjudong (final stretch, deep checks failed) – not checked yet
+- QUANTMAS (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- bun (final stretch, deep checks failed) – not checked yet
+- GLOOP (final stretch, deep checks failed) – not checked yet
+- CHUDDHA (final stretch, deep checks failed) – not checked yet
+- Yuki (final stretch, deep checks failed) – not checked yet
+- NVIDIA (migrated, deep checks failed) – not checked yet
