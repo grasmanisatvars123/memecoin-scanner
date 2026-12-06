@@ -1,12 +1,14 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-06 08:05 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-06 08:33 UTC · from 33 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
+| **titty** | $TITTY, BTM |
+| **autism** | ART, AUTISM |
 | **qustream** | QST |
-| **crypto** | ACR |
 | **american** | ACR |
+| **crypto** | ACR |
 | **reserve** | ACR |
 | **claudia** | CLAUDIA |
 | **mihao** | mihao |
@@ -17,18 +19,18 @@ Updated 2026-12-06 08:05 UTC · from 28 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| ACR | American Crypto Reserve | $500.00M |
+| ACR | American Crypto Reserve | $496.03M |
 | GEP | GEP | $85.73M |
-| TROLL | TROLL | $19.98M |
+| TROLL | TROLL | $19.85M |
 | QST | QuStream | $15.35M |
-| CLAUDIA | CLAUDIA | $10.05M |
-| JOB | JOB | $5.34M |
-| mihao | mihao | $2.64M |
-| QI | QI | $2.26M |
-| Pois | Pois | $1.62M |
-| QI | QI | $629.1k |
-| Jesus | Jesus | $307.3k |
-| P=NIS | P=NIS | $293.0k |
-| FEPE | FEPE | $212.1k |
-| JIMMY | JIMMY | $191.9k |
-| QAURA | QAURA | $176.0k |
+| CLAUDIA | CLAUDIA | $9.99M |
+| JOB | JOB | $5.23M |
+| mihao | mihao | $2.59M |
+| Pois | Pois | $1.55M |
+| QI | QI | $703.4k |
+| Jesus | Jesus | $294.2k |
+| P=NIS | P=NIS | $268.5k |
+| FEPE | FEPE | $222.5k |
+| QAURA | QAURA | $208.5k |
+| JIMMY | JIMMY | $196.8k |
+| Blep | Blep | $153.7k |

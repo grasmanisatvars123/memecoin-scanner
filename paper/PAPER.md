@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 08:06 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 08:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 42.47** (0.654 SOL) | 298 | 137/298 = 46% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 42.46** (0.654 SOL) | 298 | 137/298 = 46% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 08:21 | [GTA 6](https://trade.padre.gg/trade/solana/B5jBN67btxX6Bc1boek8uAGprvr7sdXSe1SKkRgTpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $22.8k | – | open |
 | 08:02 | [QuagBob](https://trade.padre.gg/trade/solana/66eru6xhuoKVvQnmEnxrZ7Vmz1XWbFHk67qq9wW1pump) | LIVE +15s | failed: 8 wallets bought in the launch block (bundle) | $10.2k | 08:05:32 stop (live) @ $4.9k | -54% (-0.0182 SOL) |
 | 07:53 | [wifmas](https://trade.padre.gg/trade/solana/39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle) | $9.8k | 07:56:27 target +60% (live) @ $15.7k | +53% (+0.0174 SOL) |
 | 07:47 | [Warren](https://trade.padre.gg/trade/solana/7b5ccr4DPLvoua4BnFGdwjtrLvMZ2EgTmFG6EX2rpump) | LIVE +15s | failed: a holder has 19.7%; top 10 hold 41% | $23.1k | 07:53:07 stop (live) @ $11.2k | -53% (-0.0184 SOL) |
@@ -335,18 +336,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Popo (final stretch, deep checks failed) – not checked yet
-- PUMP (final stretch, deep checks failed) – not checked yet
-- insane (final stretch, deep checks failed) – not checked yet
-- BIMA (final stretch, deep checks failed) – not checked yet
-- FRYQUID (migrated, deep checks failed) – not checked yet
-- YOURCRAFT (final stretch, deep checks failed) – not checked yet
-- YOURCRAFT (final stretch, deep checks failed) – not checked yet
-- peat (migrated, deep checks failed) – not checked yet
-- ARC (final stretch, deep checks failed) – not checked yet
-- memestock (final stretch, deep checks failed) – not checked yet
-- qGlow (final stretch, deep checks failed) – not checked yet
-- USAID (migrated, deep checks failed) – not checked yet
 - memestock (final stretch, deep checks failed) – not checked yet
 - 🎯 (final stretch, deep checks failed) – not checked yet
 - decembear (final stretch, deep checks failed) – not checked yet
@@ -391,3 +380,18 @@ Lessons: none yet
 - GINGERBREAD (final stretch, deep checks failed) – not checked yet
 - QuagBob (final stretch, deep checks failed) – not checked yet
 - Jesus (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- wifmas (final stretch, deep checks failed) – not checked yet
+- insane (final stretch, deep checks failed) – not checked yet
+- QRL (final stretch, deep checks failed) – not checked yet
+- POPDOG (migrated, deep checks failed) – not checked yet
+- SLUSH (final stretch, deep checks ok) – not checked yet
+- ELFONT (final stretch, deep checks failed) – not checked yet
+- SCUM (final stretch, deep checks failed) – not checked yet
+- GTA 6 (migrated, deep checks failed) – not checked yet
+- MPC (final stretch, deep checks failed) – not checked yet
+- ELEPEPE (final stretch, deep checks failed) – not checked yet
+- SCUM (migrated, deep checks failed) – not checked yet
+- MPC (final stretch, deep checks failed) – not checked yet
+- FAG (final stretch, deep checks failed) – not checked yet
+- SCUM (migrated, deep checks failed) – not checked yet
