@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 00:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 00:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 43.25** (0.666 SOL) | 265 | 121/265 = 46% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 43.25** (0.666 SOL) | 267 | 122/267 = 46% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,10 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 00:09 | [QRL](https://trade.padre.gg/trade/solana/7hbfGfrLNmQNwzepntyoz3qdBPa6PeqJjbiWTL1UnSbc) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $21.9k | – | open |
+| 00:56 | [Satoshi](https://trade.padre.gg/trade/solana/GY76SoEmcWqJDfTfFGCTLQXHcasxG82SEmjubsfApump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $37.9k | – | open |
+| 00:37 | [SOL2.0](https://trade.padre.gg/trade/solana/2e6VtnbmrHCYYjqrfB4qXMqLSY3zfqTg8nC1Qf1opump) | LIVE +15s | failed: dev holds 6.2%; a holder has 23.6%; top 10 hold 35 | $63.1k | – | open |
+| 00:51 | [G](https://trade.padre.gg/trade/solana/dGRu4L7wgfAWznFJTXxik5p3uFtEGkz5k1ew6kapump) | LIVE +15s | failed: 4 top wallets first used in the same 10 min (walle | $15.0k | 00:56:40 stop (live) @ $7.3k | -54% (-0.0181 SOL) |
+| 00:09 | [QRL](https://trade.padre.gg/trade/solana/7hbfGfrLNmQNwzepntyoz3qdBPa6PeqJjbiWTL1UnSbc) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $21.9k | 00:55:51 target +60% (live) @ $35.1k | +56% (+0.0182 SOL) |
 | 00:17 | [FIGHT](https://trade.padre.gg/trade/solana/42S8R9qn3Yj82nNCdBbe8yWEQ58PU6W6hSEDqH5Cpump) | LIVE +15s | failed: dev holds 11.2%; a holder has 19.7% | $21.8k | 00:24:44 target +60% (live) @ $34.8k | +56% (+0.0182 SOL) |
 | 23:05 | [SpaceX](https://trade.padre.gg/trade/solana/GXt4pxBYoPWBktew9RKUCojc3U4bLqBaYnqJPQfppump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $5.9k | 23:49:24 target +60% (live) @ $9.4k | +53% (+0.0159 SOL) |
 | 23:26 | [disclosed](https://trade.padre.gg/trade/solana/HMFzx3o2FQCFJARejR5Utb7PuzWjQgr5boV6PETTpump) | LIVE +15s | failed: 10 wallets bought in the launch block (bundle); fi | $20.9k | 23:32 target +60% @ $33.5k | +53% (+0.0163 SOL) |
@@ -303,20 +306,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- SpaceX (final stretch, deep checks failed) – not checked yet
-- dodo (migrated, deep checks failed) – not checked yet
-- milky (final stretch, deep checks failed) – not checked yet
-- DAO (migrated, deep checks failed) – not checked yet
-- EET (migrated, deep checks failed) – not checked yet
-- PANIC (migrated, deep checks failed) – not checked yet
-- Nova (final stretch, deep checks failed) – not checked yet
-- Nova (final stretch, deep checks failed) – not checked yet
-- worth (migrated, deep checks failed) – not checked yet
-- qGrow (final stretch, deep checks failed) – not checked yet
-- chuchu (final stretch, deep checks failed) – not checked yet
-- staysharp (final stretch, deep checks failed) – not checked yet
-- disclosed (final stretch, deep checks failed) – not checked yet
 - EET (migrated, deep checks failed) – not checked yet
 - will (final stretch, deep checks failed) – not checked yet
 - XRP (final stretch, deep checks failed) – not checked yet
@@ -343,3 +332,18 @@ Lessons: none yet
 - Satoshi (final stretch, deep checks failed) – not checked yet
 - nothing (final stretch, deep checks failed) – not checked yet
 - Perpq (final stretch, deep checks ok) – not checked yet
+- AOM (migrated, deep checks failed) – not checked yet
+- CHICKEN (final stretch, deep checks failed) – not checked yet
+- SOL2.0 (migrated, deep checks failed) – not checked yet
+- QI (final stretch, deep checks failed) – not checked yet
+- QI (migrated, deep checks failed) – not checked yet
+- Callcat (final stretch, deep checks failed) – not checked yet
+- XWRAPPED (final stretch, deep checks failed) – not checked yet
+- GEP (migrated, deep checks failed) – not checked yet
+- worth (migrated, deep checks failed) – not checked yet
+- Ben (final stretch, deep checks failed) – not checked yet
+- G (final stretch, deep checks failed) – not checked yet
+- guy (final stretch, deep checks ok) – not checked yet
+- AI (migrated, deep checks failed) – not checked yet
+- Satoshi (migrated, deep checks failed) – not checked yet
+- QI (migrated, deep checks failed) – not checked yet
