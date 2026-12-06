@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 23:20 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 23:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 99.36** (1.531 SOL) | 62 | 24/62 = 39% | 0 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 91.89** (1.416 SOL) | 64 | 24/64 = 38% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 23:36 | [Suki](https://trade.padre.gg/trade/solana/3dNUmxtnkBe9NfUy8Nky1zVGL7vpAVZvdVWrSdVApump) | LIVE +15s | failed: dev holds 10.6%; a holder has 21.2%; top 10 hold 3 | $22.7k | 23:47:16 gap through stop (live) @ $0.7k | -97% (-0.0746 SOL) |
+| 23:37 | [QAURA](https://trade.padre.gg/trade/solana/9UZVhssVEckj7BHx7H7AW1W3godJgW8eU3Kd4Ygnpump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $232.8k | 23:39:51 stop (live) @ $112.5k | -53% (-0.0405 SOL) |
 | 23:19 | [MSX](https://trade.padre.gg/trade/solana/MSXTrUa1BRrs38HnF9dFkbRmKxFDZ4T7E2iYcLUtqeS) | LIVE +15s | failed: dev holds 5.0%; a holder has 4.5% | $6.2k | 23:19:34 target +100% (live) @ $12.5k | +95% (+0.0698 SOL) |
 | 23:18 | [Method](https://trade.padre.gg/trade/solana/CsDcpDpdMMqeYv4qpHBFRBVsyw73JtkC1mNryj2epump) | LIVE +15s | failed: 20 wallets bought in the launch block (bundle) | $7.2k | 23:18:44 stop (live) @ $3.5k | -54% (-0.0403 SOL) |
 | 22:45 | [WORTHLESS](https://trade.padre.gg/trade/solana/2oRgkQZrKyfxfgmKdqMVURgrC8d96jEz1JxZPtiUpump) | LIVE +15s | failed: bundle/first-buyer wallets still hold 7% (Terminal | $5.1k | 22:52 target +100% @ $10.2k | +92% (+0.0659 SOL) |
@@ -100,25 +102,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- bottom (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- WBTC (migrated, deep checks failed) – not checked yet
-- PERPCAT (final stretch, deep checks ok) – not checked yet
-- PI (final stretch, deep checks failed) – not checked yet
-- WBTC (migrated, deep checks failed) – not checked yet
-- DIMBULL (migrated, deep checks failed) – not checked yet
-- CNN (final stretch, deep checks failed) – not checked yet
-- SINGULARITY (final stretch, deep checks failed) – not checked yet
-- USAIDfiles (final stretch, deep checks failed) – not checked yet
-- SNEKO (final stretch, deep checks failed) – not checked yet
-- SI (migrated, deep checks failed) – not checked yet
-- RICK (migrated, deep checks failed) – not checked yet
-- Singularity (migrated, deep checks failed) – not checked yet
-- Tesla (migrated, deep checks failed) – not checked yet
-- Cockroach (migrated, deep checks failed) – not checked yet
-- Cockroach (migrated, deep checks failed) – not checked yet
-- SI (migrated, deep checks failed) – not checked yet
-- OG (final stretch, deep checks failed) – not checked yet
 - Tim (final stretch, deep checks failed) – not checked yet
 - LilPump (final stretch, deep checks failed) – not checked yet
 - ACT (final stretch, deep checks failed) – not checked yet
@@ -165,3 +148,20 @@ Lessons: none yet
 - MSX (migrated, deep checks failed) – not checked yet
 - Iro (final stretch, deep checks failed) – not checked yet
 - CNN (final stretch, deep checks failed) – not checked yet
+- NASDANQ (final stretch, deep checks failed) – not checked yet
+- IRL (migrated, deep checks failed) – not checked yet
+- PQC-Panic (final stretch, deep checks failed) – not checked yet
+- microsoft (migrated, deep checks failed) – not checked yet
+- Benjamin (final stretch, deep checks failed) – not checked yet
+- HOPE (final stretch, deep checks failed) – not checked yet
+- THIEL (final stretch, deep checks failed) – not checked yet
+- Suki (migrated, deep checks failed) – not checked yet
+- TESLA (final stretch, deep checks failed) – not checked yet
+- ECSTASY (final stretch, deep checks failed) – not checked yet
+- QAURA (migrated, deep checks failed) – not checked yet
+- PIXELBOTS (final stretch, deep checks ok) – not checked yet
+- nascat (final stretch, deep checks failed) – not checked yet
+- IME (final stretch, deep checks failed) – not checked yet
+- Qloud (final stretch, deep checks failed) – not checked yet
+- Cockroach (migrated, deep checks failed) – not checked yet
+- LULU (migrated, deep checks failed) – not checked yet
