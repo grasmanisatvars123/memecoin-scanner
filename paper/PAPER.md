@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 20:56 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 21:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 94.07** (1.449 SOL) | 48 | 18/48 = 38% | 1 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 91.50** (1.410 SOL) | 49 | 18/49 = 37% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 21:20 | [Xwrapped](https://trade.padre.gg/trade/solana/2yYvgZ11XdPeGh19ePknFqC9jC65978Z1LVqcF7hpump) | LIVE +15s | ok | $8.4k | – | open |
 | 20:48 | [huang](https://trade.padre.gg/trade/solana/AYg4UseSZMR6id5hHy6KHRY7NicBvLh7X4tKRzpypump) | LIVE +15s | failed: dev holds 10.6%; a holder has 21.7%; top 10 hold 4 | $24.6k | – | open |
+| 20:59 | [Houseshare](https://trade.padre.gg/trade/solana/7QUQmPxBi4FkoRJELZUbn58bZ1MEbRuJakb3HCyqpump) | LIVE +15s | failed: a holder has 10.0% | $20.0k | 20:59:28 stop (live) @ $9.6k | -53% (-0.0386 SOL) |
 | 19:56 | [FROGGY](https://trade.padre.gg/trade/solana/DEdc4XS2natiKg8A2C2e7Rh1e17EdVCFEQkHi5NApump) | LIVE +15s | failed: a holder has 4.3%; dev wallet has 1000+ transactio | $2.8k | 20:53:29 time stop 55 min (live) @ $1.8k | -39% (-0.0305 SOL) |
 | 20:45 | [DOOM](https://trade.padre.gg/trade/solana/ENJWvWhje5rgKTpuQQZQq1zQG8QKVmr7mWbZSH6npump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $18.6k | 20:47:37 target +100% (live) @ $37.1k | +95% (+0.0674 SOL) |
 | 20:40 | [huang](https://trade.padre.gg/trade/solana/31DEw4g3UXP9du5AMPZSXW9EQfDdBdhMudzxNTytpump) | LIVE +15s | failed: dev holds 11.2%; a holder has 21.2%; top 10 hold 4 | $26.9k | 20:43:27 gap through stop (live) @ $4.7k | -83% (-0.0613 SOL) |
@@ -87,25 +89,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Airbag (final stretch, deep checks failed) – not checked yet
-- GRINCH (final stretch, deep checks failed) – not checked yet
-- Kot (final stretch, deep checks failed) – not checked yet
-- BILL (migrated, deep checks failed) – not checked yet
-- GAYTES (final stretch, deep checks failed) – not checked yet
-- MOAT (final stretch, deep checks failed) – not checked yet
-- fomo (migrated, deep checks failed) – not checked yet
-- marble (final stretch, deep checks failed) – not checked yet
-- clav (final stretch, deep checks failed) – not checked yet
-- maxxxing (migrated, deep checks failed) – not checked yet
-- CALL (final stretch, deep checks ok) – not checked yet
-- NoPain (final stretch, deep checks failed) – not checked yet
-- CALL (final stretch, deep checks failed) – not checked yet
-- GRILLBILL (final stretch, deep checks failed) – not checked yet
-- clev (final stretch, deep checks failed) – not checked yet
-- clevicular (final stretch, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- PSOVE (final stretch, deep checks failed) – not checked yet
-- SpaceX (migrated, deep checks failed) – not checked yet
 - FROGGY (final stretch, deep checks failed) – not checked yet
 - huang (migrated, deep checks failed) – not checked yet
 - ai/dec (migrated, deep checks failed) – not checked yet
@@ -139,3 +122,18 @@ Lessons: none yet
 - Asym (final stretch, deep checks failed) – not checked yet
 - DOOM (final stretch, deep checks failed) – not checked yet
 - ACR (final stretch, deep checks failed) – not checked yet
+- Houseshare (migrated, deep checks failed) – not checked yet
+- Marvel (final stretch, deep checks failed) – not checked yet
+- DOOM (final stretch, deep checks failed) – not checked yet
+- PATCH (final stretch, deep checks failed) – not checked yet
+- Jensen Drama (final stretch, deep checks failed) – not checked yet
+- microsoft (final stretch, deep checks failed) – not checked yet
+- LAURAPAD (final stretch, deep checks failed) – not checked yet
+- LATTICE (final stretch, deep checks failed) – not checked yet
+- ROYALE (final stretch, deep checks failed) – not checked yet
+- CHIMP (final stretch, deep checks failed) – not checked yet
+- ちー (final stretch, deep checks failed) – not checked yet
+- smirkcat (final stretch, deep checks failed) – not checked yet
+- Xwrapped (final stretch, deep checks ok) – not checked yet
+- Pillify (final stretch, deep checks failed) – not checked yet
+- SLOP (final stretch, deep checks failed) – not checked yet
