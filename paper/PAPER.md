@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 20:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 20:56 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 98.17** (1.513 SOL) | 44 | 17/44 = 39% | 2 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 94.07** (1.449 SOL) | 48 | 18/48 = 38% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,8 +14,11 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 20:28 | [ZRADAR](https://trade.padre.gg/trade/solana/DcVTJyH8hCpdKkh8Yuk9vX6BVbZvr4DTfC1dQiExpump) | LIVE +15s | failed: 19 wallets bought in the launch block (bundle) | $12.3k | – | open |
-| 19:56 | [FROGGY](https://trade.padre.gg/trade/solana/DEdc4XS2natiKg8A2C2e7Rh1e17EdVCFEQkHi5NApump) | LIVE +15s | failed: a holder has 4.3%; dev wallet has 1000+ transactio | $2.8k | – | open |
+| 20:48 | [huang](https://trade.padre.gg/trade/solana/AYg4UseSZMR6id5hHy6KHRY7NicBvLh7X4tKRzpypump) | LIVE +15s | failed: dev holds 10.6%; a holder has 21.7%; top 10 hold 4 | $24.6k | – | open |
+| 19:56 | [FROGGY](https://trade.padre.gg/trade/solana/DEdc4XS2natiKg8A2C2e7Rh1e17EdVCFEQkHi5NApump) | LIVE +15s | failed: a holder has 4.3%; dev wallet has 1000+ transactio | $2.8k | 20:53:29 time stop 55 min (live) @ $1.8k | -39% (-0.0305 SOL) |
+| 20:45 | [DOOM](https://trade.padre.gg/trade/solana/ENJWvWhje5rgKTpuQQZQq1zQG8QKVmr7mWbZSH6npump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $18.6k | 20:47:37 target +100% (live) @ $37.1k | +95% (+0.0674 SOL) |
+| 20:40 | [huang](https://trade.padre.gg/trade/solana/31DEw4g3UXP9du5AMPZSXW9EQfDdBdhMudzxNTytpump) | LIVE +15s | failed: dev holds 11.2%; a holder has 21.2%; top 10 hold 4 | $26.9k | 20:43:27 gap through stop (live) @ $4.7k | -83% (-0.0613 SOL) |
+| 20:28 | [ZRADAR](https://trade.padre.gg/trade/solana/DcVTJyH8hCpdKkh8Yuk9vX6BVbZvr4DTfC1dQiExpump) | LIVE +15s | failed: 19 wallets bought in the launch block (bundle) | $12.3k | 20:37:20 stop (live) @ $6.0k | -54% (-0.0406 SOL) |
 | 20:03 | [huang](https://trade.padre.gg/trade/solana/6tpxejZ7jThmt6pPNxQqDcfjUBu29KrW42cgPyP6pump) | LIVE +15s | failed: dev holds 11.2%; a holder has 21.6%; top 10 hold 4 | $24.2k | 20:19:49 gap through stop (live) @ $3.2k | -87% (-0.0676 SOL) |
 | 19:53 | [SpaceX](https://trade.padre.gg/trade/solana/7p6PgjaFWtKWYJuPESep66ik1jngrLarRQYCGAwKpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $22.4k | 20:20:00 target +100% (live) @ $44.9k | +95% (+0.0746 SOL) |
 | 20:07 | [ai/dec](https://trade.padre.gg/trade/solana/95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle) | $20.5k | 20:12 stop @ $10.0k | -54% (-0.0415 SOL) |
@@ -84,24 +87,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- it (final stretch, deep checks failed) – not checked yet
-- BOYSCLUB (migrated, deep checks failed) – not checked yet
-- SpaceX (final stretch, deep checks failed) – not checked yet
-- TikTok US (final stretch, deep checks failed) – not checked yet
-- Clavicular (final stretch, deep checks failed) – not checked yet
-- Clavicular (final stretch, deep checks failed) – not checked yet
-- maxing (final stretch, deep checks failed) – not checked yet
-- maxing (final stretch, deep checks failed) – not checked yet
-- Clavicular (migrated, deep checks failed) – not checked yet
-- CAP (final stretch, deep checks failed) – not checked yet
-- MOG (final stretch, deep checks failed) – not checked yet
-- Clavicular (migrated, deep checks failed) – not checked yet
-- GTA 6 (final stretch, deep checks failed) – not checked yet
-- Zanara (migrated, deep checks failed) – not checked yet
-- PACTR (final stretch, deep checks failed) – not checked yet
-- Zanara (migrated, deep checks failed) – not checked yet
-- Khameron (final stretch, deep checks failed) – not checked yet
-- Tolean (migrated, deep checks failed) – not checked yet
 - Airbag (final stretch, deep checks failed) – not checked yet
 - GRINCH (final stretch, deep checks failed) – not checked yet
 - Kot (final stretch, deep checks failed) – not checked yet
@@ -139,3 +124,18 @@ Lessons: none yet
 - NON (final stretch, deep checks failed) – not checked yet
 - Thesis (final stretch, deep checks failed) – not checked yet
 - ZRADAR (final stretch, deep checks failed) – not checked yet
+- WIKI (final stretch, deep checks failed) – not checked yet
+- e/rev (final stretch, deep checks failed) – not checked yet
+- Picolas (final stretch, deep checks failed) – not checked yet
+- Clavicular (final stretch, deep checks failed) – not checked yet
+- e/rev (final stretch, deep checks failed) – not checked yet
+- huang (migrated, deep checks failed) – not checked yet
+- Grid (final stretch, deep checks failed) – not checked yet
+- e/rev (final stretch, deep checks failed) – not checked yet
+- DOOM (migrated, deep checks failed) – not checked yet
+- microsoft (final stretch, deep checks failed) – not checked yet
+- huang (migrated, deep checks failed) – not checked yet
+- DOOM (final stretch, deep checks failed) – not checked yet
+- Asym (final stretch, deep checks failed) – not checked yet
+- DOOM (final stretch, deep checks failed) – not checked yet
+- ACR (final stretch, deep checks failed) – not checked yet
