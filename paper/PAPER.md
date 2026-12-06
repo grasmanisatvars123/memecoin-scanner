@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 02:23 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 02:52 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 43.11** (0.664 SOL) | 273 | 125/273 = 46% | 4 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 43.18** (0.665 SOL) | 277 | 127/277 = 46% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,10 +14,12 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 02:23 | [GBTC](https://trade.padre.gg/trade/solana/Au9ssNw7qNBKDV2owhphggiuWZMztcBomiH9kMqapump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $313.7k | – | open |
-| 02:12 | [Drone](https://trade.padre.gg/trade/solana/DDaNHCjYzX8dNfBq1mnE9YxTWybL8psgWSJCRX7rpump) | LIVE +15s | failed: 9 wallets bought in the launch block (bundle) | $17.1k | – | open |
-| 01:58 | [Jesus](https://trade.padre.gg/trade/solana/4RUEmBWF2dekjDYtLiK9iW3kFTQSwDZKVnJirDiQpump) | LIVE +15s | failed: a holder has 18.6%; top 10 hold 40% | $23.2k | – | open |
+| 02:40 | [QI](https://trade.padre.gg/trade/solana/39rWHCwrHgVRxEasVic41rtMZ4AucTNY1bTteNYJpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 6.3%; top 10 hold 36 | $18.7k | – | open |
 | 01:54 | [ACR](https://trade.padre.gg/trade/solana/v9vaexUfVCmjSBVTi7tmMJBatKuKHRne7jchfHfpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $12.34M | – | open |
+| 02:12 | [Drone](https://trade.padre.gg/trade/solana/DDaNHCjYzX8dNfBq1mnE9YxTWybL8psgWSJCRX7rpump) | LIVE +15s | failed: 9 wallets bought in the launch block (bundle) | $17.1k | 02:29:40 stop (live) @ $8.3k | -54% (-0.0180 SOL) |
+| 02:23 | [GBTC](https://trade.padre.gg/trade/solana/Au9ssNw7qNBKDV2owhphggiuWZMztcBomiH9kMqapump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $313.7k | 02:25:56 stop (live) @ $152.2k | -53% (-0.0176 SOL) |
+| 02:25 | [QI](https://trade.padre.gg/trade/solana/6qeqRobVw3dwniqe6XdUxvBKKsSeEjqW7xLytEMfpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 6.3%; top 10 hold 36 | $7.6k | 02:25:25 target +60% (live) @ $12.2k | +53% (+0.0181 SOL) |
+| 01:58 | [Jesus](https://trade.padre.gg/trade/solana/4RUEmBWF2dekjDYtLiK9iW3kFTQSwDZKVnJirDiQpump) | LIVE +15s | failed: a holder has 18.6%; top 10 hold 40% | $23.2k | 02:25 target +60% @ $37.2k | +56% (+0.0181 SOL) |
 | 01:52 | [Satoshi](https://trade.padre.gg/trade/solana/9tL7sCYD5wdDSJLBfPB15wZvgBsNXcvDKEv8jEDPpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $20.9k | 02:02:44 target +60% (live) @ $33.5k | +56% (+0.0176 SOL) |
 | 01:52 | [CHUCHU](https://trade.padre.gg/trade/solana/7Bcg2VehDntfFrpjB7nr4Y9S9daiZbSf6BZRuKvxpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $22.5k | 01:54:02 target +60% (live) @ $36.0k | +56% (+0.0176 SOL) |
 | 01:45 | [Options](https://trade.padre.gg/trade/solana/7ES6EwhNfJmUbFYBo3YYG6EvXocrRLL8Cpu1ofPQpump) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle); fir | $9.1k | 01:47:51 stop (live) @ $4.2k | -56% (-0.0182 SOL) |
@@ -314,19 +316,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- AI (migrated, deep checks failed) – not checked yet
-- Satoshi (migrated, deep checks failed) – not checked yet
-- QI (migrated, deep checks failed) – not checked yet
-- calling (final stretch, deep checks failed) – not checked yet
-- Bartholomew (final stretch, deep checks failed) – not checked yet
-- traders (final stretch, deep checks failed) – not checked yet
-- X0X (final stretch, deep checks failed) – not checked yet
-- DAWG (final stretch, deep checks failed) – not checked yet
-- SPEED (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- staysharp (migrated, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- CALLER (final stretch, deep checks failed) – not checked yet
 - MONDAY (final stretch, deep checks failed) – not checked yet
 - LJC (final stretch, deep checks failed) – not checked yet
 - HOHOHO (final stretch, deep checks failed) – not checked yet
@@ -361,3 +350,19 @@ Lessons: none yet
 - QI (final stretch, deep checks failed) – not checked yet
 - ALM (final stretch, deep checks failed) – not checked yet
 - GBTC (migrated, deep checks failed) – not checked yet
+- UBI (final stretch, deep checks failed) – not checked yet
+- Haro (final stretch, deep checks failed) – not checked yet
+- QI (final stretch, deep checks failed) – not checked yet
+- QI (final stretch, deep checks failed) – not checked yet
+- ABR (migrated, deep checks failed) – not checked yet
+- Rabbit (final stretch, deep checks failed) – not checked yet
+- hope (final stretch, deep checks failed) – not checked yet
+- Qbag (final stretch, deep checks failed) – not checked yet
+- TEST (migrated, deep checks failed) – not checked yet
+- Q6900 (final stretch, deep checks failed) – not checked yet
+- Ark (migrated, deep checks failed) – not checked yet
+- PUMP (migrated, deep checks failed) – not checked yet
+- TESTICULAR (final stretch, deep checks failed) – not checked yet
+- Terminal (final stretch, deep checks failed) – not checked yet
+- test (migrated, deep checks failed) – not checked yet
+- Bible (final stretch, deep checks failed) – not checked yet
