@@ -91,6 +91,15 @@ ACCOUNTS = {
                                  "confirm": False, "any_check": True, "all_coins": True, "no_learn": True, **EXITS,
                                  "stop": 0.50, "tp1": None, "tp2": 0.60, "be_after": None, "time_stop_min": 55,
                                  "flow_filter": {"net_sol_min": 0.0, "buyers_min": 15, "trend_min": 0.9}},
+    # S (2026-12-06, owner: "go" on a new, frozen test). Smart wallets are learned walk-forward by the lab: wallets
+    # with 2+ early buys (before the entry), 2/3+ of them in coins that later went 2x, learned only from coins whose
+    # hour had ended. The lab's rule "a smart wallet bought in the 15 s before entry" was frozen 2026-12-02 22:30 UTC
+    # and has only forward coins: with stop -50% / all out at 2x, +7.5% per trade (n=482), +5.6% without the top 3,
+    # low -0.3% (2026-12-06 11:03 UTC). The best of 7 exits on that filter, so expect some luck. M2 stays as control.
+    "S Smart wallet bought": {"size_pct": 0.05, "max_open": 10, "mode": "live15", "strict": False,
+                              "confirm": False, "any_check": True, "all_coins": True, "no_learn": True, **EXITS,
+                              "stop": 0.50, "tp1": None, "tp2": 1.00, "be_after": None, "time_stop_min": 55,
+                              "flow_filter": {"net_sol_min": -1e9, "buyers_min": 0, "smart_min": 1}},
 }
 STOPPED_2026_12_03 = {  # moved to the archive by load()
     # 2026-12-02 tick study (107 checked coins, every trade recorded, ~3 h): entry = first trade 15 s after the check
@@ -141,6 +150,8 @@ VOID_CAS = {"71CoU7PbaTVvgznGCdyN7CBmneM6JUVoVodpehMUc1QD", "6EvkkC3nhgq2ncb784X
 # K bought at the live price and sold at the candle price: QTARD +1145%, STARKNET +1730%, GROKIA +1322%, 17 trades and
 # +1.6 SOL that never existed. A real migrated coin has ~85 SOL in its pool and starts near 410 SOL market cap.
 MIN_SWAP_MC_SOL = 20
+SMART_FILE = os.path.join(HERE, "lab", "smart_wallets.json")  # written by lab.py every ~2 h (walk-forward)
+SMART = set()
 WAKE_MAX = 3600  # a checked coin with no trade yet stays pending this long (the recorder follows it 60 min too)
 VOID_FIXES = [
     ("void_fix_1", lambda t: t["ca"] in VOID_CAS, "PumpSwap pool not quoted in SOL: the live prices were wrong",
@@ -196,6 +207,11 @@ def load():
             s["accounts"]["A Baseline"] = {**new_account(), **old}
     if "A 10%" in s["accounts"] and "A Baseline" not in s["accounts"]:
         s["accounts"]["A Baseline"] = s["accounts"].pop("A 10%")
+    try:
+        SMART.clear()
+        SMART.update(json.load(open(SMART_FILE, encoding="utf-8"))["wallets"])
+    except Exception:
+        pass
     void_bad_trades(s)  # before stopped accounts move to the archive
     for ca, p in list((s.get("pending") or {}).items()):
         if p.get("t1"):  # its 15 s window started in the last run; the restarted feed missed part of it
@@ -571,12 +587,13 @@ def _live_entries(s, trades_since, sol_usd, notify):
         pre = [e for e in trades_since(ca, p["t1"] - 1) if e["ts"] < ev["ts"] and ok(e)]
         flow = {"net_sol": round(sum(e["sol"] if e["buy"] else -e["sol"] for e in pre), 3),
                 "buyers": len({e["user"] for e in pre if e["buy"]}), "trades": len(pre),
-                "trend": round(ev["mc_sol"] / pre[0]["mc_sol"], 3) if pre and pre[0]["mc_sol"] else 1.0}
+                "trend": round(ev["mc_sol"] / pre[0]["mc_sol"], 3) if pre and pre[0]["mc_sol"] else 1.0,
+                "smart": len({e["user"] for e in pre if e["buy"]} & SMART)}
         bought = []
         for n in p["accts"]:
             F = ACCOUNTS.get(n, {}).get("flow_filter")
             if F and (flow["net_sol"] < F["net_sol_min"] or flow["buyers"] < F["buyers_min"]
-                      or flow["trend"] < F.get("trend_min", 0)):
+                      or flow["trend"] < F.get("trend_min", 0) or flow["smart"] < F.get("smart_min", 0)):
                 continue
             if n in ACCOUNTS and n in s["accounts"]:
                 t = open_trade(s, n, ca, w, "LIVE +15s", ev["mc_sol"] * sol_usd, ev["ts"])

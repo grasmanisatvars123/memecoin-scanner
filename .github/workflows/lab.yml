@@ -74,7 +74,7 @@ jobs:
         run: |
           git config user.name "memecoin-scanner"
           git config user.email "memecoin-scanner@users.noreply.github.com"
-          git add lab/LAB.md docs/lab.json
+          git add lab/LAB.md docs/lab.json lab/smart_wallets.json
           git diff --cached --quiet && exit 0
           git commit -q -m "lab $(date -u +%F' '%H:%M)"
           for i in 1 2 3 4; do

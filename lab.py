@@ -273,6 +273,10 @@ def main(d, only=None):
         R["pinged"] = today
     json.dump(R, open(RES, "w", encoding="utf-8"), separators=(",", ":"))
     board = leaderboard(R)
+    # the smart wallets as of now, for paper account S (scan runs read it at start; public on-chain addresses)
+    smart = sorted(u for u, w in R["wallets"].items() if w[1] >= SMART_MIN and w[0] / w[1] >= SMART_RATE)
+    json.dump({"updated": R["updated"], "min_buys": SMART_MIN, "min_rate": SMART_RATE, "wallets": smart},
+              open(os.path.join(OUT, "smart_wallets.json"), "w", encoding="utf-8"), separators=(",", ":"))
     write_md(board, R)
     json.dump(board, open(os.path.join(HERE, "docs", "lab.json"), "w", encoding="utf-8"), separators=(",", ":"))
     if ping:
