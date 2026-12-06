@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 03:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 04:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 45.55** (0.702 SOL) | 284 | 131/284 = 46% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 44.20** (0.681 SOL) | 285 | 131/285 = 46% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 04:04 | [PMC](https://trade.padre.gg/trade/solana/GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $362.0k | 04:05:08 gap through stop (live) @ $152.4k | -59% (-0.0208 SOL) |
 | 03:23 | [Jesus](https://trade.padre.gg/trade/solana/FhvySALqXj31NpMPeMN2h3jVDSDSS6L6hSL175qspump) | LIVE +15s | failed: a holder has 19.9%; top 10 hold 41% | $22.7k | 03:40:02 target +60% (live) @ $36.4k | +56% (+0.0192 SOL) |
 | 03:30 | [retard](https://trade.padre.gg/trade/solana/2wJpSG7tj3cDMHV41pMijbxgXzaP8cea1DDckqFTpump) | LIVE +15s | failed: 11 wallets bought in the launch block (bundle); fi | $8.8k | 03:32:01 stop (live) @ $4.3k | -54% (-0.0194 SOL) |
 | 03:26 | [Testicular](https://trade.padre.gg/trade/solana/D3CZDKWfCVAV3wyfF5rKQwGKwgDMYwWJo29Kdkh5Qv4j) | LIVE +15s | failed: 10 wallets bought in the launch block (bundle) | $14.4k | 03:31:46 stop (live) @ $7.0k | -54% (-0.0185 SOL) |
@@ -321,20 +322,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ALM (final stretch, deep checks failed) – not checked yet
-- GBTC (migrated, deep checks failed) – not checked yet
-- UBI (final stretch, deep checks failed) – not checked yet
-- Haro (final stretch, deep checks failed) – not checked yet
-- QI (final stretch, deep checks failed) – not checked yet
-- QI (final stretch, deep checks failed) – not checked yet
-- ABR (migrated, deep checks failed) – not checked yet
-- Rabbit (final stretch, deep checks failed) – not checked yet
-- hope (final stretch, deep checks failed) – not checked yet
-- Qbag (final stretch, deep checks failed) – not checked yet
-- TEST (migrated, deep checks failed) – not checked yet
-- Q6900 (final stretch, deep checks failed) – not checked yet
-- Ark (migrated, deep checks failed) – not checked yet
-- PUMP (migrated, deep checks failed) – not checked yet
 - TESTICULAR (final stretch, deep checks failed) – not checked yet
 - Terminal (final stretch, deep checks failed) – not checked yet
 - test (migrated, deep checks failed) – not checked yet
@@ -372,3 +359,22 @@ Lessons: none yet
 - CALLGUY (final stretch, deep checks failed) – not checked yet
 - FIGHT (migrated, deep checks failed) – not checked yet
 - call (final stretch, deep checks failed) – not checked yet
+- Jesus (final stretch, deep checks failed) – not checked yet
+- ALM (migrated, deep checks failed) – not checked yet
+- CAP (final stretch, deep checks failed) – not checked yet
+- Jesus (final stretch, deep checks failed) – not checked yet
+- dymatrix (final stretch, deep checks failed) – not checked yet
+- KORICA (migrated, deep checks failed) – not checked yet
+- pls (final stretch, deep checks failed) – not checked yet
+- USAR (migrated, deep checks failed) – not checked yet
+- 988 (migrated, deep checks failed) – not checked yet
+- PMC (migrated, deep checks failed) – not checked yet
+- WIC (final stretch, deep checks failed) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
+- Jesus (migrated, deep checks failed) – not checked yet
+- Haro (final stretch, deep checks failed) – not checked yet
+- dymatrix (migrated, deep checks failed) – not checked yet
+- copycat (final stretch, deep checks failed) – not checked yet
+- capytrade (final stretch, deep checks failed) – not checked yet
+- ICG (final stretch, deep checks failed) – not checked yet
+- Jimmy (final stretch, deep checks failed) – not checked yet
