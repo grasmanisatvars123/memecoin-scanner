@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 09:02 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 09:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 40.41** (0.623 SOL) | 299 | 137/299 = 46% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 39.26** (0.605 SOL) | 302 | 138/302 = 46% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 09:25 | [PICOLAS](https://trade.padre.gg/trade/solana/DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj) | LIVE +15s | failed: a holder has 5.0%; dev wallet has 1000+ transactio | $12.9k | 09:26:20 target +60% (live) @ $20.7k | +53% (+0.0160 SOL) |
+| 09:24 | [PICOLAS](https://trade.padre.gg/trade/solana/E4pzd9F9UgebQ2gxsKngCujyrPUJxPNFMWZHBT3LzkpZ) | LIVE +15s | failed: a holder has 10.0%; top 10 hold 32% | $15.9k | 09:26:14 stop (live) @ $7.4k | -56% (-0.0170 SOL) |
+| 09:21 | [Baxter](https://trade.padre.gg/trade/solana/4PV1jWCL3oeh4SZCeRZCd5fsV1SQHhcjQZBgeQY4pump) | LIVE +15s | failed: 11 wallets bought in the launch block (bundle); fi | $9.1k | 09:12:56 stop (live) @ $4.4k | -54% (-0.0168 SOL) |
 | 08:21 | [GTA 6](https://trade.padre.gg/trade/solana/B5jBN67btxX6Bc1boek8uAGprvr7sdXSe1SKkRgTpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $22.8k | 08:38:07 gap through stop (live) @ $0.8k | -97% (-0.0318 SOL) |
 | 08:02 | [QuagBob](https://trade.padre.gg/trade/solana/66eru6xhuoKVvQnmEnxrZ7Vmz1XWbFHk67qq9wW1pump) | LIVE +15s | failed: 8 wallets bought in the launch block (bundle) | $10.2k | 08:05:32 stop (live) @ $4.9k | -54% (-0.0182 SOL) |
 | 07:53 | [wifmas](https://trade.padre.gg/trade/solana/39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle) | $9.8k | 07:56:27 target +60% (live) @ $15.7k | +53% (+0.0174 SOL) |
@@ -336,31 +339,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BASE (final stretch, deep checks failed) – not checked yet
-- Shill (final stretch, deep checks failed) – not checked yet
-- QI (migrated, deep checks failed) – not checked yet
-- Warren (final stretch, deep checks failed) – not checked yet
-- FRYQUID (final stretch, deep checks failed) – not checked yet
-- bell (final stretch, deep checks failed) – not checked yet
-- GEP (migrated, deep checks failed) – not checked yet
-- ACR (migrated, deep checks failed) – not checked yet
-- FEPE (migrated, deep checks failed) – not checked yet
-- Warren (final stretch, deep checks failed) – not checked yet
-- CALIMERO (final stretch, deep checks failed) – not checked yet
-- BOOM (final stretch, deep checks failed) – not checked yet
-- MONY (final stretch, deep checks failed) – not checked yet
-- COCK (final stretch, deep checks failed) – not checked yet
-- COCK (final stretch, deep checks failed) – not checked yet
-- Warren (migrated, deep checks failed) – not checked yet
-- Rooster (final stretch, deep checks failed) – not checked yet
-- QRL (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- wifmas (final stretch, deep checks failed) – not checked yet
-- GATES (final stretch, deep checks failed) – not checked yet
-- TUBEHAUS (final stretch, deep checks failed) – not checked yet
-- BOYSCLUB (migrated, deep checks failed) – not checked yet
-- 1 (final stretch, deep checks ok) – not checked yet
-- GINGERBREAD (final stretch, deep checks failed) – not checked yet
 - QuagBob (final stretch, deep checks failed) – not checked yet
 - Jesus (final stretch, deep checks failed) – not checked yet
 - QTC (final stretch, deep checks failed) – not checked yet
@@ -395,3 +373,16 @@ Lessons: none yet
 - Picolas (final stretch, deep checks failed) – not checked yet
 - Pumpmas (final stretch, deep checks failed) – not checked yet
 - SI (final stretch, deep checks failed) – not checked yet
+- GTAVI (final stretch, deep checks failed) – not checked yet
+- Baxter (final stretch, deep checks failed) – not checked yet
+- PONZIPAY (final stretch, deep checks failed) – not checked yet
+- ICG (final stretch, deep checks failed) – not checked yet
+- SENDMAS (final stretch, deep checks failed) – not checked yet
+- Qdash (final stretch, deep checks failed) – not checked yet
+- UBF (migrated, deep checks failed) – not checked yet
+- Spiral (final stretch, deep checks failed) – not checked yet
+- Condom (final stretch, deep checks failed) – not checked yet
+- LEAF (final stretch, deep checks failed) – not checked yet
+- PICOLAS (final stretch, deep checks failed) – not checked yet
+- PICOLAS (final stretch, deep checks failed) – not checked yet
+- SHILLO (final stretch, deep checks failed) – not checked yet
