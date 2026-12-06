@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 22:51 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 23:20 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 93.10** (1.435 SOL) | 59 | 22/59 = 37% | 1 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 99.36** (1.531 SOL) | 62 | 24/62 = 39% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 22:45 | [WORTHLESS](https://trade.padre.gg/trade/solana/2oRgkQZrKyfxfgmKdqMVURgrC8d96jEz1JxZPtiUpump) | LIVE +15s | failed: bundle/first-buyer wallets still hold 7% (Terminal | $5.1k | – | open |
+| 23:19 | [MSX](https://trade.padre.gg/trade/solana/MSXTrUa1BRrs38HnF9dFkbRmKxFDZ4T7E2iYcLUtqeS) | LIVE +15s | failed: dev holds 5.0%; a holder has 4.5% | $6.2k | 23:19:34 target +100% (live) @ $12.5k | +95% (+0.0698 SOL) |
+| 23:18 | [Method](https://trade.padre.gg/trade/solana/CsDcpDpdMMqeYv4qpHBFRBVsyw73JtkC1mNryj2epump) | LIVE +15s | failed: 20 wallets bought in the launch block (bundle) | $7.2k | 23:18:44 stop (live) @ $3.5k | -54% (-0.0403 SOL) |
+| 22:45 | [WORTHLESS](https://trade.padre.gg/trade/solana/2oRgkQZrKyfxfgmKdqMVURgrC8d96jEz1JxZPtiUpump) | LIVE +15s | failed: bundle/first-buyer wallets still hold 7% (Terminal | $5.1k | 22:52 target +100% @ $10.2k | +92% (+0.0659 SOL) |
 | 22:36 | [275X](https://trade.padre.gg/trade/solana/C1inoKDb7FW5ZtCUfsunGrkY1ZS4UZuf8RVR2LZpzgR2) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $23.2k | 22:37:55 stop (live) @ $10.4k | -56% (-0.0415 SOL) |
 | 22:12 | [Tesla](https://trade.padre.gg/trade/solana/3jAiQ3k7HNv79L3fjRQYkm8Gwk7nPhzVcxqGDYefpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $23.2k | 22:28:12 target +100% (live) @ $46.3k | +95% (+0.0661 SOL) |
 | 22:07 | [Singularity](https://trade.padre.gg/trade/solana/C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump) | LIVE +15s | failed: ticker already ran 2x before (not OG); bundle not  | $48.5k | 22:15:35 target +100% (live) @ $97.1k | +95% (+0.0631 SOL) |
@@ -98,16 +100,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SLOP (final stretch, deep checks failed) – not checked yet
-- s/acc (migrated, deep checks failed) – not checked yet
-- 😼 (final stretch, deep checks failed) – not checked yet
-- Schrodingers (final stretch, deep checks failed) – not checked yet
-- Tesla Throne (migrated, deep checks failed) – not checked yet
-- PALLAS (final stretch, deep checks ok) – not checked yet
-- Ghost (final stretch, deep checks failed) – not checked yet
-- Qype (final stretch, deep checks failed) – not checked yet
-- QCAT (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
 - bottom (final stretch, deep checks failed) – not checked yet
 - SI (final stretch, deep checks failed) – not checked yet
 - WBTC (migrated, deep checks failed) – not checked yet
@@ -154,3 +146,22 @@ Lessons: none yet
 - SI (migrated, deep checks failed) – not checked yet
 - INSANE (final stretch, deep checks failed) – not checked yet
 - peptide (final stretch, deep checks failed) – not checked yet
+- 1 (final stretch, deep checks failed) – not checked yet
+- GoldCoin (final stretch, deep checks failed) – not checked yet
+- IRL (final stretch, deep checks ok) – not checked yet
+- IRL (final stretch, deep checks failed) – not checked yet
+- $CRIP (final stretch, deep checks failed) – not checked yet
+- COCK (migrated, deep checks failed) – not checked yet
+- FAITH (final stretch, deep checks failed) – not checked yet
+- WRAPPED (final stretch, deep checks failed) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
+- quant (final stretch, deep checks failed) – not checked yet
+- fomo (migrated, deep checks failed) – not checked yet
+- SATS (final stretch, deep checks ok) – not checked yet
+- USOV (migrated, deep checks failed) – not checked yet
+- IRL (migrated, deep checks failed) – not checked yet
+- Mike (final stretch, deep checks ok) – not checked yet
+- Method (final stretch, deep checks failed) – not checked yet
+- MSX (migrated, deep checks failed) – not checked yet
+- Iro (final stretch, deep checks failed) – not checked yet
+- CNN (final stretch, deep checks failed) – not checked yet
