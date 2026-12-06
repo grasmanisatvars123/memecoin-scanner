@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 04:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 04:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -322,22 +322,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TESTICULAR (final stretch, deep checks failed) – not checked yet
-- Terminal (final stretch, deep checks failed) – not checked yet
-- test (migrated, deep checks failed) – not checked yet
-- Bible (final stretch, deep checks failed) – not checked yet
-- MrBeast (migrated, deep checks failed) – not checked yet
-- MRV (migrated, deep checks failed) – not checked yet
-- MM (final stretch, deep checks failed) – not checked yet
-- PIG-1 (final stretch, deep checks failed) – not checked yet
-- Mousetronauts (final stretch, deep checks failed) – not checked yet
-- Qbag (migrated, deep checks failed) – not checked yet
-- qrBTC (migrated, deep checks failed) – not checked yet
-- MARSMONEY (final stretch, deep checks failed) – not checked yet
-- PIG-1 (migrated, deep checks failed) – not checked yet
-- qrBTC (migrated, deep checks failed) – not checked yet
-- tradoor (final stretch, deep checks failed) – not checked yet
-- TEST (final stretch, deep checks failed) – not checked yet
 - NOAF (migrated, deep checks failed) – not checked yet
 - QDUCK (final stretch, deep checks failed) – not checked yet
 - PIG-1 (migrated, deep checks failed) – not checked yet
@@ -378,3 +362,22 @@ Lessons: none yet
 - capytrade (final stretch, deep checks failed) – not checked yet
 - ICG (final stretch, deep checks failed) – not checked yet
 - Jimmy (final stretch, deep checks failed) – not checked yet
+- TEST (migrated, deep checks failed) – not checked yet
+- FEPE (migrated, deep checks failed) – not checked yet
+- copycat (final stretch, deep checks failed) – not checked yet
+- SENDIT (final stretch, deep checks ok) – not checked yet
+- Terminal (migrated, deep checks failed) – not checked yet
+- UP (final stretch, deep checks failed) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
+- dymatrix (migrated, deep checks failed) – not checked yet
+- MeatProxy (final stretch, deep checks failed) – not checked yet
+- .mp4 (final stretch, deep checks ok) – not checked yet
+- huh (final stretch, deep checks failed) – not checked yet
+- IT (final stretch, deep checks failed) – not checked yet
+- CLDREPLAY (migrated, deep checks failed) – not checked yet
+- QAT (final stretch, deep checks failed) – not checked yet
+- APE (final stretch, deep checks failed) – not checked yet
+- PQSB (final stretch, deep checks failed) – not checked yet
+- QI (final stretch, deep checks failed) – not checked yet
+- Qbag (migrated, deep checks failed) – not checked yet
+- NOAF (migrated, deep checks failed) – not checked yet
