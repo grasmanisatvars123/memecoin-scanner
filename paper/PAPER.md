@@ -2,12 +2,12 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 13:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 14:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 32.54** (0.501 SOL) | 335 | 152/335 = 45% | 1 |
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 109.19** (1.682 SOL) | 2 | 2/2 = 100% | 3 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 33.35** (0.514 SOL) | 337 | 153/337 = 45% | 2 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 105.55** (1.626 SOL) | 6 | 3/6 = 50% | 3 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -15,7 +15,10 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 13:07 | [NOAF](https://trade.padre.gg/trade/solana/kvxDkEQnxcWhoDoxzpnFTuegjstDQyQp44rRAsypump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $22.78M | – | open |
+| 14:16 | [SUNBLEP](https://trade.padre.gg/trade/solana/FXheY2ZC7NPhqqjaek6GjMUFaXutDgtq1Qmgv5hpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $28.7k | – | open |
+| 14:07 | [QBRO](https://trade.padre.gg/trade/solana/HbracREvysCA9ooiZUfBHfQr1gQm5ZVC9DjhiRx3tkXZ) | LIVE +15s | failed: RugCheck danger: Single holder ownership; dev hold | $32.2k | – | open |
+| 13:07 | [NOAF](https://trade.padre.gg/trade/solana/kvxDkEQnxcWhoDoxzpnFTuegjstDQyQp44rRAsypump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $22.78M | 14:09 time stop 55 min (no trades since) @ $22.20M | -5% (-0.0013 SOL) |
+| 13:50 | [bobby](https://trade.padre.gg/trade/solana/CwC78DRUtuvASVh8KJ81suwZfkciAFpm5PsKb9aipump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $10.5k | 13:52:03 target +60% (live) @ $16.8k | +56% (+0.0140 SOL) |
 | 13:42 | [CHUDDHA](https://trade.padre.gg/trade/solana/BxQhXQ7cZNyjfEedgV8qBBbUqWY7jN77xfBQvjMApump) | LIVE +15s | failed: 4 top wallets first used in the same 10 min (walle | $9.3k | 13:45:04 target +60% (live) @ $14.9k | +53% (+0.0129 SOL) |
 | 13:27 | [MI](https://trade.padre.gg/trade/solana/AxHZ1Dj3ydnnXgQKewmg6cSsLxCPwT6CeEEas6KZpump) | LIVE +15s | failed: 10 top wallets first used in the same 10 min (wall | $10.6k | 13:29:20 stop (live) @ $5.1k | -55% (-0.0138 SOL) |
 | 12:27 | [QPANIC](https://trade.padre.gg/trade/solana/2B3DYcQfcqVgb4msbzfQcfxatUz4MzQfxGHTTHRSWekJ) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $20.5k | 13:02:51 target +60% (live) @ $32.8k | +53% (+0.0133 SOL) |
@@ -358,9 +361,13 @@ Lessons: none yet
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 13:45 | [NVIDIA](https://trade.padre.gg/trade/solana/C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $22.2k | – | open |
-| 13:42 | [CHUDDHA](https://trade.padre.gg/trade/solana/BxQhXQ7cZNyjfEedgV8qBBbUqWY7jN77xfBQvjMApump) | LIVE +15s | failed: 4 top wallets first used in the same 10 min (walle | $9.3k | – | open |
+| 14:08 | [Orion](https://trade.padre.gg/trade/solana/5tKa8eRJwZGdjjYV9z3X7yETyARwNF37iw8xqMwFpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $20.5k | – | open |
+| 14:07 | [QBRO](https://trade.padre.gg/trade/solana/HbracREvysCA9ooiZUfBHfQr1gQm5ZVC9DjhiRx3tkXZ) | LIVE +15s | failed: RugCheck danger: Single holder ownership; dev hold | $32.2k | – | open |
 | 13:42 | [GLOOP](https://trade.padre.gg/trade/solana/DQgUXpSMaBRUFYR68HQT2v1dhALrevDerPq8W18Qpump) | LIVE +15s | failed: 5 wallets bought in the launch block (bundle) | $5.8k | – | open |
+| 13:42 | [CHUDDHA](https://trade.padre.gg/trade/solana/BxQhXQ7cZNyjfEedgV8qBBbUqWY7jN77xfBQvjMApump) | LIVE +15s | failed: 4 top wallets first used in the same 10 min (walle | $9.3k | 14:12:50 stop (live) @ $4.5k | -54% (-0.0452 SOL) |
+| 14:03 | [zebi](https://trade.padre.gg/trade/solana/6crHeTt3XZ6vYf6w8qVrdgt93xZhoezHbUMSexpFpump) | LIVE +15s | failed: already dumped 61% from its high in the last 15 mi | $3.6k | 14:04:43 stop (live) @ $1.7k | -54% (-0.0461 SOL) |
+| 13:50 | [bobby](https://trade.padre.gg/trade/solana/CwC78DRUtuvASVh8KJ81suwZfkciAFpm5PsKb9aipump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $10.5k | 13:59:03 stop (live) @ $4.9k | -55% (-0.0461 SOL) |
+| 13:45 | [NVIDIA](https://trade.padre.gg/trade/solana/C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $22.2k | 13:57 target +100% @ $44.4k | +95% (+0.0804 SOL) |
 | 13:27 | [QCat](https://trade.padre.gg/trade/solana/4p8Kh4eXTzCJc2fEFneRFCqsAJJNYBCH3PpqPujdpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; dev hold | $6.3k | 13:37:00 target +100% (live) @ $12.6k | +92% (+0.0707 SOL) |
 | 13:28 | [FLY](https://trade.padre.gg/trade/solana/BYzzswhCGPdxyJxNSLKi1Ek11XFC7tzzpxaHgMZRkMvN) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $21.6k | 13:33:55 target +100% (live) @ $43.1k | +95% (+0.0736 SOL) |
 
@@ -386,20 +393,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- MRV (final stretch, deep checks failed) – not checked yet
-- BTF (final stretch, deep checks failed) – not checked yet
-- TOT (final stretch, deep checks failed) – not checked yet
-- Roburt (final stretch, deep checks failed) – not checked yet
-- QROLL (migrated, deep checks failed) – not checked yet
-- QPANIC (final stretch, deep checks failed) – not checked yet
-- Banana (final stretch, deep checks failed) – not checked yet
-- QCat (final stretch, deep checks failed) – not checked yet
-- HODL (final stretch, deep checks failed) – not checked yet
-- QBRO (final stretch, deep checks failed) – not checked yet
-- bottom (final stretch, deep checks failed) – not checked yet
-- OPTION (final stretch, deep checks failed) – not checked yet
-- Strategy (final stretch, deep checks failed) – not checked yet
-- mao (final stretch, deep checks failed) – not checked yet
 - SI (final stretch, deep checks failed) – not checked yet
 - GTAVI (final stretch, deep checks failed) – not checked yet
 - Rise (final stretch, deep checks failed) – not checked yet
@@ -428,3 +421,22 @@ Lessons: none yet
 - CHUDDHA (final stretch, deep checks failed) – not checked yet
 - Yuki (final stretch, deep checks failed) – not checked yet
 - NVIDIA (migrated, deep checks failed) – not checked yet
+- bobby (migrated, deep checks failed) – not checked yet
+- PQSB (final stretch, deep checks failed) – not checked yet
+- BNUT (final stretch, deep checks failed) – not checked yet
+- SLUSH (final stretch, deep checks failed) – not checked yet
+- BNUT (final stretch, deep checks ok) – not checked yet
+- QROLL (migrated, deep checks failed) – not checked yet
+- Orion (final stretch, deep checks failed) – not checked yet
+- zebi (final stretch, deep checks failed) – not checked yet
+- P=NIS (final stretch, deep checks failed) – not checked yet
+- QBRO (migrated, deep checks failed) – not checked yet
+- Orion (final stretch, deep checks failed) – not checked yet
+- Orion (migrated, deep checks failed) – not checked yet
+- QuagBob (final stretch, deep checks ok) – not checked yet
+- L=ARP (final stretch, deep checks failed) – not checked yet
+- GTAVI (final stretch, deep checks failed) – not checked yet
+- CHEESEBALL (final stretch, deep checks failed) – not checked yet
+- SLUSH (migrated, deep checks failed) – not checked yet
+- BNUT (final stretch, deep checks failed) – not checked yet
+- SUNBLEP (migrated, deep checks failed) – not checked yet
