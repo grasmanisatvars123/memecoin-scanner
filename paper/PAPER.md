@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 09:59 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 10:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 36.13** (0.557 SOL) | 305 | 138/305 = 45% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 33.70** (0.519 SOL) | 307 | 138/307 = 45% | 3 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,11 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 10:27 | [QTC](https://trade.padre.gg/trade/solana/8RKTMEF2Qqv69vVnjVzjue9Gjp75EQ88deLymePRpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $5.8k | – | open |
+| 10:26 | [Anthropic](https://trade.padre.gg/trade/solana/DX9YEgUMsggvY1RfyAC1KysMRNwnM7RvbgBJhQigpump) | LIVE +15s | failed: a holder has 25.8%; top 10 hold 33% | $54.4k | – | open |
+| 10:23 | [Warren](https://trade.padre.gg/trade/solana/Anjn6HGZhqQZqX9x8kSxhLwUeYZhvUGxQmFbWpBtpump) | LIVE +15s | failed: a holder has 4.3%; top 10 hold 30% | $46.4k | – | open |
+| 10:01 | [MPC](https://trade.padre.gg/trade/solana/8dazv48HsfeWb25qX9LgQLmYFRaf7DfqJTqQk2pfpump) | LIVE +15s | failed: a holder has 6.4%; top 10 hold 41% | $113.7k | 10:17:08 gap through stop (live) @ $27.5k | -77% (-0.0214 SOL) |
+| 10:08 | [QTC](https://trade.padre.gg/trade/solana/4o5svQKp6XGQqB11oCpJWNPzLLuwyRuBhqE1m3mVpump) | LIVE +15s | failed: dev holds 7.9%; a holder has 5.2%; top 10 hold 35% | $5.8k | 10:14:14 stop (live) @ $2.7k | -55% (-0.0153 SOL) |
 | 09:49 | [SIMON](https://trade.padre.gg/trade/solana/BGx1cQz3p4E3dWprmiXCBk3ErJGCayDmRYFJfQDJb2cj) | LIVE +15s | failed: 5 top wallets first used in the same 10 min (walle | $9.4k | 09:58:41 stop (live) @ $4.5k | -54% (-0.0159 SOL) |
 | 09:51 | [Tried](https://trade.padre.gg/trade/solana/GAA3D8NQDQ79PHr65Rc1vwmkXnHm877zKDJq3dPrpump) | LIVE +15s | ok | $7.6k | 09:53:31 stop (live) @ $3.7k | -54% (-0.0159 SOL) |
 | 09:40 | [ok](https://trade.padre.gg/trade/solana/G9saaXE9snvKNcGHWVGUuwRzasnZvM9iys3Fvjunpump) | LIVE +15s | failed: 5 top wallets first used in the same 10 min (walle | $4.8k | 09:45:52 stop (live) @ $2.3k | -54% (-0.0164 SOL) |
@@ -342,20 +347,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SCUM (migrated, deep checks failed) – not checked yet
-- Roburt (final stretch, deep checks failed) – not checked yet
-- Roburt (final stretch, deep checks failed) – not checked yet
-- WBTC (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- SOGE (final stretch, deep checks failed) – not checked yet
-- Yarl (final stretch, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- SONIC (final stretch, deep checks failed) – not checked yet
-- Warren (migrated, deep checks failed) – not checked yet
-- クマ (final stretch, deep checks failed) – not checked yet
-- クマ (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- クマ (final stretch, deep checks failed) – not checked yet
 - Picolas (final stretch, deep checks failed) – not checked yet
 - Picolas (final stretch, deep checks failed) – not checked yet
 - Pumpmas (final stretch, deep checks failed) – not checked yet
@@ -387,3 +378,20 @@ Lessons: none yet
 - insane (migrated, deep checks failed) – not checked yet
 - TOWL (final stretch, deep checks failed) – not checked yet
 - RIZZMAS3 (final stretch, deep checks failed) – not checked yet
+- MPC (migrated, deep checks failed) – not checked yet
+- ELFONT (migrated, deep checks failed) – not checked yet
+- mcap (final stretch, deep checks failed) – not checked yet
+- FOID (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- FOLD (final stretch, deep checks failed) – not checked yet
+- FOLD (final stretch, deep checks failed) – not checked yet
+- フレア号 (final stretch, deep checks failed) – not checked yet
+- Gnome (final stretch, deep checks failed) – not checked yet
+- MONONOKE (final stretch, deep checks failed) – not checked yet
+- Bible (final stretch, deep checks ok) – not checked yet
+- god (final stretch, deep checks failed) – not checked yet
+- Warren (migrated, deep checks failed) – not checked yet
+- Bible (final stretch, deep checks failed) – not checked yet
+- XPUMP (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
