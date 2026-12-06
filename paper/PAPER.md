@@ -2,12 +2,12 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 15:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 15:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 32.22** (0.497 SOL) | 346 | 157/346 = 45% | 1 |
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 111.81** (1.723 SOL) | 12 | 6/12 = 50% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 32.20** (0.496 SOL) | 348 | 158/348 = 45% | 2 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 104.65** (1.612 SOL) | 14 | 6/14 = 43% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -15,7 +15,10 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 15:31 | [BUFFETT](https://trade.padre.gg/trade/solana/EAJQzsbVu2gkPpe7FEwNMTbmZCmDfTDZF8W8HZsApump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 34 | $18.9k | – | open |
 | 15:08 | [USFF](https://trade.padre.gg/trade/solana/XMk6abf6eau8nNe9N9hURZAEYRMuf2g8X6gDudRpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $22.31M | – | open |
+| 15:34 | [GNOCCHI](https://trade.padre.gg/trade/solana/7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump) | LIVE +15s | failed: 13 insider-network wallets | $30.9k | 15:36:30 target +60% (live) @ $49.5k | +56% (+0.0135 SOL) |
+| 15:25 | [BUNKERS](https://trade.padre.gg/trade/solana/67hY6Q24XwKcZxY3dnTNyCRnHJVzkJqCk8fYGxEHpump) | LIVE +15s | failed: 8 wallets bought in the launch block (bundle); fir | $12.6k | 15:29:38 stop (live) @ $6.1k | -54% (-0.0135 SOL) |
 | 15:00 | [P=NIS](https://trade.padre.gg/trade/solana/BuqG88GdK21pmCrAQkQnp42iqtSujNMjLqMoQtgQpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.1%; top 10 hold 36 | $18.1k | 15:05 target +60% @ $29.0k | +53% (+0.0128 SOL) |
 | 14:49 | [DONCAT](https://trade.padre.gg/trade/solana/XXE3EUxEDqhGcUe62hiSFoBDWMUnUbsUK54bj4wpump) | LIVE +15s | failed: a holder has 7.0%; top 10 hold 44% | $15.6k | 14:50:16 target +60% (live) @ $25.0k | +53% (+0.0124 SOL) |
 | 14:46 | [QTC](https://trade.padre.gg/trade/solana/HJQopoakmp739JJi8Yxoy5gV1YEXo4LChwv4okyzpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $6.5k | 14:46:54 stop (live) @ $3.1k | -55% (-0.0135 SOL) |
@@ -369,6 +372,10 @@ Lessons: none yet
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 15:39 | [Jesus](https://trade.padre.gg/trade/solana/38MrAv5fqokgdkEjhnMRaPVPPZJT7acopFnHQnwnpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 21.9%; top 10 hold 5 | $12.8k | – | open |
+| 15:31 | [BUFFETT](https://trade.padre.gg/trade/solana/EAJQzsbVu2gkPpe7FEwNMTbmZCmDfTDZF8W8HZsApump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 34 | $18.9k | – | open |
+| 15:25 | [BUNKERS](https://trade.padre.gg/trade/solana/67hY6Q24XwKcZxY3dnTNyCRnHJVzkJqCk8fYGxEHpump) | LIVE +15s | failed: 8 wallets bought in the launch block (bundle); fir | $12.6k | 15:29:38 stop (live) @ $6.1k | -54% (-0.0445 SOL) |
+| 15:19 | [QTC](https://trade.padre.gg/trade/solana/5qPwtG9ott27cCrihw2Z4oFe427q7rMQEVLiXfjKpump) | LIVE +15s | failed: dev holds 11.2%; a holder has 21.7%; top 10 hold 5 | $22.3k | 15:20:18 gap through stop (live) @ $6.0k | -74% (-0.0636 SOL) |
 | 15:00 | [P=NIS](https://trade.padre.gg/trade/solana/BuqG88GdK21pmCrAQkQnp42iqtSujNMjLqMoQtgQpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.1%; top 10 hold 36 | $18.1k | 15:10 stop @ $8.8k | -54% (-0.0475 SOL) |
 | 14:46 | [QTC](https://trade.padre.gg/trade/solana/HJQopoakmp739JJi8Yxoy5gV1YEXo4LChwv4okyzpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $6.5k | 14:46:54 stop (live) @ $3.1k | -55% (-0.0500 SOL) |
 | 14:07 | [QBRO](https://trade.padre.gg/trade/solana/HbracREvysCA9ooiZUfBHfQr1gQm5ZVC9DjhiRx3tkXZ) | LIVE +15s | failed: RugCheck danger: Single holder ownership; dev hold | $32.2k | 14:43:32 target +100% (live) @ $64.4k | +95% (+0.0799 SOL) |
@@ -404,21 +411,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Yuki (final stretch, deep checks failed) – not checked yet
-- NVIDIA (migrated, deep checks failed) – not checked yet
-- bobby (migrated, deep checks failed) – not checked yet
-- PQSB (final stretch, deep checks failed) – not checked yet
-- BNUT (final stretch, deep checks failed) – not checked yet
-- SLUSH (final stretch, deep checks failed) – not checked yet
-- BNUT (final stretch, deep checks ok) – not checked yet
-- QROLL (migrated, deep checks failed) – not checked yet
-- Orion (final stretch, deep checks failed) – not checked yet
-- zebi (final stretch, deep checks failed) – not checked yet
-- P=NIS (final stretch, deep checks failed) – not checked yet
-- QBRO (migrated, deep checks failed) – not checked yet
-- Orion (final stretch, deep checks failed) – not checked yet
-- Orion (migrated, deep checks failed) – not checked yet
-- QuagBob (final stretch, deep checks ok) – not checked yet
 - L=ARP (final stretch, deep checks failed) – not checked yet
 - GTAVI (final stretch, deep checks failed) – not checked yet
 - CHEESEBALL (final stretch, deep checks failed) – not checked yet
@@ -458,3 +450,30 @@ Lessons: none yet
 - SHALOM (final stretch, deep checks failed) – not checked yet
 - Cryptomaxxing (final stretch, deep checks failed) – not checked yet
 - Cryptomaxing (final stretch, deep checks failed) – not checked yet
+- Elon TRUE (final stretch, deep checks failed) – not checked yet
+- Solmas (final stretch, deep checks failed) – not checked yet
+- Fish (final stretch, deep checks ok) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
+- Ben (final stretch, deep checks failed) – not checked yet
+- QXC (final stretch, deep checks failed) – not checked yet
+- Espresso (final stretch, deep checks failed) – not checked yet
+- mas (final stretch, deep checks failed) – not checked yet
+- ERA (final stretch, deep checks failed) – not checked yet
+- PEPP (final stretch, deep checks failed) – not checked yet
+- GOLD (final stretch, deep checks failed) – not checked yet
+- BUNKERS (final stretch, deep checks failed) – not checked yet
+- Fisch (final stretch, deep checks ok) – not checked yet
+- EPC (final stretch, deep checks failed) – not checked yet
+- BN254 (final stretch, deep checks failed) – not checked yet
+- G0TF (migrated, deep checks failed) – not checked yet
+- HIPZILLA (final stretch, deep checks failed) – not checked yet
+- Clavicular (final stretch, deep checks failed) – not checked yet
+- BUFFETT (final stretch, deep checks failed) – not checked yet
+- Espurresso (final stretch, deep checks failed) – not checked yet
+- Curio (final stretch, deep checks failed) – not checked yet
+- GNOCCHI (migrated, deep checks failed) – not checked yet
+- Satmaxxing (final stretch, deep checks failed) – not checked yet
+- Orion (migrated, deep checks failed) – not checked yet
+- Jesus (final stretch, deep checks failed) – not checked yet
+- Clavtoshi (final stretch, deep checks failed) – not checked yet
+- Clavicular (final stretch, deep checks failed) – not checked yet
