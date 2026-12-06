@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 22:23 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 22:51 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 91.55** (1.411 SOL) | 57 | 21/57 = 37% | 1 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 93.10** (1.435 SOL) | 59 | 22/59 = 37% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 22:12 | [Tesla](https://trade.padre.gg/trade/solana/3jAiQ3k7HNv79L3fjRQYkm8Gwk7nPhzVcxqGDYefpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $23.2k | – | open |
+| 22:45 | [WORTHLESS](https://trade.padre.gg/trade/solana/2oRgkQZrKyfxfgmKdqMVURgrC8d96jEz1JxZPtiUpump) | LIVE +15s | failed: bundle/first-buyer wallets still hold 7% (Terminal | $5.1k | – | open |
+| 22:36 | [275X](https://trade.padre.gg/trade/solana/C1inoKDb7FW5ZtCUfsunGrkY1ZS4UZuf8RVR2LZpzgR2) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $23.2k | 22:37:55 stop (live) @ $10.4k | -56% (-0.0415 SOL) |
+| 22:12 | [Tesla](https://trade.padre.gg/trade/solana/3jAiQ3k7HNv79L3fjRQYkm8Gwk7nPhzVcxqGDYefpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $23.2k | 22:28:12 target +100% (live) @ $46.3k | +95% (+0.0661 SOL) |
 | 22:07 | [Singularity](https://trade.padre.gg/trade/solana/C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump) | LIVE +15s | failed: ticker already ran 2x before (not OG); bundle not  | $48.5k | 22:15:35 target +100% (live) @ $97.1k | +95% (+0.0631 SOL) |
 | 22:14 | [Cockroach](https://trade.padre.gg/trade/solana/GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $16.9k | 22:15:11 stop (live) @ $8.2k | -53% (-0.0365 SOL) |
 | 21:32 | [Tesla Throne](https://trade.padre.gg/trade/solana/F5pyxdpZJGbnkGdaf4JNUPKaLhJxg2M36NDn2exCpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $31.6k | 22:09:47 target +100% (live) @ $63.1k | +95% (+0.0620 SOL) |
@@ -96,22 +98,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- DOOM (final stretch, deep checks failed) – not checked yet
-- ACR (final stretch, deep checks failed) – not checked yet
-- Houseshare (migrated, deep checks failed) – not checked yet
-- Marvel (final stretch, deep checks failed) – not checked yet
-- DOOM (final stretch, deep checks failed) – not checked yet
-- PATCH (final stretch, deep checks failed) – not checked yet
-- Jensen Drama (final stretch, deep checks failed) – not checked yet
-- microsoft (final stretch, deep checks failed) – not checked yet
-- LAURAPAD (final stretch, deep checks failed) – not checked yet
-- LATTICE (final stretch, deep checks failed) – not checked yet
-- ROYALE (final stretch, deep checks failed) – not checked yet
-- CHIMP (final stretch, deep checks failed) – not checked yet
-- ちー (final stretch, deep checks failed) – not checked yet
-- smirkcat (final stretch, deep checks failed) – not checked yet
-- Xwrapped (final stretch, deep checks ok) – not checked yet
-- Pillify (final stretch, deep checks failed) – not checked yet
 - SLOP (final stretch, deep checks failed) – not checked yet
 - s/acc (migrated, deep checks failed) – not checked yet
 - 😼 (final stretch, deep checks failed) – not checked yet
@@ -142,3 +128,29 @@ Lessons: none yet
 - SI (migrated, deep checks failed) – not checked yet
 - OG (final stretch, deep checks failed) – not checked yet
 - Tim (final stretch, deep checks failed) – not checked yet
+- LilPump (final stretch, deep checks failed) – not checked yet
+- ACT (final stretch, deep checks failed) – not checked yet
+- SI (migrated, deep checks failed) – not checked yet
+- Quant (final stretch, deep checks failed) – not checked yet
+- Lil Pump (final stretch, deep checks failed) – not checked yet
+- Granny (final stretch, deep checks failed) – not checked yet
+- DOGE2 (final stretch, deep checks ok) – not checked yet
+- SI (migrated, deep checks failed) – not checked yet
+- LilPump (final stretch, deep checks failed) – not checked yet
+- RAPE (final stretch, deep checks failed) – not checked yet
+- 275X (migrated, deep checks failed) – not checked yet
+- Grinch (final stretch, deep checks ok) – not checked yet
+- ACTII (final stretch, deep checks ok) – not checked yet
+- GTAVI (final stretch, deep checks failed) – not checked yet
+- GTAVI (final stretch, deep checks failed) – not checked yet
+- SI (migrated, deep checks failed) – not checked yet
+- 275X (final stretch, deep checks failed) – not checked yet
+- 👍 (final stretch, deep checks failed) – not checked yet
+- DOOM (migrated, deep checks failed) – not checked yet
+- WORTHLESS (final stretch, deep checks failed) – not checked yet
+- BUNKER (final stretch, deep checks failed) – not checked yet
+- CNN (final stretch, deep checks failed) – not checked yet
+- Washington (migrated, deep checks failed) – not checked yet
+- SI (migrated, deep checks failed) – not checked yet
+- INSANE (final stretch, deep checks failed) – not checked yet
+- peptide (final stretch, deep checks failed) – not checked yet
