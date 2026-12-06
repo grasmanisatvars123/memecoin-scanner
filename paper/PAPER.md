@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 11:54 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 12:22 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 34.73** (0.535 SOL) | 321 | 146/321 = 45% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 32.61** (0.503 SOL) | 327 | 148/327 = 45% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,13 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 12:16 | [MrBeast](https://trade.padre.gg/trade/solana/HmUpR6agyLMXxGxKrLjj5wCi1yh9hP8ueEm2yddxpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $23.4k | – | open |
+| 12:13 | [Cat](https://trade.padre.gg/trade/solana/7WHF5DwR61fEcuJ6sYYs7CfdWjuSrLkRVTpjK2cZrhwV) | LIVE +15s | failed: 8 wallets bought in the launch block (bundle) | $5.4k | 12:15:19 stop (live) @ $2.6k | -54% (-0.0141 SOL) |
+| 12:06 | [Thanos](https://trade.padre.gg/trade/solana/87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; a  | $24.9k | 12:11:49 target +60% (live) @ $39.8k | +56% (+0.0140 SOL) |
+| 12:06 | [MRV](https://trade.padre.gg/trade/solana/Gj7TF26m2wXN3U8qxhfziGv68Wc7Jzyr4n8xC24Ppump) | LIVE +15s | failed: dev holds 10.2%; a holder has 5.2%; top 10 hold 35 | $5.8k | 12:11:43 target +60% (live) @ $9.2k | +53% (+0.0133 SOL) |
+| 12:00 | [bottom](https://trade.padre.gg/trade/solana/5j2z9oBhaTaa3qMXPPNWZZBRVkf7Jdbu5rdGNEzapump) | LIVE +15s | failed: 13 wallets bought in the launch block (bundle); fi | $7.5k | 12:10:34 stop (live) @ $3.6k | -54% (-0.0145 SOL) |
+| 12:02 | [QI](https://trade.padre.gg/trade/solana/9YpXLUKCzEVeGode5FKbwu9zpSMVepRfusN2vUHdpump) | LIVE +15s | failed: dev holds 9.2%; a holder has 5.1%; top 10 hold 35% | $8.9k | 12:04:48 stop (live) @ $4.1k | -56% (-0.0146 SOL) |
+| 12:00 | [MRV](https://trade.padre.gg/trade/solana/8GpdenZHtv4fktQ8VoLGawYAm6D9sWcyaABiJnenpump) | LIVE +15s | failed: dev holds 10.2%; a holder has 5.2%; top 10 hold 35 | $5.5k | 12:02:19 gap through stop (live) @ $2.2k | -62% (-0.0167 SOL) |
 | 11:29 | [Hampter](https://trade.padre.gg/trade/solana/Bfmhr12fQ4YG5xHYNjTS3fVVjJkC584jrfR7v7krFcxw) | LIVE +15s | failed: a holder has 14.3%; top 10 hold 35% | $12.0k | 11:29:34 target +60% (live) @ $19.3k | +53% (+0.0138 SOL) |
 | 11:12 | [QTC](https://trade.padre.gg/trade/solana/EudMGXxhKFQbTaEA3uvNafG6tVXYJfLhGadk5E3Vpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 21.3%; top 10 hold 5 | $19.0k | 11:22 target +60% @ $30.3k | +53% (+0.0138 SOL) |
 | 11:20 | [Warren](https://trade.padre.gg/trade/solana/2dfG9uTvEsCztmV9Qd3gzsuYN9vsRfy2jiq6NdeEpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 22.0%; top 10 hold 5 | $14.1k | 11:20:39 stop (live) @ $6.8k | -54% (-0.0142 SOL) |
@@ -358,19 +365,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- XPUMP (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- Slurper (final stretch, deep checks failed) – not checked yet
-- クマ (migrated, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- GTAVI (final stretch, deep checks failed) – not checked yet
-- NABI (final stretch, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- W&K (final stretch, deep checks failed) – not checked yet
-- Tweet (final stretch, deep checks failed) – not checked yet
-- Zeus (final stretch, deep checks failed) – not checked yet
-- Tweet (final stretch, deep checks failed) – not checked yet
 - Tweet (final stretch, deep checks failed) – not checked yet
 - LEAF (final stretch, deep checks failed) – not checked yet
 - Jesus (final stretch, deep checks failed) – not checked yet
@@ -407,3 +401,24 @@ Lessons: none yet
 - Thanos (final stretch, deep checks ok) – not checked yet
 - Wilbur (final stretch, deep checks failed) – not checked yet
 - MRV (final stretch, deep checks failed) – not checked yet
+- MRV (final stretch, deep checks failed) – not checked yet
+- bottom (final stretch, deep checks failed) – not checked yet
+- QI (final stretch, deep checks failed) – not checked yet
+- Jesus (final stretch, deep checks failed) – not checked yet
+- Thanos (final stretch, deep checks failed) – not checked yet
+- MRV (final stretch, deep checks failed) – not checked yet
+- Kaonashi (final stretch, deep checks failed) – not checked yet
+- Thanos (migrated, deep checks failed) – not checked yet
+- 灭霸 (final stretch, deep checks failed) – not checked yet
+- Jesus (final stretch, deep checks failed) – not checked yet
+- GTAVI (final stretch, deep checks failed) – not checked yet
+- QI (final stretch, deep checks failed) – not checked yet
+- Oscar (migrated, deep checks failed) – not checked yet
+- Cat (final stretch, deep checks failed) – not checked yet
+- PQSB (final stretch, deep checks ok) – not checked yet
+- JJCL (final stretch, deep checks failed) – not checked yet
+- CUTELABA (migrated, deep checks failed) – not checked yet
+- MrBeast (migrated, deep checks failed) – not checked yet
+- 灭霸 (migrated, deep checks failed) – not checked yet
+- MRV (final stretch, deep checks failed) – not checked yet
+- BTF (final stretch, deep checks failed) – not checked yet
