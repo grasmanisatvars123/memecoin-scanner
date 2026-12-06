@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 05:43 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 06:12 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 44.09** (0.679 SOL) | 287 | 132/287 = 46% | 1 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 46.54** (0.717 SOL) | 289 | 134/289 = 46% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 05:33 | [FIGHT](https://trade.padre.gg/trade/solana/6QyTQkHDWcYHWs86SH3xsmrnca13fMxtCt14eXHbpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 21.5%; top 10 hold 5 | $18.7k | – | open |
+| 05:56 | [QI](https://trade.padre.gg/trade/solana/Gap3VRg346KEzPbM7txxhq8RfCEaKpN68MqsCFNHpump) | LIVE +15s | failed: dev holds 11.2%; a holder has 9.8%; top 10 hold 50 | $22.6k | 06:05:58 target +60% (live) @ $36.1k | +56% (+0.0196 SOL) |
+| 05:33 | [FIGHT](https://trade.padre.gg/trade/solana/6QyTQkHDWcYHWs86SH3xsmrnca13fMxtCt14eXHbpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 21.5%; top 10 hold 5 | $18.7k | 05:43 target +60% @ $29.9k | +53% (+0.0176 SOL) |
 | 05:36 | [Donny](https://trade.padre.gg/trade/solana/3bQJxnNdrXUcs7xERduN1PPbHrLW1i5bh4UE75R6pump) | LIVE +15s | failed: 8 wallets bought in the launch block (bundle) | $3.6k | 05:36:56 target +60% (live) @ $5.8k | +53% (+0.0176 SOL) |
 | 05:24 | [FIGHT](https://trade.padre.gg/trade/solana/92dKmGF3XEcFHEqXtStifGhHffHjqirqBbhYCMj7pump) | LIVE +15s | failed: dev holds 11.1%; a holder has 21.2%; top 10 hold 4 | $18.0k | 05:28:46 stop (live) @ $8.6k | -55% (-0.0187 SOL) |
 | 04:04 | [PMC](https://trade.padre.gg/trade/solana/GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $362.0k | 04:05:08 gap through stop (live) @ $152.4k | -59% (-0.0208 SOL) |
@@ -325,24 +326,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- capytrade (final stretch, deep checks failed) – not checked yet
-- ICG (final stretch, deep checks failed) – not checked yet
-- Jimmy (final stretch, deep checks failed) – not checked yet
-- TEST (migrated, deep checks failed) – not checked yet
-- FEPE (migrated, deep checks failed) – not checked yet
-- copycat (final stretch, deep checks failed) – not checked yet
-- SENDIT (final stretch, deep checks ok) – not checked yet
-- Terminal (migrated, deep checks failed) – not checked yet
-- UP (final stretch, deep checks failed) – not checked yet
-- ACR (migrated, deep checks failed) – not checked yet
-- dymatrix (migrated, deep checks failed) – not checked yet
-- MeatProxy (final stretch, deep checks failed) – not checked yet
-- .mp4 (final stretch, deep checks ok) – not checked yet
-- huh (final stretch, deep checks failed) – not checked yet
-- IT (final stretch, deep checks failed) – not checked yet
-- CLDREPLAY (migrated, deep checks failed) – not checked yet
-- QAT (final stretch, deep checks failed) – not checked yet
-- APE (final stretch, deep checks failed) – not checked yet
 - PQSB (final stretch, deep checks failed) – not checked yet
 - QI (final stretch, deep checks failed) – not checked yet
 - Qbag (migrated, deep checks failed) – not checked yet
@@ -376,3 +359,18 @@ Lessons: none yet
 - POGE (final stretch, deep checks failed) – not checked yet
 - PEEPEE (final stretch, deep checks failed) – not checked yet
 - copycat (migrated, deep checks failed) – not checked yet
+- QI (final stretch, deep checks failed) – not checked yet
+- spike (final stretch, deep checks failed) – not checked yet
+- LANDWOLF (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- Casascius (final stretch, deep checks ok) – not checked yet
+- QI (final stretch, deep checks failed) – not checked yet
+- Treasures (final stretch, deep checks failed) – not checked yet
+- QI (migrated, deep checks failed) – not checked yet
+- QC (final stretch, deep checks failed) – not checked yet
+- Trader (final stretch, deep checks failed) – not checked yet
+- Trader (final stretch, deep checks failed) – not checked yet
+- BOYSCLUB (final stretch, deep checks failed) – not checked yet
+- Poge (final stretch, deep checks failed) – not checked yet
+- NWAD (final stretch, deep checks failed) – not checked yet
+- Trader (final stretch, deep checks failed) – not checked yet
