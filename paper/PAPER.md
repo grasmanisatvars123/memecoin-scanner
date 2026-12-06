@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 04:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 05:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -322,22 +322,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- NOAF (migrated, deep checks failed) – not checked yet
-- QDUCK (final stretch, deep checks failed) – not checked yet
-- PIG-1 (migrated, deep checks failed) – not checked yet
-- Jesus (migrated, deep checks failed) – not checked yet
-- TRADER (migrated, deep checks failed) – not checked yet
-- Testicular (final stretch, deep checks failed) – not checked yet
-- retard (final stretch, deep checks failed) – not checked yet
-- inbox (final stretch, deep checks failed) – not checked yet
-- GOTF (migrated, deep checks failed) – not checked yet
-- bobby (final stretch, deep checks failed) – not checked yet
-- FEPE (final stretch, deep checks failed) – not checked yet
-- NSA (final stretch, deep checks failed) – not checked yet
-- NDA (final stretch, deep checks failed) – not checked yet
-- Tesla (final stretch, deep checks failed) – not checked yet
-- FEPE (final stretch, deep checks failed) – not checked yet
-- bottom (final stretch, deep checks failed) – not checked yet
 - bottom (final stretch, deep checks failed) – not checked yet
 - TEST (migrated, deep checks failed) – not checked yet
 - CALLGUY (final stretch, deep checks failed) – not checked yet
@@ -381,3 +365,13 @@ Lessons: none yet
 - QI (final stretch, deep checks failed) – not checked yet
 - Qbag (migrated, deep checks failed) – not checked yet
 - NOAF (migrated, deep checks failed) – not checked yet
+- FWD (final stretch, deep checks failed) – not checked yet
+- QI (final stretch, deep checks failed) – not checked yet
+- Schrödinger (final stretch, deep checks failed) – not checked yet
+- Jesus (final stretch, deep checks failed) – not checked yet
+- quant (final stretch, deep checks failed) – not checked yet
+- HI (final stretch, deep checks failed) – not checked yet
+- Pinu (final stretch, deep checks failed) – not checked yet
+- dymatrix (migrated, deep checks failed) – not checked yet
+- POGE (final stretch, deep checks ok) – not checked yet
+- QI (final stretch, deep checks failed) – not checked yet
