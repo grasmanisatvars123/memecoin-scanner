@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 11:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 11:54 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 33.84** (0.521 SOL) | 320 | 145/320 = 45% | 0 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 34.73** (0.535 SOL) | 321 | 146/321 = 45% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 11:29 | [Hampter](https://trade.padre.gg/trade/solana/Bfmhr12fQ4YG5xHYNjTS3fVVjJkC584jrfR7v7krFcxw) | LIVE +15s | failed: a holder has 14.3%; top 10 hold 35% | $12.0k | 11:29:34 target +60% (live) @ $19.3k | +53% (+0.0138 SOL) |
 | 11:12 | [QTC](https://trade.padre.gg/trade/solana/EudMGXxhKFQbTaEA3uvNafG6tVXYJfLhGadk5E3Vpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 21.3%; top 10 hold 5 | $19.0k | 11:22 target +60% @ $30.3k | +53% (+0.0138 SOL) |
 | 11:20 | [Warren](https://trade.padre.gg/trade/solana/2dfG9uTvEsCztmV9Qd3gzsuYN9vsRfy2jiq6NdeEpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 22.0%; top 10 hold 5 | $14.1k | 11:20:39 stop (live) @ $6.8k | -54% (-0.0142 SOL) |
 | 11:15 | [WILBUR](https://trade.padre.gg/trade/solana/EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle) | $10.2k | 11:19:41 target +60% (live) @ $16.3k | +53% (+0.0130 SOL) |
@@ -357,22 +358,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TOWL (final stretch, deep checks failed) – not checked yet
-- RIZZMAS3 (final stretch, deep checks failed) – not checked yet
-- MPC (migrated, deep checks failed) – not checked yet
-- ELFONT (migrated, deep checks failed) – not checked yet
-- mcap (final stretch, deep checks failed) – not checked yet
-- FOID (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- FOLD (final stretch, deep checks failed) – not checked yet
-- FOLD (final stretch, deep checks failed) – not checked yet
-- フレア号 (final stretch, deep checks failed) – not checked yet
-- Gnome (final stretch, deep checks failed) – not checked yet
-- MONONOKE (final stretch, deep checks failed) – not checked yet
-- Bible (final stretch, deep checks ok) – not checked yet
-- god (final stretch, deep checks failed) – not checked yet
-- Warren (migrated, deep checks failed) – not checked yet
-- Bible (final stretch, deep checks failed) – not checked yet
 - XPUMP (final stretch, deep checks failed) – not checked yet
 - Anthropic (migrated, deep checks failed) – not checked yet
 - QTC (final stretch, deep checks failed) – not checked yet
@@ -407,3 +392,18 @@ Lessons: none yet
 - FAITH (final stretch, deep checks ok) – not checked yet
 - Dopameme (migrated, deep checks failed) – not checked yet
 - RUDOLPH (final stretch, deep checks failed) – not checked yet
+- Hampter (final stretch, deep checks failed) – not checked yet
+- Warren (final stretch, deep checks failed) – not checked yet
+- 햄프터 (final stretch, deep checks failed) – not checked yet
+- Nyazsche (final stretch, deep checks ok) – not checked yet
+- Wilbur (migrated, deep checks failed) – not checked yet
+- Blip (final stretch, deep checks failed) – not checked yet
+- perp (final stretch, deep checks failed) – not checked yet
+- フレア号 (final stretch, deep checks failed) – not checked yet
+- Fridge (final stretch, deep checks failed) – not checked yet
+- Kii (final stretch, deep checks failed) – not checked yet
+- MNM (final stretch, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- Thanos (final stretch, deep checks ok) – not checked yet
+- Wilbur (final stretch, deep checks failed) – not checked yet
+- MRV (final stretch, deep checks failed) – not checked yet
