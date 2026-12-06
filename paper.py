@@ -78,6 +78,18 @@ STOPPED_2026_12_02 = {  # 2026-11-30: owner wants MANY trades to learn which coi
 # feature (stage, MC, holders, socials, meta) picked the risers. The checks only cut rugs (dead 10% vs 49%).
 # load() moves the old accounts to the archive. New tests start here once there is a new idea worth testing.
 ACCOUNTS = {
+    # S (2026-12-06, owner: "go" on a new, frozen test). Smart wallets are learned walk-forward by the lab: wallets
+    # with 2+ early buys (before the entry), 2/3+ of them in coins that later went 2x, learned only from coins whose
+    # hour had ended. The lab's rule "a smart wallet bought in the 15 s before entry" was frozen 2026-12-02 22:30 UTC
+    # and has only forward coins: with stop -50% / all out at 2x, +7.5% per trade (n=482), +5.6% without the top 3,
+    # low -0.3% (2026-12-06 11:03 UTC). The best of 7 exits on that filter, so expect some luck. M2 stays as control.
+    "S Smart wallet bought": {"size_pct": 0.05, "max_open": 10, "mode": "live15", "strict": False,
+                              "confirm": False, "any_check": True, "all_coins": True, "no_learn": True, **EXITS,
+                              "stop": 0.50, "tp1": None, "tp2": 1.00, "be_after": None, "time_stop_min": 55,
+                              "flow_filter": {"net_sol_min": -1e9, "buyers_min": 0, "smart_min": 1}},
+}
+STOPPED_2026_12_03 = {  # moved to the archive by load()
+    # M2 stopped 2026-12-06 ~19:40 UTC (owner: "focus only on S"): 372 trades, -5.9% per trade, ~EUR 28.
     # M2 (owner 2026-12-03: "delete K, put everything that works into M"). K and M stopped 2026-12-03 ~20:10 UTC:
     #   K (every coin): 438 trades, -12.7% per trade (after voiding the thin-pool trades), ~EUR 5 left of 100.
     #   M (net SOL in + 5+ buyers): 107 trades, about -1% per trade, ~EUR 92.
@@ -91,17 +103,6 @@ ACCOUNTS = {
                                  "confirm": False, "any_check": True, "all_coins": True, "no_learn": True, **EXITS,
                                  "stop": 0.50, "tp1": None, "tp2": 0.60, "be_after": None, "time_stop_min": 55,
                                  "flow_filter": {"net_sol_min": 0.0, "buyers_min": 15, "trend_min": 0.9}},
-    # S (2026-12-06, owner: "go" on a new, frozen test). Smart wallets are learned walk-forward by the lab: wallets
-    # with 2+ early buys (before the entry), 2/3+ of them in coins that later went 2x, learned only from coins whose
-    # hour had ended. The lab's rule "a smart wallet bought in the 15 s before entry" was frozen 2026-12-02 22:30 UTC
-    # and has only forward coins: with stop -50% / all out at 2x, +7.5% per trade (n=482), +5.6% without the top 3,
-    # low -0.3% (2026-12-06 11:03 UTC). The best of 7 exits on that filter, so expect some luck. M2 stays as control.
-    "S Smart wallet bought": {"size_pct": 0.05, "max_open": 10, "mode": "live15", "strict": False,
-                              "confirm": False, "any_check": True, "all_coins": True, "no_learn": True, **EXITS,
-                              "stop": 0.50, "tp1": None, "tp2": 1.00, "be_after": None, "time_stop_min": 55,
-                              "flow_filter": {"net_sol_min": -1e9, "buyers_min": 0, "smart_min": 1}},
-}
-STOPPED_2026_12_03 = {  # moved to the archive by load()
     # 2026-12-02 tick study (107 checked coins, every trade recorded, ~3 h): entry = first trade 15 s after the check
     # (click delay), exit 10 s after the signal, 3% costs. Holding 55 min: -2% mean, median -44%. Two exits did best
     # among 46 tried (so expect some luck in these numbers):
