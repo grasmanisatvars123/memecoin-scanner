@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-06 06:40 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-06 07:09 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 45.23** (0.697 SOL) | 290 | 134/290 = 46% | 2 |
+| **M2 15+ buyers + money in** | 5% per trade, , basic checks only | **EUR 45.28** (0.698 SOL) | 292 | 135/292 = 46% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,8 +14,10 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 06:39 | [insane](https://trade.padre.gg/trade/solana/G1WsHmUfQWBFeVRZdKWYWbu9YEB2uKs7PksKJAZcpump) | LIVE +15s | failed: 6 wallets bought in the launch block (bundle) | $7.6k | – | open |
-| 06:34 | [FIGHT](https://trade.padre.gg/trade/solana/DUTNWP69SwoJBc3EMoyRy9tj73y4DJSffF2BpiZpump) | LIVE +15s | failed: dev holds 9.7%; a holder has 22.4%; top 10 hold 41 | $22.9k | – | open |
+| 07:03 | [USAID](https://trade.padre.gg/trade/solana/2Vvy8LkcJBsPWkr6BymdEMCrR6Ty5xK4p6hgXg75KtRY) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $10.2k | – | open |
+| 07:02 | [qGlow](https://trade.padre.gg/trade/solana/Q7UQEB4CFirunVtnAfdEAhpwUyzvxVQxa2sQfiJpump) | LIVE +15s | failed: 12 wallets bought in the launch block (bundle) | $16.3k | – | open |
+| 06:34 | [FIGHT](https://trade.padre.gg/trade/solana/DUTNWP69SwoJBc3EMoyRy9tj73y4DJSffF2BpiZpump) | LIVE +15s | failed: dev holds 9.7%; a holder has 22.4%; top 10 hold 41 | $22.9k | 06:47:34 target +60% (live) @ $36.7k | +56% (+0.0196 SOL) |
+| 06:39 | [insane](https://trade.padre.gg/trade/solana/G1WsHmUfQWBFeVRZdKWYWbu9YEB2uKs7PksKJAZcpump) | LIVE +15s | failed: 6 wallets bought in the launch block (bundle) | $7.6k | 06:41:49 stop (live) @ $3.7k | -54% (-0.0188 SOL) |
 | 06:18 | [Bog ](https://trade.padre.gg/trade/solana/CMcm4zpqnPgcZHEQgK7QAXPGsfehpKyM9BCbNdrKpump) | LIVE +15s | failed: 12 wallets bought in the launch block (bundle) | $8.3k | 06:20:30 stop (live) @ $4.0k | -54% (-0.0194 SOL) |
 | 05:56 | [QI](https://trade.padre.gg/trade/solana/Gap3VRg346KEzPbM7txxhq8RfCEaKpN68MqsCFNHpump) | LIVE +15s | failed: dev holds 11.2%; a holder has 9.8%; top 10 hold 50 | $22.6k | 06:05:58 target +60% (live) @ $36.1k | +56% (+0.0196 SOL) |
 | 05:33 | [FIGHT](https://trade.padre.gg/trade/solana/6QyTQkHDWcYHWs86SH3xsmrnca13fMxtCt14eXHbpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 21.5%; top 10 hold 5 | $18.7k | 05:43 target +60% @ $29.9k | +53% (+0.0176 SOL) |
@@ -329,24 +331,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- QI (final stretch, deep checks failed) – not checked yet
-- POGE (migrated, deep checks failed) – not checked yet
-- peat (final stretch, deep checks failed) – not checked yet
-- POGE (final stretch, deep checks failed) – not checked yet
-- POGE (migrated, deep checks failed) – not checked yet
-- dymatrix (final stretch, deep checks failed) – not checked yet
-- QI (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- Bog (final stretch, deep checks failed) – not checked yet
-- PORTLESS (final stretch, deep checks failed) – not checked yet
-- DONNY (final stretch, deep checks failed) – not checked yet
-- Pinu (final stretch, deep checks failed) – not checked yet
-- decembear (final stretch, deep checks failed) – not checked yet
-- YARL (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- POGE (migrated, deep checks failed) – not checked yet
-- Donny (final stretch, deep checks failed) – not checked yet
-- POGE (final stretch, deep checks failed) – not checked yet
 - PEEPEE (final stretch, deep checks failed) – not checked yet
 - copycat (migrated, deep checks failed) – not checked yet
 - QI (final stretch, deep checks failed) – not checked yet
@@ -379,3 +363,18 @@ Lessons: none yet
 - Popo (final stretch, deep checks failed) – not checked yet
 - PUMP (final stretch, deep checks failed) – not checked yet
 - insane (final stretch, deep checks failed) – not checked yet
+- BIMA (final stretch, deep checks failed) – not checked yet
+- FRYQUID (migrated, deep checks failed) – not checked yet
+- YOURCRAFT (final stretch, deep checks failed) – not checked yet
+- YOURCRAFT (final stretch, deep checks failed) – not checked yet
+- peat (migrated, deep checks failed) – not checked yet
+- ARC (final stretch, deep checks failed) – not checked yet
+- memestock (final stretch, deep checks failed) – not checked yet
+- qGlow (final stretch, deep checks failed) – not checked yet
+- USAID (migrated, deep checks failed) – not checked yet
+- memestock (final stretch, deep checks failed) – not checked yet
+- 🎯 (final stretch, deep checks failed) – not checked yet
+- decembear (final stretch, deep checks failed) – not checked yet
+- GAYTES (final stretch, deep checks failed) – not checked yet
+- FRYQUID (final stretch, deep checks failed) – not checked yet
+- FEMINIZATION (final stretch, deep checks failed) – not checked yet
