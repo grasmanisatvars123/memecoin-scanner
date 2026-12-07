@@ -1,32 +1,32 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-07 22:00 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-07 22:30 UTC · from 24 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **gorf** | GORF |
 | **pois** | Pois |
 | **laura** | LAURA |
-| **mihao** | mihao |
 | **claudia** | CLAUDIA |
+| **mihao** | mihao |
 | **satinu** | SATINU |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| GORF | GORF | $123.20M |
-| CLAUDIA | CLAUDIA | $12.09M |
-| SATINU | SATINU | $4.30M |
-| mihao | mihao | $3.22M |
-| Pois | Pois | $1.82M |
-| LAURA | LAURA | $1.16M |
-| QI | QI | $632.3k |
-| Suzy | Suzy | $366.0k |
-| Blip | Blip | $284.5k |
-| Poppy | Poppy | $276.0k |
-| Pistacio | Pistacio | $205.6k |
-| WORTH | one life, its worth an attempt | $194.0k |
-| AMC | A Meme Cat | $148.5k |
-| BITCOINER | BITCOINER | $137.5k |
-| duh | duh | $122.5k |
+| GORF | GORF | $123.34M |
+| CLAUDIA | CLAUDIA | $11.73M |
+| SATINU | SATINU | $4.58M |
+| mihao | mihao | $3.12M |
+| Pois | Pois | $1.79M |
+| LAURA | LAURA | $1.61M |
+| QI | QI | $629.0k |
+| Suzy | Suzy | $380.4k |
+| Blip | Blip | $294.1k |
+| Poppy | Poppy | $289.1k |
+| Pistacio | Pistacio | $182.4k |
+| BITCOINER | BITCOINER | $131.1k |
+| SANTAHAT | SANTAHAT | $124.1k |
+| HENRY | HENRY | $120.4k |
+| duh | duh | $119.0k |
