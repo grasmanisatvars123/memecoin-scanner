@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 16:37 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 17:06 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 20.54** (0.316 SOL) | 178 | 51/178 = 29% | 1 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 19.47** (0.300 SOL) | 180 | 51/180 = 28% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 15:53 | [Satoshi](https://trade.padre.gg/trade/solana/8t6k2x8L55EqgGMN8R9Hk7Um2Q3wq11ptameiV7gpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $21.5k | – | open |
+| 17:01 | [Thriller](https://trade.padre.gg/trade/solana/B8gYxJz7xKg5SsBTsTXu14XePpWpwEj7rdP3xzeQpump) | LIVE +15s | failed: 6 insider-network wallets | $16.1k | – | open |
+| 16:57 | [BACKPAY](https://trade.padre.gg/trade/solana/556AxSrC9uSZYw8NXXsoftXdVtVbxf5DfaVc2FTHpump) | LIVE +15s | failed: a holder has 8.2%; only 94 holders | $11.3k | 16:59:30 gap through stop (live) @ $2.5k | -79% (-0.0125 SOL) |
+| 15:53 | [Satoshi](https://trade.padre.gg/trade/solana/8t6k2x8L55EqgGMN8R9Hk7Um2Q3wq11ptameiV7gpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $21.5k | 16:51:24 time stop 55 min (live) @ $17.2k | -24% (-0.0042 SOL) |
 | 16:00 | [POPPY](https://trade.padre.gg/trade/solana/3bXSExbxSVfsmk1KJzZhM7zgsHxGzrS2ofumeXJUpump) | LIVE +15s | failed: 7 insider-network wallets | $25.5k | 16:12:07 stop (live) @ $11.5k | -56% (-0.0097 SOL) |
 | 16:07 | [Button](https://trade.padre.gg/trade/solana/DcYPuVQwdX5wydCRU3uMKTRU9oFuB3aWzpqZr128pump) | LIVE +15s | failed: a holder has 4.7%; top 10 hold 34% | $6.6k | 16:11:43 stop (live) @ $3.2k | -54% (-0.0092 SOL) |
 | 15:04 | [STAKE](https://trade.padre.gg/trade/solana/AqBex8aZBTpXjkvxVfPGMgB82f5dzkDPpzFh1meVpump) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle) | $2.6k | 16:04 time stop 55 min (no trades since) @ $1.8k | -37% (-0.0060 SOL) |
@@ -217,20 +219,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- HASH (migrated, deep checks failed) – not checked yet
-- Pill (final stretch, deep checks failed) – not checked yet
-- KUSU (final stretch, deep checks ok) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- ALPACAS (final stretch, deep checks failed) – not checked yet
-- doug (final stretch, deep checks failed) – not checked yet
-- MHM (final stretch, deep checks failed) – not checked yet
-- Suzy (final stretch, deep checks failed) – not checked yet
-- HASH (migrated, deep checks failed) – not checked yet
-- Poppy (final stretch, deep checks failed) – not checked yet
-- SOLTUM (final stretch, deep checks failed) – not checked yet
-- POPPY (migrated, deep checks failed) – not checked yet
-- SIRIUS (migrated, deep checks failed) – not checked yet
-- Poppy (final stretch, deep checks failed) – not checked yet
 - Sitkey (migrated, deep checks failed) – not checked yet
 - CallCard (final stretch, deep checks ok) – not checked yet
 - Satoshi (final stretch, deep checks failed) – not checked yet
@@ -259,3 +247,20 @@ Lessons: none yet
 - SHRINCS (final stretch, deep checks ok) – not checked yet
 - DOF (migrated, deep checks failed) – not checked yet
 - APES (final stretch, deep checks ok) – not checked yet
+- STC (final stretch, deep checks failed) – not checked yet
+- UBF (migrated, deep checks failed) – not checked yet
+- sat (final stretch, deep checks failed) – not checked yet
+- MUSKVS (final stretch, deep checks failed) – not checked yet
+- PUMP (final stretch, deep checks failed) – not checked yet
+- SAT (final stretch, deep checks failed) – not checked yet
+- BACKPAY (final stretch, deep checks failed) – not checked yet
+- BAGWORKER (final stretch, deep checks failed) – not checked yet
+- Clavicular (final stretch, deep checks failed) – not checked yet
+- BACKPAY (final stretch, deep checks failed) – not checked yet
+- Thriller (migrated, deep checks failed) – not checked yet
+- MUSKVS (final stretch, deep checks failed) – not checked yet
+- TRELLIS (final stretch, deep checks failed) – not checked yet
+- LILPUMP (final stretch, deep checks failed) – not checked yet
+- jewdog (final stretch, deep checks failed) – not checked yet
+- AOF (migrated, deep checks failed) – not checked yet
+- SANTA (final stretch, deep checks failed) – not checked yet
