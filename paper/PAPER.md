@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 10:52 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 11:20 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 34.97** (0.539 SOL) | 150 | 46/150 = 31% | 0 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 32.14** (0.495 SOL) | 153 | 46/153 = 30% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,11 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 11:16 | [SpaceX](https://trade.padre.gg/trade/solana/9FyKpzz4MLPMoJuCtvH2aLdtmZuLve7WJgLfwrBYpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $22.9k | – | open |
+| 10:59 | [Jai](https://trade.padre.gg/trade/solana/6WL9mR3F75CBfLjdDaVqKbKDSDmxwtyPVr76ogLepM97) | LIVE +15s | failed: 6 wallets bought in the launch block (bundle); fir | $3.1k | – | open |
+| 11:10 | [Nihilism](https://trade.padre.gg/trade/solana/CHzjRAZUFPRKYhnpNXsXGAcYqPYNURzcvdEpuPeupump) | LIVE +15s | failed: 6 wallets bought in the launch block (bundle) | $3.9k | 11:17:56 stop (live) @ $1.9k | -54% (-0.0142 SOL) |
+| 11:07 | [WIKIPEDIA](https://trade.padre.gg/trade/solana/81SkoczVLTLrdxjbJGA6Edjuj6wwbQ11DXMgfYVhpump) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle); a h | $13.6k | 11:13:49 stop (live) @ $6.6k | -54% (-0.0142 SOL) |
+| 10:57 | [STC](https://trade.padre.gg/trade/solana/7XJGfBVnE9AjSCTLJpC3DtWQJ89kdn4jNfZJxweUpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $5.8k | 10:58:02 stop (live) @ $2.8k | -54% (-0.0146 SOL) |
 | 10:36 | [TWEET](https://trade.padre.gg/trade/solana/2sWsi1mDChono7ek5n8YEC5BVU5KYsWtBx5Sm1Mp27mU) | LIVE +15s | failed: top 10 hold 31% | $13.8k | 10:51:50 stop (live) @ $6.5k | -54% (-0.0145 SOL) |
 | 10:49 | [pilly](https://trade.padre.gg/trade/solana/G2LdbkAzQoCYFzkLppSYKSmmCgmGVpBPSySw5K3Ppump) | LIVE +15s | failed: 9 wallets bought in the launch block (bundle); fir | $10.4k | 10:51:31 stop (live) @ $5.0k | -54% (-0.0147 SOL) |
 | 10:47 | [STC](https://trade.padre.gg/trade/solana/8XCW715mcA8i4o8a77Tqe5WiLEyGbdC27KXDB7fzpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 34 | $5.6k | 10:49:53 target +100% (live) @ $11.1k | +91% (+0.0255 SOL) |
@@ -188,21 +193,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- QUACKNAP (final stretch, deep checks failed) – not checked yet
-- BROWN (final stretch, deep checks ok) – not checked yet
-- GTA 7 VII (final stretch, deep checks failed) – not checked yet
-- IMFINE (migrated, deep checks failed) – not checked yet
-- Clavtoshi (final stretch, deep checks failed) – not checked yet
-- qSOL (final stretch, deep checks failed) – not checked yet
-- 丁未 (final stretch, deep checks failed) – not checked yet
-- SQL (final stretch, deep checks failed) – not checked yet
-- CLAV (final stretch, deep checks failed) – not checked yet
-- Smug (migrated, deep checks failed) – not checked yet
-- LILQUANT (final stretch, deep checks failed) – not checked yet
-- qSOL (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- PQSB (final stretch, deep checks failed) – not checked yet
-- Rin (final stretch, deep checks failed) – not checked yet
 - 1 (final stretch, deep checks failed) – not checked yet
 - Solana (final stretch, deep checks ok) – not checked yet
 - ACR (migrated, deep checks failed) – not checked yet
@@ -237,3 +227,22 @@ Lessons: none yet
 - LilPump (final stretch, deep checks failed) – not checked yet
 - pilly (final stretch, deep checks failed) – not checked yet
 - Bagcard (final stretch, deep checks ok) – not checked yet
+- GTA6 Coin (final stretch, deep checks failed) – not checked yet
+- Samsung (final stretch, deep checks failed) – not checked yet
+- STC (final stretch, deep checks failed) – not checked yet
+- Jai (final stretch, deep checks failed) – not checked yet
+- nillionaire (final stretch, deep checks failed) – not checked yet
+- DOGEKIDS (final stretch, deep checks failed) – not checked yet
+- Wikipe-tan (final stretch, deep checks failed) – not checked yet
+- UBF (migrated, deep checks failed) – not checked yet
+- pilly (final stretch, deep checks failed) – not checked yet
+- TWEET (final stretch, deep checks failed) – not checked yet
+- WIKIPEDIA (final stretch, deep checks failed) – not checked yet
+- zerocoin (final stretch, deep checks ok) – not checked yet
+- Smug (migrated, deep checks failed) – not checked yet
+- Nihilism (final stretch, deep checks failed) – not checked yet
+- Archer (final stretch, deep checks ok) – not checked yet
+- UNIVERSITY (final stretch, deep checks ok) – not checked yet
+- SpaceX (migrated, deep checks failed) – not checked yet
+- Catcoin (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
