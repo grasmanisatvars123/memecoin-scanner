@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 00:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 01:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 84.89** (1.308 SOL) | 69 | 25/69 = 36% | 2 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 81.44** (1.255 SOL) | 71 | 25/71 = 35% | 4 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,8 +14,12 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 01:14 | [FIGHT](https://trade.padre.gg/trade/solana/8PPu8hp1CTssEJtwF8iL1qX2AZWpDjmcMG81Cydapump) | LIVE +15s | failed: dev holds 11.2%; a holder has 21.9%; top 10 hold 4 | $24.4k | – | open |
+| 01:05 | [FIGHT](https://trade.padre.gg/trade/solana/EkUp4WGdk6H91k8n3pcoQbWRAWtbi4iuQen8YN6Lpump) | LIVE +15s | failed: dev holds 9.6%; a holder has 5.2%; top 10 hold 34% | $1.7k | – | open |
+| 00:59 | [Thesis](https://trade.padre.gg/trade/solana/2qY1QnGgiV2LUxg4dnUM1ZRAT9rKpRTVjzrpjzY4pump) | LIVE +15s | failed: RugCheck danger: Low Liquidity; a holder has 7.1% | $1.8k | – | open |
 | 00:42 | [LIFT](https://trade.padre.gg/trade/solana/64tHAhLRANfe2YPiq4nRcsgpdP5zG9M7oigxhQ3Hpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $71.8k | – | open |
-| 00:05 | [Tempura](https://trade.padre.gg/trade/solana/2ZV7hTgPb2TURWWqkqtmP1aUNrcgK8x3bCXSdU1jpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $23.2k | – | open |
+| 00:05 | [Tempura](https://trade.padre.gg/trade/solana/2ZV7hTgPb2TURWWqkqtmP1aUNrcgK8x3bCXSdU1jpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $23.2k | 01:00:33 time stop 55 min (live) @ $18.0k | -25% (-0.0174 SOL) |
+| 00:50 | [LILPUMP](https://trade.padre.gg/trade/solana/6vUw5SMFvCsXWB59C8u9jREDqptV435XLjnFFkJpump) | LIVE +15s | failed: already dumped 63% from its high in the last 15 mi | $24.1k | 00:54:48 stop (live) @ $11.7k | -53% (-0.0345 SOL) |
 | 00:44 | [Clavmas](https://trade.padre.gg/trade/solana/HRkM5uKdaAWgmS4cvWb5hficY5Pi7sSMzgiasf4Cpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; dev hold | $10.2k | 00:45:28 gap through stop (live) @ $1.9k | -82% (-0.0576 SOL) |
 | 00:38 | [quant ](https://trade.padre.gg/trade/solana/A1yQmTwNfJ8mPuxiSY31KKor1gD46iUEgdRtXSxbpump) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle); a h | $12.9k | 00:45:14 stop (live) @ $6.2k | -54% (-0.0377 SOL) |
 | 00:27 | [Clavicular](https://trade.padre.gg/trade/solana/DF5jRgFuGt7mXWbJjZMqJFsCfcgRRBSYcRoKaZSCpump) | LIVE +15s | failed: a holder has 10.0% | $7.0k | 00:29:15 stop (live) @ $3.4k | -54% (-0.0398 SOL) |
@@ -109,25 +113,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Method (final stretch, deep checks failed) – not checked yet
-- MSX (migrated, deep checks failed) – not checked yet
-- Iro (final stretch, deep checks failed) – not checked yet
-- CNN (final stretch, deep checks failed) – not checked yet
-- NASDANQ (final stretch, deep checks failed) – not checked yet
-- IRL (migrated, deep checks failed) – not checked yet
-- PQC-Panic (final stretch, deep checks failed) – not checked yet
-- microsoft (migrated, deep checks failed) – not checked yet
-- Benjamin (final stretch, deep checks failed) – not checked yet
-- HOPE (final stretch, deep checks failed) – not checked yet
-- THIEL (final stretch, deep checks failed) – not checked yet
-- Suki (migrated, deep checks failed) – not checked yet
-- TESLA (final stretch, deep checks failed) – not checked yet
-- ECSTASY (final stretch, deep checks failed) – not checked yet
-- QAURA (migrated, deep checks failed) – not checked yet
-- PIXELBOTS (final stretch, deep checks ok) – not checked yet
-- nascat (final stretch, deep checks failed) – not checked yet
-- IME (final stretch, deep checks failed) – not checked yet
-- Qloud (final stretch, deep checks failed) – not checked yet
 - Cockroach (migrated, deep checks failed) – not checked yet
 - LULU (migrated, deep checks failed) – not checked yet
 - PEPE (final stretch, deep checks failed) – not checked yet
@@ -176,3 +161,21 @@ Lessons: none yet
 - LIFT (migrated, deep checks failed) – not checked yet
 - Clavmas (final stretch, deep checks failed) – not checked yet
 - GTAVI (migrated, deep checks failed) – not checked yet
+- LILPUMP (migrated, deep checks failed) – not checked yet
+- DOIT (final stretch, deep checks failed) – not checked yet
+- PQC-Panic (final stretch, deep checks failed) – not checked yet
+- Qumpfun (final stretch, deep checks failed) – not checked yet
+- Bitty (final stretch, deep checks failed) – not checked yet
+- Thesis (migrated, deep checks failed) – not checked yet
+- BITTY (final stretch, deep checks failed) – not checked yet
+- rootfree (migrated, deep checks failed) – not checked yet
+- TNT (final stretch, deep checks failed) – not checked yet
+- lilpump2 (final stretch, deep checks failed) – not checked yet
+- Chudcat (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- SANTA (final stretch, deep checks failed) – not checked yet
+- SOLC (final stretch, deep checks failed) – not checked yet
+- SirBTC (final stretch, deep checks failed) – not checked yet
+- Bitcoiner (final stretch, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- BITCOINER (final stretch, deep checks failed) – not checked yet
