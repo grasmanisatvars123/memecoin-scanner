@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 02:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 03:12 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 61.29** (0.944 SOL) | 83 | 26/83 = 31% | 1 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 63.42** (0.977 SOL) | 87 | 28/87 = 32% | 3 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,13 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 03:07 | [PQC-Panic](https://trade.padre.gg/trade/solana/Cn1mz98BrbYz7A3ZGWF7HN68XNKf2xryK2gxjpCTpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $19.1k | – | open |
+| 02:57 | [LILBOO](https://trade.padre.gg/trade/solana/UTBLWADtnewbbhsnQN22biQ5WHFK7mzXWPTspPgpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $23.8k | – | open |
 | 02:34 | [GATES](https://trade.padre.gg/trade/solana/HZvJ2xA56qj87ER27ZM77fUncsmbevHULC1844Lvpump) | LIVE +15s | failed: 6 insider-network wallets | $13.3k | – | open |
+| 03:07 | [0xB00B5](https://trade.padre.gg/trade/solana/AZjYocLo1SC2gaAXzazLbD1KQSbch5ts6kbPxUFpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $22.6k | 03:08:44 gap through stop (live) @ $10.1k | -57% (-0.0285 SOL) |
+| 02:47 | [QTC](https://trade.padre.gg/trade/solana/2CQ1q6p3mkydB6EenFK5qxHVbxMytknrWQnbojm6pump) | LIVE +15s | failed: dev holds 11.2%; a holder has 21.7%; top 10 hold 4 | $24.2k | 03:04:27 target +100% (live) @ $48.5k | +95% (+0.0450 SOL) |
+| 02:59 | [SEED](https://trade.padre.gg/trade/solana/Bf1GjDfoG5yh8xXh9sAXhkk4AFJy93HwV5tCtb7Bpump) | LIVE +15s | failed: 7 top wallets first used in the same 10 min (walle | $17.5k | 03:02:18 stop (live) @ $8.5k | -54% (-0.0266 SOL) |
+| 02:48 | [Tenmusu](https://trade.padre.gg/trade/solana/7JE5xCdFesgb9o5fda9gyZ9qngGMRLQAJ47abyoMpump) | LIVE +15s | failed: 6 wallets bought in the launch block (bundle); a h | $5.1k | 02:49:05 target +100% (live) @ $10.2k | +91% (+0.0433 SOL) |
 | 02:13 | [BITCOINER](https://trade.padre.gg/trade/solana/BwimdpWYXYF94ZitFjo38PTURnDrnjoyt7HTV4rXpump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $220.8k | 02:31:36 stop (live) @ $107.1k | -53% (-0.0292 SOL) |
 | 02:05 | [Suki](https://trade.padre.gg/trade/solana/DUwKs6wdi1BzRW5hKogSYpDPtHesLLWVzzR4sKU4pump) | LIVE +15s | failed: a holder has 24.3%; top 10 hold 61% | $63.3k | 02:31:37 gap through stop (live) @ $15.8k | -76% (-0.0421 SOL) |
 | 02:06 | [MRV](https://trade.padre.gg/trade/solana/AcyReodKVvVhvVrXs9ecHwnUKRDq3fhxqZyDVAVypump) | LIVE +15s | failed: dev holds 11.2%; a holder has 4.7%; top 10 hold 33 | $23.9k | 02:25:21 stop (live) @ $11.5k | -53% (-0.0295 SOL) |
@@ -122,28 +128,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FIGHT (migrated, deep checks failed) – not checked yet
-- BITCOINER (final stretch, deep checks failed) – not checked yet
-- Jesus (migrated, deep checks failed) – not checked yet
-- ADAM (final stretch, deep checks ok) – not checked yet
-- SOLAINER (final stretch, deep checks failed) – not checked yet
-- ADC (final stretch, deep checks failed) – not checked yet
-- HODLYEAR (final stretch, deep checks failed) – not checked yet
-- Monk (final stretch, deep checks failed) – not checked yet
-- PoE2 (final stretch, deep checks failed) – not checked yet
-- MINION (final stretch, deep checks failed) – not checked yet
-- bertcoin (final stretch, deep checks failed) – not checked yet
-- HASHCASH (final stretch, deep checks ok) – not checked yet
-- UBF (migrated, deep checks failed) – not checked yet
-- Sirius (final stretch, deep checks ok) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- ADC (final stretch, deep checks ok) – not checked yet
-- UNMASK (final stretch, deep checks failed) – not checked yet
-- Solanian (final stretch, deep checks ok) – not checked yet
-- Warren (migrated, deep checks failed) – not checked yet
-- MIM (final stretch, deep checks ok) – not checked yet
-- WHITE (final stretch, deep checks ok) – not checked yet
-- Solanian (final stretch, deep checks ok) – not checked yet
 - TTP (final stretch, deep checks failed) – not checked yet
 - BITCOIN (final stretch, deep checks failed) – not checked yet
 - BLC (final stretch, deep checks failed) – not checked yet
@@ -184,3 +168,21 @@ Lessons: none yet
 - NOAF (migrated, deep checks failed) – not checked yet
 - MAOMAO (final stretch, deep checks failed) – not checked yet
 - ALPACAS (final stretch, deep checks failed) – not checked yet
+- GOONMAS (final stretch, deep checks failed) – not checked yet
+- feetchain (final stretch, deep checks failed) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
+- Pois (migrated, deep checks failed) – not checked yet
+- CLAUDIA (final stretch, deep checks failed) – not checked yet
+- Tenmusu (final stretch, deep checks failed) – not checked yet
+- TN (final stretch, deep checks failed) – not checked yet
+- JENSEN (final stretch, deep checks failed) – not checked yet
+- abc (final stretch, deep checks failed) – not checked yet
+- LILBOO (migrated, deep checks failed) – not checked yet
+- SEED (final stretch, deep checks failed) – not checked yet
+- Casascius (final stretch, deep checks failed) – not checked yet
+- SATCAP (final stretch, deep checks failed) – not checked yet
+- OPTOUT (final stretch, deep checks failed) – not checked yet
+- Casascius (final stretch, deep checks failed) – not checked yet
+- PQC-Panic (migrated, deep checks failed) – not checked yet
+- 0xB00B5 (migrated, deep checks failed) – not checked yet
+- CUPSEY (final stretch, deep checks failed) – not checked yet
