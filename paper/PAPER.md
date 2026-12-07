@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 16:08 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 16:37 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 21.73** (0.335 SOL) | 176 | 51/176 = 29% | 3 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 20.54** (0.316 SOL) | 178 | 51/178 = 29% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,9 +14,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 16:07 | [Button](https://trade.padre.gg/trade/solana/DcYPuVQwdX5wydCRU3uMKTRU9oFuB3aWzpqZr128pump) | LIVE +15s | failed: a holder has 4.7%; top 10 hold 34% | $6.6k | – | open |
-| 16:00 | [POPPY](https://trade.padre.gg/trade/solana/3bXSExbxSVfsmk1KJzZhM7zgsHxGzrS2ofumeXJUpump) | LIVE +15s | failed: 7 insider-network wallets | $25.5k | – | open |
 | 15:53 | [Satoshi](https://trade.padre.gg/trade/solana/8t6k2x8L55EqgGMN8R9Hk7Um2Q3wq11ptameiV7gpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $21.5k | – | open |
+| 16:00 | [POPPY](https://trade.padre.gg/trade/solana/3bXSExbxSVfsmk1KJzZhM7zgsHxGzrS2ofumeXJUpump) | LIVE +15s | failed: 7 insider-network wallets | $25.5k | 16:12:07 stop (live) @ $11.5k | -56% (-0.0097 SOL) |
+| 16:07 | [Button](https://trade.padre.gg/trade/solana/DcYPuVQwdX5wydCRU3uMKTRU9oFuB3aWzpqZr128pump) | LIVE +15s | failed: a holder has 4.7%; top 10 hold 34% | $6.6k | 16:11:43 stop (live) @ $3.2k | -54% (-0.0092 SOL) |
 | 15:04 | [STAKE](https://trade.padre.gg/trade/solana/AqBex8aZBTpXjkvxVfPGMgB82f5dzkDPpzFh1meVpump) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle) | $2.6k | 16:04 time stop 55 min (no trades since) @ $1.8k | -37% (-0.0060 SOL) |
 | 15:57 | [POPPY](https://trade.padre.gg/trade/solana/CCpGbF8sn2uvft7UHJF8DUxp2NvLvd32Zyp6Sxms9fEf) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $12.7k | 15:58:27 stop (live) @ $6.0k | -55% (-0.0097 SOL) |
 | 15:42 | [POPPY](https://trade.padre.gg/trade/solana/BX1VgPjXrFqSRLnQYceYqXgMn8SCg1n2iaJGrV5cpump) | LIVE +15s | failed: already dumped 58% from its high in the last 15 mi | $61.6k | 15:44:15 stop (live) @ $28.9k | -55% (-0.0100 SOL) |
@@ -217,24 +217,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CATOSHI (final stretch, deep checks failed) – not checked yet
-- PANORA (final stretch, deep checks failed) – not checked yet
-- Solanians (migrated, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- MIM (final stretch, deep checks ok) – not checked yet
-- CelebrityGPT (final stretch, deep checks failed) – not checked yet
-- CelebrityGPT (migrated, deep checks failed) – not checked yet
-- COGE (migrated, deep checks failed) – not checked yet
-- BCAT (migrated, deep checks failed) – not checked yet
-- SITFU (migrated, deep checks failed) – not checked yet
-- HASH (migrated, deep checks failed) – not checked yet
-- Ollie (migrated, deep checks failed) – not checked yet
-- Ollie (final stretch, deep checks failed) – not checked yet
-- BTCMAXXING (final stretch, deep checks failed) – not checked yet
-- Color (final stretch, deep checks failed) – not checked yet
-- STAKE (final stretch, deep checks failed) – not checked yet
-- LEND (final stretch, deep checks ok) – not checked yet
-- BUCKAZOIDS (final stretch, deep checks failed) – not checked yet
 - HASH (migrated, deep checks failed) – not checked yet
 - Pill (final stretch, deep checks failed) – not checked yet
 - KUSU (final stretch, deep checks ok) – not checked yet
@@ -268,3 +250,12 @@ Lessons: none yet
 - QUANTOSHI (migrated, deep checks failed) – not checked yet
 - Button (final stretch, deep checks failed) – not checked yet
 - Button (final stretch, deep checks failed) – not checked yet
+- Trenches (final stretch, deep checks ok) – not checked yet
+- Trenches (final stretch, deep checks failed) – not checked yet
+- たか (final stretch, deep checks failed) – not checked yet
+- AIR (final stretch, deep checks failed) – not checked yet
+- kimiko (final stretch, deep checks failed) – not checked yet
+- POOPFUNNY (migrated, deep checks failed) – not checked yet
+- SHRINCS (final stretch, deep checks ok) – not checked yet
+- DOF (migrated, deep checks failed) – not checked yet
+- APES (final stretch, deep checks ok) – not checked yet
