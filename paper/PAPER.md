@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 08:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 08:58 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 43.09** (0.664 SOL) | 133 | 42/133 = 32% | 2 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 37.72** (0.581 SOL) | 137 | 42/137 = 31% | 3 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,8 +14,13 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 08:24 | [STRAWBEARRY](https://trade.padre.gg/trade/solana/2NS5qkj5cZT9Y6gno419H8jxH2HRgy9ANwY6t1CGpump) | LIVE +15s | failed: 14 top wallets first used in the same 10 min (wall | $5.1k | – | open |
-| 08:18 | [Shrek](https://trade.padre.gg/trade/solana/CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump) | LIVE +15s | failed: 9 wallets bought in the launch block (bundle); fir | $13.5k | – | open |
+| 08:57 | [FOMO](https://trade.padre.gg/trade/solana/EGtKXTBVzueZ3CrzRDHMxSEjKcxMhKqtJisjF4AFpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $24.6k | – | open |
+| 08:54 | [DOOM](https://trade.padre.gg/trade/solana/GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; a  | $22.6k | – | open |
+| 08:36 | [PC](https://trade.padre.gg/trade/solana/FVEQgvkva5NXQ7fpZQTB2jYeoKaGHir4sDkf11Popump) | LIVE +15s | failed: dev holds 10.2%; a holder has 5.2%; top 10 hold 35 | $6.0k | – | open |
+| 08:54 | [EI](https://trade.padre.gg/trade/solana/87ar6k4G3K2VidSrQD3y2kjCzQwA3dUCXdAYsDay3qqy) | LIVE +15s | failed: 7 wallets bought in the launch block (bundle); Rug | $11.3k | 08:55:42 stop (live) @ $5.5k | -54% (-0.0162 SOL) |
+| 08:43 | [MrBeast](https://trade.padre.gg/trade/solana/24LEgicBp8Zt7SneAQLeXz1nH2QPYfUGmUC6K1mqpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $24.3k | 08:47:19 gap through stop (live) @ $0.6k | -98% (-0.0309 SOL) |
+| 08:18 | [Shrek](https://trade.padre.gg/trade/solana/CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump) | LIVE +15s | failed: 9 wallets bought in the launch block (bundle); fir | $13.5k | 08:33:37 stop (live) @ $6.5k | -54% (-0.0180 SOL) |
+| 08:24 | [STRAWBEARRY](https://trade.padre.gg/trade/solana/2NS5qkj5cZT9Y6gno419H8jxH2HRgy9ANwY6t1CGpump) | LIVE +15s | failed: 14 top wallets first used in the same 10 min (wall | $5.1k | 08:32:40 stop (live) @ $2.5k | -54% (-0.0179 SOL) |
 | 08:13 | [PawsAI](https://trade.padre.gg/trade/solana/5BgyP6pRJScKqoMj1xkgPcasURMZ3bnkQ98Yb69Tpump) | LIVE +15s | failed: 9 wallets bought in the launch block (bundle); fir | $9.0k | 08:14:35 stop (live) @ $4.4k | -54% (-0.0185 SOL) |
 | 07:48 | [Struggle](https://trade.padre.gg/trade/solana/FXXsTJdBdT6dzax2p3HgRLRH1nN9JUJE49zfZUr7pump) | LIVE +15s | failed: 8 wallets bought in the launch block (bundle); fir | $8.6k | 07:48:14 stop (live) @ $3.9k | -56% (-0.0199 SOL) |
 | 07:44 | [Silentmint](https://trade.padre.gg/trade/solana/45vDd8EUd4juxwj47Bc4GpQ18SbtXsy2Qb61Rk2Xpump) | LIVE +15s | failed: 13 wallets bought in the launch block (bundle) | $4.1k | 07:45:54 stop (live) @ $1.9k | -55% (-0.0200 SOL) |
@@ -173,20 +178,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- UPMAS (final stretch, deep checks failed) – not checked yet
-- SEE  (final stretch, deep checks failed) – not checked yet
-- CLAUDIA (migrated, deep checks failed) – not checked yet
-- KOTA (final stretch, deep checks failed) – not checked yet
-- PC (final stretch, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- QUEEN (final stretch, deep checks failed) – not checked yet
-- QUARTZ (final stretch, deep checks failed) – not checked yet
-- Popo (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- KANLEOD (final stretch, deep checks failed) – not checked yet
-- KANLEOD (final stretch, deep checks failed) – not checked yet
-- UEI (final stretch, deep checks failed) – not checked yet
-- GOON (final stretch, deep checks failed) – not checked yet
 - Blip (migrated, deep checks failed) – not checked yet
 - GTAVI (final stretch, deep checks failed) – not checked yet
 - TTerminal (final stretch, deep checks failed) – not checked yet
@@ -216,3 +207,24 @@ Lessons: none yet
 - Popdog (final stretch, deep checks failed) – not checked yet
 - Yabyoo (migrated, deep checks failed) – not checked yet
 - FIGHT (final stretch, deep checks failed) – not checked yet
+- Jewdolph (final stretch, deep checks failed) – not checked yet
+- MRV (final stretch, deep checks failed) – not checked yet
+- Pumpmas (final stretch, deep checks failed) – not checked yet
+- Warren (final stretch, deep checks failed) – not checked yet
+- PC (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- Jesus (final stretch, deep checks failed) – not checked yet
+- Popdog (migrated, deep checks failed) – not checked yet
+- DOOM (migrated, deep checks failed) – not checked yet
+- MrBeast (migrated, deep checks failed) – not checked yet
+- Jesus (migrated, deep checks failed) – not checked yet
+- DC (final stretch, deep checks failed) – not checked yet
+- POPDOGE (final stretch, deep checks failed) – not checked yet
+- MINER (final stretch, deep checks failed) – not checked yet
+- Silbón (final stretch, deep checks failed) – not checked yet
+- PAWORDER (final stretch, deep checks failed) – not checked yet
+- DOOM (migrated, deep checks failed) – not checked yet
+- EI (final stretch, deep checks failed) – not checked yet
+- F2K (final stretch, deep checks failed) – not checked yet
+- FOMO (migrated, deep checks failed) – not checked yet
+- POPDOG (final stretch, deep checks failed) – not checked yet
