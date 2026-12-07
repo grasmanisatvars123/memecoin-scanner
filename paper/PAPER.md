@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 14:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 14:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 24.25** (0.374 SOL) | 163 | 47/163 = 29% | 3 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 24.85** (0.383 SOL) | 166 | 49/166 = 30% | 3 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,9 +14,12 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 14:12 | [BASALT](https://trade.padre.gg/trade/solana/4iwV7J1nqbG77jPUH5sm6Y8J86JYD3aeK1f9vbFepump) | LIVE +15s | failed: a holder has 4.4%; dev wallet has 1000+ transactio | $5.7k | – | open |
+| 14:38 | [SpaceXSI](https://trade.padre.gg/trade/solana/E6spPUccfZVigen5b3k2PHmdRL8rrpWi1HGdVVxbpump) | LIVE +15s | failed: a holder has 30.0%; top 10 hold 31%; 6 insider-net | $23.8k | – | open |
+| 14:25 | [BASALT](https://trade.padre.gg/trade/solana/9AVbjg34nf2h9Kwt56Hr1qBzL6pnAgDZYtgewZ84MsRv) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $32.9k | – | open |
 | 14:03 | [MICHAEL](https://trade.padre.gg/trade/solana/9vudqU2GiQ9He2rXaugNtPfhSAEfWsa1mbVPULUXKuhG) | LIVE +15s | failed: already dumped 56% from its high in the last 15 mi | $3.9k | – | open |
-| 13:35 | [QPERPS](https://trade.padre.gg/trade/solana/E6DSg5Xr7pL3jYPs5TDQtK65Sz1trHrezzxJYyKRpump) | LIVE +15s | failed: a holder has 4.3%; top 10 hold 32%; only 64 holder | $6.2k | – | open |
+| 14:27 | [Bollo](https://trade.padre.gg/trade/solana/BLioqXDpDGkYsRhBZCmFtKFpSS2t2iBhU6Xi4rZssYoR) | LIVE +15s | failed: 7 wallets bought in the launch block (bundle) | $6.4k | 14:30:06 stop (live) @ $3.1k | -54% (-0.0106 SOL) |
+| 13:35 | [QPERPS](https://trade.padre.gg/trade/solana/E6DSg5Xr7pL3jYPs5TDQtK65Sz1trHrezzxJYyKRpump) | LIVE +15s | failed: a holder has 4.3%; top 10 hold 32%; only 64 holder | $6.2k | 14:30:53 time stop 55 min (live) @ $7.4k | +13% (+0.0024 SOL) |
+| 14:12 | [BASALT](https://trade.padre.gg/trade/solana/4iwV7J1nqbG77jPUH5sm6Y8J86JYD3aeK1f9vbFepump) | LIVE +15s | failed: a holder has 4.4%; dev wallet has 1000+ transactio | $5.7k | 14:15:09 target +100% (live) @ $11.4k | +91% (+0.0170 SOL) |
 | 12:43 | [FIGHT](https://trade.padre.gg/trade/solana/9a5BQHjAVtu6WvLmQbnHs9Pku12Dp5c9gx9ciWutpump) | LIVE +15s | failed: dev holds 10.5%; a holder has 5.2%; top 10 hold 35 | $6.2k | 13:41:44 time stop 55 min (live) @ $7.0k | +8% (+0.0016 SOL) |
 | 13:07 | [守拙](https://trade.padre.gg/trade/solana/5PLNo4DrJrL3wrz9DFbC8Fqpe3aiVMKAMvb2PW6dpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; dev hold | $10.7k | 13:07:56 gap through stop (live) @ $2.0k | -83% (-0.0163 SOL) |
 | 12:55 | [Pokos](https://trade.padre.gg/trade/solana/DE7FxwYep9DHMDpu8XpT5KYBBWMDgZZCkYc3Ts55pump) | LIVE +15s | failed: first buyers took 31% of supply (snipe/bundle) | $13.8k | 13:06:44 stop (live) @ $6.7k | -54% (-0.0112 SOL) |
@@ -204,19 +207,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- KIMCHI (final stretch, deep checks failed) – not checked yet
-- ASND (final stretch, deep checks failed) – not checked yet
-- WOJAKIFY (final stretch, deep checks failed) – not checked yet
-- Pokos (final stretch, deep checks failed) – not checked yet
-- ARCHER (final stretch, deep checks failed) – not checked yet
-- SOLCRAFT (final stretch, deep checks failed) – not checked yet
-- Rockstar (migrated, deep checks failed) – not checked yet
-- 😼 (final stretch, deep checks ok) – not checked yet
-- PAYDAY (final stretch, deep checks failed) – not checked yet
-- Kimchi (final stretch, deep checks failed) – not checked yet
-- SMART (final stretch, deep checks failed) – not checked yet
-- KRVN (final stretch, deep checks failed) – not checked yet
-- 守拙 (final stretch, deep checks failed) – not checked yet
 - LETTUCE (final stretch, deep checks ok) – not checked yet
 - BLOB (final stretch, deep checks failed) – not checked yet
 - c/RATED (final stretch, deep checks failed) – not checked yet
@@ -257,3 +247,16 @@ Lessons: none yet
 - BASALT (migrated, deep checks failed) – not checked yet
 - BASALT (final stretch, deep checks failed) – not checked yet
 - BASALT (final stretch, deep checks failed) – not checked yet
+- Quantum (final stretch, deep checks failed) – not checked yet
+- Basalt (final stretch, deep checks failed) – not checked yet
+- MEMELESS (final stretch, deep checks failed) – not checked yet
+- Pseudonymous (final stretch, deep checks failed) – not checked yet
+- ixiaospeed (migrated, deep checks failed) – not checked yet
+- BASALT (migrated, deep checks failed) – not checked yet
+- Bollo (final stretch, deep checks failed) – not checked yet
+- BASALT (final stretch, deep checks failed) – not checked yet
+- SpaceXSI (final stretch, deep checks failed) – not checked yet
+- UNIVERSAL (final stretch, deep checks failed) – not checked yet
+- SpaceXSI (migrated, deep checks failed) – not checked yet
+- CATOSHI (final stretch, deep checks failed) – not checked yet
+- PANORA (final stretch, deep checks failed) – not checked yet
