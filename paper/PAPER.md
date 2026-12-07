@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 19:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 19:30 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 16.38** (0.252 SOL) | 187 | 51/187 = 27% | 2 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 16.27** (0.251 SOL) | 189 | 52/189 = 28% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,8 +14,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 18:58 | [Quantism](https://trade.padre.gg/trade/solana/Hmz9tt1Qu2QrHFvo1bo5boqKDw8bH9ANwD26iLMEhJi7) | LIVE +15s | failed: a holder has 4.4%; dev wallet has 1000+ transactio | $11.1k | – | open |
 | 18:54 | [Blessed](https://trade.padre.gg/trade/solana/342vxsFoAY7ELZhJnp6E4WAP2QLwmnvAd4KigESYMe4U) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle) | $5.1k | – | open |
+| 19:18 | [QTC](https://trade.padre.gg/trade/solana/AWN19mNMLiGwFMqDJnkMZmMLWGy9nmmfxDJqwi8QiaXH) | LIVE +15s | failed: RugCheck danger: Single holder ownership; dev hold | $23.1k | 19:25:54 gap through stop (live) @ $0.2k | -100% (-0.0133 SOL) |
+| 18:58 | [Quantism](https://trade.padre.gg/trade/solana/Hmz9tt1Qu2QrHFvo1bo5boqKDw8bH9ANwD26iLMEhJi7) | LIVE +15s | failed: a holder has 4.4%; dev wallet has 1000+ transactio | $11.1k | 19:02 target +100% @ $22.2k | +90% (+0.0114 SOL) |
 | 17:52 | [CATOSHI](https://trade.padre.gg/trade/solana/C5wGDyBFLfjUxjRwA316VQTjYHWoPW49uNtUDNDupump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $17.4k | 18:47:40 time stop 55 min (live) @ $17.9k | -1% (-0.0001 SOL) |
 | 18:40 | [Punch](https://trade.padre.gg/trade/solana/Am822AAh6j2QVpBho4mMsEMPfjjYoewvAkcxGreuUCUt) | LIVE +15s | failed: 8 insider-network wallets | $9.1k | 18:42:50 stop (live) @ $4.4k | -55% (-0.0073 SOL) |
 | 18:39 | [SOLCAT](https://trade.padre.gg/trade/solana/6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $115.5k | 18:41:14 stop (live) @ $54.2k | -55% (-0.0074 SOL) |
@@ -227,15 +228,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ELON-CHAN (final stretch, deep checks failed) – not checked yet
-- POPPY (migrated, deep checks failed) – not checked yet
-- DAVG (final stretch, deep checks failed) – not checked yet
-- Spider-Pig (migrated, deep checks failed) – not checked yet
-- KitKat (final stretch, deep checks ok) – not checked yet
-- CATOSHI (migrated, deep checks failed) – not checked yet
-- Inunomics (final stretch, deep checks failed) – not checked yet
-- KitKat (final stretch, deep checks failed) – not checked yet
-- たか (final stretch, deep checks failed) – not checked yet
 - Nestlé (final stretch, deep checks failed) – not checked yet
 - SCAT (migrated, deep checks failed) – not checked yet
 - Pikku (migrated, deep checks failed) – not checked yet
@@ -270,3 +262,19 @@ Lessons: none yet
 - MIM (final stretch, deep checks failed) – not checked yet
 - ZAZU (final stretch, deep checks ok) – not checked yet
 - QKey (final stretch, deep checks failed) – not checked yet
+- MIM (migrated, deep checks failed) – not checked yet
+- MRDN (final stretch, deep checks failed) – not checked yet
+- BOB (final stretch, deep checks failed) – not checked yet
+- BTC (migrated, deep checks failed) – not checked yet
+- SHRINCS (final stretch, deep checks failed) – not checked yet
+- COPEX (final stretch, deep checks failed) – not checked yet
+- NEIT (migrated, deep checks failed) – not checked yet
+- MIAOMIAO (final stretch, deep checks failed) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
+- MRDN (final stretch, deep checks failed) – not checked yet
+- CORNIQ (final stretch, deep checks failed) – not checked yet
+- ATHENA (final stretch, deep checks failed) – not checked yet
+- PARK (final stretch, deep checks failed) – not checked yet
+- PLabs (final stretch, deep checks failed) – not checked yet
+- RIZZMAS3 (final stretch, deep checks failed) – not checked yet
+- HOLOGRAM (final stretch, deep checks failed) – not checked yet
