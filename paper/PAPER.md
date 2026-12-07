@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 15:11 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 15:39 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -212,25 +212,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Schröders (final stretch, deep checks failed) – not checked yet
-- Gooby (final stretch, deep checks ok) – not checked yet
-- LOU (migrated, deep checks failed) – not checked yet
-- Warren (migrated, deep checks failed) – not checked yet
-- IShowSpeed (final stretch, deep checks failed) – not checked yet
-- HASHCAT (final stretch, deep checks ok) – not checked yet
-- BULL (final stretch, deep checks failed) – not checked yet
-- Pseudonymous (migrated, deep checks failed) – not checked yet
-- q/Duck (final stretch, deep checks failed) – not checked yet
-- PCAT (final stretch, deep checks failed) – not checked yet
-- jiǎkànggē (final stretch, deep checks failed) – not checked yet
-- UBF (migrated, deep checks failed) – not checked yet
-- PAWORDER (final stretch, deep checks failed) – not checked yet
-- MICHAEL (final stretch, deep checks failed) – not checked yet
-- SITFU (final stretch, deep checks failed) – not checked yet
-- Lean (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- UBF (migrated, deep checks failed) – not checked yet
-- BASALT (migrated, deep checks failed) – not checked yet
 - BASALT (final stretch, deep checks failed) – not checked yet
 - BASALT (final stretch, deep checks failed) – not checked yet
 - Quantum (final stretch, deep checks failed) – not checked yet
@@ -262,3 +243,19 @@ Lessons: none yet
 - STAKE (final stretch, deep checks failed) – not checked yet
 - LEND (final stretch, deep checks ok) – not checked yet
 - BUCKAZOIDS (final stretch, deep checks failed) – not checked yet
+- HASH (migrated, deep checks failed) – not checked yet
+- Pill (final stretch, deep checks failed) – not checked yet
+- KUSU (final stretch, deep checks ok) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- ALPACAS (final stretch, deep checks failed) – not checked yet
+- doug (final stretch, deep checks failed) – not checked yet
+- MHM (final stretch, deep checks failed) – not checked yet
+- Suzy (final stretch, deep checks failed) – not checked yet
+- HASH (migrated, deep checks failed) – not checked yet
+- Poppy (final stretch, deep checks failed) – not checked yet
+- SOLTUM (final stretch, deep checks failed) – not checked yet
+- POPPY (migrated, deep checks failed) – not checked yet
+- SIRIUS (migrated, deep checks failed) – not checked yet
+- Poppy (final stretch, deep checks failed) – not checked yet
+- Sitkey (migrated, deep checks failed) – not checked yet
+- CallCard (final stretch, deep checks ok) – not checked yet
