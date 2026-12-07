@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-07 13:15 UTC · from 22 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-07 13:43 UTC · from 22 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -14,18 +14,18 @@ Updated 2026-12-07 13:15 UTC · from 22 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| UBF | UBF | $177.37M |
-| CLAUDIA | CLAUDIA | $10.46M |
+| CLAUDIA | CLAUDIA | $10.25M |
 | AOF | AOF | $8.57M |
-| LAURA | LAURA | $4.48M |
-| mihao | mihao | $2.88M |
-| Pois | Pois | $2.16M |
-| PumpFrog | PumpFrog | $2.04M |
-| QI | QI | $812.4k |
-| Blip | Blip | $488.8k |
-| GYAT | Roe Deer GYAAAAT | $286.2k |
-| BITCOINER | BITCOINER | $274.3k |
-| PQC | PQC | $163.7k |
-| QBTC | QBTC | $156.6k |
-| JIMMY | JIMMY | $114.8k |
-| Jesus | Jesus | $100.9k |
+| LAURA | LAURA | $4.81M |
+| mihao | mihao | $2.87M |
+| Pois | Pois | $2.05M |
+| PumpFrog | PumpFrog | $1.92M |
+| QI | QI | $735.7k |
+| Blip | Blip | $434.3k |
+| BITCOINER | BITCOINER | $391.6k |
+| GYAT | Roe Deer GYAAAAT | $287.1k |
+| PQC | PQC | $174.0k |
+| QBTC | QBTC | $162.2k |
+| JIMMY | JIMMY | $114.1k |
+| mustache | mustache baby | $97.9k |
+| Block | Mayhem Blocky | $79.7k |
