@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 12:17 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 12:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 26.73** (0.412 SOL) | 159 | 46/159 = 29% | 0 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 26.68** (0.411 SOL) | 159 | 46/159 = 29% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 12:43 | [FIGHT](https://trade.padre.gg/trade/solana/9a5BQHjAVtu6WvLmQbnHs9Pku12Dp5c9gx9ciWutpump) | LIVE +15s | failed: dev holds 10.5%; a holder has 5.2%; top 10 hold 35 | $6.2k | – | open |
+| 12:31 | [Najha](https://trade.padre.gg/trade/solana/72s4UZjoP6qizHXAUvGc5vDA42sA2sYpECT6EqJbJ1Di) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle) | $9.0k | – | open |
 | 11:32 | [EC](https://trade.padre.gg/trade/solana/9YGi5aBdMJrms9Ghqh4VWEXuB5cjXLLVKdptppzypump) | LIVE +15s | failed: 6 top wallets first used in the same 10 min (walle | $3.7k | 12:13:55 stop (live) @ $1.8k | -54% (-0.0131 SOL) |
 | 10:59 | [Jai](https://trade.padre.gg/trade/solana/6WL9mR3F75CBfLjdDaVqKbKDSDmxwtyPVr76ogLepM97) | LIVE +15s | failed: 6 wallets bought in the launch block (bundle); fir | $3.1k | 11:58 time stop 55 min (no trades since) @ $2.1k | -34% (-0.0089 SOL) |
 | 11:48 | [FIGHT](https://trade.padre.gg/trade/solana/CcFZVamxvPSFJTczLAKwk5vTTsgCNTqhMhg2USM8pump) | LIVE +15s | failed: dev holds 11.3%; a holder has 21.3%; top 10 hold 4 | $23.8k | 11:55:01 gap through stop (live) @ $4.3k | -83% (-0.0193 SOL) |
@@ -197,25 +199,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- pilly (final stretch, deep checks failed) – not checked yet
-- Bagcard (final stretch, deep checks ok) – not checked yet
-- GTA6 Coin (final stretch, deep checks failed) – not checked yet
-- Samsung (final stretch, deep checks failed) – not checked yet
-- STC (final stretch, deep checks failed) – not checked yet
-- Jai (final stretch, deep checks failed) – not checked yet
-- nillionaire (final stretch, deep checks failed) – not checked yet
-- DOGEKIDS (final stretch, deep checks failed) – not checked yet
-- Wikipe-tan (final stretch, deep checks failed) – not checked yet
-- UBF (migrated, deep checks failed) – not checked yet
-- pilly (final stretch, deep checks failed) – not checked yet
-- TWEET (final stretch, deep checks failed) – not checked yet
-- WIKIPEDIA (final stretch, deep checks failed) – not checked yet
-- zerocoin (final stretch, deep checks ok) – not checked yet
-- Smug (migrated, deep checks failed) – not checked yet
-- Nihilism (final stretch, deep checks failed) – not checked yet
-- Archer (final stretch, deep checks ok) – not checked yet
-- UNIVERSITY (final stretch, deep checks ok) – not checked yet
-- SpaceX (migrated, deep checks failed) – not checked yet
 - Catcoin (final stretch, deep checks failed) – not checked yet
 - QTC (final stretch, deep checks failed) – not checked yet
 - FIGHT (final stretch, deep checks failed) – not checked yet
@@ -242,3 +225,16 @@ Lessons: none yet
 - UNIVERSITY (final stretch, deep checks failed) – not checked yet
 - JENSEN (final stretch, deep checks failed) – not checked yet
 - T37 (final stretch, deep checks failed) – not checked yet
+- KOLO (final stretch, deep checks failed) – not checked yet
+- nice (final stretch, deep checks failed) – not checked yet
+- CLAV  (final stretch, deep checks failed) – not checked yet
+- PQC (migrated, deep checks failed) – not checked yet
+- Najha (final stretch, deep checks failed) – not checked yet
+- GEET (final stretch, deep checks ok) – not checked yet
+- Marcello (final stretch, deep checks failed) – not checked yet
+- CLAVCOIN (final stretch, deep checks failed) – not checked yet
+- Nihilism (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- KIMCHI (final stretch, deep checks failed) – not checked yet
+- ASND (final stretch, deep checks failed) – not checked yet
+- WOJAKIFY (final stretch, deep checks failed) – not checked yet
