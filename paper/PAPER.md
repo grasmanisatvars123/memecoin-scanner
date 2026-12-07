@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 05:38 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 06:06 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 57.47** (0.886 SOL) | 113 | 37/113 = 33% | 3 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 52.91** (0.815 SOL) | 116 | 37/116 = 32% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,9 +14,11 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 05:36 | [QTC](https://trade.padre.gg/trade/solana/Fk194TgAtMZvMnjXPUZ3K6USxTkzfYtWAJn9njEcpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 17.8%; top 10 hold 4 | $18.1k | – | open |
+| 06:06 | [Next](https://trade.padre.gg/trade/solana/24gZCcHgLELkN5WQjxjBpMYcUKpBeUQZrUjJR93Rpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $12.6k | – | open |
 | 05:28 | [LITBARB](https://trade.padre.gg/trade/solana/CTbVU8Ehsp9mehsp1vMZNr5nEC3XYQxiiuFUtQdfpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $22.0k | – | open |
-| 04:58 | [DECOY](https://trade.padre.gg/trade/solana/3hGTv6kXhFyG4jE78Ed9EY9EYMCYdZbGPT7r1xecg4jM) | LIVE +15s | ok | $2.6k | – | open |
+| 04:58 | [DECOY](https://trade.padre.gg/trade/solana/3hGTv6kXhFyG4jE78Ed9EY9EYMCYdZbGPT7r1xecg4jM) | LIVE +15s | ok | $2.6k | 06:00 time stop 55 min (no trades since) @ $1.9k | -32% (-0.0150 SOL) |
+| 05:58 | [Next](https://trade.padre.gg/trade/solana/9TveKSrHb17xC8mJA8mh6rdoWBdywRGfGeRPFDn5pump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $6.4k | 05:58:47 gap through stop (live) @ $1.7k | -74% (-0.0321 SOL) |
+| 05:36 | [QTC](https://trade.padre.gg/trade/solana/Fk194TgAtMZvMnjXPUZ3K6USxTkzfYtWAJn9njEcpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 17.8%; top 10 hold 4 | $18.1k | 05:38 stop @ $8.8k | -54% (-0.0239 SOL) |
 | 05:24 | [ACA](https://trade.padre.gg/trade/solana/8yxChhdMh6s5vQE6d3jePr5CSyAMWzDtPyMz91VBpump) | LIVE +15s | failed: 6 insider-network wallets | $14.4k | 05:24:43 stop (live) @ $7.0k | -54% (-0.0253 SOL) |
 | 05:21 | [P ≠ NP](https://trade.padre.gg/trade/solana/6x5SjhZfnE6jBfzvd52WZZ3ANDaW89Sxpe4hnfhHpump) | LIVE +15s | failed: fell 37% while being checked | $4.8k | 05:24:00 gap through stop (live) @ $2.1k | -57% (-0.0270 SOL) |
 | 04:46 | [FISHBILL](https://trade.padre.gg/trade/solana/9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; a  | $19.6k | 05:17 target +100% @ $39.2k | +91% (+0.0374 SOL) |
@@ -154,33 +156,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BI (migrated, deep checks failed) – not checked yet
-- GATES (final stretch, deep checks failed) – not checked yet
-- BAROZ (migrated, deep checks failed) – not checked yet
-- adum (final stretch, deep checks failed) – not checked yet
-- AMC (migrated, deep checks failed) – not checked yet
-- MEME (final stretch, deep checks failed) – not checked yet
-- adum (final stretch, deep checks ok) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- NSTR (final stretch, deep checks failed) – not checked yet
-- Tenmusu (final stretch, deep checks failed) – not checked yet
-- PINKY (final stretch, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- CLAUDIA (migrated, deep checks failed) – not checked yet
-- GREM (final stretch, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- QARCTIC (final stretch, deep checks failed) – not checked yet
-- DIRECTOR (final stretch, deep checks failed) – not checked yet
-- GTAVI (migrated, deep checks failed) – not checked yet
-- TITCOIN (final stretch, deep checks failed) – not checked yet
-- BAROZ (migrated, deep checks failed) – not checked yet
-- MEME (migrated, deep checks failed) – not checked yet
-- JENSEN (migrated, deep checks failed) – not checked yet
-- hoss (final stretch, deep checks failed) – not checked yet
-- PQAI (final stretch, deep checks ok) – not checked yet
-- A C R  (migrated, deep checks failed) – not checked yet
 - USOV (migrated, deep checks failed) – not checked yet
 - SIRIUS (final stretch, deep checks failed) – not checked yet
 - miracle (final stretch, deep checks failed) – not checked yet
@@ -222,3 +197,17 @@ Lessons: none yet
 - Neko (final stretch, deep checks failed) – not checked yet
 - Suzy (final stretch, deep checks failed) – not checked yet
 - QTC (final stretch, deep checks failed) – not checked yet
+- 1DAY (final stretch, deep checks failed) – not checked yet
+- RECURIX (final stretch, deep checks failed) – not checked yet
+- PUMP (final stretch, deep checks failed) – not checked yet
+- Zhdun (final stretch, deep checks failed) – not checked yet
+- Next (final stretch, deep checks failed) – not checked yet
+- DEER (final stretch, deep checks failed) – not checked yet
+- CLAV (final stretch, deep checks failed) – not checked yet
+- PARI (final stretch, deep checks failed) – not checked yet
+- Archer (final stretch, deep checks failed) – not checked yet
+- Chudcat (migrated, deep checks failed) – not checked yet
+- Next (final stretch, deep checks failed) – not checked yet
+- Tato (final stretch, deep checks ok) – not checked yet
+- Next (final stretch, deep checks failed) – not checked yet
+- Tata (final stretch, deep checks failed) – not checked yet
