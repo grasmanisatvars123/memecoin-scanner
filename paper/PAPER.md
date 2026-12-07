@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 06:35 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 07:03 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 47.98** (0.739 SOL) | 119 | 37/119 = 31% | 2 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 45.43** (0.700 SOL) | 123 | 38/123 = 31% | 3 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,8 +14,13 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 06:33 | [Moon](https://trade.padre.gg/trade/solana/EukTLLYb38NhQf3GEBwp3vT7J639SsayTxcWJ8Hipump) | LIVE +15s | failed: 5 wallets bought in the launch block (bundle); fir | $8.1k | – | open |
+| 06:54 | [GTAVI](https://trade.padre.gg/trade/solana/CMVXfocH2GD6q32ncJU9EnjK37Z78Qgb1VDPD5cTpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $21.6k | – | open |
+| 06:43 | [WADDLE](https://trade.padre.gg/trade/solana/UkJJJJAd86ANhdMWrkbAdERnt5Byngyu1cP2k8Ppump) | LIVE +15s | failed: 4 top wallets first used in the same 10 min (walle | $18.1k | – | open |
 | 06:14 | [EVILSMILE](https://trade.padre.gg/trade/solana/4FrvxZBV4auym6s67uZxE22nNavAEGfit7BMxdj7pump) | LIVE +15s | failed: 9 wallets bought in the launch block (bundle) | $4.4k | – | open |
+| 06:47 | [AMC](https://trade.padre.gg/trade/solana/8mu1DS365i2aqz9K1CaJVWXyp981VoPvTVqTCzbpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 18.3%; top 10 hold 5 | $16.4k | 06:58 target +100% @ $32.7k | +91% (+0.0314 SOL) |
+| 06:47 | [NEOST](https://trade.padre.gg/trade/solana/5Rbk1tmdWmK8wkf6VcdPLjJkLy8TAASTiYeiMFmipump) | LIVE +15s | failed: bundle/first-buyer wallets still hold 9% (Terminal | $5.4k | 06:55:53 stop (live) @ $2.6k | -54% (-0.0185 SOL) |
+| 06:42 | [JENSEN](https://trade.padre.gg/trade/solana/HUvN69yhjkhd6zfqaBXrhWmJLoVFAnkqktyt6yJhpump) | LIVE +15s | failed: a holder has 10.1%; top 10 hold 52% | $132.4k | 06:43:43 gap through stop (live) @ $26.8k | -81% (-0.0289 SOL) |
+| 06:33 | [Moon](https://trade.padre.gg/trade/solana/EukTLLYb38NhQf3GEBwp3vT7J639SsayTxcWJ8Hipump) | LIVE +15s | failed: 5 wallets bought in the launch block (bundle); fir | $8.1k | 06:36:13 gap through stop (live) @ $3.2k | -62% (-0.0231 SOL) |
 | 06:26 | [AMC](https://trade.padre.gg/trade/solana/9hiAFrfJs532jYnsiYegJ4vr4VFJAjMVJVej1ryUpump) | LIVE +15s | failed: dev holds 7.3%; a holder has 14.8%; top 10 hold 49 | $15.3k | 06:29:00 stop (live) @ $7.2k | -55% (-0.0212 SOL) |
 | 05:28 | [LITBARB](https://trade.padre.gg/trade/solana/CTbVU8Ehsp9mehsp1vMZNr5nEC3XYQxiiuFUtQdfpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $22.0k | 06:23:50 time stop 55 min (live) @ $13.0k | -43% (-0.0189 SOL) |
 | 06:06 | [Next](https://trade.padre.gg/trade/solana/24gZCcHgLELkN5WQjxjBpMYcUKpBeUQZrUjJR93Rpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $12.6k | 06:07:40 gap through stop (live) @ $1.7k | -87% (-0.0356 SOL) |
@@ -159,25 +164,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TERELAC (migrated, deep checks failed) – not checked yet
-- WADDLE (final stretch, deep checks failed) – not checked yet
-- Shortmas (final stretch, deep checks failed) – not checked yet
-- STC (final stretch, deep checks failed) – not checked yet
-- JENSEN (final stretch, deep checks failed) – not checked yet
-- HOUSE (final stretch, deep checks failed) – not checked yet
-- DOF (migrated, deep checks failed) – not checked yet
-- Thesis (migrated, deep checks failed) – not checked yet
-- P ≠ NP (final stretch, deep checks failed) – not checked yet
-- P ≠ NP (final stretch, deep checks failed) – not checked yet
-- LAURA (migrated, deep checks failed) – not checked yet
-- SOLVE (final stretch, deep checks ok) – not checked yet
-- P ≠ NP (final stretch, deep checks failed) – not checked yet
-- ACA (final stretch, deep checks failed) – not checked yet
-- SOLmas (final stretch, deep checks failed) – not checked yet
-- survivor (final stretch, deep checks failed) – not checked yet
-- LITBARB (migrated, deep checks failed) – not checked yet
-- MooCha (migrated, deep checks failed) – not checked yet
-- Neko (final stretch, deep checks failed) – not checked yet
 - Suzy (final stretch, deep checks failed) – not checked yet
 - QTC (final stretch, deep checks failed) – not checked yet
 - 1DAY (final stretch, deep checks failed) – not checked yet
@@ -207,3 +193,22 @@ Lessons: none yet
 - m,n,lnl,n'lkn (final stretch, deep checks failed) – not checked yet
 - DOGETTE (final stretch, deep checks failed) – not checked yet
 - Moon (final stretch, deep checks failed) – not checked yet
+- Jesus (migrated, deep checks failed) – not checked yet
+- Jewdolph (final stretch, deep checks failed) – not checked yet
+- Dogelyn (final stretch, deep checks failed) – not checked yet
+- UBF (migrated, deep checks failed) – not checked yet
+- KITTEN (final stretch, deep checks failed) – not checked yet
+- WADDLE (final stretch, deep checks failed) – not checked yet
+- JENSEN (migrated, deep checks failed) – not checked yet
+- IT (final stretch, deep checks failed) – not checked yet
+- idk (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- NEOST (final stretch, deep checks failed) – not checked yet
+- Gubby (final stretch, deep checks failed) – not checked yet
+- Bog (final stretch, deep checks ok) – not checked yet
+- 龙井 (final stretch, deep checks failed) – not checked yet
+- DOGE (final stretch, deep checks failed) – not checked yet
+- GTAVI (migrated, deep checks failed) – not checked yet
+- Yabyoo (migrated, deep checks failed) – not checked yet
+- PumpCard (final stretch, deep checks failed) – not checked yet
+- UPMAS (final stretch, deep checks failed) – not checked yet
