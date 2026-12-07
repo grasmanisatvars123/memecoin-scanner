@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-07 18:02 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-07 18:31 UTC · from 27 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -10,26 +10,26 @@ Updated 2026-12-07 18:02 UTC · from 30 coins running at $30k+ in the last 2 hou
 | **digital** | DOF |
 | **united** | UBF |
 | **pois** | Pois |
-| **pumpfrog** | PumpFrog |
 | **claudia** | CLAUDIA |
+| **pumpfrog** | PumpFrog |
 | **mihao** | mihao |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| UBF | UBF | $1514.27M |
-| UBF | UBF | $1335.45M |
-| AOF | AOF | $90.00M |
-| UBF | United Bitcoin Fund | $86.44M |
+| UBF | United Bitcoin Fund | $108.28M |
+| AOF | AOF | $91.31M |
+| UBF | United Bitcoin Fund | $87.22M |
 | DOF | Digital Oil Fund | $15.64M |
-| CLAUDIA | CLAUDIA | $12.99M |
-| mihao | mihao | $2.62M |
-| Pois | Pois | $2.16M |
-| LAURA | LAURA | $1.96M |
-| PumpFrog | PumpFrog | $1.67M |
-| QI | QI | $678.0k |
-| Suzy | Suzy | $416.7k |
-| Blip | Blip | $351.2k |
-| Poppy | Poppy | $233.7k |
-| SANTAHAT | Santa Hat | $172.5k |
+| CLAUDIA | CLAUDIA | $11.95M |
+| mihao | mihao | $2.65M |
+| Pois | Pois | $2.19M |
+| PumpFrog | PumpFrog | $1.68M |
+| LAURA | LAURA | $1.39M |
+| QI | QI | $691.7k |
+| Suzy | Suzy | $419.5k |
+| Blip | Blip | $370.5k |
+| SANTAHAT | Santa Hat | $267.4k |
+| Poppy | Poppy | $236.5k |
+| BITCOINER | BITCOINER | $180.2k |
