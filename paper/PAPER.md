@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 03:40 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 04:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 65.15** (1.004 SOL) | 92 | 30/92 = 33% | 2 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 59.83** (0.922 SOL) | 99 | 32/99 = 32% | 3 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,8 +14,16 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 03:19 | [KOLFILES](https://trade.padre.gg/trade/solana/8AQaCre5qSeCoAwdGBmwLUrpAeEKS3FinrqBRv5Lpump) | LIVE +15s | failed: 9 wallets bought in the launch block (bundle) | $16.6k | – | open |
-| 02:57 | [LILBOO](https://trade.padre.gg/trade/solana/UTBLWADtnewbbhsnQN22biQ5WHFK7mzXWPTspPgpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $23.8k | – | open |
+| 04:08 | [JENSEN](https://trade.padre.gg/trade/solana/5QZXqGxV5F8MHpvRF6Yy8256qf7chLYJtsQBHPovpump) | LIVE +15s | failed: dev holds 11.2%; a holder has 9.7%; top 10 hold 49 | $23.5k | – | open |
+| 04:05 | [SQL](https://trade.padre.gg/trade/solana/793z6SPbHNzWvaKCgQH7ZGJ1JcieEMrv4Bee5tRtcGHe) | LIVE +15s | failed: already dumped 63% from its high in the last 15 mi | $4.3k | – | open |
+| 03:54 | [d/acc](https://trade.padre.gg/trade/solana/Evi89YtwYCmzvxiWFiyc6nKd1ACB3s5Dy3rgadJWqz5G) | LIVE +15s | failed: fell 22% while being checked | $2.3k | – | open |
+| 03:46 | [PAWSE](https://trade.padre.gg/trade/solana/6FYgwpYi7zJfft9M4R4xDZXJxB3zZxg7Leio8Z4Cpump) | LIVE +15s | failed: 5 wallets bought in the launch block (bundle) | $19.0k | 04:06:27 stop (live) @ $8.6k | -57% (-0.0286 SOL) |
+| 03:44 | [PAWS](https://trade.padre.gg/trade/solana/C7VcXdVyyqMfXfiK6TpCkHLriKQ5jGRX2cXWCxpPpump) | LIVE +15s | failed: 6 top wallets first used in the same 10 min (walle | $6.8k | 04:05:27 target +100% (live) @ $13.6k | +91% (+0.0460 SOL) |
+| 04:02 | [Apu](https://trade.padre.gg/trade/solana/AN7XN4haTWVyaNTqquqvUPFvjVfnRCCjuHnB9odtpump) | LIVE +15s | failed: 14 wallets bought in the launch block (bundle); a  | $12.2k | 04:04:22 stop (live) @ $5.9k | -54% (-0.0257 SOL) |
+| 03:19 | [KOLFILES](https://trade.padre.gg/trade/solana/8AQaCre5qSeCoAwdGBmwLUrpAeEKS3FinrqBRv5Lpump) | LIVE +15s | failed: 9 wallets bought in the launch block (bundle) | $16.6k | 04:03:48 stop (live) @ $8.1k | -54% (-0.0263 SOL) |
+| 03:52 | [SQLCARDS](https://trade.padre.gg/trade/solana/Hy35NXN8d9ECzkrKYFZKZTzW1919CwqvkZGvXdYjpump) | LIVE +15s | failed: 17 wallets bought in the launch block (bundle) | $6.4k | 03:59:46 stop (live) @ $3.1k | -54% (-0.0270 SOL) |
+| 03:47 | [HPD](https://trade.padre.gg/trade/solana/8w3EpRzBoo7FSrQNThwecmMGAy4XnPc4wMJkcqTpump) | LIVE +15s | failed: a holder has 9.5% | $5.2k | 03:57:35 stop (live) @ $2.5k | -54% (-0.0270 SOL) |
+| 02:57 | [LILBOO](https://trade.padre.gg/trade/solana/UTBLWADtnewbbhsnQN22biQ5WHFK7mzXWPTspPgpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $23.8k | 03:51:55 time stop 55 min (live) @ $28.0k | +15% (+0.0072 SOL) |
 | 03:34 | [cat](https://trade.padre.gg/trade/solana/HfN6yAGWWoQ31WHFhKhDDbT7vRXX8sPBtpNUaLMxpump) | LIVE +15s | failed: 9 wallets bought in the launch block (bundle); fir | $6.3k | 03:35:24 stop (live) @ $3.0k | -54% (-0.0265 SOL) |
 | 03:31 | [TERELAC](https://trade.padre.gg/trade/solana/3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump) | LIVE +15s | failed: 6 top wallets first used in the same 10 min (walle | $12.0k | 03:34:47 target +100% (live) @ $24.0k | +91% (+0.0452 SOL) |
 | 02:34 | [GATES](https://trade.padre.gg/trade/solana/HZvJ2xA56qj87ER27ZM77fUncsmbevHULC1844Lvpump) | LIVE +15s | failed: 6 insider-network wallets | $13.3k | 03:29:05 time stop 55 min (live) @ $10.2k | -27% (-0.0126 SOL) |
@@ -132,23 +140,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- JENSEN (final stretch, deep checks failed) – not checked yet
-- BITCOINER (migrated, deep checks failed) – not checked yet
-- PumpFrog (migrated, deep checks failed) – not checked yet
-- Satoshi (final stretch, deep checks failed) – not checked yet
-- Believe (final stretch, deep checks failed) – not checked yet
-- Galore (final stretch, deep checks ok) – not checked yet
-- abc (final stretch, deep checks failed) – not checked yet
-- TIT (final stretch, deep checks failed) – not checked yet
-- Skip (final stretch, deep checks failed) – not checked yet
-- BOB (final stretch, deep checks ok) – not checked yet
-- Jesus (migrated, deep checks failed) – not checked yet
-- NSTR (final stretch, deep checks failed) – not checked yet
-- Davinci (final stretch, deep checks failed) – not checked yet
-- GATES (final stretch, deep checks failed) – not checked yet
-- PLUMBER (final stretch, deep checks failed) – not checked yet
-- RUNES (final stretch, deep checks failed) – not checked yet
-- JENSEN (final stretch, deep checks failed) – not checked yet
 - NOAF (migrated, deep checks failed) – not checked yet
 - MAOMAO (final stretch, deep checks failed) – not checked yet
 - ALPACAS (final stretch, deep checks failed) – not checked yet
@@ -195,3 +186,25 @@ Lessons: none yet
 - BAROZ (migrated, deep checks failed) – not checked yet
 - USOV (migrated, deep checks failed) – not checked yet
 - dog (final stretch, deep checks failed) – not checked yet
+- FISHBILL (final stretch, deep checks failed) – not checked yet
+- PAWS (final stretch, deep checks failed) – not checked yet
+- PAWSE (final stretch, deep checks failed) – not checked yet
+- HPD (final stretch, deep checks failed) – not checked yet
+- UBF (migrated, deep checks failed) – not checked yet
+- e/dec (final stretch, deep checks failed) – not checked yet
+- TABLECAT (final stretch, deep checks failed) – not checked yet
+- SQLCARDS (final stretch, deep checks failed) – not checked yet
+- 170HX (final stretch, deep checks ok) – not checked yet
+- QI (final stretch, deep checks failed) – not checked yet
+- d/acc (final stretch, deep checks failed) – not checked yet
+- NOAF (migrated, deep checks failed) – not checked yet
+- DECEL (final stretch, deep checks failed) – not checked yet
+- goku coin (final stretch, deep checks failed) – not checked yet
+- Jesus (migrated, deep checks failed) – not checked yet
+- qSOL (final stretch, deep checks failed) – not checked yet
+- Apu (final stretch, deep checks failed) – not checked yet
+- SQL (final stretch, deep checks failed) – not checked yet
+- UBF (migrated, deep checks failed) – not checked yet
+- JENSEN (migrated, deep checks failed) – not checked yet
+- BI (migrated, deep checks failed) – not checked yet
+- GATES (final stretch, deep checks failed) – not checked yet
