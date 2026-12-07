@@ -1,12 +1,14 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-07 07:03 UTC · from 24 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-07 07:31 UTC · from 22 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
+| **fund** | DOF, UBF |
+| **bitcoin** | BITCOINER, UBF |
 | **usov** | USOV |
-| **fund** | DOF |
 | **digital** | DOF |
+| **united** | UBF |
 | **claudia** | CLAUDIA |
 | **mihao** | mihao |
 
@@ -14,18 +16,18 @@ Updated 2026-12-07 07:03 UTC · from 24 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| USOV | USOV | $89.51M |
 | USOV | USOV | $86.36M |
-| CLAUDIA | CLAUDIA | $10.25M |
+| UBF | United Bitcoin Fund | $24.27M |
+| CLAUDIA | CLAUDIA | $10.01M |
 | DOF | Digital Oil Fund | $5.85M |
-| mihao | mihao | $2.74M |
-| QI | QI | $771.9k |
-| SATINU | Satoshi Inu | $537.1k |
-| Blip | Blip | $391.9k |
-| QBTC | QBTC | $146.5k |
-| Jesus | Jesus | $123.0k |
-| JIMMY | JIMMY | $118.9k |
+| mihao | mihao | $2.73M |
+| QI | QI | $825.5k |
+| Blip | Blip | $365.5k |
+| BITCOINER | BITCOINER | $224.8k |
+| QBTC | QBTC | $154.6k |
+| JIMMY | JIMMY | $130.0k |
+| Jesus | Jesus | $121.9k |
 | AMC | A Meme Coin | $98.1k |
-| FISHBILL | Fishy Bill | $71.7k |
-| HKR | HKR | $67.1k |
-| hoss | hoss | $54.3k |
+| HKR | HKR | $77.7k |
+| Zhdun | Zhdun | $48.8k |
+| TEST | TEST | $47.5k |

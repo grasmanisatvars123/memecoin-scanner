@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 07:03 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 07:32 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 45.43** (0.700 SOL) | 123 | 38/123 = 31% | 3 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 44.90** (0.692 SOL) | 126 | 39/126 = 31% | 4 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,9 +14,13 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 06:54 | [GTAVI](https://trade.padre.gg/trade/solana/CMVXfocH2GD6q32ncJU9EnjK37Z78Qgb1VDPD5cTpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $21.6k | – | open |
+| 07:30 | [Blip](https://trade.padre.gg/trade/solana/Bk7sKaAJVHRozayJLX6YxXkmdNHezUoTCH4kTgA7pump) | LIVE +15s | failed: a holder has 21.1%; top 10 hold 46% | $24.3k | – | open |
+| 07:22 | [QTC](https://trade.padre.gg/trade/solana/6AZwAM4uDRDsZ1PLUtQ43gzkv18bxACEVYznriWkpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 15.3%; top 10 hold 4 | $18.5k | – | open |
+| 07:16 | [FIGHT](https://trade.padre.gg/trade/solana/9gaLcoMGbGL623mEVvpdqMkRDgKsbGWGxnT8WSWLpump) | LIVE +15s | failed: a holder has 12.4%; top 10 hold 46% | $26.3k | – | open |
 | 06:43 | [WADDLE](https://trade.padre.gg/trade/solana/UkJJJJAd86ANhdMWrkbAdERnt5Byngyu1cP2k8Ppump) | LIVE +15s | failed: 4 top wallets first used in the same 10 min (walle | $18.1k | – | open |
-| 06:14 | [EVILSMILE](https://trade.padre.gg/trade/solana/4FrvxZBV4auym6s67uZxE22nNavAEGfit7BMxdj7pump) | LIVE +15s | failed: 9 wallets bought in the launch block (bundle) | $4.4k | – | open |
+| 07:09 | [CLAUDIA](https://trade.padre.gg/trade/solana/CaRvLr265ZmNWgV2A4wWwfYgicwx1adRRgLykAfZjxMY) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $24.2k | 07:30:37 target +100% (live) @ $48.5k | +95% (+0.0333 SOL) |
+| 06:54 | [GTAVI](https://trade.padre.gg/trade/solana/CMVXfocH2GD6q32ncJU9EnjK37Z78Qgb1VDPD5cTpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $21.6k | 07:13:20 gap through stop (live) @ $1.7k | -93% (-0.0319 SOL) |
+| 06:14 | [EVILSMILE](https://trade.padre.gg/trade/solana/4FrvxZBV4auym6s67uZxE22nNavAEGfit7BMxdj7pump) | LIVE +15s | failed: 9 wallets bought in the launch block (bundle) | $4.4k | 07:09:36 time stop 55 min (live) @ $3.5k | -24% (-0.0095 SOL) |
 | 06:47 | [AMC](https://trade.padre.gg/trade/solana/8mu1DS365i2aqz9K1CaJVWXyp981VoPvTVqTCzbpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 18.3%; top 10 hold 5 | $16.4k | 06:58 target +100% @ $32.7k | +91% (+0.0314 SOL) |
 | 06:47 | [NEOST](https://trade.padre.gg/trade/solana/5Rbk1tmdWmK8wkf6VcdPLjJkLy8TAASTiYeiMFmipump) | LIVE +15s | failed: bundle/first-buyer wallets still hold 9% (Terminal | $5.4k | 06:55:53 stop (live) @ $2.6k | -54% (-0.0185 SOL) |
 | 06:42 | [JENSEN](https://trade.padre.gg/trade/solana/HUvN69yhjkhd6zfqaBXrhWmJLoVFAnkqktyt6yJhpump) | LIVE +15s | failed: a holder has 10.1%; top 10 hold 52% | $132.4k | 06:43:43 gap through stop (live) @ $26.8k | -81% (-0.0289 SOL) |
@@ -164,20 +168,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Suzy (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- 1DAY (final stretch, deep checks failed) – not checked yet
-- RECURIX (final stretch, deep checks failed) – not checked yet
-- PUMP (final stretch, deep checks failed) – not checked yet
-- Zhdun (final stretch, deep checks failed) – not checked yet
-- Next (final stretch, deep checks failed) – not checked yet
-- DEER (final stretch, deep checks failed) – not checked yet
-- CLAV (final stretch, deep checks failed) – not checked yet
-- PARI (final stretch, deep checks failed) – not checked yet
-- Archer (final stretch, deep checks failed) – not checked yet
-- Chudcat (migrated, deep checks failed) – not checked yet
-- Next (final stretch, deep checks failed) – not checked yet
-- Tato (final stretch, deep checks ok) – not checked yet
 - Next (final stretch, deep checks failed) – not checked yet
 - Tata (final stretch, deep checks failed) – not checked yet
 - DOF (migrated, deep checks failed) – not checked yet
@@ -212,3 +202,17 @@ Lessons: none yet
 - Yabyoo (migrated, deep checks failed) – not checked yet
 - PumpCard (final stretch, deep checks failed) – not checked yet
 - UPMAS (final stretch, deep checks failed) – not checked yet
+- SEE  (final stretch, deep checks failed) – not checked yet
+- CLAUDIA (migrated, deep checks failed) – not checked yet
+- KOTA (final stretch, deep checks failed) – not checked yet
+- PC (final stretch, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- QUEEN (final stretch, deep checks failed) – not checked yet
+- QUARTZ (final stretch, deep checks failed) – not checked yet
+- Popo (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- KANLEOD (final stretch, deep checks failed) – not checked yet
+- KANLEOD (final stretch, deep checks failed) – not checked yet
+- UEI (final stretch, deep checks failed) – not checked yet
+- GOON (final stretch, deep checks failed) – not checked yet
+- Blip (migrated, deep checks failed) – not checked yet
