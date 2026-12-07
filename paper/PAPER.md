@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 00:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 00:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 91.85** (1.415 SOL) | 64 | 24/64 = 38% | 2 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 84.89** (1.308 SOL) | 69 | 25/69 = 36% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,8 +14,13 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 00:13 | [.ass](https://trade.padre.gg/trade/solana/F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump) | LIVE +15s | failed: 9 insider-network wallets | $24.2k | – | open |
+| 00:42 | [LIFT](https://trade.padre.gg/trade/solana/64tHAhLRANfe2YPiq4nRcsgpdP5zG9M7oigxhQ3Hpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $71.8k | – | open |
 | 00:05 | [Tempura](https://trade.padre.gg/trade/solana/2ZV7hTgPb2TURWWqkqtmP1aUNrcgK8x3bCXSdU1jpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $23.2k | – | open |
+| 00:44 | [Clavmas](https://trade.padre.gg/trade/solana/HRkM5uKdaAWgmS4cvWb5hficY5Pi7sSMzgiasf4Cpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; dev hold | $10.2k | 00:45:28 gap through stop (live) @ $1.9k | -82% (-0.0576 SOL) |
+| 00:38 | [quant ](https://trade.padre.gg/trade/solana/A1yQmTwNfJ8mPuxiSY31KKor1gD46iUEgdRtXSxbpump) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle); a h | $12.9k | 00:45:14 stop (live) @ $6.2k | -54% (-0.0377 SOL) |
+| 00:27 | [Clavicular](https://trade.padre.gg/trade/solana/DF5jRgFuGt7mXWbJjZMqJFsCfcgRRBSYcRoKaZSCpump) | LIVE +15s | failed: a holder has 10.0% | $7.0k | 00:29:15 stop (live) @ $3.4k | -54% (-0.0398 SOL) |
+| 00:23 | [ENU](https://trade.padre.gg/trade/solana/6qTsWYkqYzSrGWMbErpqUazrPv6GqL2i38nfih98pump) | LIVE +15s | failed: first buyers took 24% of supply (snipe/bundle) | $8.3k | 00:28:53 stop (live) @ $4.0k | -54% (-0.0398 SOL) |
+| 00:13 | [.ass](https://trade.padre.gg/trade/solana/F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump) | LIVE +15s | failed: 9 insider-network wallets | $24.2k | 00:20:02 target +100% (live) @ $48.4k | +95% (+0.0676 SOL) |
 | 23:36 | [Suki](https://trade.padre.gg/trade/solana/3dNUmxtnkBe9NfUy8Nky1zVGL7vpAVZvdVWrSdVApump) | LIVE +15s | failed: dev holds 10.6%; a holder has 21.2%; top 10 hold 3 | $22.7k | 23:47:16 gap through stop (live) @ $0.7k | -97% (-0.0746 SOL) |
 | 23:37 | [QAURA](https://trade.padre.gg/trade/solana/9UZVhssVEckj7BHx7H7AW1W3godJgW8eU3Kd4Ygnpump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $232.8k | 23:39:51 stop (live) @ $112.5k | -53% (-0.0405 SOL) |
 | 23:19 | [MSX](https://trade.padre.gg/trade/solana/MSXTrUa1BRrs38HnF9dFkbRmKxFDZ4T7E2iYcLUtqeS) | LIVE +15s | failed: dev holds 5.0%; a holder has 4.5% | $6.2k | 23:19:34 target +100% (live) @ $12.5k | +95% (+0.0698 SOL) |
@@ -104,25 +109,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Washington (migrated, deep checks failed) – not checked yet
-- SI (migrated, deep checks failed) – not checked yet
-- INSANE (final stretch, deep checks failed) – not checked yet
-- peptide (final stretch, deep checks failed) – not checked yet
-- 1 (final stretch, deep checks failed) – not checked yet
-- GoldCoin (final stretch, deep checks failed) – not checked yet
-- IRL (final stretch, deep checks ok) – not checked yet
-- IRL (final stretch, deep checks failed) – not checked yet
-- $CRIP (final stretch, deep checks failed) – not checked yet
-- COCK (migrated, deep checks failed) – not checked yet
-- FAITH (final stretch, deep checks failed) – not checked yet
-- WRAPPED (final stretch, deep checks failed) – not checked yet
-- QTC (migrated, deep checks failed) – not checked yet
-- quant (final stretch, deep checks failed) – not checked yet
-- fomo (migrated, deep checks failed) – not checked yet
-- SATS (final stretch, deep checks ok) – not checked yet
-- USOV (migrated, deep checks failed) – not checked yet
-- IRL (migrated, deep checks failed) – not checked yet
-- Mike (final stretch, deep checks ok) – not checked yet
 - Method (final stretch, deep checks failed) – not checked yet
 - MSX (migrated, deep checks failed) – not checked yet
 - Iro (final stretch, deep checks failed) – not checked yet
@@ -168,3 +154,25 @@ Lessons: none yet
 - CREEPER (final stretch, deep checks failed) – not checked yet
 - Fort Hood (final stretch, deep checks failed) – not checked yet
 - SCHROD (migrated, deep checks failed) – not checked yet
+- VIND (migrated, deep checks failed) – not checked yet
+- Simpsons (final stretch, deep checks failed) – not checked yet
+- ADC (final stretch, deep checks ok) – not checked yet
+- ENU (final stretch, deep checks failed) – not checked yet
+- Ansem (final stretch, deep checks failed) – not checked yet
+- .ass (final stretch, deep checks failed) – not checked yet
+- Clavicular (final stretch, deep checks failed) – not checked yet
+- Clavicular (final stretch, deep checks failed) – not checked yet
+- DUMBO (migrated, deep checks failed) – not checked yet
+- BTC (migrated, deep checks failed) – not checked yet
+- STOCKING (final stretch, deep checks failed) – not checked yet
+- Axolotl (final stretch, deep checks failed) – not checked yet
+- Suki (migrated, deep checks failed) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
+- ELON (final stretch, deep checks failed) – not checked yet
+- quant  (final stretch, deep checks failed) – not checked yet
+- Cuban (final stretch, deep checks failed) – not checked yet
+- USD (final stretch, deep checks failed) – not checked yet
+- USD (final stretch, deep checks failed) – not checked yet
+- LIFT (migrated, deep checks failed) – not checked yet
+- Clavmas (final stretch, deep checks failed) – not checked yet
+- GTAVI (migrated, deep checks failed) – not checked yet

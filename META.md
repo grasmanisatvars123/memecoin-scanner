@@ -1,10 +1,15 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-07 00:17 UTC · from 26 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-07 00:46 UTC · from 24 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **usov** | USOV |
+| **asset** | USAR |
+| **united** | USAR |
+| **states** | USAR |
+| **reserve** | USAR |
+| **usar** | USAR |
 | **mihao** | mihao |
 | **claudia** | CLAUDIA |
 
@@ -12,18 +17,18 @@ Updated 2026-12-07 00:17 UTC · from 26 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| USOV | USOV | $89.80M |
-| CLAUDIA | CLAUDIA | $9.38M |
-| mihao | mihao | $2.70M |
-| QI | QI | $1.01M |
-| qrBTC | qrBTC | $623.8k |
-| Blip | Blip | $455.2k |
-| WBTC | Worthless Bitcoin | $444.3k |
-| Jesus | Jesus | $184.8k |
-| GTAVI | Official Grand Theft Auto VI | $133.4k |
-| JIMMY | JIMMY | $133.1k |
-| Cockroach | Multi Cycle Cockroach | $122.0k |
-| TEST | TEST | $118.6k |
-| QAURA | Quantum Laura | $84.6k |
-| P=NIS | P=NIS | $83.2k |
-| HKR | HKR | $83.0k |
+| USOV | USOV | $90.72M |
+| USAR | United States Asset Reserve | $32.79M |
+| CLAUDIA | CLAUDIA | $9.56M |
+| mihao | mihao | $2.77M |
+| QI | QI | $1.11M |
+| Blip | Blip | $405.8k |
+| qrBTC | qrBTC | $379.7k |
+| Jesus | Jesus | $193.3k |
+| SCHROD | Schrodinger | $183.3k |
+| JIMMY | JIMMY | $124.4k |
+| TEST | TEST | $96.6k |
+| IRL | In Real Life | $88.2k |
+| P=NIS | P=NIS | $81.4k |
+| TREND | Trending | $75.2k |
+| HKR | HKR | $59.2k |
