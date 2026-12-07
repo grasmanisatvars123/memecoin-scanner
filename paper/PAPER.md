@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 09:55 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 10:23 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 37.61** (0.580 SOL) | 141 | 44/141 = 31% | 2 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 34.61** (0.533 SOL) | 145 | 44/145 = 30% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,8 +14,10 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 09:25 | [GTA 7 VII](https://trade.padre.gg/trade/solana/6aVcx69CQw2saSDDmAAhQ7BDyZDoW1LzmTGAvPqgWzeQ) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $20.6k | – | open |
-| 09:23 | [QUACKNAP](https://trade.padre.gg/trade/solana/2o497m5qaYXkpXU1fPP7G4nHa3Fpw2AwefRi8eFQpump) | LIVE +15s | failed: already dumped 56% from its high in the last 15 mi | $2.3k | – | open |
+| 09:23 | [QUACKNAP](https://trade.padre.gg/trade/solana/2o497m5qaYXkpXU1fPP7G4nHa3Fpw2AwefRi8eFQpump) | LIVE +15s | failed: already dumped 56% from its high in the last 15 mi | $2.3k | 10:23 time stop 55 min (no trades since) @ $1.8k | -24% (-0.0071 SOL) |
+| 09:25 | [GTA 7 VII](https://trade.padre.gg/trade/solana/6aVcx69CQw2saSDDmAAhQ7BDyZDoW1LzmTGAvPqgWzeQ) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $20.6k | 10:22:14 time stop 55 min (live) @ $15.6k | -28% (-0.0081 SOL) |
+| 10:13 | [MRV](https://trade.padre.gg/trade/solana/4Yhv34FoavcLc9xf37YBX1oGCkCm9et3KwruCMezpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $67.7k | 10:20:47 gap through stop (live) @ $29.6k | -58% (-0.0163 SOL) |
+| 10:01 | [Sheep](https://trade.padre.gg/trade/solana/5PtLVFvFK77FXkScwMaWY3fp2c5U1kq9jnnn8Xyvpump) | LIVE +15s | failed: 9 wallets bought in the launch block (bundle); fir | $4.5k | 10:09:11 stop (live) @ $2.2k | -54% (-0.0157 SOL) |
 | 09:41 | [Anthropic](https://trade.padre.gg/trade/solana/DCKwoHpSn3yqndDngg7nmK3AdTsn1Umwaz4nCLcVJTKp) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $24.9k | 09:54:09 gap through stop (live) @ $0.5k | -98% (-0.0301 SOL) |
 | 08:36 | [PC](https://trade.padre.gg/trade/solana/FVEQgvkva5NXQ7fpZQTB2jYeoKaGHir4sDkf11Popump) | LIVE +15s | failed: dev holds 10.2%; a holder has 5.2%; top 10 hold 35 | $6.0k | 09:31:04 target +100% (live) @ $11.9k | +91% (+0.0288 SOL) |
 | 08:54 | [DOOM](https://trade.padre.gg/trade/solana/GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; a  | $22.6k | 09:01:58 target +100% (live) @ $45.3k | +95% (+0.0284 SOL) |
@@ -181,27 +183,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Popdog (final stretch, deep checks failed) – not checked yet
-- Yabyoo (migrated, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- Jewdolph (final stretch, deep checks failed) – not checked yet
-- MRV (final stretch, deep checks failed) – not checked yet
-- Pumpmas (final stretch, deep checks failed) – not checked yet
-- Warren (final stretch, deep checks failed) – not checked yet
-- PC (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- Jesus (final stretch, deep checks failed) – not checked yet
-- Popdog (migrated, deep checks failed) – not checked yet
-- DOOM (migrated, deep checks failed) – not checked yet
-- MrBeast (migrated, deep checks failed) – not checked yet
-- Jesus (migrated, deep checks failed) – not checked yet
-- DC (final stretch, deep checks failed) – not checked yet
-- POPDOGE (final stretch, deep checks failed) – not checked yet
-- MINER (final stretch, deep checks failed) – not checked yet
-- Silbón (final stretch, deep checks failed) – not checked yet
-- PAWORDER (final stretch, deep checks failed) – not checked yet
-- DOOM (migrated, deep checks failed) – not checked yet
-- EI (final stretch, deep checks failed) – not checked yet
 - F2K (final stretch, deep checks failed) – not checked yet
 - FOMO (migrated, deep checks failed) – not checked yet
 - POPDOG (final stretch, deep checks failed) – not checked yet
@@ -233,3 +214,17 @@ Lessons: none yet
 - 1 (final stretch, deep checks failed) – not checked yet
 - Solana (final stretch, deep checks ok) – not checked yet
 - ACR (migrated, deep checks failed) – not checked yet
+- Sheep (final stretch, deep checks failed) – not checked yet
+- Popdog (migrated, deep checks failed) – not checked yet
+- $SLOP (final stretch, deep checks failed) – not checked yet
+- LILPUMP (final stretch, deep checks failed) – not checked yet
+- STC (final stretch, deep checks failed) – not checked yet
+- STC (final stretch, deep checks failed) – not checked yet
+- PC (final stretch, deep checks failed) – not checked yet
+- MRV (migrated, deep checks failed) – not checked yet
+- ZEC (final stretch, deep checks failed) – not checked yet
+- MambaFX (final stretch, deep checks failed) – not checked yet
+- NSTR (final stretch, deep checks failed) – not checked yet
+- QS (final stretch, deep checks failed) – not checked yet
+- QS (final stretch, deep checks failed) – not checked yet
+- Jesus (migrated, deep checks failed) – not checked yet
