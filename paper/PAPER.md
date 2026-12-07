@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 19:30 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 20:02 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 16.27** (0.251 SOL) | 189 | 52/189 = 28% | 1 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 15.86** (0.244 SOL) | 191 | 53/191 = 28% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 18:54 | [Blessed](https://trade.padre.gg/trade/solana/342vxsFoAY7ELZhJnp6E4WAP2QLwmnvAd4KigESYMe4U) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle) | $5.1k | – | open |
+| 19:54 | [Pikku](https://trade.padre.gg/trade/solana/4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump) | LIVE +15s | failed: a holder has 7.1%; top 10 hold 53% | $30.4k | – | open |
+| 18:54 | [Blessed](https://trade.padre.gg/trade/solana/342vxsFoAY7ELZhJnp6E4WAP2QLwmnvAd4KigESYMe4U) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle) | $5.1k | 19:49:30 time stop 55 min (live) @ $5.5k | +3% (+0.0004 SOL) |
+| 19:42 | [SOL](https://trade.padre.gg/trade/solana/EGUQGc5Vua2aGSC56ecg1TBbMXqtv25jay1x5ib3661x) | LIVE +15s | failed: 7 wallets bought in the launch block (bundle); tic | $10.0k | 19:46:47 stop (live) @ $4.8k | -55% (-0.0069 SOL) |
 | 19:18 | [QTC](https://trade.padre.gg/trade/solana/AWN19mNMLiGwFMqDJnkMZmMLWGy9nmmfxDJqwi8QiaXH) | LIVE +15s | failed: RugCheck danger: Single holder ownership; dev hold | $23.1k | 19:25:54 gap through stop (live) @ $0.2k | -100% (-0.0133 SOL) |
 | 18:58 | [Quantism](https://trade.padre.gg/trade/solana/Hmz9tt1Qu2QrHFvo1bo5boqKDw8bH9ANwD26iLMEhJi7) | LIVE +15s | failed: a holder has 4.4%; dev wallet has 1000+ transactio | $11.1k | 19:02 target +100% @ $22.2k | +90% (+0.0114 SOL) |
 | 17:52 | [CATOSHI](https://trade.padre.gg/trade/solana/C5wGDyBFLfjUxjRwA316VQTjYHWoPW49uNtUDNDupump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $17.4k | 18:47:40 time stop 55 min (live) @ $17.9k | -1% (-0.0001 SOL) |
@@ -228,23 +230,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Nestlé (final stretch, deep checks failed) – not checked yet
-- SCAT (migrated, deep checks failed) – not checked yet
-- Pikku (migrated, deep checks failed) – not checked yet
-- CORGI (final stretch, deep checks failed) – not checked yet
-- SpYderP (migrated, deep checks failed) – not checked yet
-- POPDOG (final stretch, deep checks failed) – not checked yet
-- Poppy (migrated (trending), deep checks failed) – not checked yet
-- HAKUMI (final stretch, deep checks failed) – not checked yet
-- QSOL (migrated, deep checks failed) – not checked yet
-- HODLOOOR (final stretch, deep checks failed) – not checked yet
-- PQC (migrated, deep checks failed) – not checked yet
-- LMAO (migrated, deep checks failed) – not checked yet
-- SPOT (final stretch, deep checks failed) – not checked yet
-- MELTA (migrated, deep checks failed) – not checked yet
-- SPOT (final stretch, deep checks failed) – not checked yet
-- XENIA (final stretch, deep checks failed) – not checked yet
-- PLS (final stretch, deep checks failed) – not checked yet
 - Claus (migrated, deep checks failed) – not checked yet
 - MrBeast (final stretch, deep checks failed) – not checked yet
 - SOLCAT (migrated, deep checks failed) – not checked yet
@@ -278,3 +263,15 @@ Lessons: none yet
 - PLabs (final stretch, deep checks failed) – not checked yet
 - RIZZMAS3 (final stretch, deep checks failed) – not checked yet
 - HOLOGRAM (final stretch, deep checks failed) – not checked yet
+- Mike (final stretch, deep checks failed) – not checked yet
+- WORTH (migrated, deep checks failed) – not checked yet
+- SOL (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- Pikku (migrated, deep checks failed) – not checked yet
+- ENGRAM (final stretch, deep checks failed) – not checked yet
+- ANDY (final stretch, deep checks failed) – not checked yet
+- BRIAN (final stretch, deep checks failed) – not checked yet
+- Pikku (migrated, deep checks failed) – not checked yet
+- Listed (final stretch, deep checks failed) – not checked yet
+- SMOL (final stretch, deep checks failed) – not checked yet
+- Beep (final stretch, deep checks failed) – not checked yet
