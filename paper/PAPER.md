@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 21:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 21:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -235,18 +235,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Mike (final stretch, deep checks failed) – not checked yet
-- WORTH (migrated, deep checks failed) – not checked yet
-- SOL (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- Pikku (migrated, deep checks failed) – not checked yet
-- ENGRAM (final stretch, deep checks failed) – not checked yet
-- ANDY (final stretch, deep checks failed) – not checked yet
-- BRIAN (final stretch, deep checks failed) – not checked yet
-- Pikku (migrated, deep checks failed) – not checked yet
-- Listed (final stretch, deep checks failed) – not checked yet
-- SMOL (final stretch, deep checks failed) – not checked yet
-- Beep (final stretch, deep checks failed) – not checked yet
 - ECHR (migrated, deep checks failed) – not checked yet
 - QTC (final stretch, deep checks failed) – not checked yet
 - frug (final stretch, deep checks failed) – not checked yet
@@ -280,3 +268,14 @@ Lessons: none yet
 - FKG (final stretch, deep checks failed) – not checked yet
 - MIAOMIAO (final stretch, deep checks failed) – not checked yet
 - QCAT (migrated, deep checks failed) – not checked yet
+- NETCOIN (final stretch, deep checks ok) – not checked yet
+- CALLOUT (final stretch, deep checks failed) – not checked yet
+- STEVE (final stretch, deep checks failed) – not checked yet
+- solANON (migrated, deep checks failed) – not checked yet
+- GOOD (final stretch, deep checks failed) – not checked yet
+- Vagueposting (final stretch, deep checks failed) – not checked yet
+- XMAS (final stretch, deep checks failed) – not checked yet
+- USDC2 (final stretch, deep checks failed) – not checked yet
+- HENRY (final stretch, deep checks failed) – not checked yet
+- T37 (final stretch, deep checks failed) – not checked yet
+- SILK (final stretch, deep checks failed) – not checked yet
