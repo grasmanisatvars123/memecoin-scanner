@@ -1,21 +1,20 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-07 04:38 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-07 05:08 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **fund** | NOAF, UBF |
 | **united** | UBF, USOV |
+| **fund** | NOAF, UBF |
 | **bitcoin** | BI, UBF |
-| **pumpfrog** | PumpFrog |
-| **noaf** | NOAF |
-| **national** | NOAF |
-| **asset** | NOAF |
 | **gotf** | GOTF |
-| **states** | USOV |
 | **ventures** | USOV |
 | **usov** | USOV |
+| **states** | USOV |
 | **usff** | USFF |
+| **national** | NOAF |
+| **asset** | NOAF |
+| **noaf** | NOAF |
 | **claudia** | CLAUDIA |
 | **mihao** | mihao |
 
@@ -23,18 +22,18 @@ Updated 2026-12-07 04:38 UTC · from 31 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| NOAF | National Oil Asset Fund | $382.38M |
-| UBF | UBF | $277.56M |
-| NOAF | National Oil Asset Fund | $218.60M |
+| NOAF | National Oil Asset Fund | $381.49M |
+| UBF | UBF | $280.62M |
 | UBF | United Bitcoin Fund | $175.69M |
-| UBF | UBF | $112.28M |
-| GOTF | GOTF | $32.91M |
-| USFF | USFF | $30.55M |
-| USOV | United States Oil Ventures | $25.60M |
-| CLAUDIA | CLAUDIA | $10.03M |
-| mihao | mihao | $3.00M |
-| PumpFrog | PumpFrog | $1.36M |
-| QI | QI | $780.4k |
-| BI | Bitcoin Inu | $293.6k |
-| qrBTC | qrBTC | $230.0k |
-| Blip | Blip | $226.5k |
+| A C R  | ACR | $100.84M |
+| USOV | United States Oil Ventures | $87.45M |
+| GOTF | GOTF | $32.86M |
+| USFF | USFF | $30.69M |
+| USOV | United States Oil Ventures | $25.85M |
+| CLAUDIA | CLAUDIA | $10.44M |
+| mihao | mihao | $2.94M |
+| QI | QI | $792.2k |
+| BI | Bitcoin Inu | $372.9k |
+| MEME | A Meme Coin | $265.1k |
+| Blip | Blip | $261.5k |
+| FISHBILL | Fishy Bill | $234.7k |
