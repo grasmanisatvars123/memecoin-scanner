@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 13:44 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 14:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 24.29** (0.374 SOL) | 163 | 47/163 = 29% | 1 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 24.25** (0.374 SOL) | 163 | 47/163 = 29% | 3 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 14:12 | [BASALT](https://trade.padre.gg/trade/solana/4iwV7J1nqbG77jPUH5sm6Y8J86JYD3aeK1f9vbFepump) | LIVE +15s | failed: a holder has 4.4%; dev wallet has 1000+ transactio | $5.7k | – | open |
+| 14:03 | [MICHAEL](https://trade.padre.gg/trade/solana/9vudqU2GiQ9He2rXaugNtPfhSAEfWsa1mbVPULUXKuhG) | LIVE +15s | failed: already dumped 56% from its high in the last 15 mi | $3.9k | – | open |
 | 13:35 | [QPERPS](https://trade.padre.gg/trade/solana/E6DSg5Xr7pL3jYPs5TDQtK65Sz1trHrezzxJYyKRpump) | LIVE +15s | failed: a holder has 4.3%; top 10 hold 32%; only 64 holder | $6.2k | – | open |
 | 12:43 | [FIGHT](https://trade.padre.gg/trade/solana/9a5BQHjAVtu6WvLmQbnHs9Pku12Dp5c9gx9ciWutpump) | LIVE +15s | failed: dev holds 10.5%; a holder has 5.2%; top 10 hold 35 | $6.2k | 13:41:44 time stop 55 min (live) @ $7.0k | +8% (+0.0016 SOL) |
 | 13:07 | [守拙](https://trade.padre.gg/trade/solana/5PLNo4DrJrL3wrz9DFbC8Fqpe3aiVMKAMvb2PW6dpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; dev hold | $10.7k | 13:07:56 gap through stop (live) @ $2.0k | -83% (-0.0163 SOL) |
@@ -202,18 +204,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- JENSEN (final stretch, deep checks failed) – not checked yet
-- T37 (final stretch, deep checks failed) – not checked yet
-- KOLO (final stretch, deep checks failed) – not checked yet
-- nice (final stretch, deep checks failed) – not checked yet
-- CLAV  (final stretch, deep checks failed) – not checked yet
-- PQC (migrated, deep checks failed) – not checked yet
-- Najha (final stretch, deep checks failed) – not checked yet
-- GEET (final stretch, deep checks ok) – not checked yet
-- Marcello (final stretch, deep checks failed) – not checked yet
-- CLAVCOIN (final stretch, deep checks failed) – not checked yet
-- Nihilism (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
 - KIMCHI (final stretch, deep checks failed) – not checked yet
 - ASND (final stretch, deep checks failed) – not checked yet
 - WOJAKIFY (final stretch, deep checks failed) – not checked yet
@@ -248,3 +238,22 @@ Lessons: none yet
 - COURAGE (final stretch, deep checks failed) – not checked yet
 - Schröders (final stretch, deep checks failed) – not checked yet
 - Gooby (final stretch, deep checks ok) – not checked yet
+- LOU (migrated, deep checks failed) – not checked yet
+- Warren (migrated, deep checks failed) – not checked yet
+- IShowSpeed (final stretch, deep checks failed) – not checked yet
+- HASHCAT (final stretch, deep checks ok) – not checked yet
+- BULL (final stretch, deep checks failed) – not checked yet
+- Pseudonymous (migrated, deep checks failed) – not checked yet
+- q/Duck (final stretch, deep checks failed) – not checked yet
+- PCAT (final stretch, deep checks failed) – not checked yet
+- jiǎkànggē (final stretch, deep checks failed) – not checked yet
+- UBF (migrated, deep checks failed) – not checked yet
+- PAWORDER (final stretch, deep checks failed) – not checked yet
+- MICHAEL (final stretch, deep checks failed) – not checked yet
+- SITFU (final stretch, deep checks failed) – not checked yet
+- Lean (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- UBF (migrated, deep checks failed) – not checked yet
+- BASALT (migrated, deep checks failed) – not checked yet
+- BASALT (final stretch, deep checks failed) – not checked yet
+- BASALT (final stretch, deep checks failed) – not checked yet
