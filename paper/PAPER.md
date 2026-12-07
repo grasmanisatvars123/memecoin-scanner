@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 21:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 22:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 16.81** (0.259 SOL) | 196 | 56/196 = 29% | 1 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 15.57** (0.240 SOL) | 198 | 56/198 = 28% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,10 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 20:59 | [FKG](https://trade.padre.gg/trade/solana/6Zp4HkYtb1aYGtvXczrFd2soCgdzAaeGrtN4vMbWpump) | LIVE +15s | failed: fell 22% while being checked; a holder has 5.9%; d | $3.2k | – | open |
+| 21:59 | [GOV WASTE](https://trade.padre.gg/trade/solana/2wLSMMEYRmG2ZojBsFbH6DGUfMED33u1CUW7WY9fpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $21.5k | – | open |
+| 21:53 | [AXOLOTL](https://trade.padre.gg/trade/solana/BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump) | LIVE +15s | failed: 16 insider-network wallets | $17.2k | – | open |
+| 20:59 | [FKG](https://trade.padre.gg/trade/solana/6Zp4HkYtb1aYGtvXczrFd2soCgdzAaeGrtN4vMbWpump) | LIVE +15s | failed: fell 22% while being checked; a holder has 5.9%; d | $3.2k | 22:01 time stop 55 min (no trades since) @ $1.8k | -47% (-0.0061 SOL) |
+| 21:57 | [MOTY](https://trade.padre.gg/trade/solana/2qUpHCqHpzA96zXhiW5zTakztUzGGfAUTQ9CxBMopump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $53.1k | 21:59:35 gap through stop (live) @ $0.7k | -100% (-0.0130 SOL) |
 | 20:40 | [Jackson](https://trade.padre.gg/trade/solana/FNSdcac4CS3SVMWo7J98ByVwQY3nRTmEAYbpY4MJpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $19.8k | 20:58:43 target +100% (live) @ $39.7k | +90% (+0.0112 SOL) |
 | 20:37 | [bob](https://trade.padre.gg/trade/solana/7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $9.2k | 20:38:55 stop (live) @ $4.3k | -55% (-0.0071 SOL) |
 | 20:32 | [Jackson](https://trade.padre.gg/trade/solana/3CXigm5pEeuvTP1gcaqKrZJdknzpxmBEiTxQLm5Vpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $25.7k | 20:35:49 gap through stop (live) @ $0.1k | -100% (-0.0129 SOL) |
@@ -235,23 +238,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ECHR (migrated, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- frug (final stretch, deep checks failed) – not checked yet
-- Nick (final stretch, deep checks failed) – not checked yet
-- DICKRBUTTZ (final stretch, deep checks failed) – not checked yet
-- POW (final stretch, deep checks failed) – not checked yet
-- CALLOUT (final stretch, deep checks ok) – not checked yet
-- SI (migrated, deep checks failed) – not checked yet
-- SANTAGIVE (final stretch, deep checks failed) – not checked yet
-- TINO (final stretch, deep checks failed) – not checked yet
-- GNOME (final stretch, deep checks failed) – not checked yet
-- MENGTO (final stretch, deep checks failed) – not checked yet
-- SAT (final stretch, deep checks failed) – not checked yet
-- QTC (migrated, deep checks failed) – not checked yet
-- MEOWMEOW (final stretch, deep checks failed) – not checked yet
-- Peak (final stretch, deep checks failed) – not checked yet
-- Jackson (migrated, deep checks failed) – not checked yet
 - bob (migrated, deep checks failed) – not checked yet
 - SVQ (final stretch, deep checks failed) – not checked yet
 - Jackson (final stretch, deep checks failed) – not checked yet
@@ -279,3 +265,22 @@ Lessons: none yet
 - HENRY (final stretch, deep checks failed) – not checked yet
 - T37 (final stretch, deep checks failed) – not checked yet
 - SILK (final stretch, deep checks failed) – not checked yet
+- Sailor (final stretch, deep checks failed) – not checked yet
+- SHUTPOLL (migrated, deep checks failed) – not checked yet
+- doooooog (final stretch, deep checks failed) – not checked yet
+- Delmar (final stretch, deep checks failed) – not checked yet
+- MIKE (final stretch, deep checks failed) – not checked yet
+- PERPETUA (final stretch, deep checks failed) – not checked yet
+- HOT (migrated, deep checks failed) – not checked yet
+- 2027 (final stretch, deep checks failed) – not checked yet
+- AXOLOTL (migrated, deep checks failed) – not checked yet
+- ALT (final stretch, deep checks failed) – not checked yet
+- Parasite (final stretch, deep checks ok) – not checked yet
+- HOT (final stretch, deep checks failed) – not checked yet
+- HOT (final stretch, deep checks failed) – not checked yet
+- MOTY (migrated, deep checks failed) – not checked yet
+- RICHIE (final stretch, deep checks failed) – not checked yet
+- MOTY (final stretch, deep checks failed) – not checked yet
+- GOV WASTE (migrated, deep checks failed) – not checked yet
+- ZAP (migrated, deep checks failed) – not checked yet
+- AMC (migrated, deep checks failed) – not checked yet
