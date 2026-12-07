@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 18:32 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 19:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 17.37** (0.268 SOL) | 184 | 51/184 = 28% | 1 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 16.38** (0.252 SOL) | 187 | 51/187 = 27% | 2 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,11 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 17:52 | [CATOSHI](https://trade.padre.gg/trade/solana/C5wGDyBFLfjUxjRwA316VQTjYHWoPW49uNtUDNDupump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $17.4k | – | open |
+| 18:58 | [Quantism](https://trade.padre.gg/trade/solana/Hmz9tt1Qu2QrHFvo1bo5boqKDw8bH9ANwD26iLMEhJi7) | LIVE +15s | failed: a holder has 4.4%; dev wallet has 1000+ transactio | $11.1k | – | open |
+| 18:54 | [Blessed](https://trade.padre.gg/trade/solana/342vxsFoAY7ELZhJnp6E4WAP2QLwmnvAd4KigESYMe4U) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle) | $5.1k | – | open |
+| 17:52 | [CATOSHI](https://trade.padre.gg/trade/solana/C5wGDyBFLfjUxjRwA316VQTjYHWoPW49uNtUDNDupump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $17.4k | 18:47:40 time stop 55 min (live) @ $17.9k | -1% (-0.0001 SOL) |
+| 18:40 | [Punch](https://trade.padre.gg/trade/solana/Am822AAh6j2QVpBho4mMsEMPfjjYoewvAkcxGreuUCUt) | LIVE +15s | failed: 8 insider-network wallets | $9.1k | 18:42:50 stop (live) @ $4.4k | -55% (-0.0073 SOL) |
+| 18:39 | [SOLCAT](https://trade.padre.gg/trade/solana/6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $115.5k | 18:41:14 stop (live) @ $54.2k | -55% (-0.0074 SOL) |
 | 18:08 | [Pikku](https://trade.padre.gg/trade/solana/7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $50.0k | 18:11:47 stop (live) @ $24.2k | -54% (-0.0074 SOL) |
 | 17:22 | [SANTAHAT](https://trade.padre.gg/trade/solana/4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $139.0k | 17:24:40 stop (live) @ $66.5k | -54% (-0.0077 SOL) |
 | 17:17 | [wX](https://trade.padre.gg/trade/solana/CjDv7pWuNa2L6xehoyywDR475SVYXR5mBWXa7cRapump) | LIVE +15s | failed: a holder has 4.0%; top 10 hold 30% | $10.7k | 17:17:27 stop (live) @ $5.1k | -55% (-0.0081 SOL) |
@@ -223,27 +227,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- MUSKVS (final stretch, deep checks failed) – not checked yet
-- TRELLIS (final stretch, deep checks failed) – not checked yet
-- LILPUMP (final stretch, deep checks failed) – not checked yet
-- jewdog (final stretch, deep checks failed) – not checked yet
-- AOF (migrated, deep checks failed) – not checked yet
-- SANTA (final stretch, deep checks failed) – not checked yet
-- SAI (final stretch, deep checks failed) – not checked yet
-- qrSOL (migrated, deep checks failed) – not checked yet
-- SUGAR (final stretch, deep checks failed) – not checked yet
-- ORANGE (final stretch, deep checks failed) – not checked yet
-- HYO (final stretch, deep checks failed) – not checked yet
-- wX (final stretch, deep checks failed) – not checked yet
-- AMC (migrated, deep checks failed) – not checked yet
-- kimiko (final stretch, deep checks failed) – not checked yet
-- hyo (final stretch, deep checks ok) – not checked yet
-- SANTAHAT (migrated, deep checks failed) – not checked yet
-- SHIP (final stretch, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- torpad (final stretch, deep checks failed) – not checked yet
-- Santa Hat (migrated, deep checks failed) – not checked yet
-- GIG (final stretch, deep checks failed) – not checked yet
 - ELON-CHAN (final stretch, deep checks failed) – not checked yet
 - POPPY (migrated, deep checks failed) – not checked yet
 - DAVG (final stretch, deep checks failed) – not checked yet
@@ -270,3 +253,20 @@ Lessons: none yet
 - SPOT (final stretch, deep checks failed) – not checked yet
 - XENIA (final stretch, deep checks failed) – not checked yet
 - PLS (final stretch, deep checks failed) – not checked yet
+- Claus (migrated, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- SOLCAT (migrated, deep checks failed) – not checked yet
+- Punch (final stretch, deep checks failed) – not checked yet
+- YHCTE (final stretch, deep checks failed) – not checked yet
+- MIAOMIAO (final stretch, deep checks failed) – not checked yet
+- Blessed (migrated, deep checks failed) – not checked yet
+- Lucia (final stretch, deep checks ok) – not checked yet
+- tailed (final stretch, deep checks failed) – not checked yet
+- Blessed (final stretch, deep checks failed) – not checked yet
+- SOB (final stretch, deep checks failed) – not checked yet
+- Quantism (final stretch, deep checks failed) – not checked yet
+- SATINU (final stretch, deep checks failed) – not checked yet
+- LilQuant (final stretch, deep checks failed) – not checked yet
+- MIM (final stretch, deep checks failed) – not checked yet
+- ZAZU (final stretch, deep checks ok) – not checked yet
+- QKey (final stretch, deep checks failed) – not checked yet
