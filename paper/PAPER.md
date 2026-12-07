@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 22:30 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 22:58 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 14.69** (0.226 SOL) | 203 | 57/203 = 28% | 0 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 14.63** (0.225 SOL) | 207 | 59/207 = 29% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,11 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 22:54 | [washington](https://trade.padre.gg/trade/solana/H5Lv5o6WQ2mb1Km2hyiBYzoRQYXFqe94e1rm4Ju9pump) | LIVE +15s | ok | $60.3k | – | open |
+| 22:57 | [Washington](https://trade.padre.gg/trade/solana/7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $14.1k | 22:57:41 target +100% (live) @ $28.3k | +93% (+0.0101 SOL) |
+| 22:54 | [Washington](https://trade.padre.gg/trade/solana/43vt1SjwiUQrcqCS7ypVx4Lysp7vtnVbHiNVECwppump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $28.0k | 22:55:03 target +100% (live) @ $55.9k | +93% (+0.0096 SOL) |
+| 22:45 | [QTC](https://trade.padre.gg/trade/solana/3ENavpdkzvFr3zysdV6RkY64kkk8gsvBXYY3XQRmpump) | LIVE +15s | failed: dev holds 9.7%; a holder has 22.0%; top 10 hold 36 | $22.4k | 22:47:04 gap through stop (live) @ $4.4k | -82% (-0.0093 SOL) |
+| 22:35 | [Speed](https://trade.padre.gg/trade/solana/pVumwjZFBB1LzqDjaYdtSz8gSvcUAdeAYHCXReW7xhe) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $22.6k | 22:44:35 gap through stop (live) @ $0.5k | -99% (-0.0113 SOL) |
 | 22:15 | [SEE ](https://trade.padre.gg/trade/solana/3GkJ7ALaRQNXNia5KgNFvWdGzEndT5j2q463Kx7Dpump) | LIVE +15s | failed: only 77 holders; dev wallet has 1000+ transactions | $8.1k | 22:15:44 stop (live) @ $3.9k | -55% (-0.0064 SOL) |
 | 22:07 | [SOLANA](https://trade.padre.gg/trade/solana/7nWa2RdeRgVo2s43AW1CRDZZ7PF9KPPvTvZfbZSr9oJu) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $19.6k | 22:12:04 stop (live) @ $9.5k | -54% (-0.0065 SOL) |
 | 21:53 | [AXOLOTL](https://trade.padre.gg/trade/solana/BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump) | LIVE +15s | failed: 16 insider-network wallets | $17.2k | 22:10:47 target +100% (live) @ $34.4k | +94% (+0.0122 SOL) |
@@ -241,17 +246,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- NETCOIN (final stretch, deep checks ok) – not checked yet
-- CALLOUT (final stretch, deep checks failed) – not checked yet
-- STEVE (final stretch, deep checks failed) – not checked yet
-- solANON (migrated, deep checks failed) – not checked yet
-- GOOD (final stretch, deep checks failed) – not checked yet
-- Vagueposting (final stretch, deep checks failed) – not checked yet
-- XMAS (final stretch, deep checks failed) – not checked yet
-- USDC2 (final stretch, deep checks failed) – not checked yet
-- HENRY (final stretch, deep checks failed) – not checked yet
-- T37 (final stretch, deep checks failed) – not checked yet
-- SILK (final stretch, deep checks failed) – not checked yet
 - Sailor (final stretch, deep checks failed) – not checked yet
 - SHUTPOLL (migrated, deep checks failed) – not checked yet
 - doooooog (final stretch, deep checks failed) – not checked yet
@@ -287,3 +281,24 @@ Lessons: none yet
 - PERIJOVE (migrated, deep checks failed) – not checked yet
 - SNORP (final stretch, deep checks failed) – not checked yet
 - Bart (final stretch, deep checks failed) – not checked yet
+- QSOL (final stretch, deep checks failed) – not checked yet
+- CTC (final stretch, deep checks failed) – not checked yet
+- BUDDY (final stretch, deep checks failed) – not checked yet
+- Speed (migrated, deep checks failed) – not checked yet
+- BIM (final stretch, deep checks failed) – not checked yet
+- DREAM (final stretch, deep checks failed) – not checked yet
+- PJ.2.1 (migrated, deep checks failed) – not checked yet
+- DJT (final stretch, deep checks failed) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
+- TWITCH (final stretch, deep checks failed) – not checked yet
+- BBC (final stretch, deep checks failed) – not checked yet
+- BlindPump (final stretch, deep checks failed) – not checked yet
+- LIBRA (final stretch, deep checks failed) – not checked yet
+- CAT (final stretch, deep checks failed) – not checked yet
+- Bombers2 (final stretch, deep checks failed) – not checked yet
+- washington (migrated, deep checks ok) – not checked yet
+- Washington (migrated, deep checks failed) – not checked yet
+- GNOME (migrated, deep checks failed) – not checked yet
+- NUT (final stretch, deep checks failed) – not checked yet
+- Washington (migrated, deep checks failed) – not checked yet
+- MANEKI (final stretch, deep checks failed) – not checked yet
