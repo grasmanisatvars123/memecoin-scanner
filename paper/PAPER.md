@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-07 17:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-07 18:03 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 17.86** (0.275 SOL) | 183 | 51/183 = 28% | 0 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 17.85** (0.275 SOL) | 183 | 51/183 = 28% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,6 +14,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 17:52 | [CATOSHI](https://trade.padre.gg/trade/solana/C5wGDyBFLfjUxjRwA316VQTjYHWoPW49uNtUDNDupump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $17.4k | – | open |
 | 17:22 | [SANTAHAT](https://trade.padre.gg/trade/solana/4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $139.0k | 17:24:40 stop (live) @ $66.5k | -54% (-0.0077 SOL) |
 | 17:17 | [wX](https://trade.padre.gg/trade/solana/CjDv7pWuNa2L6xehoyywDR475SVYXR5mBWXa7cRapump) | LIVE +15s | failed: a holder has 4.0%; top 10 hold 30% | $10.7k | 17:17:27 stop (live) @ $5.1k | -55% (-0.0081 SOL) |
 | 17:01 | [Thriller](https://trade.padre.gg/trade/solana/B8gYxJz7xKg5SsBTsTXu14XePpWpwEj7rdP3xzeQpump) | LIVE +15s | failed: 6 insider-network wallets | $16.1k | 17:09:20 gap through stop (live) @ $6.7k | -60% (-0.0091 SOL) |
@@ -221,15 +222,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Button (final stretch, deep checks failed) – not checked yet
-- Trenches (final stretch, deep checks ok) – not checked yet
-- Trenches (final stretch, deep checks failed) – not checked yet
-- たか (final stretch, deep checks failed) – not checked yet
-- AIR (final stretch, deep checks failed) – not checked yet
-- kimiko (final stretch, deep checks failed) – not checked yet
-- POOPFUNNY (migrated, deep checks failed) – not checked yet
-- SHRINCS (final stretch, deep checks ok) – not checked yet
-- DOF (migrated, deep checks failed) – not checked yet
 - APES (final stretch, deep checks ok) – not checked yet
 - STC (final stretch, deep checks failed) – not checked yet
 - UBF (migrated, deep checks failed) – not checked yet
@@ -263,3 +255,14 @@ Lessons: none yet
 - torpad (final stretch, deep checks failed) – not checked yet
 - Santa Hat (migrated, deep checks failed) – not checked yet
 - GIG (final stretch, deep checks failed) – not checked yet
+- ELON-CHAN (final stretch, deep checks failed) – not checked yet
+- POPPY (migrated, deep checks failed) – not checked yet
+- DAVG (final stretch, deep checks failed) – not checked yet
+- Spider-Pig (migrated, deep checks failed) – not checked yet
+- KitKat (final stretch, deep checks ok) – not checked yet
+- CATOSHI (migrated, deep checks failed) – not checked yet
+- Inunomics (final stretch, deep checks failed) – not checked yet
+- KitKat (final stretch, deep checks failed) – not checked yet
+- たか (final stretch, deep checks failed) – not checked yet
+- Nestlé (final stretch, deep checks failed) – not checked yet
+- SCAT (migrated, deep checks failed) – not checked yet
