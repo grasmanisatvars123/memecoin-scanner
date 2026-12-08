@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 13:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 13:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ARTURO (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- CBCUSDT (migrated, deep checks failed) – not checked yet
-- Jeje (final stretch, deep checks failed) – not checked yet
-- SIMPSONS (final stretch, deep checks failed) – not checked yet
-- Hanukkah (final stretch, deep checks ok) – not checked yet
-- Lil Pump (final stretch, deep checks failed) – not checked yet
-- PENGUIN (final stretch, deep checks failed) – not checked yet
-- SATOSHIT (migrated, deep checks failed) – not checked yet
-- SPW (final stretch, deep checks failed) – not checked yet
-- Penguin (final stretch, deep checks failed) – not checked yet
-- PENGUIN (final stretch, deep checks failed) – not checked yet
-- ABR (migrated, deep checks failed) – not checked yet
-- AGENT (migrated, deep checks failed) – not checked yet
-- tail (final stretch, deep checks failed) – not checked yet
-- CALLOUT (final stretch, deep checks ok) – not checked yet
-- UOX (migrated, deep checks failed) – not checked yet
-- MIM (final stretch, deep checks failed) – not checked yet
-- Monkeypox (final stretch, deep checks ok) – not checked yet
 - SATOSHI (final stretch, deep checks failed) – not checked yet
 - Pox (final stretch, deep checks failed) – not checked yet
 - POXCAT (final stretch, deep checks ok) – not checked yet
@@ -361,3 +342,27 @@ Lessons: none yet
 - Starknet (final stretch, deep checks failed) – not checked yet
 - Ora (final stretch, deep checks ok) – not checked yet
 - ACR (migrated, deep checks failed) – not checked yet
+- TREEHORSE (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- Infinite (final stretch, deep checks failed) – not checked yet
+- SPACEDOG (final stretch, deep checks ok) – not checked yet
+- QUANT (final stretch, deep checks failed) – not checked yet
+- ALM (final stretch, deep checks failed) – not checked yet
+- ARTURO (final stretch, deep checks failed) – not checked yet
+- CHARLOT (final stretch, deep checks failed) – not checked yet
+- Dolly (final stretch, deep checks ok) – not checked yet
+- TREEHORSE (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- SPW (final stretch, deep checks failed) – not checked yet
+- REMIX (final stretch, deep checks failed) – not checked yet
+- WhiteSem (final stretch, deep checks failed) – not checked yet
+- MIM (final stretch, deep checks failed) – not checked yet
+- PGT (final stretch, deep checks ok) – not checked yet
+- NEURALESE (final stretch, deep checks failed) – not checked yet
+- COPYCALLER (final stretch, deep checks ok) – not checked yet
+- LilLean (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- SPACEDOG (final stretch, deep checks failed) – not checked yet
+- SON (final stretch, deep checks failed) – not checked yet
+- PGT (final stretch, deep checks failed) – not checked yet
