@@ -1,11 +1,10 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-08 18:47 UTC · from 36 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-08 19:16 UTC · from 27 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **shit** | SHITCAT, STC, shit |
-| **etchy** | ETCHY |
+| **shit** | SHITCAT, shit |
 | **gorf** | GORF |
 | **claudia** | CLAUDIA |
 | **mihao** | mihao |
@@ -17,18 +16,18 @@ Updated 2026-12-08 18:47 UTC · from 36 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| ANSEM | ANSEM | $21.69M |
-| CATE | CATE | $19.58M |
-| CLAUDIA | CLAUDIA | $13.56M |
-| GORF | GORF | $5.64M |
-| ETCHY | Etchy | $4.09M |
-| baton | baton | $3.47M |
-| mihao | mihao | $3.01M |
-| WEC | World Energy Crisis | $576.3k |
-| PsyopAnime | PsyopAnime | $519.6k |
-| QI | QI | $506.7k |
-| LIANG | LIANG | $485.6k |
-| Poppy | Justice For Poppy | $433.7k |
-| FUNNY | FUNNY | $378.5k |
-| SATINU | SATINU | $313.2k |
-| BITCOINER | BITCOINER | $176.2k |
+| ANSEM | ANSEM | $21.02M |
+| CATE | CATE | $19.44M |
+| CLAUDIA | CLAUDIA | $13.38M |
+| GORF | GORF | $5.59M |
+| baton | baton | $3.45M |
+| JOB | JOB | $3.42M |
+| mihao | mihao | $2.92M |
+| WEC | World Energy Crisis | $585.8k |
+| PsyopAnime | PsyopAnime | $520.5k |
+| QI | QI | $512.9k |
+| LIANG | LIANG | $486.6k |
+| FUNNY | FUNNY | $372.0k |
+| SATINU | SATINU | $237.6k |
+| BITCOINER | BITCOINER | $178.1k |
+| SANTAHAT | SANTAHAT | $156.0k |

@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 18:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 19:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,26 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- WEC (migrated, deep checks failed) – not checked yet
-- 401k (migrated, deep checks failed) – not checked yet
-- RUNE (final stretch, deep checks failed) – not checked yet
-- MrBeast (migrated, deep checks failed) – not checked yet
-- NOX (final stretch, deep checks failed) – not checked yet
-- SC (final stretch, deep checks failed) – not checked yet
-- Olive (final stretch, deep checks failed) – not checked yet
-- 401k (migrated, deep checks failed) – not checked yet
-- ELF (final stretch, deep checks failed) – not checked yet
-- PLEXA (final stretch, deep checks failed) – not checked yet
-- 401K (final stretch, deep checks failed) – not checked yet
-- Quip (final stretch, deep checks failed) – not checked yet
-- eissakilo (final stretch, deep checks failed) – not checked yet
-- lean (final stretch, deep checks failed) – not checked yet
-- 42069K (migrated, deep checks failed) – not checked yet
-- millymas (migrated, deep checks failed) – not checked yet
-- PENNY (final stretch, deep checks failed) – not checked yet
-- Quote (final stretch, deep checks failed) – not checked yet
-- QUANTIFY (final stretch, deep checks failed) – not checked yet
-- GORF (migrated, deep checks failed) – not checked yet
 - GCR (final stretch, deep checks failed) – not checked yet
 - SNACKK9 (final stretch, deep checks failed) – not checked yet
 - BC (final stretch, deep checks failed) – not checked yet
@@ -353,3 +333,18 @@ Lessons: none yet
 - Olive (final stretch, deep checks failed) – not checked yet
 - QBTC (migrated, deep checks failed) – not checked yet
 - STARKLO (final stretch, deep checks failed) – not checked yet
+- Olive (migrated, deep checks failed) – not checked yet
+- PFP (final stretch, deep checks failed) – not checked yet
+- PILLHEADS (final stretch, deep checks failed) – not checked yet
+- Pumpatar (final stretch, deep checks failed) – not checked yet
+- duge (final stretch, deep checks failed) – not checked yet
+- GREENCAP (final stretch, deep checks failed) – not checked yet
+- QI (migrated, deep checks failed) – not checked yet
+- 401K9 (final stretch, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- CHANG (final stretch, deep checks failed) – not checked yet
+- Etchy10 (final stretch, deep checks failed) – not checked yet
+- QMONEY (final stretch, deep checks failed) – not checked yet
+- SHRINCS (final stretch, deep checks failed) – not checked yet
+- SEEKIA (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
