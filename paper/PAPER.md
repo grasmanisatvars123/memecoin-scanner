@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 23:11 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 23:40 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,26 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- RUMORS (migrated, deep checks failed) – not checked yet
-- RUMORS (final stretch, deep checks failed) – not checked yet
-- RWA (migrated, deep checks failed) – not checked yet
-- MAIL (final stretch, deep checks failed) – not checked yet
-- DAN (migrated, deep checks failed) – not checked yet
-- RUMORS (final stretch, deep checks failed) – not checked yet
-- gm (final stretch, deep checks ok) – not checked yet
-- UEI (migrated, deep checks failed) – not checked yet
-- DB (final stretch, deep checks failed) – not checked yet
-- TARDS (final stretch, deep checks failed) – not checked yet
-- Cepsey (migrated, deep checks failed) – not checked yet
-- ORANGE (final stretch, deep checks ok) – not checked yet
-- BITCAT (migrated, deep checks failed) – not checked yet
-- AU79 (migrated, deep checks failed) – not checked yet
-- cryptomnesia (final stretch, deep checks ok) – not checked yet
-- QBTC (final stretch, deep checks failed) – not checked yet
-- TWO (final stretch, deep checks failed) – not checked yet
-- DB (final stretch, deep checks failed) – not checked yet
-- call (final stretch, deep checks failed) – not checked yet
-- DORK (final stretch, deep checks failed) – not checked yet
 - SUNABOZU (final stretch, deep checks failed) – not checked yet
 - CAPY (final stretch, deep checks failed) – not checked yet
 - PAPER (migrated, deep checks failed) – not checked yet
@@ -372,3 +352,24 @@ Lessons: none yet
 - TAP (final stretch, deep checks failed) – not checked yet
 - SUPERCOIN (final stretch, deep checks failed) – not checked yet
 - Aztec (final stretch, deep checks failed) – not checked yet
+- AMERICA (migrated, deep checks failed) – not checked yet
+- AMEP (final stretch, deep checks failed) – not checked yet
+- LASER (final stretch, deep checks failed) – not checked yet
+- MIRROR (final stretch, deep checks failed) – not checked yet
+- ESSKETITTT (final stretch, deep checks failed) – not checked yet
+- AMEP (final stretch, deep checks failed) – not checked yet
+- R.I.P FRANK (migrated, deep checks failed) – not checked yet
+- GCR (final stretch, deep checks failed) – not checked yet
+- Endless (final stretch, deep checks failed) – not checked yet
+- AMERICA (migrated, deep checks failed) – not checked yet
+- LIANG (final stretch, deep checks failed) – not checked yet
+- STRN (final stretch, deep checks failed) – not checked yet
+- ALMANAC (final stretch, deep checks failed) – not checked yet
+- BABYTRUMP (final stretch, deep checks failed) – not checked yet
+- AMERICA (migrated, deep checks failed) – not checked yet
+- Mio (final stretch, deep checks failed) – not checked yet
+- FTX2.0 (migrated, deep checks failed) – not checked yet
+- Clownflare (migrated, deep checks failed) – not checked yet
+- TRADEX (final stretch, deep checks failed) – not checked yet
+- TariffsDon (migrated, deep checks failed) – not checked yet
+- AMERICA (migrated, deep checks failed) – not checked yet
