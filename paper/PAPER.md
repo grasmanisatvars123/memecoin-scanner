@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 17:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 18:17 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Buddy (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- ACR (migrated, deep checks failed) – not checked yet
-- hug (migrated, deep checks failed) – not checked yet
-- 猫 (final stretch, deep checks failed) – not checked yet
-- QURE (final stretch, deep checks failed) – not checked yet
-- CALLS (final stretch, deep checks failed) – not checked yet
-- MIAOMIAO (migrated, deep checks failed) – not checked yet
-- hug (migrated, deep checks failed) – not checked yet
-- STRN (final stretch, deep checks failed) – not checked yet
-- Mica (migrated, deep checks failed) – not checked yet
-- SHIT (final stretch, deep checks failed) – not checked yet
-- QSOL (migrated, deep checks failed) – not checked yet
-- TURF (final stretch, deep checks failed) – not checked yet
-- Pumptoshi (final stretch, deep checks failed) – not checked yet
-- ETCHY (migrated, deep checks failed) – not checked yet
-- WELPBOY (migrated, deep checks failed) – not checked yet
-- BISONS (migrated, deep checks failed) – not checked yet
-- SpaceX (migrated, deep checks failed) – not checked yet
 - Olive (migrated, deep checks failed) – not checked yet
 - AIStonk (migrated, deep checks failed) – not checked yet
 - FALLOUT (final stretch, deep checks failed) – not checked yet
@@ -360,3 +341,20 @@ Lessons: none yet
 - QUANTIFY (final stretch, deep checks failed) – not checked yet
 - GORF (migrated, deep checks failed) – not checked yet
 - GCR (final stretch, deep checks failed) – not checked yet
+- SNACKK9 (final stretch, deep checks failed) – not checked yet
+- BC (final stretch, deep checks failed) – not checked yet
+- BITLEN (final stretch, deep checks ok) – not checked yet
+- SENDR (final stretch, deep checks failed) – not checked yet
+- Bitcointalk (final stretch, deep checks failed) – not checked yet
+- STC (migrated, deep checks failed) – not checked yet
+- JENA874 (final stretch, deep checks failed) – not checked yet
+- Mymo (migrated, deep checks failed) – not checked yet
+- SHITCAT (migrated, deep checks failed) – not checked yet
+- BC (final stretch, deep checks failed) – not checked yet
+- Tamtry (final stretch, deep checks failed) – not checked yet
+- BTC (final stretch, deep checks failed) – not checked yet
+- Goji (final stretch, deep checks failed) – not checked yet
+- Poppy (migrated, deep checks failed) – not checked yet
+- Buppets (final stretch, deep checks failed) – not checked yet
+- Fight (final stretch, deep checks failed) – not checked yet
+- Poppy (final stretch, deep checks failed) – not checked yet
