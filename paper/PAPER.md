@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 16:22 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 16:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BIZZY (final stretch, deep checks failed) – not checked yet
-- Jackson (migrated, deep checks failed) – not checked yet
-- CIGSLOTH (final stretch, deep checks failed) – not checked yet
-- MOON (final stretch, deep checks failed) – not checked yet
-- PUMPMAS (migrated, deep checks failed) – not checked yet
-- SUZY (migrated, deep checks failed) – not checked yet
-- Starknet (migrated, deep checks failed) – not checked yet
-- CowGPT (final stretch, deep checks failed) – not checked yet
-- fomo (migrated, deep checks failed) – not checked yet
-- eCash (final stretch, deep checks failed) – not checked yet
-- WSBULL (migrated, deep checks failed) – not checked yet
-- 1000XMAS (migrated, deep checks failed) – not checked yet
-- José (migrated, deep checks failed) – not checked yet
-- ONEGIF (final stretch, deep checks failed) – not checked yet
-- MIM (final stretch, deep checks failed) – not checked yet
-- HOE (migrated, deep checks failed) – not checked yet
 - José (final stretch, deep checks failed) – not checked yet
 - ICG (final stretch, deep checks failed) – not checked yet
 - Barboy (final stretch, deep checks ok) – not checked yet
@@ -356,3 +340,20 @@ Lessons: none yet
 - ACR (migrated, deep checks failed) – not checked yet
 - hug (migrated, deep checks failed) – not checked yet
 - 猫 (final stretch, deep checks failed) – not checked yet
+- QURE (final stretch, deep checks failed) – not checked yet
+- CALLS (final stretch, deep checks failed) – not checked yet
+- MIAOMIAO (migrated, deep checks failed) – not checked yet
+- hug (migrated, deep checks failed) – not checked yet
+- STRN (final stretch, deep checks failed) – not checked yet
+- Mica (migrated, deep checks failed) – not checked yet
+- SHIT (final stretch, deep checks failed) – not checked yet
+- QSOL (migrated, deep checks failed) – not checked yet
+- TURF (final stretch, deep checks failed) – not checked yet
+- Pumptoshi (final stretch, deep checks failed) – not checked yet
+- ETCHY (migrated, deep checks failed) – not checked yet
+- WELPBOY (migrated, deep checks failed) – not checked yet
+- BISONS (migrated, deep checks failed) – not checked yet
+- SpaceX (migrated, deep checks failed) – not checked yet
+- Olive (migrated, deep checks failed) – not checked yet
+- AIStonk (migrated, deep checks failed) – not checked yet
+- FALLOUT (final stretch, deep checks failed) – not checked yet
