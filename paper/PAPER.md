@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 17:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 17:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,20 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- LilPump (final stretch, deep checks failed) – not checked yet
-- JACKPOTCAT (migrated, deep checks failed) – not checked yet
-- ELON BTC (final stretch, deep checks failed) – not checked yet
-- PENGUIN (migrated, deep checks failed) – not checked yet
-- LilPump (final stretch, deep checks failed) – not checked yet
-- Zetch (final stretch, deep checks ok) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- APU (final stretch, deep checks failed) – not checked yet
-- SANTA (final stretch, deep checks failed) – not checked yet
-- TRENCHTOWN (final stretch, deep checks failed) – not checked yet
-- Agents (final stretch, deep checks ok) – not checked yet
-- Hero (final stretch, deep checks ok) – not checked yet
-- MUSKVS (final stretch, deep checks failed) – not checked yet
-- mumble (migrated, deep checks failed) – not checked yet
 - Buddy (final stretch, deep checks failed) – not checked yet
 - QTC (final stretch, deep checks failed) – not checked yet
 - ACR (migrated, deep checks failed) – not checked yet
@@ -354,3 +340,23 @@ Lessons: none yet
 - Olive (final stretch, deep checks failed) – not checked yet
 - Olive (migrated, deep checks failed) – not checked yet
 - WEC (migrated, deep checks failed) – not checked yet
+- 401k (migrated, deep checks failed) – not checked yet
+- RUNE (final stretch, deep checks failed) – not checked yet
+- MrBeast (migrated, deep checks failed) – not checked yet
+- NOX (final stretch, deep checks failed) – not checked yet
+- SC (final stretch, deep checks failed) – not checked yet
+- Olive (final stretch, deep checks failed) – not checked yet
+- 401k (migrated, deep checks failed) – not checked yet
+- ELF (final stretch, deep checks failed) – not checked yet
+- PLEXA (final stretch, deep checks failed) – not checked yet
+- 401K (final stretch, deep checks failed) – not checked yet
+- Quip (final stretch, deep checks failed) – not checked yet
+- eissakilo (final stretch, deep checks failed) – not checked yet
+- lean (final stretch, deep checks failed) – not checked yet
+- 42069K (migrated, deep checks failed) – not checked yet
+- millymas (migrated, deep checks failed) – not checked yet
+- PENNY (final stretch, deep checks failed) – not checked yet
+- Quote (final stretch, deep checks failed) – not checked yet
+- QUANTIFY (final stretch, deep checks failed) – not checked yet
+- GORF (migrated, deep checks failed) – not checked yet
+- GCR (final stretch, deep checks failed) – not checked yet
