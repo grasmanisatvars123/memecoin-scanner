@@ -1,18 +1,16 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-08 03:20 UTC · from 35 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-08 03:50 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **santa** | Flokimas, SANTAHAT |
-| **project** | PCB |
-| **cyber** | PCB |
+| **united** | AU79 |
 | **reserve** | AU79 |
 | **gold** | AU79 |
-| **united** | AU79 |
 | **claudia** | CLAUDIA |
-| **pois** | Pois |
 | **mihao** | mihao |
+| **pois** | Pois |
 | **satinu** | SATINU |
 | **cate** | CATE |
 
@@ -20,18 +18,18 @@ Updated 2026-12-08 03:20 UTC · from 35 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| UBF | UBF | $273.51M |
-| PCB | Project Cyber | $99.35M |
-| AU79 | UNITED GOLD RESERVE | $85.77M |
-| AU79 | UNITED GOLD RESERVE | $23.62M |
-| CATE | CATE | $18.36M |
-| CLAUDIA | CLAUDIA | $10.96M |
-| ACR🌐 | ACR🌐 | $4.43M |
-| JOB | JOB | $3.72M |
+| AU79 | UNITED GOLD RESERVE | $86.62M |
+| AU79 | UNITED GOLD RESERVE | $23.43M |
+| CATE | CATE | $18.53M |
+| CLAUDIA | CLAUDIA | $11.34M |
+| JOB | JOB | $3.65M |
 | ACR | ACR | $3.25M |
-| mihao | mihao | $3.15M |
-| SATINU | SATINU | $2.80M |
-| Pois | Pois | $1.84M |
-| QI | QI | $676.9k |
-| Flokimas | Floki Santa | $462.7k |
-| BitJesus | BitJesus | $456.5k |
+| mihao | mihao | $3.20M |
+| SATINU | SATINU | $2.45M |
+| Pois | Pois | $1.75M |
+| QI | QI | $707.7k |
+| Flokimas | Floki Santa | $567.9k |
+| Suzy | Suzy | $395.5k |
+| Poppy | Poppy | $333.0k |
+| Blip | Blip | $239.4k |
+| Pistacio | Pistacio | $145.6k |
