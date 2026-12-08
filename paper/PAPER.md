@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 15:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 16:22 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BISONS (migrated, deep checks failed) – not checked yet
-- BICHON (final stretch, deep checks failed) – not checked yet
-- Equititties (final stretch, deep checks ok) – not checked yet
-- Norfolkman (final stretch, deep checks failed) – not checked yet
-- tail (final stretch, deep checks ok) – not checked yet
-- RF3 (final stretch, deep checks failed) – not checked yet
-- HYPERPS (final stretch, deep checks failed) – not checked yet
-- Qetch (final stretch, deep checks ok) – not checked yet
-- Otter (final stretch, deep checks failed) – not checked yet
-- QFINE (final stretch, deep checks failed) – not checked yet
-- SATINU (migrated, deep checks failed) – not checked yet
-- BTC (final stretch, deep checks failed) – not checked yet
-- EISSA (final stretch, deep checks failed) – not checked yet
-- NI (final stretch, deep checks failed) – not checked yet
-- LilPump (final stretch, deep checks failed) – not checked yet
 - BIZZY (final stretch, deep checks failed) – not checked yet
 - Jackson (migrated, deep checks failed) – not checked yet
 - CIGSLOTH (final stretch, deep checks failed) – not checked yet
@@ -353,3 +338,21 @@ Lessons: none yet
 - Habibi (migrated, deep checks failed) – not checked yet
 - ロデオ (final stretch, deep checks failed) – not checked yet
 - LilPump (final stretch, deep checks failed) – not checked yet
+- JACKPOTCAT (migrated, deep checks failed) – not checked yet
+- ELON BTC (final stretch, deep checks failed) – not checked yet
+- PENGUIN (migrated, deep checks failed) – not checked yet
+- LilPump (final stretch, deep checks failed) – not checked yet
+- Zetch (final stretch, deep checks ok) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- APU (final stretch, deep checks failed) – not checked yet
+- SANTA (final stretch, deep checks failed) – not checked yet
+- TRENCHTOWN (final stretch, deep checks failed) – not checked yet
+- Agents (final stretch, deep checks ok) – not checked yet
+- Hero (final stretch, deep checks ok) – not checked yet
+- MUSKVS (final stretch, deep checks failed) – not checked yet
+- mumble (migrated, deep checks failed) – not checked yet
+- Buddy (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
+- hug (migrated, deep checks failed) – not checked yet
+- 猫 (final stretch, deep checks failed) – not checked yet
