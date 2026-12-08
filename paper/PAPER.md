@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 11:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 11:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ASSETS (final stretch, deep checks failed) – not checked yet
-- FIREGOAT (migrated, deep checks failed) – not checked yet
-- STRN (migrated, deep checks failed) – not checked yet
-- Pikku (final stretch, deep checks failed) – not checked yet
-- DUGE (final stretch, deep checks failed) – not checked yet
-- Oatmeal (final stretch, deep checks failed) – not checked yet
-- DARWS (final stretch, deep checks ok) – not checked yet
-- Jeje (final stretch, deep checks failed) – not checked yet
-- pfpcat (final stretch, deep checks failed) – not checked yet
-- crapto (final stretch, deep checks failed) – not checked yet
-- GTAVI (final stretch, deep checks failed) – not checked yet
-- SIMPSONS (final stretch, deep checks failed) – not checked yet
-- MONY (migrated, deep checks failed) – not checked yet
-- PROBS (final stretch, deep checks failed) – not checked yet
-- BUSHOU (migrated, deep checks failed) – not checked yet
-- DCTY (final stretch, deep checks failed) – not checked yet
-- CHAN (final stretch, deep checks failed) – not checked yet
 - 4CHN (final stretch, deep checks failed) – not checked yet
 - will (final stretch, deep checks failed) – not checked yet
 - lil (final stretch, deep checks failed) – not checked yet
@@ -358,3 +341,24 @@ Lessons: none yet
 - QTC (final stretch, deep checks failed) – not checked yet
 - Popcat (final stretch, deep checks failed) – not checked yet
 - タロウ (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- Canary (final stretch, deep checks ok) – not checked yet
+- BUTT (final stretch, deep checks failed) – not checked yet
+- PIZZA (final stretch, deep checks failed) – not checked yet
+- yoshi (migrated, deep checks failed) – not checked yet
+- SATINU (final stretch, deep checks failed) – not checked yet
+- RFC1149 (final stretch, deep checks failed) – not checked yet
+- Apple (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- Jackat (final stretch, deep checks failed) – not checked yet
+- PUMPCASH (final stretch, deep checks failed) – not checked yet
+- tail (final stretch, deep checks failed) – not checked yet
+- LilPump (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- ARTURO (final stretch, deep checks failed) – not checked yet
+- ARTURO (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- CBCUSDT (migrated, deep checks failed) – not checked yet
+- Jeje (final stretch, deep checks failed) – not checked yet
+- SIMPSONS (final stretch, deep checks failed) – not checked yet
+- Hanukkah (final stretch, deep checks ok) – not checked yet
