@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 12:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 12:32 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FAUCAT (final stretch, deep checks ok) – not checked yet
-- HODL (final stretch, deep checks failed) – not checked yet
-- HODL (final stretch, deep checks failed) – not checked yet
-- BUCKAZOIDS (final stretch, deep checks failed) – not checked yet
-- Kenny (final stretch, deep checks failed) – not checked yet
-- Kenning (final stretch, deep checks failed) – not checked yet
-- Kenny (final stretch, deep checks failed) – not checked yet
-- GTAVI (final stretch, deep checks failed) – not checked yet
-- PIZZA (final stretch, deep checks failed) – not checked yet
-- FAUCAT (final stretch, deep checks failed) – not checked yet
-- WONDER (migrated, deep checks failed) – not checked yet
-- SATS (final stretch, deep checks ok) – not checked yet
-- BMONEY (final stretch, deep checks failed) – not checked yet
-- LEGO (final stretch, deep checks failed) – not checked yet
-- BRICK (final stretch, deep checks ok) – not checked yet
 - LOLCAT (final stretch, deep checks ok) – not checked yet
 - LOLCAT (final stretch, deep checks failed) – not checked yet
 - SCRONTY (final stretch, deep checks failed) – not checked yet
@@ -361,3 +346,15 @@ Lessons: none yet
 - SATOSHI (final stretch, deep checks failed) – not checked yet
 - Pox (final stretch, deep checks failed) – not checked yet
 - POXCAT (final stretch, deep checks ok) – not checked yet
+- CATMAS (final stretch, deep checks failed) – not checked yet
+- pippin (migrated, deep checks failed) – not checked yet
+- mpox (final stretch, deep checks failed) – not checked yet
+- KITTLE (final stretch, deep checks failed) – not checked yet
+- trumpwifpox (final stretch, deep checks failed) – not checked yet
+- KOL (final stretch, deep checks failed) – not checked yet
+- DOF (migrated, deep checks failed) – not checked yet
+- Pox Inu (final stretch, deep checks failed) – not checked yet
+- INFINITE (final stretch, deep checks failed) – not checked yet
+- GRINCH (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- MonkeyPox (migrated, deep checks failed) – not checked yet
