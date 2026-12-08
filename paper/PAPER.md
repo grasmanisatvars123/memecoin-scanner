@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 22:43 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 23:11 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TrenchWrap (final stretch, deep checks failed) – not checked yet
-- MINAJ (final stretch, deep checks ok) – not checked yet
-- Clownflare (final stretch, deep checks failed) – not checked yet
-- callouts (final stretch, deep checks failed) – not checked yet
-- $SUPERNOVA (migrated, deep checks failed) – not checked yet
-- BITPE (migrated, deep checks failed) – not checked yet
-- EU GAP (migrated, deep checks failed) – not checked yet
-- ACT:A (final stretch, deep checks failed) – not checked yet
-- 401k (migrated, deep checks failed) – not checked yet
-- FIGHTTOK (final stretch, deep checks failed) – not checked yet
-- Aztec (migrated, deep checks failed) – not checked yet
-- Forbes (migrated, deep checks failed) – not checked yet
-- FUD (migrated, deep checks failed) – not checked yet
-- ALM (migrated, deep checks failed) – not checked yet
-- Clownflare (migrated, deep checks failed) – not checked yet
-- R.I.P FRANK (migrated, deep checks failed) – not checked yet
 - RUMORS (migrated, deep checks failed) – not checked yet
 - RUMORS (final stretch, deep checks failed) – not checked yet
 - RWA (migrated, deep checks failed) – not checked yet
@@ -364,3 +348,27 @@ Lessons: none yet
 - Pumpmas (final stretch, deep checks failed) – not checked yet
 - Jackson (final stretch, deep checks failed) – not checked yet
 - Coffee (final stretch, deep checks failed) – not checked yet
+- RUMORS (final stretch, deep checks ok) – not checked yet
+- DB (final stretch, deep checks failed) – not checked yet
+- GME (migrated, deep checks failed) – not checked yet
+- GAYSTOP (final stretch, deep checks failed) – not checked yet
+- NO DEAL (migrated, deep checks failed) – not checked yet
+- GME (final stretch, deep checks failed) – not checked yet
+- GME (final stretch, deep checks failed) – not checked yet
+- p/runes (final stretch, deep checks failed) – not checked yet
+- ABUNDANCE (final stretch, deep checks failed) – not checked yet
+- PIGEON (final stretch, deep checks failed) – not checked yet
+- PQC (final stretch, deep checks failed) – not checked yet
+- SODL (migrated, deep checks failed) – not checked yet
+- zMEMO (final stretch, deep checks failed) – not checked yet
+- Percy (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- EQUINOX (final stretch, deep checks failed) – not checked yet
+- Bullmas (final stretch, deep checks failed) – not checked yet
+- BUCK (final stretch, deep checks failed) – not checked yet
+- AMERICA (final stretch, deep checks failed) – not checked yet
+- farquaad (final stretch, deep checks failed) – not checked yet
+- $MILLER (final stretch, deep checks failed) – not checked yet
+- TAP (final stretch, deep checks failed) – not checked yet
+- SUPERCOIN (final stretch, deep checks failed) – not checked yet
+- Aztec (final stretch, deep checks failed) – not checked yet
