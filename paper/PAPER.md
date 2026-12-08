@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 19:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 19:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- GCR (final stretch, deep checks failed) – not checked yet
-- SNACKK9 (final stretch, deep checks failed) – not checked yet
-- BC (final stretch, deep checks failed) – not checked yet
-- BITLEN (final stretch, deep checks ok) – not checked yet
-- SENDR (final stretch, deep checks failed) – not checked yet
-- Bitcointalk (final stretch, deep checks failed) – not checked yet
-- STC (migrated, deep checks failed) – not checked yet
-- JENA874 (final stretch, deep checks failed) – not checked yet
-- Mymo (migrated, deep checks failed) – not checked yet
-- SHITCAT (migrated, deep checks failed) – not checked yet
-- BC (final stretch, deep checks failed) – not checked yet
-- Tamtry (final stretch, deep checks failed) – not checked yet
-- BTC (final stretch, deep checks failed) – not checked yet
-- Goji (final stretch, deep checks failed) – not checked yet
-- Poppy (migrated, deep checks failed) – not checked yet
-- Buppets (final stretch, deep checks failed) – not checked yet
-- Fight (final stretch, deep checks failed) – not checked yet
 - Poppy (final stretch, deep checks failed) – not checked yet
 - CLICK (final stretch, deep checks failed) – not checked yet
 - Starknet (final stretch, deep checks failed) – not checked yet
@@ -348,3 +331,21 @@ Lessons: none yet
 - SHRINCS (final stretch, deep checks failed) – not checked yet
 - SEEKIA (final stretch, deep checks failed) – not checked yet
 - SATOSHI (final stretch, deep checks failed) – not checked yet
+- SMOOTH (final stretch, deep checks failed) – not checked yet
+- BBC (final stretch, deep checks failed) – not checked yet
+- QRT (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- WILLY (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- cepsey (migrated, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- R.I.P FRANK (migrated, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- COALFEAST (final stretch, deep checks failed) – not checked yet
+- fone (final stretch, deep checks failed) – not checked yet
+- AKITA (final stretch, deep checks failed) – not checked yet
+- ELON CARES (migrated, deep checks failed) – not checked yet
+- TwinRune (final stretch, deep checks ok) – not checked yet
+- lean (migrated, deep checks failed) – not checked yet
+- PQM (final stretch, deep checks failed) – not checked yet
