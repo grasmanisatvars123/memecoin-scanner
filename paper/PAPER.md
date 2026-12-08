@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 02:52 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 03:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 8.04** (0.124 SOL) | 242 | 66/242 = 27% | 1 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 7.14** (0.110 SOL) | 245 | 66/245 = 27% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -15,6 +15,9 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
 | 02:31 | [Cichio](https://trade.padre.gg/trade/solana/43ySc6Xa4j4ivogmBSq165662DrS694znjfZVynEpump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $1.8k | – | open |
+| 03:11 | [HO-PE](https://trade.padre.gg/trade/solana/Hz6WCHUu5jx63ujxm5o58jWfVwtrcvX2MQeFteynpump) | LIVE +15s | failed: already dumped 64% from its high in the last 15 mi | $2.1k | 03:12:25 stop (live) @ $1.0k | -55% (-0.0033 SOL) |
+| 03:11 | [QTC](https://trade.padre.gg/trade/solana/5QYx5DZH2KrzxY4TJ9z7kSxuNNajSUAc4BuAbDwCpump) | LIVE +15s | failed: dev holds 10.4%; a holder has 21.5%; top 10 hold 4 | $22.5k | 03:11:10 gap through stop (live) @ $5.3k | -79% (-0.0048 SOL) |
+| 03:05 | [FOMO](https://trade.padre.gg/trade/solana/4ZY2GWL6wzcT9fqEqoTJMjM5ye7KHhUWEVpjcA4Jpump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $19.8k | 03:06:44 gap through stop (live) @ $2.3k | -91% (-0.0057 SOL) |
 | 02:39 | [SI](https://trade.padre.gg/trade/solana/3KvucwvG6R9pqECBDt2mJJyU1brJzcMAfsGSpi8cpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $19.1k | 02:40:51 target +100% (live) @ $38.3k | +91% (+0.0055 SOL) |
 | 02:18 | [ELON BTC](https://trade.padre.gg/trade/solana/HteNPfWzwCvtTXUnPZzt2VmTogYKsZcYQaaZvV38pump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $17.2k | 02:21 stop @ $8.4k | -55% (-0.0034 SOL) |
 | 02:15 | [GRINDOOR](https://trade.padre.gg/trade/solana/HJnhmbq85Ut5LEEZjJgQiQ7sJ2NcAtfpC4uoR2AVpump) | LIVE +15s | failed: dev holds 37.3%; only 75 holders | $309.5k | 02:14:36 gap through stop (live) @ $137.2k | -59% (-0.0038 SOL) |
@@ -281,23 +284,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- WHITEcAT (migrated, deep checks failed) – not checked yet
-- FPF (final stretch, deep checks failed) – not checked yet
-- bob (final stretch, deep checks failed) – not checked yet
-- CALL (final stretch, deep checks failed) – not checked yet
-- Jerkbot (final stretch, deep checks failed) – not checked yet
-- QBLOCK (final stretch, deep checks failed) – not checked yet
-- Callout (final stretch, deep checks failed) – not checked yet
-- BRIAN (migrated, deep checks failed) – not checked yet
-- THINKING (final stretch, deep checks failed) – not checked yet
-- CALL (final stretch, deep checks failed) – not checked yet
-- Jerkbot (migrated, deep checks failed) – not checked yet
-- MOGMAS (migrated, deep checks failed) – not checked yet
-- ballhog (migrated, deep checks failed) – not checked yet
-- CALLHOUSE (final stretch, deep checks ok) – not checked yet
-- NUNYA (final stretch, deep checks failed) – not checked yet
-- MEMELESS (migrated, deep checks failed) – not checked yet
-- Retail (final stretch, deep checks failed) – not checked yet
 - Flokimas (final stretch, deep checks failed) – not checked yet
 - ballhog (final stretch, deep checks failed) – not checked yet
 - Monkey (final stretch, deep checks failed) – not checked yet
@@ -333,3 +319,20 @@ Lessons: none yet
 - Angel (final stretch, deep checks failed) – not checked yet
 - CALLPAY (final stretch, deep checks failed) – not checked yet
 - GRINDOOR (migrated, deep checks failed) – not checked yet
+- ANGEL (final stretch, deep checks failed) – not checked yet
+- IT (final stretch, deep checks failed) – not checked yet
+- TOT (final stretch, deep checks failed) – not checked yet
+- HOPE (final stretch, deep checks failed) – not checked yet
+- CALL (final stretch, deep checks failed) – not checked yet
+- FOMO (final stretch, deep checks failed) – not checked yet
+- MEME (final stretch, deep checks failed) – not checked yet
+- ESSKETITTT (final stretch, deep checks failed) – not checked yet
+- TRC (final stretch, deep checks failed) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
+- HO-PE (migrated, deep checks failed) – not checked yet
+- Pumpmas (final stretch, deep checks failed) – not checked yet
+- Thriller (migrated, deep checks failed) – not checked yet
+- TFC (final stretch, deep checks failed) – not checked yet
+- Onoda (final stretch, deep checks failed) – not checked yet
+- Jerkbot (final stretch, deep checks failed) – not checked yet
+- PCAT (final stretch, deep checks ok) – not checked yet
