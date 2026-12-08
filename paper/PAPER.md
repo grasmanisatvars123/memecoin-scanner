@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 00:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 00:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 11.44** (0.176 SOL) | 226 | 64/226 = 28% | 1 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 9.52** (0.147 SOL) | 232 | 64/232 = 28% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,13 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 00:11 | [Memejak](https://trade.padre.gg/trade/solana/CT5d3X7dtFitHJjacSFzNHLe6pNeeYWwtzjFLW9Q2QP6) | LIVE +15s | failed: 8 insider-network wallets | $4.5k | – | open |
+| 00:41 | [DUE](https://trade.padre.gg/trade/solana/m8CsBfoHgei9aVovLMtLnmxBuNHWvN5QHgQkpEYpump) | LIVE +15s | failed: 11 wallets bought in the launch block (bundle); fi | $19.5k | – | open |
+| 00:46 | [Solvex](https://trade.padre.gg/trade/solana/3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $23.9k | 00:46:31 stop (live) @ $11.2k | -56% (-0.0044 SOL) |
+| 00:11 | [Memejak](https://trade.padre.gg/trade/solana/CT5d3X7dtFitHJjacSFzNHLe6pNeeYWwtzjFLW9Q2QP6) | LIVE +15s | failed: 8 insider-network wallets | $4.5k | 00:46:25 stop (live) @ $2.1k | -56% (-0.0053 SOL) |
+| 00:38 | [T3](https://trade.padre.gg/trade/solana/DdakSMS3Mq44P4LzGLvbHH1CGktmQHj8GD9ReWMzpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $125.3k | 00:41:53 stop (live) @ $60.7k | -54% (-0.0044 SOL) |
+| 00:37 | [T3](https://trade.padre.gg/trade/solana/A5y7hXoDkvGQyhE3NRd7Y53Mu5foxo2Rv1eMvvAppump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $3.9k | 00:38:20 gap through stop (live) @ $1.4k | -66% (-0.0057 SOL) |
+| 00:36 | [T3](https://trade.padre.gg/trade/solana/F9JLk4X5WQmeHnLg8up1PCrqKhr5UgRsbNVEqv6hfzK5) | LIVE +15s | failed: a holder has 11.1%; top 10 hold 57% | $3.3k | 00:37:07 stop (live) @ $1.6k | -54% (-0.0047 SOL) |
+| 00:28 | [PayBase](https://trade.padre.gg/trade/solana/HBj5WZTzzJSGSvYrZi3nH1BJDn6t4epdYsqUNP4gpump) | LIVE +15s | failed: 4 wallets bought in the launch block (bundle); fir | $11.4k | 00:33:50 stop (live) @ $5.5k | -55% (-0.0049 SOL) |
 | 23:58 | [QTC](https://trade.padre.gg/trade/solana/6tyr9VNojJyYJd2h8XbZJQqQTWBttkarXHgzvDU7pump) | LIVE +15s | failed: dev holds 10.7%; a holder has 5.8%; top 10 hold 32 | $22.5k | 00:21:53 target +100% (live) @ $45.0k | +93% (+0.0088 SOL) |
 | 00:04 | [Taylor](https://trade.padre.gg/trade/solana/8tDiwK5rsXS6M2KxdPUhUeFJ52uvCmZkoTEXpjE8pD8L) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $22.5k | 00:15:42 gap through stop (live) @ $0.4k | -99% (-0.0094 SOL) |
 | 00:00 | [BeastMr](https://trade.padre.gg/trade/solana/3bHdzRNZr1cKmsBeQq92hPh8ui2abN5ayWtGGvcLpump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $21.2k | 00:15:17 gap through stop (live) @ $1.0k | -96% (-0.0092 SOL) |
@@ -265,24 +271,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- NUT (final stretch, deep checks failed) – not checked yet
-- Washington (migrated, deep checks failed) – not checked yet
-- MANEKI (final stretch, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- Washington (migrated, deep checks failed) – not checked yet
-- Washington (migrated, deep checks failed) – not checked yet
-- SILK (final stretch, deep checks failed) – not checked yet
-- Trenchy (final stretch, deep checks failed) – not checked yet
-- JENSEN (migrated, deep checks failed) – not checked yet
-- CD (final stretch, deep checks failed) – not checked yet
-- Brainrot (final stretch, deep checks failed) – not checked yet
-- PAPERHAND (final stretch, deep checks failed) – not checked yet
-- BitJesus (final stretch, deep checks failed) – not checked yet
-- Samsung (migrated, deep checks failed) – not checked yet
-- Emmett (final stretch, deep checks failed) – not checked yet
-- Washington (final stretch, deep checks failed) – not checked yet
-- DICKRBUTTZ (final stretch, deep checks failed) – not checked yet
-- GTA6 Coin (migrated, deep checks failed) – not checked yet
 - Quantumpad (final stretch, deep checks ok) – not checked yet
 - MUSK WOW (migrated, deep checks failed) – not checked yet
 - SPCEGZLA (final stretch, deep checks failed) – not checked yet
@@ -325,3 +313,24 @@ Lessons: none yet
 - Hackat (final stretch, deep checks failed) – not checked yet
 - PJ.2.1 (migrated, deep checks failed) – not checked yet
 - Cupsey (migrated, deep checks failed) – not checked yet
+- PayBase (final stretch, deep checks failed) – not checked yet
+- qubbit (final stretch, deep checks failed) – not checked yet
+- pumpcoin (final stretch, deep checks failed) – not checked yet
+- Shit (final stretch, deep checks failed) – not checked yet
+- GIF (final stretch, deep checks failed) – not checked yet
+- T3 (migrated, deep checks failed) – not checked yet
+- T3 (migrated, deep checks failed) – not checked yet
+- Pawn (final stretch, deep checks ok) – not checked yet
+- T3 (migrated, deep checks failed) – not checked yet
+- SILO (final stretch, deep checks failed) – not checked yet
+- BitJesus (final stretch, deep checks failed) – not checked yet
+- CALLOUT (final stretch, deep checks failed) – not checked yet
+- DUE (final stretch, deep checks failed) – not checked yet
+- T3 (final stretch, deep checks failed) – not checked yet
+- morok (final stretch, deep checks failed) – not checked yet
+- T3 (final stretch, deep checks failed) – not checked yet
+- Solvex (migrated, deep checks failed) – not checked yet
+- WHATUP (migrated, deep checks failed) – not checked yet
+- CUPSEY (final stretch, deep checks failed) – not checked yet
+- Callooor (final stretch, deep checks failed) – not checked yet
+- E=Mc2 (final stretch, deep checks failed) – not checked yet
