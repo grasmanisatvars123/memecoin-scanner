@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 07:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 08:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,18 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- WAJ (final stretch, deep checks failed) – not checked yet
-- inu (final stretch, deep checks failed) – not checked yet
-- ALM (final stretch, deep checks failed) – not checked yet
-- lockcoin (final stretch, deep checks failed) – not checked yet
-- WAJ (final stretch, deep checks ok) – not checked yet
-- QIN (final stretch, deep checks failed) – not checked yet
-- Callout (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- AGENT (final stretch, deep checks failed) – not checked yet
-- LIANG (final stretch, deep checks failed) – not checked yet
-- TIME (final stretch, deep checks failed) – not checked yet
-- WNV (final stretch, deep checks failed) – not checked yet
 - FIGHT (final stretch, deep checks failed) – not checked yet
 - WAAJ (final stretch, deep checks failed) – not checked yet
 - ALM (final stretch, deep checks failed) – not checked yet
@@ -347,3 +335,24 @@ Lessons: none yet
 - SATINU (final stretch, deep checks failed) – not checked yet
 - WIGNERS (final stretch, deep checks failed) – not checked yet
 - Turds (final stretch, deep checks failed) – not checked yet
+- LIANG (migrated, deep checks failed) – not checked yet
+- ALM (migrated, deep checks failed) – not checked yet
+- Dede (final stretch, deep checks failed) – not checked yet
+- JIANG (final stretch, deep checks failed) – not checked yet
+- SATINU (final stretch, deep checks failed) – not checked yet
+- PROMPT (final stretch, deep checks failed) – not checked yet
+- EwokOS (final stretch, deep checks failed) – not checked yet
+- Jennily (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- wifmas (final stretch, deep checks failed) – not checked yet
+- SOLVO (final stretch, deep checks failed) – not checked yet
+- ALM (migrated, deep checks failed) – not checked yet
+- ALM (migrated, deep checks failed) – not checked yet
+- 平安幸福 (final stretch, deep checks failed) – not checked yet
+- FIREGOAT (final stretch, deep checks failed) – not checked yet
+- 平安幸福 (final stretch, deep checks ok) – not checked yet
+- PINGAN (final stretch, deep checks failed) – not checked yet
+- BAB (final stretch, deep checks failed) – not checked yet
+- TrumpCoin (final stretch, deep checks failed) – not checked yet
+- heh (final stretch, deep checks failed) – not checked yet
+- IHEARDTHAT (final stretch, deep checks failed) – not checked yet

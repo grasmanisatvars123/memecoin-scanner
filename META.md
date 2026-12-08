@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-08 07:47 UTC · from 23 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-08 08:16 UTC · from 17 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -14,18 +14,18 @@ Updated 2026-12-08 07:47 UTC · from 23 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CATE | CATE | $18.08M |
-| CLAUDIA | CLAUDIA | $12.36M |
-| JOB | JOB | $3.89M |
-| mihao | mihao | $3.02M |
-| Pois | Pois | $1.62M |
-| SATINU | SATINU | $1.22M |
-| PsyopAnime | PsyopAnime | $661.9k |
-| QI | QI | $600.4k |
-| Blip | Blip | $238.7k |
-| Poppy | Poppy | $218.1k |
-| SANTAHAT | SANTAHAT | $195.5k |
-| BITCOINER | BITCOINER | $147.9k |
-| Pistacio | Pistacio | $133.0k |
-| duh | duh | $114.4k |
+| CATE | CATE | $18.01M |
+| CLAUDIA | CLAUDIA | $12.63M |
+| JOB | JOB | $3.77M |
+| mihao | mihao | $3.10M |
+| Pois | Pois | $1.61M |
+| SATINU | SATINU | $1.21M |
+| PsyopAnime | PsyopAnime | $620.7k |
+| QI | QI | $579.7k |
+| Poppy | Poppy | $218.4k |
+| Blip | Blip | $216.1k |
+| SANTAHAT | SANTAHAT | $184.0k |
+| BITCOINER | BITCOINER | $136.2k |
+| duh | duh | $126.7k |
+| Pistacio | Pistacio | $125.1k |
 | FOMOCAT | 🐈‍⬛ Fomo Cat 🐈‍⬛ | $50.1k |
