@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 09:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 10:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- heh (final stretch, deep checks failed) – not checked yet
-- IHEARDTHAT (final stretch, deep checks failed) – not checked yet
-- Pois (final stretch, deep checks failed) – not checked yet
-- pfpcat (final stretch, deep checks failed) – not checked yet
-- BAG (final stretch, deep checks failed) – not checked yet
-- BUNKER (final stretch, deep checks failed) – not checked yet
-- ALM (final stretch, deep checks failed) – not checked yet
-- TOT (final stretch, deep checks failed) – not checked yet
-- IHEARDTHAT (final stretch, deep checks failed) – not checked yet
-- chigga (final stretch, deep checks failed) – not checked yet
-- PFP (final stretch, deep checks failed) – not checked yet
-- PFP (final stretch, deep checks failed) – not checked yet
-- Hongbao (final stretch, deep checks failed) – not checked yet
-- SATINU (final stretch, deep checks failed) – not checked yet
-- joe (final stretch, deep checks failed) – not checked yet
-- S (final stretch, deep checks failed) – not checked yet
 - NSFW (migrated, deep checks failed) – not checked yet
 - LIANG (final stretch, deep checks failed) – not checked yet
 - WAJ (final stretch, deep checks failed) – not checked yet
@@ -353,3 +337,20 @@ Lessons: none yet
 - ASSETS (final stretch, deep checks ok) – not checked yet
 - ASSETS (final stretch, deep checks failed) – not checked yet
 - FIREGOAT (migrated, deep checks failed) – not checked yet
+- STRN (migrated, deep checks failed) – not checked yet
+- Pikku (final stretch, deep checks failed) – not checked yet
+- DUGE (final stretch, deep checks failed) – not checked yet
+- Oatmeal (final stretch, deep checks failed) – not checked yet
+- DARWS (final stretch, deep checks ok) – not checked yet
+- Jeje (final stretch, deep checks failed) – not checked yet
+- pfpcat (final stretch, deep checks failed) – not checked yet
+- crapto (final stretch, deep checks failed) – not checked yet
+- GTAVI (final stretch, deep checks failed) – not checked yet
+- SIMPSONS (final stretch, deep checks failed) – not checked yet
+- MONY (migrated, deep checks failed) – not checked yet
+- PROBS (final stretch, deep checks failed) – not checked yet
+- BUSHOU (migrated, deep checks failed) – not checked yet
+- DCTY (final stretch, deep checks failed) – not checked yet
+- CHAN (final stretch, deep checks failed) – not checked yet
+- 4CHN (final stretch, deep checks failed) – not checked yet
+- will (final stretch, deep checks failed) – not checked yet
