@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 18:17 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 18:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Olive (migrated, deep checks failed) – not checked yet
-- AIStonk (migrated, deep checks failed) – not checked yet
-- FALLOUT (final stretch, deep checks failed) – not checked yet
-- AGENT (final stretch, deep checks failed) – not checked yet
-- Squid (final stretch, deep checks failed) – not checked yet
-- ECCHI (final stretch, deep checks failed) – not checked yet
-- CRIER (final stretch, deep checks failed) – not checked yet
-- POPDOG (migrated, deep checks failed) – not checked yet
-- QTC (migrated, deep checks failed) – not checked yet
-- ALPACAS (final stretch, deep checks failed) – not checked yet
-- hug (migrated, deep checks failed) – not checked yet
-- Olive (final stretch, deep checks failed) – not checked yet
-- INO (final stretch, deep checks failed) – not checked yet
-- SATINU (final stretch, deep checks failed) – not checked yet
-- SHIPORDIE (migrated, deep checks failed) – not checked yet
-- Olive (final stretch, deep checks failed) – not checked yet
-- Olive (migrated, deep checks failed) – not checked yet
 - WEC (migrated, deep checks failed) – not checked yet
 - 401k (migrated, deep checks failed) – not checked yet
 - RUNE (final stretch, deep checks failed) – not checked yet
@@ -358,3 +341,15 @@ Lessons: none yet
 - Buppets (final stretch, deep checks failed) – not checked yet
 - Fight (final stretch, deep checks failed) – not checked yet
 - Poppy (final stretch, deep checks failed) – not checked yet
+- CLICK (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- BCA (final stretch, deep checks failed) – not checked yet
+- TESLA XMAS (final stretch, deep checks failed) – not checked yet
+- win (final stretch, deep checks failed) – not checked yet
+- MIF (final stretch, deep checks failed) – not checked yet
+- Jeje (final stretch, deep checks failed) – not checked yet
+- MELLO (final stretch, deep checks failed) – not checked yet
+- OPTIMUS (final stretch, deep checks failed) – not checked yet
+- Olive (final stretch, deep checks failed) – not checked yet
+- QBTC (migrated, deep checks failed) – not checked yet
+- STARKLO (final stretch, deep checks failed) – not checked yet
