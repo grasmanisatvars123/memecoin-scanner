@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 03:54 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 04:27 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 7.14** (0.110 SOL) | 248 | 67/248 = 27% | 6 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 7.03** (0.108 SOL) | 253 | 68/253 = 27% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,12 +14,12 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 03:45 | [SpaceX  SI](https://trade.padre.gg/trade/solana/7wPjeuq4nKNFpP3hzaccE7i3dveeniFMGKpdccGupump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $25.7k | – | open |
 | 03:40 | [QTC](https://trade.padre.gg/trade/solana/56W42oxfKLkZPMVhNYtnfmsepE9id1YjY57ZhjtEpump) | LIVE +15s | failed: dev holds 10.5%; a holder has 21.4%; top 10 hold 5 | $13.0k | – | open |
-| 03:40 | [ballhog](https://trade.padre.gg/trade/solana/3zBNGPkWVbWtouhNmRRKrphjH2KQHtxjxuSzsXhbpump) | LIVE +15s | failed: dev holds 10.5%; a holder has 5.2%; top 10 hold 35 | $5.6k | – | open |
-| 03:35 | [SANTAHAT](https://trade.padre.gg/trade/solana/86VR2aCtcTXUsLBQnYrY6PgCT7L3fHYm9g59rN1bpump) | LIVE +15s | failed: dev holds 9.6%; a holder has 5.2%; top 10 hold 34% | $5.1k | – | open |
-| 03:26 | [SOLTUM](https://trade.padre.gg/trade/solana/EFhm3BocqHJEviw4cAFJ5HWddZYy1sqpTyMADxMBpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $15.8k | – | open |
-| 03:26 | [SANTAHAT](https://trade.padre.gg/trade/solana/8hHW5GqbzQ5TKawSoLKMECfs2mcUZz3fM5eT2iwWpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $1.7k | – | open |
+| 03:26 | [SANTAHAT](https://trade.padre.gg/trade/solana/8hHW5GqbzQ5TKawSoLKMECfs2mcUZz3fM5eT2iwWpump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $1.7k | 04:27 time stop 55 min (no trades since) @ $1.7k | -9% (-0.0005 SOL) |
+| 03:26 | [SOLTUM](https://trade.padre.gg/trade/solana/EFhm3BocqHJEviw4cAFJ5HWddZYy1sqpTyMADxMBpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $15.8k | 04:21:56 time stop 55 min (live) @ $14.7k | -13% (-0.0007 SOL) |
+| 03:45 | [SpaceX  SI](https://trade.padre.gg/trade/solana/7wPjeuq4nKNFpP3hzaccE7i3dveeniFMGKpdccGupump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $25.7k | 04:03:32 target +100% (live) @ $51.4k | +91% (+0.0052 SOL) |
+| 03:40 | [ballhog](https://trade.padre.gg/trade/solana/3zBNGPkWVbWtouhNmRRKrphjH2KQHtxjxuSzsXhbpump) | LIVE +15s | failed: dev holds 10.5%; a holder has 5.2%; top 10 hold 35 | $5.6k | 04:03:21 stop (live) @ $2.6k | -57% (-0.0031 SOL) |
+| 03:35 | [SANTAHAT](https://trade.padre.gg/trade/solana/86VR2aCtcTXUsLBQnYrY6PgCT7L3fHYm9g59rN1bpump) | LIVE +15s | failed: dev holds 9.6%; a holder has 5.2%; top 10 hold 34% | $5.1k | 04:03:09 stop (live) @ $2.3k | -59% (-0.0033 SOL) |
 | 03:40 | [(.)(.)](https://trade.padre.gg/trade/solana/F3xqhquAvwf4LMgDwYGYDEGwv5fSPs8iQS5qdNGLpump) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $25.4k | 03:48:45 gap through stop (live) @ $11.2k | -59% (-0.0033 SOL) |
 | 03:26 | [Samantha](https://trade.padre.gg/trade/solana/BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump) | LIVE +15s | failed: 7 wallets bought in the launch block (bundle) | $12.9k | 03:31 target +100% @ $25.9k | +87% (+0.0049 SOL) |
 | 02:31 | [Cichio](https://trade.padre.gg/trade/solana/43ySc6Xa4j4ivogmBSq165662DrS694znjfZVynEpump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $1.8k | 03:33 time stop 55 min (no trades since) @ $1.7k | -16% (-0.0009 SOL) |
@@ -292,25 +292,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FLCN (final stretch, deep checks failed) – not checked yet
-- PILL (final stretch, deep checks failed) – not checked yet
-- EISSA (final stretch, deep checks failed) – not checked yet
-- SINGRA (final stretch, deep checks failed) – not checked yet
-- Cichio (final stretch, deep checks failed) – not checked yet
-- 🟢 (final stretch, deep checks failed) – not checked yet
-- CHICKKY (final stretch, deep checks failed) – not checked yet
-- 📣 (final stretch, deep checks failed) – not checked yet
-- Cichio (migrated, deep checks failed) – not checked yet
-- SI (migrated, deep checks failed) – not checked yet
-- mp4 (final stretch, deep checks failed) – not checked yet
-- MEMELESS (migrated, deep checks failed) – not checked yet
-- Draft (final stretch, deep checks failed) – not checked yet
-- CI (final stretch, deep checks failed) – not checked yet
-- ACR🌐 (migrated, deep checks failed) – not checked yet
-- Trencher (final stretch, deep checks failed) – not checked yet
-- Angel (final stretch, deep checks failed) – not checked yet
-- CALLPAY (final stretch, deep checks failed) – not checked yet
-- GRINDOOR (migrated, deep checks failed) – not checked yet
 - ANGEL (final stretch, deep checks failed) – not checked yet
 - IT (final stretch, deep checks failed) – not checked yet
 - TOT (final stretch, deep checks failed) – not checked yet
@@ -349,3 +330,18 @@ Lessons: none yet
 - NORMAL (final stretch, deep checks failed) – not checked yet
 - bird (final stretch, deep checks failed) – not checked yet
 - TREEHORSE (final stretch, deep checks failed) – not checked yet
+- Levent (migrated, deep checks failed) – not checked yet
+- CHICKKY (final stretch, deep checks failed) – not checked yet
+- (.)(.) (final stretch, deep checks failed) – not checked yet
+- JIM (migrated, deep checks failed) – not checked yet
+- HolyBear (migrated, deep checks failed) – not checked yet
+- gm (final stretch, deep checks ok) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
+- L2P (migrated, deep checks failed) – not checked yet
+- Asami (migrated, deep checks failed) – not checked yet
+- RUFLOON (final stretch, deep checks failed) – not checked yet
+- POOR (final stretch, deep checks failed) – not checked yet
+- Toes (final stretch, deep checks failed) – not checked yet
+- ELON-SAN (final stretch, deep checks ok) – not checked yet
+- T37 (migrated, deep checks failed) – not checked yet
+- Elonami (final stretch, deep checks failed) – not checked yet
