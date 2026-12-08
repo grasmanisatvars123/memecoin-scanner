@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 11:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 12:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- 4CHN (final stretch, deep checks failed) – not checked yet
-- will (final stretch, deep checks failed) – not checked yet
-- lil (final stretch, deep checks failed) – not checked yet
-- FREECOIN (final stretch, deep checks failed) – not checked yet
-- KYM (final stretch, deep checks failed) – not checked yet
-- PUMP (final stretch, deep checks failed) – not checked yet
-- Multi (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- Kibo (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- TUNNEL (final stretch, deep checks failed) – not checked yet
-- ABR (migrated, deep checks failed) – not checked yet
-- SATS (final stretch, deep checks failed) – not checked yet
-- pippin (final stretch, deep checks failed) – not checked yet
-- GRDEX (final stretch, deep checks failed) – not checked yet
-- MIM (final stretch, deep checks failed) – not checked yet
-- Lion (final stretch, deep checks failed) – not checked yet
 - FAUCAT (final stretch, deep checks ok) – not checked yet
 - HODL (final stretch, deep checks failed) – not checked yet
 - HODL (final stretch, deep checks failed) – not checked yet
@@ -362,3 +345,19 @@ Lessons: none yet
 - Jeje (final stretch, deep checks failed) – not checked yet
 - SIMPSONS (final stretch, deep checks failed) – not checked yet
 - Hanukkah (final stretch, deep checks ok) – not checked yet
+- Lil Pump (final stretch, deep checks failed) – not checked yet
+- PENGUIN (final stretch, deep checks failed) – not checked yet
+- SATOSHIT (migrated, deep checks failed) – not checked yet
+- SPW (final stretch, deep checks failed) – not checked yet
+- Penguin (final stretch, deep checks failed) – not checked yet
+- PENGUIN (final stretch, deep checks failed) – not checked yet
+- ABR (migrated, deep checks failed) – not checked yet
+- AGENT (migrated, deep checks failed) – not checked yet
+- tail (final stretch, deep checks failed) – not checked yet
+- CALLOUT (final stretch, deep checks ok) – not checked yet
+- UOX (migrated, deep checks failed) – not checked yet
+- MIM (final stretch, deep checks failed) – not checked yet
+- Monkeypox (final stretch, deep checks ok) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- Pox (final stretch, deep checks failed) – not checked yet
+- POXCAT (final stretch, deep checks ok) – not checked yet
