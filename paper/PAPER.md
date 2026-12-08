@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 12:32 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 13:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,27 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- LOLCAT (final stretch, deep checks ok) – not checked yet
-- LOLCAT (final stretch, deep checks failed) – not checked yet
-- SCRONTY (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- Popcat (final stretch, deep checks failed) – not checked yet
-- タロウ (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- Canary (final stretch, deep checks ok) – not checked yet
-- BUTT (final stretch, deep checks failed) – not checked yet
-- PIZZA (final stretch, deep checks failed) – not checked yet
-- yoshi (migrated, deep checks failed) – not checked yet
-- SATINU (final stretch, deep checks failed) – not checked yet
-- RFC1149 (final stretch, deep checks failed) – not checked yet
-- Apple (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- Jackat (final stretch, deep checks failed) – not checked yet
-- PUMPCASH (final stretch, deep checks failed) – not checked yet
-- tail (final stretch, deep checks failed) – not checked yet
-- LilPump (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- ARTURO (final stretch, deep checks failed) – not checked yet
 - ARTURO (final stretch, deep checks failed) – not checked yet
 - QTC (final stretch, deep checks failed) – not checked yet
 - CBCUSDT (migrated, deep checks failed) – not checked yet
@@ -358,3 +337,27 @@ Lessons: none yet
 - GRINCH (final stretch, deep checks failed) – not checked yet
 - Starknet (final stretch, deep checks failed) – not checked yet
 - MonkeyPox (migrated, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- CUIN (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- Crapto (final stretch, deep checks failed) – not checked yet
+- LilLean (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- URANUS (final stretch, deep checks failed) – not checked yet
+- LOLCAT (final stretch, deep checks failed) – not checked yet
+- EISSA (final stretch, deep checks failed) – not checked yet
+- SATOSHIT (migrated, deep checks failed) – not checked yet
+- Mike (final stretch, deep checks failed) – not checked yet
+- McDoge (final stretch, deep checks failed) – not checked yet
+- LILBOO (migrated, deep checks failed) – not checked yet
+- ABR (migrated, deep checks failed) – not checked yet
+- KABANG (final stretch, deep checks failed) – not checked yet
+- gud (final stretch, deep checks failed) – not checked yet
+- BONSAI (final stretch, deep checks ok) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- Ride (final stretch, deep checks failed) – not checked yet
+- AGENT (final stretch, deep checks failed) – not checked yet
+- MEMPOOL (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- Ora (final stretch, deep checks ok) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
