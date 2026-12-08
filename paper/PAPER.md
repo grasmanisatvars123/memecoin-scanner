@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 16:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 17:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- José (final stretch, deep checks failed) – not checked yet
-- ICG (final stretch, deep checks failed) – not checked yet
-- Barboy (final stretch, deep checks ok) – not checked yet
-- EOM (final stretch, deep checks failed) – not checked yet
-- Quant (final stretch, deep checks failed) – not checked yet
-- Quant (final stretch, deep checks failed) – not checked yet
-- Quant (final stretch, deep checks failed) – not checked yet
-- FELT (final stretch, deep checks failed) – not checked yet
-- 401k (final stretch, deep checks failed) – not checked yet
-- Seen (final stretch, deep checks failed) – not checked yet
-- EXPLAIN (final stretch, deep checks failed) – not checked yet
-- BOOM (migrated, deep checks failed) – not checked yet
-- Womby (final stretch, deep checks failed) – not checked yet
-- EOM (final stretch, deep checks failed) – not checked yet
-- STRN (final stretch, deep checks failed) – not checked yet
-- EVENTUAL (final stretch, deep checks failed) – not checked yet
-- Habibi (migrated, deep checks failed) – not checked yet
-- ロデオ (final stretch, deep checks failed) – not checked yet
 - LilPump (final stretch, deep checks failed) – not checked yet
 - JACKPOTCAT (migrated, deep checks failed) – not checked yet
 - ELON BTC (final stretch, deep checks failed) – not checked yet
@@ -357,3 +339,18 @@ Lessons: none yet
 - Olive (migrated, deep checks failed) – not checked yet
 - AIStonk (migrated, deep checks failed) – not checked yet
 - FALLOUT (final stretch, deep checks failed) – not checked yet
+- AGENT (final stretch, deep checks failed) – not checked yet
+- Squid (final stretch, deep checks failed) – not checked yet
+- ECCHI (final stretch, deep checks failed) – not checked yet
+- CRIER (final stretch, deep checks failed) – not checked yet
+- POPDOG (migrated, deep checks failed) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
+- ALPACAS (final stretch, deep checks failed) – not checked yet
+- hug (migrated, deep checks failed) – not checked yet
+- Olive (final stretch, deep checks failed) – not checked yet
+- INO (final stretch, deep checks failed) – not checked yet
+- SATINU (final stretch, deep checks failed) – not checked yet
+- SHIPORDIE (migrated, deep checks failed) – not checked yet
+- Olive (final stretch, deep checks failed) – not checked yet
+- Olive (migrated, deep checks failed) – not checked yet
+- WEC (migrated, deep checks failed) – not checked yet
