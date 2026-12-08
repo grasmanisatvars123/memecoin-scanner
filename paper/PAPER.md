@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 19:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 20:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,15 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Poppy (final stretch, deep checks failed) – not checked yet
-- CLICK (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- BCA (final stretch, deep checks failed) – not checked yet
-- TESLA XMAS (final stretch, deep checks failed) – not checked yet
-- win (final stretch, deep checks failed) – not checked yet
-- MIF (final stretch, deep checks failed) – not checked yet
-- Jeje (final stretch, deep checks failed) – not checked yet
-- MELLO (final stretch, deep checks failed) – not checked yet
 - OPTIMUS (final stretch, deep checks failed) – not checked yet
 - Olive (final stretch, deep checks failed) – not checked yet
 - QBTC (migrated, deep checks failed) – not checked yet
@@ -349,3 +340,16 @@ Lessons: none yet
 - TwinRune (final stretch, deep checks ok) – not checked yet
 - lean (migrated, deep checks failed) – not checked yet
 - PQM (final stretch, deep checks failed) – not checked yet
+- TariffsDon (migrated, deep checks failed) – not checked yet
+- kfc (migrated, deep checks failed) – not checked yet
+- GOAT (migrated, deep checks failed) – not checked yet
+- SATOSHI (migrated, deep checks failed) – not checked yet
+- Apple (final stretch, deep checks failed) – not checked yet
+- LilPimp (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- RobRun (migrated, deep checks failed) – not checked yet
+- QUANTELEON (final stretch, deep checks failed) – not checked yet
+- SPURDO (migrated, deep checks failed) – not checked yet
+- ETERNA (final stretch, deep checks failed) – not checked yet
+- Qfloat (final stretch, deep checks failed) – not checked yet
+- BILLY (final stretch, deep checks failed) – not checked yet
