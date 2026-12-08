@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 13:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 13:58 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,19 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- Pox (final stretch, deep checks failed) – not checked yet
-- POXCAT (final stretch, deep checks ok) – not checked yet
-- CATMAS (final stretch, deep checks failed) – not checked yet
-- pippin (migrated, deep checks failed) – not checked yet
-- mpox (final stretch, deep checks failed) – not checked yet
-- KITTLE (final stretch, deep checks failed) – not checked yet
-- trumpwifpox (final stretch, deep checks failed) – not checked yet
-- KOL (final stretch, deep checks failed) – not checked yet
-- DOF (migrated, deep checks failed) – not checked yet
-- Pox Inu (final stretch, deep checks failed) – not checked yet
-- INFINITE (final stretch, deep checks failed) – not checked yet
-- GRINCH (final stretch, deep checks failed) – not checked yet
 - Starknet (final stretch, deep checks failed) – not checked yet
 - MonkeyPox (migrated, deep checks failed) – not checked yet
 - Starknet (final stretch, deep checks failed) – not checked yet
@@ -366,3 +353,20 @@ Lessons: none yet
 - SPACEDOG (final stretch, deep checks failed) – not checked yet
 - SON (final stretch, deep checks failed) – not checked yet
 - PGT (final stretch, deep checks failed) – not checked yet
+- SPACEDOG (final stretch, deep checks failed) – not checked yet
+- GO (final stretch, deep checks failed) – not checked yet
+- 1 (final stretch, deep checks failed) – not checked yet
+- XENA (final stretch, deep checks failed) – not checked yet
+- CATMAS (final stretch, deep checks failed) – not checked yet
+- Snoopy (final stretch, deep checks failed) – not checked yet
+- PQM (migrated, deep checks failed) – not checked yet
+- PQM (final stretch, deep checks failed) – not checked yet
+- PQM (migrated, deep checks failed) – not checked yet
+- PQM (final stretch, deep checks ok) – not checked yet
+- ALM (migrated, deep checks failed) – not checked yet
+- PQM (final stretch, deep checks failed) – not checked yet
+- PTY (final stretch, deep checks failed) – not checked yet
+- STRN (final stretch, deep checks failed) – not checked yet
+- FYRO (migrated, deep checks failed) – not checked yet
+- STARKY (final stretch, deep checks failed) – not checked yet
+- fire (final stretch, deep checks failed) – not checked yet
