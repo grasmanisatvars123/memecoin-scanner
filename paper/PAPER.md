@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 10:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 10:39 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,19 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- NSFW (migrated, deep checks failed) – not checked yet
-- LIANG (final stretch, deep checks failed) – not checked yet
-- WAJ (final stretch, deep checks failed) – not checked yet
-- 社会信用 (final stretch, deep checks failed) – not checked yet
-- STRN (final stretch, deep checks failed) – not checked yet
-- Bear (final stretch, deep checks failed) – not checked yet
-- BOR (final stretch, deep checks failed) – not checked yet
-- Avinnaarjuk (final stretch, deep checks ok) – not checked yet
-- BUDDY (final stretch, deep checks failed) – not checked yet
-- BUDDY (final stretch, deep checks failed) – not checked yet
-- STRN (final stretch, deep checks failed) – not checked yet
-- BUDDY (final stretch, deep checks failed) – not checked yet
-- zazu (migrated, deep checks failed) – not checked yet
 - ELF (final stretch, deep checks failed) – not checked yet
 - Bagworker (final stretch, deep checks ok) – not checked yet
 - TREEHORSE (final stretch, deep checks failed) – not checked yet
@@ -354,3 +341,19 @@ Lessons: none yet
 - CHAN (final stretch, deep checks failed) – not checked yet
 - 4CHN (final stretch, deep checks failed) – not checked yet
 - will (final stretch, deep checks failed) – not checked yet
+- lil (final stretch, deep checks failed) – not checked yet
+- FREECOIN (final stretch, deep checks failed) – not checked yet
+- KYM (final stretch, deep checks failed) – not checked yet
+- PUMP (final stretch, deep checks failed) – not checked yet
+- Multi (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- Kibo (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- TUNNEL (final stretch, deep checks failed) – not checked yet
+- ABR (migrated, deep checks failed) – not checked yet
+- SATS (final stretch, deep checks failed) – not checked yet
+- pippin (final stretch, deep checks failed) – not checked yet
+- GRDEX (final stretch, deep checks failed) – not checked yet
+- MIM (final stretch, deep checks failed) – not checked yet
+- Lion (final stretch, deep checks failed) – not checked yet
+- FAUCAT (final stretch, deep checks ok) – not checked yet
