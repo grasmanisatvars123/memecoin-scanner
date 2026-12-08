@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 09:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 09:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,27 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- WIGNERS (final stretch, deep checks failed) – not checked yet
-- Turds (final stretch, deep checks failed) – not checked yet
-- LIANG (migrated, deep checks failed) – not checked yet
-- ALM (migrated, deep checks failed) – not checked yet
-- Dede (final stretch, deep checks failed) – not checked yet
-- JIANG (final stretch, deep checks failed) – not checked yet
-- SATINU (final stretch, deep checks failed) – not checked yet
-- PROMPT (final stretch, deep checks failed) – not checked yet
-- EwokOS (final stretch, deep checks failed) – not checked yet
-- Jennily (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- wifmas (final stretch, deep checks failed) – not checked yet
-- SOLVO (final stretch, deep checks failed) – not checked yet
-- ALM (migrated, deep checks failed) – not checked yet
-- ALM (migrated, deep checks failed) – not checked yet
-- 平安幸福 (final stretch, deep checks failed) – not checked yet
-- FIREGOAT (final stretch, deep checks failed) – not checked yet
-- 平安幸福 (final stretch, deep checks ok) – not checked yet
-- PINGAN (final stretch, deep checks failed) – not checked yet
-- BAB (final stretch, deep checks failed) – not checked yet
-- TrumpCoin (final stretch, deep checks failed) – not checked yet
 - heh (final stretch, deep checks failed) – not checked yet
 - IHEARDTHAT (final stretch, deep checks failed) – not checked yet
 - Pois (final stretch, deep checks failed) – not checked yet
@@ -355,3 +334,22 @@ Lessons: none yet
 - zazu (migrated, deep checks failed) – not checked yet
 - ELF (final stretch, deep checks failed) – not checked yet
 - Bagworker (final stretch, deep checks ok) – not checked yet
+- TREEHORSE (final stretch, deep checks failed) – not checked yet
+- WONDER (final stretch, deep checks failed) – not checked yet
+- caT (final stretch, deep checks failed) – not checked yet
+- Dreidel (final stretch, deep checks failed) – not checked yet
+- liltoshi (final stretch, deep checks ok) – not checked yet
+- gelato (final stretch, deep checks failed) – not checked yet
+- kfc (final stretch, deep checks failed) – not checked yet
+- Meowdy (migrated, deep checks failed) – not checked yet
+- STRN (final stretch, deep checks failed) – not checked yet
+- PAID (final stretch, deep checks failed) – not checked yet
+- LILBOO (final stretch, deep checks failed) – not checked yet
+- AGENQ (final stretch, deep checks failed) – not checked yet
+- CRAB (final stretch, deep checks failed) – not checked yet
+- Pikku (final stretch, deep checks failed) – not checked yet
+- me(me) (final stretch, deep checks failed) – not checked yet
+- STRN (final stretch, deep checks failed) – not checked yet
+- ASSETS (final stretch, deep checks ok) – not checked yet
+- ASSETS (final stretch, deep checks failed) – not checked yet
+- FIREGOAT (migrated, deep checks failed) – not checked yet
