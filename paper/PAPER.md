@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 21:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 21:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,19 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TariffsDon (migrated, deep checks failed) – not checked yet
-- kfc (migrated, deep checks failed) – not checked yet
-- GOAT (migrated, deep checks failed) – not checked yet
-- SATOSHI (migrated, deep checks failed) – not checked yet
-- Apple (final stretch, deep checks failed) – not checked yet
-- LilPimp (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- RobRun (migrated, deep checks failed) – not checked yet
-- QUANTELEON (final stretch, deep checks failed) – not checked yet
-- SPURDO (migrated, deep checks failed) – not checked yet
-- ETERNA (final stretch, deep checks failed) – not checked yet
-- Qfloat (final stretch, deep checks failed) – not checked yet
-- BILLY (final stretch, deep checks failed) – not checked yet
 - MrBeast (migrated, deep checks failed) – not checked yet
 - selfiecat (final stretch, deep checks failed) – not checked yet
 - SATOSHI (migrated, deep checks failed) – not checked yet
@@ -333,3 +320,17 @@ Lessons: none yet
 - Blame (migrated, deep checks failed) – not checked yet
 - TrenchWrap (final stretch, deep checks failed) – not checked yet
 - MINAJ (final stretch, deep checks ok) – not checked yet
+- Clownflare (final stretch, deep checks failed) – not checked yet
+- callouts (final stretch, deep checks failed) – not checked yet
+- $SUPERNOVA (migrated, deep checks failed) – not checked yet
+- BITPE (migrated, deep checks failed) – not checked yet
+- EU GAP (migrated, deep checks failed) – not checked yet
+- ACT:A (final stretch, deep checks failed) – not checked yet
+- 401k (migrated, deep checks failed) – not checked yet
+- FIGHTTOK (final stretch, deep checks failed) – not checked yet
+- Aztec (migrated, deep checks failed) – not checked yet
+- Forbes (migrated, deep checks failed) – not checked yet
+- FUD (migrated, deep checks failed) – not checked yet
+- ALM (migrated, deep checks failed) – not checked yet
+- Clownflare (migrated, deep checks failed) – not checked yet
+- R.I.P FRANK (migrated, deep checks failed) – not checked yet

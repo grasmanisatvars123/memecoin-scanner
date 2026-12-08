@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-08 21:18 UTC · from 19 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-08 21:46 UTC · from 21 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -9,23 +9,24 @@ Updated 2026-12-08 21:18 UTC · from 19 coins running at $30k+ in the last 2 hou
 | **cate** | CATE |
 | **baton** | baton |
 | **ansem** | ANSEM |
+| **troll** | TROLL |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| ANSEM | ANSEM | $20.59M |
-| CATE | CATE | $19.10M |
-| CLAUDIA | CLAUDIA | $13.64M |
-| baton | baton | $3.51M |
-| JOB | JOB | $3.42M |
-| mihao | mihao | $2.97M |
-| PsyopAnime | PsyopAnime | $526.4k |
-| QI | QI | $507.1k |
-| LIANG | LIANG | $473.5k |
-| FUNNY | FUNNY | $376.0k |
-| SATINU | SATINU | $261.2k |
-| SANTAHAT | SANTAHAT | $147.6k |
-| Poppy | Poppy | $88.6k |
-| Comeandsee | The Chosen | $52.0k |
-| INU | 0.2863, 0.3059, 0.3333  | $45.7k |
+| ANSEM | ANSEM | $20.63M |
+| TROLL | TROLL | $19.96M |
+| CATE | CATE | $19.07M |
+| CLAUDIA | CLAUDIA | $13.61M |
+| baton | baton | $3.55M |
+| JOB | JOB | $3.33M |
+| mihao | mihao | $2.95M |
+| PsyopAnime | PsyopAnime | $533.4k |
+| QI | QI | $514.2k |
+| LIANG | LIANG | $474.4k |
+| FUNNY | FUNNY | $365.5k |
+| SATINU | SATINU | $292.1k |
+| SANTAHAT | SANTAHAT | $146.6k |
+| Poppy | Poppy | $105.4k |
+| 401k | Buy and Retire | $86.3k |
