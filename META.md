@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-08 14:54 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-08 15:24 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -11,23 +11,24 @@ Updated 2026-12-08 14:54 UTC · from 30 coins running at $30k+ in the last 2 hou
 | **mihao** | mihao |
 | **baton** | baton |
 | **cate** | CATE |
+| **ansem** | ANSEM |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| ABR | ABR | $97.06M |
-| CATE | CATE | $18.74M |
-| CLAUDIA | CLAUDIA | $12.29M |
+| ANSEM | ANSEM | $19.60M |
+| CATE | CATE | $18.58M |
+| CLAUDIA | CLAUDIA | $12.05M |
 | JOB | JOB | $3.80M |
-| baton | baton | $3.56M |
-| mihao | mihao | $3.19M |
+| baton | baton | $3.49M |
+| mihao | mihao | $2.99M |
 | ACR | American Crypto Reserve | $2.32M |
-| QI | QI | $593.0k |
-| PsyopAnime | PsyopAnime | $539.3k |
-| LIANG | LIANG | $394.8k |
-| SATINU | SATINU | $314.8k |
-| Poppy | Poppy | $233.5k |
-| BITCOINER | BITCOINER | $178.1k |
-| SANTAHAT | SANTAHAT | $175.5k |
-| MIM | MIM | $161.3k |
+| QI | QI | $552.5k |
+| PsyopAnime | PsyopAnime | $513.1k |
+| LIANG | LIANG | $414.9k |
+| SATINU | SATINU | $335.7k |
+| Poppy | Poppy | $240.0k |
+| BITCOINER | BITCOINER | $166.1k |
+| Blip | Blip | $162.0k |
+| Shitcoin | Shitcoin | $150.4k |

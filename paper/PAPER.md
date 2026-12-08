@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 14:55 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 15:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SPACEDOG (final stretch, deep checks failed) – not checked yet
-- SON (final stretch, deep checks failed) – not checked yet
-- PGT (final stretch, deep checks failed) – not checked yet
-- SPACEDOG (final stretch, deep checks failed) – not checked yet
-- GO (final stretch, deep checks failed) – not checked yet
-- 1 (final stretch, deep checks failed) – not checked yet
-- XENA (final stretch, deep checks failed) – not checked yet
-- CATMAS (final stretch, deep checks failed) – not checked yet
-- Snoopy (final stretch, deep checks failed) – not checked yet
-- PQM (migrated, deep checks failed) – not checked yet
-- PQM (final stretch, deep checks failed) – not checked yet
-- PQM (migrated, deep checks failed) – not checked yet
-- PQM (final stretch, deep checks ok) – not checked yet
-- ALM (migrated, deep checks failed) – not checked yet
-- PQM (final stretch, deep checks failed) – not checked yet
-- PTY (final stretch, deep checks failed) – not checked yet
 - STRN (final stretch, deep checks failed) – not checked yet
 - FYRO (migrated, deep checks failed) – not checked yet
 - STARKY (final stretch, deep checks failed) – not checked yet
@@ -352,3 +336,20 @@ Lessons: none yet
 - LilPump (final stretch, deep checks failed) – not checked yet
 - BIZZY (final stretch, deep checks failed) – not checked yet
 - Jackson (migrated, deep checks failed) – not checked yet
+- CIGSLOTH (final stretch, deep checks failed) – not checked yet
+- MOON (final stretch, deep checks failed) – not checked yet
+- PUMPMAS (migrated, deep checks failed) – not checked yet
+- SUZY (migrated, deep checks failed) – not checked yet
+- Starknet (migrated, deep checks failed) – not checked yet
+- CowGPT (final stretch, deep checks failed) – not checked yet
+- fomo (migrated, deep checks failed) – not checked yet
+- eCash (final stretch, deep checks failed) – not checked yet
+- WSBULL (migrated, deep checks failed) – not checked yet
+- 1000XMAS (migrated, deep checks failed) – not checked yet
+- José (migrated, deep checks failed) – not checked yet
+- ONEGIF (final stretch, deep checks failed) – not checked yet
+- MIM (final stretch, deep checks failed) – not checked yet
+- HOE (migrated, deep checks failed) – not checked yet
+- José (final stretch, deep checks failed) – not checked yet
+- ICG (final stretch, deep checks failed) – not checked yet
+- Barboy (final stretch, deep checks ok) – not checked yet
