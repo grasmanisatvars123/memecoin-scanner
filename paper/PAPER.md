@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 07:20 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 07:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ELONSAN (final stretch, deep checks failed) – not checked yet
-- STRN (migrated, deep checks failed) – not checked yet
-- Panda (final stretch, deep checks failed) – not checked yet
-- MIAOMIAO (final stretch, deep checks failed) – not checked yet
-- Panda (final stretch, deep checks failed) – not checked yet
-- SATOIMO (final stretch, deep checks failed) – not checked yet
-- CHICKENREKT (final stretch, deep checks failed) – not checked yet
-- CALL (final stretch, deep checks failed) – not checked yet
-- YELLOW (migrated, deep checks failed) – not checked yet
-- Ötzi (final stretch, deep checks failed) – not checked yet
-- SPARK (final stretch, deep checks failed) – not checked yet
-- farter (final stretch, deep checks failed) – not checked yet
-- CYBORG (final stretch, deep checks ok) – not checked yet
-- LIANG (migrated, deep checks failed) – not checked yet
-- HEART (final stretch, deep checks failed) – not checked yet
 - WAJ (final stretch, deep checks failed) – not checked yet
 - inu (final stretch, deep checks failed) – not checked yet
 - ALM (final stretch, deep checks failed) – not checked yet
@@ -347,3 +332,18 @@ Lessons: none yet
 - ALM (migrated, deep checks failed) – not checked yet
 - HOMIES (final stretch, deep checks failed) – not checked yet
 - Dede (final stretch, deep checks failed) – not checked yet
+- TAP (final stretch, deep checks failed) – not checked yet
+- snowbunnies (final stretch, deep checks failed) – not checked yet
+- MIM (final stretch, deep checks failed) – not checked yet
+- CHINESE (final stretch, deep checks failed) – not checked yet
+- Turdstock (final stretch, deep checks failed) – not checked yet
+- HEART (final stretch, deep checks failed) – not checked yet
+- z0 (final stretch, deep checks failed) – not checked yet
+- PND (final stretch, deep checks failed) – not checked yet
+- z0 (final stretch, deep checks failed) – not checked yet
+- LOAFHOMIE (final stretch, deep checks failed) – not checked yet
+- CI (final stretch, deep checks failed) – not checked yet
+- YELLOW (migrated, deep checks failed) – not checked yet
+- SATINU (final stretch, deep checks failed) – not checked yet
+- WIGNERS (final stretch, deep checks failed) – not checked yet
+- Turds (final stretch, deep checks failed) – not checked yet
