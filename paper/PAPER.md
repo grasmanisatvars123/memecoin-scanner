@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 10:39 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 11:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ELF (final stretch, deep checks failed) – not checked yet
-- Bagworker (final stretch, deep checks ok) – not checked yet
-- TREEHORSE (final stretch, deep checks failed) – not checked yet
-- WONDER (final stretch, deep checks failed) – not checked yet
-- caT (final stretch, deep checks failed) – not checked yet
-- Dreidel (final stretch, deep checks failed) – not checked yet
-- liltoshi (final stretch, deep checks ok) – not checked yet
-- gelato (final stretch, deep checks failed) – not checked yet
-- kfc (final stretch, deep checks failed) – not checked yet
-- Meowdy (migrated, deep checks failed) – not checked yet
-- STRN (final stretch, deep checks failed) – not checked yet
-- PAID (final stretch, deep checks failed) – not checked yet
-- LILBOO (final stretch, deep checks failed) – not checked yet
-- AGENQ (final stretch, deep checks failed) – not checked yet
-- CRAB (final stretch, deep checks failed) – not checked yet
-- Pikku (final stretch, deep checks failed) – not checked yet
-- me(me) (final stretch, deep checks failed) – not checked yet
-- STRN (final stretch, deep checks failed) – not checked yet
-- ASSETS (final stretch, deep checks ok) – not checked yet
 - ASSETS (final stretch, deep checks failed) – not checked yet
 - FIREGOAT (migrated, deep checks failed) – not checked yet
 - STRN (migrated, deep checks failed) – not checked yet
@@ -357,3 +338,23 @@ Lessons: none yet
 - MIM (final stretch, deep checks failed) – not checked yet
 - Lion (final stretch, deep checks failed) – not checked yet
 - FAUCAT (final stretch, deep checks ok) – not checked yet
+- HODL (final stretch, deep checks failed) – not checked yet
+- HODL (final stretch, deep checks failed) – not checked yet
+- BUCKAZOIDS (final stretch, deep checks failed) – not checked yet
+- Kenny (final stretch, deep checks failed) – not checked yet
+- Kenning (final stretch, deep checks failed) – not checked yet
+- Kenny (final stretch, deep checks failed) – not checked yet
+- GTAVI (final stretch, deep checks failed) – not checked yet
+- PIZZA (final stretch, deep checks failed) – not checked yet
+- FAUCAT (final stretch, deep checks failed) – not checked yet
+- WONDER (migrated, deep checks failed) – not checked yet
+- SATS (final stretch, deep checks ok) – not checked yet
+- BMONEY (final stretch, deep checks failed) – not checked yet
+- LEGO (final stretch, deep checks failed) – not checked yet
+- BRICK (final stretch, deep checks ok) – not checked yet
+- LOLCAT (final stretch, deep checks ok) – not checked yet
+- LOLCAT (final stretch, deep checks failed) – not checked yet
+- SCRONTY (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- Popcat (final stretch, deep checks failed) – not checked yet
+- タロウ (final stretch, deep checks failed) – not checked yet
