@@ -1,34 +1,37 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-08 02:18 UTC · from 26 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-08 02:52 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **space** | SPCEGZLA, Squirrel |
-| **project** | PCB |
+| **santa** | Flokimas, SANTAHAT |
 | **cyber** | PCB |
+| **project** | PCB |
+| **reserve** | AU79 |
+| **gold** | AU79 |
+| **united** | AU79 |
 | **claudia** | CLAUDIA |
 | **pois** | Pois |
-| **satinu** | SATINU |
 | **mihao** | mihao |
+| **satinu** | SATINU |
 | **cate** | CATE |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| UBF | UBF | $272.31M |
-| PCB | Project Cyber | $99.10M |
-| CATE | CATE | $18.15M |
-| CLAUDIA | CLAUDIA | $10.95M |
-| JOB | JOB | $3.99M |
-| SATINU | SATINU | $3.57M |
-| ACR | ACR | $3.28M |
-| mihao | mihao | $3.16M |
-| Pois | Pois | $1.90M |
-| QI | QI | $677.4k |
-| BitJesus | BitJesus | $381.8k |
-| Suzy | Suzy | $366.1k |
-| Squirrel | SpaceX Squirrel | $358.8k |
-| Poppy | Poppy | $348.4k |
-| Blip | Blip | $263.5k |
+| UBF | UBF | $274.78M |
+| PCB | Project Cyber | $99.35M |
+| AU79 | UNITED GOLD RESERVE | $23.62M |
+| CATE | CATE | $18.22M |
+| CLAUDIA | CLAUDIA | $10.93M |
+| JOB | JOB | $3.85M |
+| ACR | ACR | $3.25M |
+| mihao | mihao | $3.10M |
+| SATINU | SATINU | $3.09M |
+| Pois | Pois | $1.82M |
+| QI | QI | $660.0k |
+| Suzy | Suzy | $431.0k |
+| BitJesus | BitJesus | $412.4k |
+| Flokimas | Floki Santa | $407.5k |
+| Squirrel | SpaceX Squirrel | $373.6k |
