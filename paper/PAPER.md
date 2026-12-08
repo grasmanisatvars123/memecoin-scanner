@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 08:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 08:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- WAAJ (final stretch, deep checks failed) – not checked yet
-- ALM (final stretch, deep checks failed) – not checked yet
-- Shintaro (migrated, deep checks failed) – not checked yet
-- Pill Heads (final stretch, deep checks failed) – not checked yet
-- anon (final stretch, deep checks failed) – not checked yet
-- Even (final stretch, deep checks failed) – not checked yet
-- GOLDSOL (final stretch, deep checks failed) – not checked yet
-- 黑鬼 (final stretch, deep checks failed) – not checked yet
-- KYZORA (final stretch, deep checks failed) – not checked yet
-- Yaranaika (migrated, deep checks failed) – not checked yet
-- ECAT (final stretch, deep checks failed) – not checked yet
-- manifest (final stretch, deep checks failed) – not checked yet
-- 索拉纳 (final stretch, deep checks failed) – not checked yet
-- ALM (migrated, deep checks failed) – not checked yet
-- HOMIES (final stretch, deep checks failed) – not checked yet
 - Dede (final stretch, deep checks failed) – not checked yet
 - TAP (final stretch, deep checks failed) – not checked yet
 - snowbunnies (final stretch, deep checks failed) – not checked yet
@@ -356,3 +340,18 @@ Lessons: none yet
 - TrumpCoin (final stretch, deep checks failed) – not checked yet
 - heh (final stretch, deep checks failed) – not checked yet
 - IHEARDTHAT (final stretch, deep checks failed) – not checked yet
+- Pois (final stretch, deep checks failed) – not checked yet
+- pfpcat (final stretch, deep checks failed) – not checked yet
+- BAG (final stretch, deep checks failed) – not checked yet
+- BUNKER (final stretch, deep checks failed) – not checked yet
+- ALM (final stretch, deep checks failed) – not checked yet
+- TOT (final stretch, deep checks failed) – not checked yet
+- IHEARDTHAT (final stretch, deep checks failed) – not checked yet
+- chigga (final stretch, deep checks failed) – not checked yet
+- PFP (final stretch, deep checks failed) – not checked yet
+- PFP (final stretch, deep checks failed) – not checked yet
+- Hongbao (final stretch, deep checks failed) – not checked yet
+- SATINU (final stretch, deep checks failed) – not checked yet
+- joe (final stretch, deep checks failed) – not checked yet
+- S (final stretch, deep checks failed) – not checked yet
+- NSFW (migrated, deep checks failed) – not checked yet
