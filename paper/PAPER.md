@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 20:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 20:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- OPTIMUS (final stretch, deep checks failed) – not checked yet
-- Olive (final stretch, deep checks failed) – not checked yet
-- QBTC (migrated, deep checks failed) – not checked yet
-- STARKLO (final stretch, deep checks failed) – not checked yet
-- Olive (migrated, deep checks failed) – not checked yet
-- PFP (final stretch, deep checks failed) – not checked yet
-- PILLHEADS (final stretch, deep checks failed) – not checked yet
-- Pumpatar (final stretch, deep checks failed) – not checked yet
-- duge (final stretch, deep checks failed) – not checked yet
-- GREENCAP (final stretch, deep checks failed) – not checked yet
-- QI (migrated, deep checks failed) – not checked yet
-- 401K9 (final stretch, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- CHANG (final stretch, deep checks failed) – not checked yet
-- Etchy10 (final stretch, deep checks failed) – not checked yet
 - QMONEY (final stretch, deep checks failed) – not checked yet
 - SHRINCS (final stretch, deep checks failed) – not checked yet
 - SEEKIA (final stretch, deep checks failed) – not checked yet
@@ -353,3 +338,16 @@ Lessons: none yet
 - ETERNA (final stretch, deep checks failed) – not checked yet
 - Qfloat (final stretch, deep checks failed) – not checked yet
 - BILLY (final stretch, deep checks failed) – not checked yet
+- MrBeast (migrated, deep checks failed) – not checked yet
+- selfiecat (final stretch, deep checks failed) – not checked yet
+- SATOSHI (migrated, deep checks failed) – not checked yet
+- Jeje (final stretch, deep checks failed) – not checked yet
+- Gap (final stretch, deep checks failed) – not checked yet
+- Pluto (final stretch, deep checks failed) – not checked yet
+- Pumpatar (final stretch, deep checks failed) – not checked yet
+- SMH (final stretch, deep checks failed) – not checked yet
+- MIM (migrated, deep checks failed) – not checked yet
+- Thystle (final stretch, deep checks failed) – not checked yet
+- z0 (migrated, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- Tamtry (migrated, deep checks failed) – not checked yet
