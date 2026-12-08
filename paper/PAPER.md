@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 01:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 02:19 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 9.10** (0.140 SOL) | 236 | 65/236 = 28% | 1 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 7.91** (0.122 SOL) | 240 | 65/240 = 27% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,11 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 01:33 | [BRIAN](https://trade.padre.gg/trade/solana/8grc9cv3H27hZSj5WpoDiMAKhSWviRgaJmtpH6a5quFd) | LIVE +15s | failed: 6 wallets bought in the launch block (bundle); a h | $15.4k | – | open |
+| 02:18 | [ELON BTC](https://trade.padre.gg/trade/solana/HteNPfWzwCvtTXUnPZzt2VmTogYKsZcYQaaZvV38pump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $17.2k | – | open |
+| 02:15 | [GRINDOOR](https://trade.padre.gg/trade/solana/HJnhmbq85Ut5LEEZjJgQiQ7sJ2NcAtfpC4uoR2AVpump) | LIVE +15s | failed: dev holds 37.3%; only 75 holders | $309.5k | 02:14:36 gap through stop (live) @ $137.2k | -59% (-0.0038 SOL) |
+| 01:58 | [ballhog](https://trade.padre.gg/trade/solana/6wTjbjxsrLK7PN4F2xBaLrWjjbK1uEUFpfqnmwB2pump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 35 | $6.0k | 02:11:36 stop (live) @ $2.9k | -56% (-0.0039 SOL) |
+| 02:02 | [ELON BTC](https://trade.padre.gg/trade/solana/A2sy1CiP9fEM1x6qZnCzUZSyaeBpR9G57a2JLRhZpump) | LIVE +15s | failed: RugCheck danger: Single holder ownership; a holder | $18.6k | 02:06:51 gap through stop (live) @ $0.3k | -100% (-0.0069 SOL) |
+| 01:33 | [BRIAN](https://trade.padre.gg/trade/solana/8grc9cv3H27hZSj5WpoDiMAKhSWviRgaJmtpH6a5quFd) | LIVE +15s | failed: 6 wallets bought in the launch block (bundle); a h | $15.4k | 01:52:33 stop (live) @ $7.5k | -55% (-0.0038 SOL) |
 | 01:37 | [THINKING](https://trade.padre.gg/trade/solana/CJ3aNuQ4uNtJxuvEZmZuJfKoz5SXcG62VBRRPAsMpump) | LIVE +15s | failed: 6 wallets bought in the launch block (bundle) | $5.3k | 01:40:47 stop (live) @ $2.5k | -57% (-0.0041 SOL) |
 | 01:24 | [QTC](https://trade.padre.gg/trade/solana/3NxutEpmYoV917uyyQaeeqb2JNqNN1aFk3VYEE28pump) | LIVE +15s | failed: dev holds 11.1%; a holder has 5.2%; top 10 hold 34 | $13.9k | 01:27 target +100% @ $27.8k | +88% (+0.0062 SOL) |
 | 01:02 | [BitJesus](https://trade.padre.gg/trade/solana/CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump) | LIVE +15s | failed: RugCheck danger: Creator history of rugged tokens; | $203.1k | 01:02:41 stop (live) @ $98.5k | -55% (-0.0039 SOL) |
@@ -275,25 +279,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Cupsey (migrated, deep checks failed) – not checked yet
-- PayBase (final stretch, deep checks failed) – not checked yet
-- qubbit (final stretch, deep checks failed) – not checked yet
-- pumpcoin (final stretch, deep checks failed) – not checked yet
-- Shit (final stretch, deep checks failed) – not checked yet
-- GIF (final stretch, deep checks failed) – not checked yet
-- T3 (migrated, deep checks failed) – not checked yet
-- T3 (migrated, deep checks failed) – not checked yet
-- Pawn (final stretch, deep checks ok) – not checked yet
-- T3 (migrated, deep checks failed) – not checked yet
-- SILO (final stretch, deep checks failed) – not checked yet
-- BitJesus (final stretch, deep checks failed) – not checked yet
-- CALLOUT (final stretch, deep checks failed) – not checked yet
-- DUE (final stretch, deep checks failed) – not checked yet
-- T3 (final stretch, deep checks failed) – not checked yet
-- morok (final stretch, deep checks failed) – not checked yet
-- T3 (final stretch, deep checks failed) – not checked yet
-- Solvex (migrated, deep checks failed) – not checked yet
-- WHATUP (migrated, deep checks failed) – not checked yet
 - CUPSEY (final stretch, deep checks failed) – not checked yet
 - Callooor (final stretch, deep checks failed) – not checked yet
 - E=Mc2 (final stretch, deep checks failed) – not checked yet
@@ -332,3 +317,19 @@ Lessons: none yet
 - NUNYA (final stretch, deep checks failed) – not checked yet
 - MEMELESS (migrated, deep checks failed) – not checked yet
 - Retail (final stretch, deep checks failed) – not checked yet
+- Flokimas (final stretch, deep checks failed) – not checked yet
+- ballhog (final stretch, deep checks failed) – not checked yet
+- Monkey (final stretch, deep checks failed) – not checked yet
+- Monkey (final stretch, deep checks failed) – not checked yet
+- CAT (final stretch, deep checks failed) – not checked yet
+- ELON BTC (migrated, deep checks failed) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
+- CALLCENTER (final stretch, deep checks failed) – not checked yet
+- PILLAGE (final stretch, deep checks failed) – not checked yet
+- Flokimas (final stretch, deep checks failed) – not checked yet
+- Retail (final stretch, deep checks ok) – not checked yet
+- GRINDOOR (migrated, deep checks failed) – not checked yet
+- HI (migrated, deep checks failed) – not checked yet
+- ELON (final stretch, deep checks failed) – not checked yet
+- ELON BTC (migrated, deep checks failed) – not checked yet
+- Flokimas (migrated, deep checks failed) – not checked yet
