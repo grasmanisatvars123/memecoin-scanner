@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 20:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 21:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,28 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- QMONEY (final stretch, deep checks failed) – not checked yet
-- SHRINCS (final stretch, deep checks failed) – not checked yet
-- SEEKIA (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- SMOOTH (final stretch, deep checks failed) – not checked yet
-- BBC (final stretch, deep checks failed) – not checked yet
-- QRT (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- WILLY (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- cepsey (migrated, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- R.I.P FRANK (migrated, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- COALFEAST (final stretch, deep checks failed) – not checked yet
-- fone (final stretch, deep checks failed) – not checked yet
-- AKITA (final stretch, deep checks failed) – not checked yet
-- ELON CARES (migrated, deep checks failed) – not checked yet
-- TwinRune (final stretch, deep checks ok) – not checked yet
-- lean (migrated, deep checks failed) – not checked yet
-- PQM (final stretch, deep checks failed) – not checked yet
 - TariffsDon (migrated, deep checks failed) – not checked yet
 - kfc (migrated, deep checks failed) – not checked yet
 - GOAT (migrated, deep checks failed) – not checked yet
@@ -351,3 +329,7 @@ Lessons: none yet
 - z0 (migrated, deep checks failed) – not checked yet
 - QTC (final stretch, deep checks failed) – not checked yet
 - Tamtry (migrated, deep checks failed) – not checked yet
+- INU (migrated, deep checks failed) – not checked yet
+- Blame (migrated, deep checks failed) – not checked yet
+- TrenchWrap (final stretch, deep checks failed) – not checked yet
+- MINAJ (final stretch, deep checks ok) – not checked yet

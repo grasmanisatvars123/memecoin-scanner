@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-08 20:43 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-08 21:18 UTC · from 19 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -14,18 +14,18 @@ Updated 2026-12-08 20:43 UTC · from 28 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| ANSEM | ANSEM | $20.78M |
-| CATE | CATE | $19.08M |
-| CLAUDIA | CLAUDIA | $14.26M |
-| baton | baton | $3.49M |
-| JOB | JOB | $3.38M |
-| mihao | mihao | $2.95M |
-| PsyopAnime | PsyopAnime | $516.3k |
-| QI | QI | $493.7k |
-| LIANG | LIANG | $456.7k |
-| FUNNY | FUNNY | $373.2k |
-| GRINDOOR | GRINDOOR | $283.5k |
-| SATINU | SATINU | $251.5k |
-| SANTAHAT | SANTAHAT | $158.7k |
-| Blip | Blip | $120.8k |
-| Poppy | Poppy | $85.2k |
+| ANSEM | ANSEM | $20.59M |
+| CATE | CATE | $19.10M |
+| CLAUDIA | CLAUDIA | $13.64M |
+| baton | baton | $3.51M |
+| JOB | JOB | $3.42M |
+| mihao | mihao | $2.97M |
+| PsyopAnime | PsyopAnime | $526.4k |
+| QI | QI | $507.1k |
+| LIANG | LIANG | $473.5k |
+| FUNNY | FUNNY | $376.0k |
+| SATINU | SATINU | $261.2k |
+| SANTAHAT | SANTAHAT | $147.6k |
+| Poppy | Poppy | $88.6k |
+| Comeandsee | The Chosen | $52.0k |
+| INU | 0.2863, 0.3059, 0.3333  | $45.7k |
