@@ -2,11 +2,11 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 06:23 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-08 06:51 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
-| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 6.06** (0.093 SOL) | 264 | 71/264 = 27% | 1 |
+| **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 5.95** (0.092 SOL) | 265 | 71/265 = 27% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -14,7 +14,7 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 05:41 | [AI](https://trade.padre.gg/trade/solana/HGHjMZQbLaZLbbb5rchiug8cMY6fVVjBmpcQZEseC9N4) | LIVE +15s | failed: 7 wallets bought in the launch block (bundle); onl | $3.0k | – | open |
+| 05:41 | [AI](https://trade.padre.gg/trade/solana/HGHjMZQbLaZLbbb5rchiug8cMY6fVVjBmpcQZEseC9N4) | LIVE +15s | failed: 7 wallets bought in the launch block (bundle); onl | $3.0k | 06:37:38 time stop 55 min (live) @ $2.2k | -34% (-0.0018 SOL) |
 | 05:16 | [Shintaro](https://trade.padre.gg/trade/solana/CvPesVTtnpPN4ZdH7DJva6oFTNZNro4JAJjcAbtcxuWP) | LIVE +15s | failed: 5 wallets bought in the launch block (bundle) | $13.2k | 06:01:19 stop (live) @ $6.4k | -56% (-0.0030 SOL) |
 | 05:35 | [ALM](https://trade.padre.gg/trade/solana/Csk6nz4xeFrN5qnt1JQmSoLPtXa41iNfNWg8yn4ddrMz) | LIVE +15s | failed: bonded in 0 min (one-candle bundle launch) | $32.2k | 05:45:42 stop (live) @ $15.0k | -57% (-0.0031 SOL) |
 | 05:35 | [Memeless](https://trade.padre.gg/trade/solana/LyNiDm5yx3gXuHKSwj1igzkKAULv3ffobnYHnqApump) | LIVE +15s | failed: 8 of top 15 wallets are < 24h old | $8.3k | 05:44:40 stop (live) @ $4.0k | -56% (-0.0030 SOL) |
@@ -303,26 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Snowcoin (final stretch, deep checks failed) – not checked yet
-- UMBROVE (final stretch, deep checks failed) – not checked yet
-- Inumas (final stretch, deep checks failed) – not checked yet
-- crapto (final stretch, deep checks ok) – not checked yet
-- $SSP (final stretch, deep checks failed) – not checked yet
-- TFC (final stretch, deep checks failed) – not checked yet
-- Jerkbot (final stretch, deep checks failed) – not checked yet
-- DREIDEL (final stretch, deep checks failed) – not checked yet
-- WNV (final stretch, deep checks failed) – not checked yet
-- CRYPTO (final stretch, deep checks failed) – not checked yet
-- BUDGETGIRL (final stretch, deep checks failed) – not checked yet
-- AGENT (final stretch, deep checks failed) – not checked yet
-- MIM (migrated, deep checks failed) – not checked yet
-- RUFLOON (final stretch, deep checks failed) – not checked yet
-- Zaar (final stretch, deep checks failed) – not checked yet
-- WIRE (final stretch, deep checks failed) – not checked yet
-- FRUG (migrated, deep checks failed) – not checked yet
-- Shintaro (final stretch, deep checks failed) – not checked yet
-- IRA (final stretch, deep checks failed) – not checked yet
-- QTC (migrated, deep checks failed) – not checked yet
 - Karp (final stretch, deep checks failed) – not checked yet
 - bizcoin (final stretch, deep checks failed) – not checked yet
 - Rodriguez (final stretch, deep checks failed) – not checked yet
@@ -354,3 +334,16 @@ Lessons: none yet
 - HEART (final stretch, deep checks failed) – not checked yet
 - WAJ (final stretch, deep checks failed) – not checked yet
 - inu (final stretch, deep checks failed) – not checked yet
+- ALM (final stretch, deep checks failed) – not checked yet
+- lockcoin (final stretch, deep checks failed) – not checked yet
+- WAJ (final stretch, deep checks ok) – not checked yet
+- QIN (final stretch, deep checks failed) – not checked yet
+- Callout (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- AGENT (final stretch, deep checks failed) – not checked yet
+- LIANG (final stretch, deep checks failed) – not checked yet
+- TIME (final stretch, deep checks failed) – not checked yet
+- WNV (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- WAAJ (final stretch, deep checks failed) – not checked yet
+- ALM (final stretch, deep checks failed) – not checked yet
