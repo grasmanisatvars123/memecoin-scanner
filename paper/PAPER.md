@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 17:41 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 18:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,19 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- bob (migrated, deep checks failed) – not checked yet
-- USOV (migrated, deep checks failed) – not checked yet
-- Bloxpair (final stretch, deep checks failed) – not checked yet
-- Shor (final stretch, deep checks failed) – not checked yet
-- FAKEBEAR (migrated, deep checks failed) – not checked yet
-- VIRUSEM (migrated, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- 21 (final stretch, deep checks failed) – not checked yet
-- GITCHECKR (migrated, deep checks failed) – not checked yet
-- SONIC4 (final stretch, deep checks failed) – not checked yet
-- Patchup (migrated, deep checks failed) – not checked yet
-- Sonic (final stretch, deep checks failed) – not checked yet
-- NO DEAL (migrated, deep checks failed) – not checked yet
 - FATCHY (final stretch, deep checks failed) – not checked yet
 - ALM (final stretch, deep checks failed) – not checked yet
 - STARKX (final stretch, deep checks failed) – not checked yet
@@ -364,3 +351,20 @@ Lessons: none yet
 - BISCUITS (migrated, deep checks failed) – not checked yet
 - TYRION (migrated, deep checks failed) – not checked yet
 - SAH (migrated, deep checks failed) – not checked yet
+- SadCat (migrated, deep checks failed) – not checked yet
+- MADDENGIFS (migrated, deep checks failed) – not checked yet
+- ATOMS (final stretch, deep checks failed) – not checked yet
+- BOB (migrated, deep checks failed) – not checked yet
+- 958CAT (migrated, deep checks failed) – not checked yet
+- CRYPTO (final stretch, deep checks failed) – not checked yet
+- TYRION (final stretch, deep checks failed) – not checked yet
+- UPDUCK (migrated, deep checks failed) – not checked yet
+- QEYS (final stretch, deep checks ok) – not checked yet
+- MemeCoin (migrated, deep checks failed) – not checked yet
+- Treasures (migrated, deep checks failed) – not checked yet
+- Mogtoshi (final stretch, deep checks failed) – not checked yet
+- QBTC (migrated, deep checks failed) – not checked yet
+- Buxify (final stretch, deep checks failed) – not checked yet
+- ALM (migrated, deep checks failed) – not checked yet
+- BIBINEET (final stretch, deep checks failed) – not checked yet
+- TAXRICH (final stretch, deep checks failed) – not checked yet
