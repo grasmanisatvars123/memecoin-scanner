@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 04:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 05:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Rockstar (final stretch, deep checks failed) – not checked yet
-- DUGE (migrated, deep checks failed) – not checked yet
-- 1BUDCOIN (final stretch, deep checks failed) – not checked yet
-- topblast (migrated, deep checks failed) – not checked yet
-- MAME (final stretch, deep checks ok) – not checked yet
-- STILLLEGAL (final stretch, deep checks failed) – not checked yet
-- MAME (final stretch, deep checks ok) – not checked yet
-- Gemini (final stretch, deep checks failed) – not checked yet
-- MAME (final stretch, deep checks failed) – not checked yet
-- TOT (migrated, deep checks failed) – not checked yet
-- CIG (final stretch, deep checks failed) – not checked yet
-- GOUDVIUS (final stretch, deep checks failed) – not checked yet
-- Billy (final stretch, deep checks failed) – not checked yet
-- Solmas (final stretch, deep checks failed) – not checked yet
-- BUCK (final stretch, deep checks failed) – not checked yet
-- BITLINGS (final stretch, deep checks ok) – not checked yet
 - WAGMIMYBRO (final stretch, deep checks failed) – not checked yet
 - ORANGE (final stretch, deep checks failed) – not checked yet
 - TIME (final stretch, deep checks failed) – not checked yet
@@ -352,3 +336,20 @@ Lessons: none yet
 - Children (final stretch, deep checks failed) – not checked yet
 - Elevate (final stretch, deep checks failed) – not checked yet
 - Viralmas (final stretch, deep checks failed) – not checked yet
+- ALM (final stretch, deep checks failed) – not checked yet
+- PARCIFAL (final stretch, deep checks failed) – not checked yet
+- PUMPIT (final stretch, deep checks failed) – not checked yet
+- DUGE (migrated, deep checks failed) – not checked yet
+- WAGMIMYBRO (final stretch, deep checks failed) – not checked yet
+- niggly (final stretch, deep checks failed) – not checked yet
+- QuanFish (final stretch, deep checks failed) – not checked yet
+- PUMPCHY (final stretch, deep checks failed) – not checked yet
+- AU79 (migrated, deep checks failed) – not checked yet
+- Cupsey (migrated, deep checks failed) – not checked yet
+- GOONLESS (final stretch, deep checks failed) – not checked yet
+- SNACKNARC (migrated, deep checks failed) – not checked yet
+- WAGMIMYBRO (migrated, deep checks failed) – not checked yet
+- PUMPCHY (final stretch, deep checks ok) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
+- Clavtoshi (final stretch, deep checks failed) – not checked yet
+- DICE (final stretch, deep checks failed) – not checked yet
