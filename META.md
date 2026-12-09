@@ -1,31 +1,31 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-09 09:38 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-09 10:06 UTC · from 22 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **groktora** | GROKTORA |
 | **claudia** | CLAUDIA |
 | **cate** | CATE |
-| **baton** | baton |
 | **mihao** | mihao |
+| **baton** | baton |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| CATE | CATE | $19.40M |
-| CLAUDIA | CLAUDIA | $13.77M |
-| ACR | ACR | $3.97M |
-| baton | baton | $3.48M |
-| mihao | mihao | $2.70M |
+| CATE | CATE | $19.35M |
+| CLAUDIA | CLAUDIA | $13.88M |
+| baton | baton | $3.47M |
+| mihao | mihao | $2.72M |
 | GROKTORA | Groktora | $1.31M |
-| ALM | ALM | $492.7k |
-| QI | QI | $481.4k |
-| FUNNY | FUNNY | $376.9k |
-| BITCAT | BITCAT | $314.8k |
-| LAURA | LAURA | $254.3k |
-| LIANG | LIANG | $193.4k |
-| mayhem | mayhem | $139.8k |
-| Blip | Blip | $117.2k |
-| Treasures | Treasures Finance | $88.3k |
+| ALM | ALM | $531.7k |
+| QI | QI | $489.9k |
+| FUNNY | FUNNY | $374.6k |
+| BITCAT | BITCAT | $369.1k |
+| LAURA | LAURA | $254.9k |
+| LIANG | LIANG | $196.5k |
+| Blip | Blip | $117.4k |
+| Poppy | Poppy | $69.4k |
+| SOLQUEEN | Solana Queen | $66.4k |
+| FERSPE | Feral Specter | $55.6k |
