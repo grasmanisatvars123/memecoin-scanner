@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-09 11:03 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-09 11:31 UTC · from 32 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -8,31 +8,36 @@ Updated 2026-12-09 11:03 UTC · from 29 coins running at $30k+ in the last 2 hou
 | **american** | ACR |
 | **crypto** | ACR |
 | **gotf** | GOTF |
-| **uspr** | USPR |
-| **united** | USPR |
 | **states** | USPR |
+| **united** | USPR |
 | **power** | USPR |
+| **uspr** | USPR |
+| **national** | NOAF |
+| **asset** | NOAF |
+| **noaf** | NOAF |
+| **fund** | NOAF |
 | **claudia** | CLAUDIA |
 | **mihao** | mihao |
 | **cate** | CATE |
 | **baton** | baton |
+| **opcat** | OPCAT |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| GOTF | GOTF | $91.98M |
-| CATE | CATE | $19.71M |
-| CLAUDIA | CLAUDIA | $14.09M |
+| GOTF | GOTF | $91.22M |
+| NOAF | National Oil Asset Fund | $63.46M |
+| CATE | CATE | $20.18M |
+| CLAUDIA | CLAUDIA | $14.71M |
 | ACR | American Crypto Reserve | $7.72M |
-| baton | baton | $3.49M |
-| mihao | mihao | $2.85M |
-| USPR | United States Power Reserve | $1.25M |
-| ALM | ALM | $916.7k |
-| FOOD | Foodcoin | $544.6k |
-| QI | QI | $500.2k |
-| FUNNY | FUNNY | $362.3k |
-| BITCAT | BITCAT | $259.5k |
-| LAURA | LAURA | $232.9k |
-| LIANG | LIANG | $204.3k |
-| Blip | Blip | $139.3k |
+| baton | baton | $3.45M |
+| JOB | JOB | $3.29M |
+| mihao | mihao | $2.68M |
+| USPR | United States Power Reserve | $1.23M |
+| OPCAT | OPCAT | $1.02M |
+| ALM | ALM | $979.1k |
+| FOOD | Foodcoin | $545.9k |
+| QI | QI | $500.5k |
+| FUNNY | FUNNY | $371.1k |
+| BITCAT | BITCAT | $299.1k |

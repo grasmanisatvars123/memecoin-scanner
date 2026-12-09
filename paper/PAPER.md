@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 11:03 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 11:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TWO (migrated, deep checks failed) – not checked yet
-- SPCX (final stretch, deep checks failed) – not checked yet
-- BITCAT (final stretch, deep checks failed) – not checked yet
-- ACR (migrated, deep checks failed) – not checked yet
-- NANNY (migrated, deep checks failed) – not checked yet
-- TENEO (final stretch, deep checks failed) – not checked yet
-- GOTF (migrated, deep checks failed) – not checked yet
-- SHRINCS (final stretch, deep checks failed) – not checked yet
-- Shrincs (final stretch, deep checks failed) – not checked yet
-- JOSE (final stretch, deep checks failed) – not checked yet
-- Chico (final stretch, deep checks failed) – not checked yet
-- Clavtoshi (final stretch, deep checks failed) – not checked yet
-- Warren (migrated, deep checks failed) – not checked yet
-- JOSE (final stretch, deep checks failed) – not checked yet
-- GME (final stretch, deep checks failed) – not checked yet
 - LATENT (final stretch, deep checks failed) – not checked yet
 - Wahhh (final stretch, deep checks failed) – not checked yet
 - PQC (final stretch, deep checks failed) – not checked yet
@@ -353,3 +338,19 @@ Lessons: none yet
 - Boar (final stretch, deep checks failed) – not checked yet
 - wizko (migrated, deep checks failed) – not checked yet
 - AAPL (final stretch, deep checks failed) – not checked yet
+- MAME (final stretch, deep checks ok) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
+- MAME (final stretch, deep checks failed) – not checked yet
+- Crew (final stretch, deep checks failed) – not checked yet
+- SPCX (migrated, deep checks failed) – not checked yet
+- ELOGE (final stretch, deep checks failed) – not checked yet
+- 杏香 (final stretch, deep checks failed) – not checked yet
+- NISAN (final stretch, deep checks ok) – not checked yet
+- QEPE (final stretch, deep checks failed) – not checked yet
+- ニサン (final stretch, deep checks ok) – not checked yet
+- PooPoo (final stretch, deep checks failed) – not checked yet
+- COW (final stretch, deep checks failed) – not checked yet
+- CASHCOW (final stretch, deep checks failed) – not checked yet
+- JOSE (migrated, deep checks failed) – not checked yet
+- KIMCHI (final stretch, deep checks failed) – not checked yet
+- UPDOG (migrated, deep checks failed) – not checked yet
