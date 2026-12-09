@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 21:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 22:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -318,3 +318,28 @@ Lessons: none yet
 - TTT (final stretch, deep checks failed) – not checked yet
 - HOLD (migrated, deep checks failed) – not checked yet
 - Elf (final stretch, deep checks failed) – not checked yet
+- QWALLET (migrated, deep checks failed) – not checked yet
+- Vanish (migrated, deep checks failed) – not checked yet
+- STONKMAS (final stretch, deep checks failed) – not checked yet
+- 1 (final stretch, deep checks failed) – not checked yet
+- SQL (final stretch, deep checks failed) – not checked yet
+- Winds&Waves (final stretch, deep checks failed) – not checked yet
+- TABBY (final stretch, deep checks failed) – not checked yet
+- $1 (final stretch, deep checks failed) – not checked yet
+- CloutFlare (final stretch, deep checks failed) – not checked yet
+- HOLD (final stretch, deep checks failed) – not checked yet
+- Spotify (migrated, deep checks failed) – not checked yet
+- FOMOBALL (migrated, deep checks failed) – not checked yet
+- Jackson (final stretch, deep checks failed) – not checked yet
+- CALLPOT (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- HOLD (migrated, deep checks failed) – not checked yet
+- STRKFUN (final stretch, deep checks failed) – not checked yet
+- GIANTCUT (migrated, deep checks failed) – not checked yet
+- Huang (final stretch, deep checks failed) – not checked yet
+- TOGI (final stretch, deep checks failed) – not checked yet
+- Scooby (final stretch, deep checks failed) – not checked yet
+- MAXX (migrated, deep checks failed) – not checked yet
+- USOV (migrated, deep checks failed) – not checked yet
+- MAMDANI (final stretch, deep checks failed) – not checked yet
+- SQL (final stretch, deep checks failed) – not checked yet
