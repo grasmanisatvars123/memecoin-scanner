@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 02:03 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 02:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,20 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PumpGPT (final stretch, deep checks failed) – not checked yet
-- MAX (migrated, deep checks failed) – not checked yet
-- BTC (final stretch, deep checks failed) – not checked yet
-- MOG (final stretch, deep checks failed) – not checked yet
-- qCATS (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- MAXX (migrated, deep checks failed) – not checked yet
-- WCAT (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- Oscar (final stretch, deep checks failed) – not checked yet
-- BTCTALK (final stretch, deep checks ok) – not checked yet
-- LAUNCHMAXX (final stretch, deep checks failed) – not checked yet
-- Whopper (final stretch, deep checks failed) – not checked yet
-- NEW (migrated, deep checks failed) – not checked yet
 - PQC (migrated, deep checks failed) – not checked yet
 - CLAVICULAR (migrated, deep checks failed) – not checked yet
 - QTC (final stretch, deep checks failed) – not checked yet
@@ -363,3 +349,18 @@ Lessons: none yet
 - Satoshinu (final stretch, deep checks failed) – not checked yet
 - USOV (migrated, deep checks failed) – not checked yet
 - SATOSHI (final stretch, deep checks failed) – not checked yet
+- QUALITY (final stretch, deep checks failed) – not checked yet
+- Neuralese (final stretch, deep checks failed) – not checked yet
+- GLITCH (final stretch, deep checks failed) – not checked yet
+- gm (final stretch, deep checks failed) – not checked yet
+- HALFINNEY (final stretch, deep checks failed) – not checked yet
+- AGENT (migrated, deep checks failed) – not checked yet
+- PQC (final stretch, deep checks failed) – not checked yet
+- Source (final stretch, deep checks failed) – not checked yet
+- BITCARD (final stretch, deep checks ok) – not checked yet
+- Buzzer (migrated, deep checks failed) – not checked yet
+- BORN (final stretch, deep checks failed) – not checked yet
+- wcat (final stretch, deep checks failed) – not checked yet
+- GOAT (final stretch, deep checks failed) – not checked yet
+- LEN (final stretch, deep checks failed) – not checked yet
+- BAGBREACH (final stretch, deep checks failed) – not checked yet
