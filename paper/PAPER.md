@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 06:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 07:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,29 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SNACKNARC (migrated, deep checks failed) – not checked yet
-- WAGMIMYBRO (migrated, deep checks failed) – not checked yet
-- PUMPCHY (final stretch, deep checks ok) – not checked yet
-- ACR (migrated, deep checks failed) – not checked yet
-- Clavtoshi (final stretch, deep checks failed) – not checked yet
-- DICE (final stretch, deep checks failed) – not checked yet
-- LDR (final stretch, deep checks failed) – not checked yet
-- HODLMAS (final stretch, deep checks failed) – not checked yet
-- max (migrated, deep checks failed) – not checked yet
-- ASML (final stretch, deep checks failed) – not checked yet
-- ForeFork (final stretch, deep checks failed) – not checked yet
-- Cupsey (migrated, deep checks failed) – not checked yet
-- MIM (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- CAPYMOG (migrated, deep checks failed) – not checked yet
-- ELM (final stretch, deep checks failed) – not checked yet
-- TariffsDon (migrated, deep checks failed) – not checked yet
-- XDC NET (final stretch, deep checks failed) – not checked yet
-- MADDENGIFS (final stretch, deep checks failed) – not checked yet
-- Giferator (final stretch, deep checks failed) – not checked yet
-- BAGWORK (final stretch, deep checks failed) – not checked yet
-- mayhem (final stretch, deep checks failed) – not checked yet
-- SENDOR (final stretch, deep checks ok) – not checked yet
 - STEWIE (final stretch, deep checks failed) – not checked yet
 - dogtwt  (final stretch, deep checks failed) – not checked yet
 - Insider (final stretch, deep checks failed) – not checked yet
@@ -363,3 +340,15 @@ Lessons: none yet
 - MELONCAT (final stretch, deep checks failed) – not checked yet
 - REGSCRIPT (final stretch, deep checks failed) – not checked yet
 - AMENS (final stretch, deep checks failed) – not checked yet
+- BULL (migrated, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- MelonCat (migrated, deep checks failed) – not checked yet
+- BISON (final stretch, deep checks failed) – not checked yet
+- TINY (final stretch, deep checks failed) – not checked yet
+- REGSCRIPT (final stretch, deep checks failed) – not checked yet
+- Coco (final stretch, deep checks failed) – not checked yet
+- PERPETUA (final stretch, deep checks failed) – not checked yet
+- Retail (migrated, deep checks failed) – not checked yet
+- Starknet (migrated, deep checks failed) – not checked yet
+- W&K (final stretch, deep checks failed) – not checked yet
+- $ (final stretch, deep checks failed) – not checked yet
