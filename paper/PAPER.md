@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 11:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 12:00 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- LATENT (final stretch, deep checks failed) – not checked yet
-- Wahhh (final stretch, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- 杏香 (final stretch, deep checks failed) – not checked yet
-- FOOD (migrated, deep checks failed) – not checked yet
-- Winter (final stretch, deep checks failed) – not checked yet
-- pepepill (final stretch, deep checks failed) – not checked yet
-- Tiggien (final stretch, deep checks failed) – not checked yet
-- Fights (final stretch, deep checks failed) – not checked yet
-- FIGHTTOK (migrated, deep checks failed) – not checked yet
-- ZenoCoin (final stretch, deep checks failed) – not checked yet
-- ZenoCoin (final stretch, deep checks failed) – not checked yet
-- JOSEPH (final stretch, deep checks failed) – not checked yet
-- あこ (final stretch, deep checks ok) – not checked yet
-- BUDDY (final stretch, deep checks failed) – not checked yet
-- あこ (final stretch, deep checks ok) – not checked yet
 - USPR (migrated, deep checks failed) – not checked yet
 - JEET (final stretch, deep checks ok) – not checked yet
 - あこ (final stretch, deep checks failed) – not checked yet
@@ -354,3 +338,18 @@ Lessons: none yet
 - JOSE (migrated, deep checks failed) – not checked yet
 - KIMCHI (final stretch, deep checks failed) – not checked yet
 - UPDOG (migrated, deep checks failed) – not checked yet
+- Charlie (final stretch, deep checks failed) – not checked yet
+- QUAMP (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- Gilbert (final stretch, deep checks failed) – not checked yet
+- MATHCOIN (final stretch, deep checks failed) – not checked yet
+- Kimchi (final stretch, deep checks failed) – not checked yet
+- UPDOG (migrated, deep checks failed) – not checked yet
+- Pumptoshi (final stretch, deep checks failed) – not checked yet
+- Pumpball (final stretch, deep checks failed) – not checked yet
+- PQSB (migrated, deep checks failed) – not checked yet
+- BUTTERFLY (final stretch, deep checks failed) – not checked yet
+- CUTOFF (final stretch, deep checks ok) – not checked yet
+- Winter (migrated, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- PQC (final stretch, deep checks failed) – not checked yet
