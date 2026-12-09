@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 15:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 16:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PQC (final stretch, deep checks failed) – not checked yet
-- IBEX (final stretch, deep checks failed) – not checked yet
-- ALGORK (final stretch, deep checks ok) – not checked yet
-- YUZU (final stretch, deep checks failed) – not checked yet
-- QCAT (final stretch, deep checks failed) – not checked yet
-- GTA6 Coin (final stretch, deep checks failed) – not checked yet
-- DONKEY (migrated, deep checks failed) – not checked yet
-- qDOGE (final stretch, deep checks failed) – not checked yet
-- 인절미 (final stretch, deep checks failed) – not checked yet
-- MIM (final stretch, deep checks failed) – not checked yet
-- qDOGE (final stretch, deep checks failed) – not checked yet
-- Minis (final stretch, deep checks failed) – not checked yet
-- Rockstar (final stretch, deep checks failed) – not checked yet
-- Fomoball (final stretch, deep checks failed) – not checked yet
-- Mini (final stretch, deep checks failed) – not checked yet
-- Minis (final stretch, deep checks ok) – not checked yet
-- NIGPENG (final stretch, deep checks failed) – not checked yet
-- Uncrackable (final stretch, deep checks ok) – not checked yet
 - PQC (migrated, deep checks failed) – not checked yet
 - FIGHT (final stretch, deep checks failed) – not checked yet
 - PQC (final stretch, deep checks failed) – not checked yet
@@ -358,3 +340,25 @@ Lessons: none yet
 - TopG (final stretch, deep checks ok) – not checked yet
 - Razena (final stretch, deep checks ok) – not checked yet
 - ZEREBLAST (final stretch, deep checks failed) – not checked yet
+- Pumpball (migrated, deep checks failed) – not checked yet
+- KLTH (final stretch, deep checks failed) – not checked yet
+- Anthropad (final stretch, deep checks failed) – not checked yet
+- TateRape (migrated, deep checks failed) – not checked yet
+- RINU (final stretch, deep checks failed) – not checked yet
+- Dog.exe (migrated, deep checks failed) – not checked yet
+- Razena (final stretch, deep checks failed) – not checked yet
+- USOV (migrated, deep checks failed) – not checked yet
+- PETERLITE (migrated, deep checks failed) – not checked yet
+- SpaceX (final stretch, deep checks failed) – not checked yet
+- Dog.exe (final stretch, deep checks failed) – not checked yet
+- QPASS (final stretch, deep checks failed) – not checked yet
+- WALRUSE (final stretch, deep checks failed) – not checked yet
+- MEMECOIN (final stretch, deep checks failed) – not checked yet
+- D4vd (final stretch, deep checks failed) – not checked yet
+- minis (final stretch, deep checks failed) – not checked yet
+- titsbuttass (migrated, deep checks failed) – not checked yet
+- SHITCOIN (final stretch, deep checks failed) – not checked yet
+- 401K (migrated, deep checks failed) – not checked yet
+- AH (final stretch, deep checks ok) – not checked yet
+- bob (migrated, deep checks failed) – not checked yet
+- USOV (migrated, deep checks failed) – not checked yet
