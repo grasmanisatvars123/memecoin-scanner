@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 02:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 03:00 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PQC (migrated, deep checks failed) – not checked yet
-- CLAVICULAR (migrated, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- AU79 (migrated, deep checks failed) – not checked yet
-- Clavicular (migrated, deep checks failed) – not checked yet
-- iDown (final stretch, deep checks failed) – not checked yet
-- CLAVICULAR (final stretch, deep checks failed) – not checked yet
-- bp (migrated, deep checks failed) – not checked yet
-- ascend (final stretch, deep checks failed) – not checked yet
-- GITCHECKR (final stretch, deep checks failed) – not checked yet
-- CLAV (migrated, deep checks failed) – not checked yet
-- CLAV (final stretch, deep checks failed) – not checked yet
-- Vaguepost (final stretch, deep checks failed) – not checked yet
-- CLAV (final stretch, deep checks failed) – not checked yet
-- CLAVTOSHI (final stretch, deep checks failed) – not checked yet
-- CLAV (final stretch, deep checks failed) – not checked yet
-- NO DEAL (migrated, deep checks failed) – not checked yet
-- ZOO (final stretch, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
 - Bridge (final stretch, deep checks failed) – not checked yet
 - IF (final stretch, deep checks failed) – not checked yet
 - CLAV (final stretch, deep checks failed) – not checked yet
@@ -364,3 +345,31 @@ Lessons: none yet
 - GOAT (final stretch, deep checks failed) – not checked yet
 - LEN (final stretch, deep checks failed) – not checked yet
 - BAGBREACH (final stretch, deep checks failed) – not checked yet
+- AGENT (migrated, deep checks failed) – not checked yet
+- IBEX (final stretch, deep checks failed) – not checked yet
+- CLAVTOSHI (final stretch, deep checks failed) – not checked yet
+- BITCAT (final stretch, deep checks failed) – not checked yet
+- beer (migrated, deep checks failed) – not checked yet
+- Joe (final stretch, deep checks failed) – not checked yet
+- ASML (final stretch, deep checks failed) – not checked yet
+- Whopper (migrated, deep checks failed) – not checked yet
+- Shitcoin (final stretch, deep checks failed) – not checked yet
+- Clavtoshi (final stretch, deep checks failed) – not checked yet
+- Anthropad (final stretch, deep checks failed) – not checked yet
+- CLAVICULAR (migrated, deep checks failed) – not checked yet
+- Shitcoin (final stretch, deep checks failed) – not checked yet
+- Schitköyn (final stretch, deep checks failed) – not checked yet
+- Schitköyn (final stretch, deep checks failed) – not checked yet
+- Olive (final stretch, deep checks failed) – not checked yet
+- Shitcoin (final stretch, deep checks failed) – not checked yet
+- LILPUMP (migrated, deep checks failed) – not checked yet
+- NOPTO (final stretch, deep checks failed) – not checked yet
+- Delfiance (migrated, deep checks failed) – not checked yet
+- TAIL (final stretch, deep checks failed) – not checked yet
+- BITCAT (migrated, deep checks failed) – not checked yet
+- Schit (final stretch, deep checks failed) – not checked yet
+- IBEX (final stretch, deep checks failed) – not checked yet
+- Instagram  (final stretch, deep checks failed) – not checked yet
+- ASML (final stretch, deep checks failed) – not checked yet
+- Zetch (final stretch, deep checks failed) – not checked yet
+- Keyhole (final stretch, deep checks failed) – not checked yet

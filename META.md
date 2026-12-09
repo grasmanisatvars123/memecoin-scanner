@@ -1,16 +1,16 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-09 02:31 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-09 03:00 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **claudia** | CLAUDIA, claudia |
 | **united** | AU79, USOV |
 | **gold** | AU79 |
 | **reserve** | AU79 |
+| **usov** | USOV |
 | **states** | USOV |
 | **ventures** | USOV |
-| **usov** | USOV |
+| **claudia** | CLAUDIA |
 | **cate** | CATE |
 | **mihao** | mihao |
 | **baton** | baton |
@@ -20,18 +20,18 @@ Updated 2026-12-09 02:31 UTC · from 34 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| AU79 | UNITED GOLD RESERVE | $338.75M |
+| AU79 | UNITED GOLD RESERVE | $338.29M |
 | USOV | United States Oil Ventures | $56.06M |
-| AU79 | UNITED GOLD RESERVE | $32.71M |
-| AU79 | UNITED GOLD RESERVE | $24.44M |
+| AU79 | UNITED GOLD RESERVE | $33.41M |
+| AU79 | UNITED GOLD RESERVE | $24.22M |
 | USOV | United States Oil Ventures | $23.40M |
-| ANSEM | ANSEM | $20.14M |
-| CATE | CATE | $18.70M |
-| CLAUDIA | CLAUDIA | $13.43M |
-| baton | baton | $3.43M |
-| JOB | JOB | $3.23M |
-| mihao | mihao | $2.77M |
-| AMEP | The American Party | $766.0k |
-| ACR | ACR | $539.3k |
-| QI | QI | $520.4k |
-| PsyopAnime | PsyopAnime | $473.8k |
+| ANSEM | ANSEM | $20.13M |
+| CATE | CATE | $18.39M |
+| CLAUDIA | CLAUDIA | $13.27M |
+| baton | baton | $3.46M |
+| JOB | JOB | $3.29M |
+| mihao | mihao | $2.84M |
+| QI | QI | $502.2k |
+| PsyopAnime | PsyopAnime | $467.7k |
+| FUNNY | FUNNY | $373.4k |
+| RUMORS | RUMORS | $260.1k |
