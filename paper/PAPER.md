@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 19:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 19:35 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TYRION (migrated, deep checks failed) – not checked yet
-- SAH (migrated, deep checks failed) – not checked yet
-- SadCat (migrated, deep checks failed) – not checked yet
-- MADDENGIFS (migrated, deep checks failed) – not checked yet
-- ATOMS (final stretch, deep checks failed) – not checked yet
-- BOB (migrated, deep checks failed) – not checked yet
-- 958CAT (migrated, deep checks failed) – not checked yet
-- CRYPTO (final stretch, deep checks failed) – not checked yet
-- TYRION (final stretch, deep checks failed) – not checked yet
-- UPDUCK (migrated, deep checks failed) – not checked yet
-- QEYS (final stretch, deep checks ok) – not checked yet
-- MemeCoin (migrated, deep checks failed) – not checked yet
-- Treasures (migrated, deep checks failed) – not checked yet
-- Mogtoshi (final stretch, deep checks failed) – not checked yet
-- QBTC (migrated, deep checks failed) – not checked yet
-- Buxify (final stretch, deep checks failed) – not checked yet
-- ALM (migrated, deep checks failed) – not checked yet
-- BIBINEET (final stretch, deep checks failed) – not checked yet
 - TAXRICH (final stretch, deep checks failed) – not checked yet
 - SHED (final stretch, deep checks failed) – not checked yet
 - NEKOMI (final stretch, deep checks failed) – not checked yet
@@ -358,3 +340,26 @@ Lessons: none yet
 - ​anon (final stretch, deep checks failed) – not checked yet
 - gwekko (final stretch, deep checks ok) – not checked yet
 - ANON (final stretch, deep checks failed) – not checked yet
+- BitPad (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- TYRION (migrated, deep checks failed) – not checked yet
+- 401K9 (final stretch, deep checks failed) – not checked yet
+- QCAT (final stretch, deep checks failed) – not checked yet
+- SNDORD (final stretch, deep checks failed) – not checked yet
+- smol (migrated, deep checks failed) – not checked yet
+- LHASO (final stretch, deep checks ok) – not checked yet
+- WIKIGUY (final stretch, deep checks failed) – not checked yet
+- DONE (final stretch, deep checks failed) – not checked yet
+- JIM (migrated, deep checks failed) – not checked yet
+- CGB (final stretch, deep checks failed) – not checked yet
+- Insurance (migrated, deep checks failed) – not checked yet
+- WISDOM (final stretch, deep checks failed) – not checked yet
+- SIAM (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- MERKLE (final stretch, deep checks failed) – not checked yet
+- SHARK (final stretch, deep checks failed) – not checked yet
+- Buck (final stretch, deep checks failed) – not checked yet
+- M2 (final stretch, deep checks failed) – not checked yet
+- BITCAT (final stretch, deep checks failed) – not checked yet
+- cash (final stretch, deep checks failed) – not checked yet
+- REVBTC (migrated, deep checks failed) – not checked yet
