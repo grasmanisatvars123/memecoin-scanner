@@ -1,14 +1,17 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-09 10:34 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-09 11:03 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **groktora** | GROKTORA |
+| **reserve** | ACR, USPR |
 | **american** | ACR |
-| **reserve** | ACR |
 | **crypto** | ACR |
 | **gotf** | GOTF |
+| **uspr** | USPR |
+| **united** | USPR |
+| **states** | USPR |
+| **power** | USPR |
 | **claudia** | CLAUDIA |
 | **mihao** | mihao |
 | **cate** | CATE |
@@ -19,17 +22,17 @@ Updated 2026-12-09 10:34 UTC · from 30 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | GOTF | GOTF | $91.98M |
-| CATE | CATE | $19.45M |
-| CLAUDIA | CLAUDIA | $14.20M |
-| ACR | American Crypto Reserve | $7.75M |
-| baton | baton | $3.42M |
-| mihao | mihao | $2.75M |
-| GROKTORA | Groktora | $1.31M |
-| ALM | ALM | $803.2k |
-| QI | QI | $494.3k |
-| FUNNY | FUNNY | $372.5k |
-| BITCAT | BITCAT | $251.1k |
-| LAURA | LAURA | $241.2k |
-| LIANG | LIANG | $203.0k |
-| Blip | Blip | $125.7k |
-| QTC | Quantus | $113.5k |
+| CATE | CATE | $19.71M |
+| CLAUDIA | CLAUDIA | $14.09M |
+| ACR | American Crypto Reserve | $7.72M |
+| baton | baton | $3.49M |
+| mihao | mihao | $2.85M |
+| USPR | United States Power Reserve | $1.25M |
+| ALM | ALM | $916.7k |
+| FOOD | Foodcoin | $544.6k |
+| QI | QI | $500.2k |
+| FUNNY | FUNNY | $362.3k |
+| BITCAT | BITCAT | $259.5k |
+| LAURA | LAURA | $232.9k |
+| LIANG | LIANG | $204.3k |
+| Blip | Blip | $139.3k |
