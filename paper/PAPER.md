@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 20:14 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 21:20 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,52 +303,10 @@ Lessons: none yet
 
 ## Watching for entries
 
-- WALRUSE (migrated, deep checks failed) – not checked yet
-- 2028 (final stretch, deep checks failed) – not checked yet
-- indawall (final stretch, deep checks failed) – not checked yet
-- LOOOOOOOOOONG (final stretch, deep checks failed) – not checked yet
-- FOMC (final stretch, deep checks failed) – not checked yet
-- FOMOCAT (migrated, deep checks failed) – not checked yet
-- pumpmas (final stretch, deep checks ok) – not checked yet
-- guy (final stretch, deep checks failed) – not checked yet
-- NO DEAL (migrated, deep checks failed) – not checked yet
-- BITCAT (final stretch, deep checks failed) – not checked yet
-- REVBTC (migrated, deep checks failed) – not checked yet
-- ​anon (final stretch, deep checks failed) – not checked yet
-- gwekko (final stretch, deep checks ok) – not checked yet
-- ANON (final stretch, deep checks failed) – not checked yet
-- BitPad (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- TYRION (migrated, deep checks failed) – not checked yet
-- 401K9 (final stretch, deep checks failed) – not checked yet
-- QCAT (final stretch, deep checks failed) – not checked yet
-- SNDORD (final stretch, deep checks failed) – not checked yet
-- smol (migrated, deep checks failed) – not checked yet
-- LHASO (final stretch, deep checks ok) – not checked yet
-- WIKIGUY (final stretch, deep checks failed) – not checked yet
-- DONE (final stretch, deep checks failed) – not checked yet
-- JIM (migrated, deep checks failed) – not checked yet
-- CGB (final stretch, deep checks failed) – not checked yet
-- Insurance (migrated, deep checks failed) – not checked yet
-- WISDOM (final stretch, deep checks failed) – not checked yet
-- SIAM (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- MERKLE (final stretch, deep checks failed) – not checked yet
-- SHARK (final stretch, deep checks failed) – not checked yet
-- Buck (final stretch, deep checks failed) – not checked yet
-- M2 (final stretch, deep checks failed) – not checked yet
-- BITCAT (final stretch, deep checks failed) – not checked yet
-- cash (final stretch, deep checks failed) – not checked yet
-- REVBTC (migrated, deep checks failed) – not checked yet
-- GCR (final stretch, deep checks failed) – not checked yet
-- McAfee (final stretch, deep checks failed) – not checked yet
-- PERRY (final stretch, deep checks failed) – not checked yet
-- MCAFEE (final stretch, deep checks ok) – not checked yet
-- cashcow (final stretch, deep checks failed) – not checked yet
-- McAfee (final stretch, deep checks ok) – not checked yet
 - Jackson (migrated, deep checks failed) – not checked yet
 - MCAFEE (final stretch, deep checks failed) – not checked yet
 - 401K9 (final stretch, deep checks failed) – not checked yet
 - McAfee (final stretch, deep checks failed) – not checked yet
 - STORY (final stretch, deep checks failed) – not checked yet
 - McAfee (final stretch, deep checks failed) – not checked yet
+- Stimmy (migrated, deep checks failed) – not checked yet
