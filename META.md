@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-09 08:41 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-09 09:09 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -16,17 +16,17 @@ Updated 2026-12-09 08:41 UTC · from 30 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | USFF | USFF🔥 | $86.98M |
-| CATE | CATE | $19.59M |
-| CLAUDIA | CLAUDIA | $14.43M |
-| ACR | ACR | $3.77M |
+| CATE | CATE | $19.79M |
+| CLAUDIA | CLAUDIA | $14.18M |
 | baton | baton | $3.47M |
-| mihao | mihao | $2.76M |
-| GROKTORA | Groktora | $1.30M |
-| UBF | UBF | $1.22M |
-| ALM | ALM | $808.1k |
-| QI | QI | $501.5k |
-| BITCAT | BITCAT | $387.8k |
-| FUNNY | FUNNY | $385.4k |
-| LAURA | LAURA | $267.4k |
-| LIANG | LIANG | $211.4k |
+| mihao | mihao | $2.70M |
+| GROKTORA | Groktora | $1.31M |
+| QI | QI | $489.2k |
+| ALM | ALM | $456.7k |
+| FUNNY | FUNNY | $387.2k |
+| BITCAT | BITCAT | $364.3k |
+| LAURA | LAURA | $279.9k |
+| LIANG | LIANG | $215.0k |
 | mayhem | mayhem | $139.8k |
+| Blip | Blip | $116.7k |
+| Poppy | Poppy | $81.4k |
