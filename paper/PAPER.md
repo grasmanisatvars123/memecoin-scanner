@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 16:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 16:44 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,19 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PQC (migrated, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- GTA6 Coin (final stretch, deep checks failed) – not checked yet
-- vibeshift (final stretch, deep checks failed) – not checked yet
-- BTC (final stretch, deep checks failed) – not checked yet
-- Union (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- wSOL (final stretch, deep checks failed) – not checked yet
-- call (final stretch, deep checks failed) – not checked yet
-- P145 (migrated, deep checks failed) – not checked yet
-- BITCAT (migrated, deep checks failed) – not checked yet
-- 401P (final stretch, deep checks failed) – not checked yet
 - LOCKIN (final stretch, deep checks failed) – not checked yet
 - Cupsey (migrated, deep checks failed) – not checked yet
 - SHIELD (final stretch, deep checks failed) – not checked yet
@@ -362,3 +349,17 @@ Lessons: none yet
 - AH (final stretch, deep checks ok) – not checked yet
 - bob (migrated, deep checks failed) – not checked yet
 - USOV (migrated, deep checks failed) – not checked yet
+- Bloxpair (final stretch, deep checks failed) – not checked yet
+- Shor (final stretch, deep checks failed) – not checked yet
+- FAKEBEAR (migrated, deep checks failed) – not checked yet
+- VIRUSEM (migrated, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- 21 (final stretch, deep checks failed) – not checked yet
+- GITCHECKR (migrated, deep checks failed) – not checked yet
+- SONIC4 (final stretch, deep checks failed) – not checked yet
+- Patchup (migrated, deep checks failed) – not checked yet
+- Sonic (final stretch, deep checks failed) – not checked yet
+- NO DEAL (migrated, deep checks failed) – not checked yet
+- FATCHY (final stretch, deep checks failed) – not checked yet
+- ALM (final stretch, deep checks failed) – not checked yet
+- STARKX (final stretch, deep checks failed) – not checked yet
