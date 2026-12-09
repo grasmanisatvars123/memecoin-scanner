@@ -1,12 +1,12 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-09 07:16 UTC · from 38 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-09 07:44 UTC · from 33 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **united** | AU79 |
 | **reserve** | AU79 |
 | **gold** | AU79 |
+| **united** | AU79 |
 | **usff** | USFF |
 | **claudia** | CLAUDIA |
 | **cate** | CATE |
@@ -17,18 +17,18 @@ Updated 2026-12-09 07:16 UTC · from 38 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| AU79 | UNITED GOLD RESERVE | $1137.69M |
-| AU79 | UNITED GOLD RESERVE | $761.37M |
-| USFF | USFF🔥 | $85.77M |
-| CATE | CATE | $19.70M |
-| CLAUDIA | CLAUDIA | $14.71M |
+| AU79 | UNITED GOLD RESERVE | $1130.04M |
+| USFF | USFF🔥 | $86.51M |
+| CATE | CATE | $19.74M |
+| CLAUDIA | CLAUDIA | $14.51M |
 | ACR | ACR | $3.68M |
-| baton | baton | $3.42M |
-| mihao | mihao | $2.83M |
-| UBF | UBF | $1.23M |
-| QI | QI | $516.1k |
-| FUNNY | FUNNY | $354.7k |
-| BITCAT | BITCAT | $323.9k |
-| LAURA | LAURA | $259.5k |
-| ForeFork | ForeFork | $242.5k |
-| LIANG | LIANG | $181.2k |
+| baton | baton | $3.47M |
+| mihao | mihao | $2.86M |
+| UBF | UBF | $1.22M |
+| ALM | ALM | $827.6k |
+| QI | QI | $529.9k |
+| FUNNY | FUNNY | $352.0k |
+| ForeFork | ForeFork | $325.9k |
+| BITCAT | BITCAT | $320.6k |
+| LAURA | LAURA | $270.1k |
+| LIANG | LIANG | $189.6k |

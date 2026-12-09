@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 07:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 07:44 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- STEWIE (final stretch, deep checks failed) – not checked yet
-- dogtwt  (final stretch, deep checks failed) – not checked yet
-- Insider (final stretch, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
-- DUMBMONEY (final stretch, deep checks ok) – not checked yet
-- vaporwave (final stretch, deep checks failed) – not checked yet
-- AU79 (migrated, deep checks failed) – not checked yet
-- MIM (migrated, deep checks failed) – not checked yet
-- RUBY (final stretch, deep checks failed) – not checked yet
-- WHOPPER (final stretch, deep checks failed) – not checked yet
-- MarioButt (final stretch, deep checks failed) – not checked yet
-- Retail (migrated, deep checks failed) – not checked yet
-- ARC (final stretch, deep checks failed) – not checked yet
-- LETTERBOMB (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- SEAL (final stretch, deep checks failed) – not checked yet
 - BURN (final stretch, deep checks failed) – not checked yet
 - ACR (migrated, deep checks failed) – not checked yet
 - BURN (final stretch, deep checks failed) – not checked yet
@@ -352,3 +336,14 @@ Lessons: none yet
 - Starknet (migrated, deep checks failed) – not checked yet
 - W&K (final stretch, deep checks failed) – not checked yet
 - $ (final stretch, deep checks failed) – not checked yet
+- klown (migrated, deep checks failed) – not checked yet
+- 🟩⬜️ (final stretch, deep checks failed) – not checked yet
+- CULT (final stretch, deep checks failed) – not checked yet
+- WILDVOX (final stretch, deep checks failed) – not checked yet
+- ML (final stretch, deep checks failed) – not checked yet
+- CALL (final stretch, deep checks failed) – not checked yet
+- ASML (final stretch, deep checks failed) – not checked yet
+- 🟠 (final stretch, deep checks failed) – not checked yet
+- ASML (migrated, deep checks failed) – not checked yet
+- Starknet (migrated, deep checks failed) – not checked yet
+- der (migrated, deep checks failed) – not checked yet
