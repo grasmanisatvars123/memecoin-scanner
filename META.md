@@ -1,16 +1,18 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-09 13:25 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-09 13:53 UTC · from 35 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **mayhem** | Son, TRUST |
-| **fund** | DOF, NOAF |
+| **fund** | DOF, NOAF, UBF |
 | **paid** | DOGE PAID, GETPAID |
+| **bitcoin** | GREENBC, UBF |
 | **digital** | DOF |
-| **asset** | NOAF |
 | **national** | NOAF |
+| **asset** | NOAF |
 | **noaf** | NOAF |
+| **usov** | USOV |
+| **united** | UBF |
 | **claudia** | CLAUDIA |
 | **baton** | baton |
 | **mihao** | mihao |
@@ -20,18 +22,18 @@ Updated 2026-12-09 13:25 UTC · from 30 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CATE | CATE | $20.63M |
-| CLAUDIA | CLAUDIA | $14.39M |
-| baton | baton | $3.52M |
-| DOF | Digital Oil Fund | $3.48M |
-| mihao | mihao | $2.53M |
+| CATE | CATE | $20.64M |
+| CLAUDIA | CLAUDIA | $14.01M |
+| UBF | United Bitcoin Fund | $11.05M |
+| DOF | Digital Oil Fund | $8.63M |
+| baton | baton | $3.53M |
+| DOF | Digital Oil Fund | $3.50M |
+| USOV | USOV | $3.02M |
+| mihao | mihao | $2.52M |
 | NOAF | National Oil Asset Fund | $1.38M |
-| ALM | ALM | $752.6k |
-| QI | QI | $506.8k |
-| FUNNY | FUNNY | $441.2k |
-| BITCAT | BITCAT | $350.9k |
-| LAURA | LAURA | $297.3k |
-| LDR | LDR | $226.2k |
-| LIANG | LIANG | $210.0k |
-| TWO | TwoStrangers | $169.9k |
-| Son | MAYHEM Sonic | $140.3k |
+| ALM | ALM | $612.7k |
+| QI | QI | $501.6k |
+| ACR | ACR | $465.7k |
+| FUNNY | FUNNY | $436.5k |
+| BITCAT | BITCAT | $321.8k |
+| TWO | TwoStrangers | $303.6k |
