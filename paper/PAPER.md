@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 01:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 02:03 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,31 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CALLS (migrated, deep checks failed) – not checked yet
-- BELLMAN (final stretch, deep checks failed) – not checked yet
-- RUMORS (final stretch, deep checks failed) – not checked yet
-- ZAZU (migrated, deep checks failed) – not checked yet
-- EPIC UBI (migrated, deep checks failed) – not checked yet
-- FARTCOIN (final stretch, deep checks failed) – not checked yet
-- Cloudfart (migrated, deep checks failed) – not checked yet
-- HRUMORS (final stretch, deep checks failed) – not checked yet
-- Biscuit (final stretch, deep checks failed) – not checked yet
-- TP (final stretch, deep checks failed) – not checked yet
-- Paws (final stretch, deep checks failed) – not checked yet
-- BELLMAN (final stretch, deep checks failed) – not checked yet
-- KIMCHI (final stretch, deep checks failed) – not checked yet
-- LILPUMP (final stretch, deep checks failed) – not checked yet
-- LELO (final stretch, deep checks failed) – not checked yet
-- ButtInu (migrated, deep checks failed) – not checked yet
-- AMEP (migrated, deep checks failed) – not checked yet
-- PAR (final stretch, deep checks failed) – not checked yet
-- stuke (final stretch, deep checks failed) – not checked yet
-- lilpump (final stretch, deep checks failed) – not checked yet
-- RUMORS (final stretch, deep checks failed) – not checked yet
-- NEW (final stretch, deep checks failed) – not checked yet
-- ₿ (final stretch, deep checks failed) – not checked yet
-- ₿ (final stretch, deep checks failed) – not checked yet
-- MAXX (migrated, deep checks failed) – not checked yet
 - PumpGPT (final stretch, deep checks failed) – not checked yet
 - MAX (migrated, deep checks failed) – not checked yet
 - BTC (final stretch, deep checks failed) – not checked yet
@@ -365,3 +340,26 @@ Lessons: none yet
 - IF (final stretch, deep checks failed) – not checked yet
 - CLAV (final stretch, deep checks failed) – not checked yet
 - CLAV (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- CLAV (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- AGPAD (final stretch, deep checks failed) – not checked yet
+- MAXI (final stretch, deep checks failed) – not checked yet
+- MAXI (final stretch, deep checks failed) – not checked yet
+- GTAVI (migrated, deep checks failed) – not checked yet
+- OSSI (final stretch, deep checks failed) – not checked yet
+- MAXI (final stretch, deep checks failed) – not checked yet
+- Rockstar (final stretch, deep checks failed) – not checked yet
+- AU79 (migrated, deep checks failed) – not checked yet
+- OSSI (final stretch, deep checks failed) – not checked yet
+- LILPUMP (final stretch, deep checks failed) – not checked yet
+- logoff (final stretch, deep checks failed) – not checked yet
+- Trump (final stretch, deep checks failed) – not checked yet
+- TRUMPEFFECT (final stretch, deep checks failed) – not checked yet
+- USOV (migrated, deep checks failed) – not checked yet
+- CASA (final stretch, deep checks failed) – not checked yet
+- BITCAT (migrated, deep checks failed) – not checked yet
+- Cardout (final stretch, deep checks failed) – not checked yet
+- Satoshinu (final stretch, deep checks failed) – not checked yet
+- USOV (migrated, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
