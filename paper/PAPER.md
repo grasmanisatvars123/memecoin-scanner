@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 01:05 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 01:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,20 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TRADEX (final stretch, deep checks failed) – not checked yet
-- TariffsDon (migrated, deep checks failed) – not checked yet
-- AMERICA (migrated, deep checks failed) – not checked yet
-- TikTok (final stretch, deep checks failed) – not checked yet
-- Mads (final stretch, deep checks ok) – not checked yet
-- Clownflare (final stretch, deep checks failed) – not checked yet
-- SOLODEV (final stretch, deep checks failed) – not checked yet
-- ROACH (final stretch, deep checks failed) – not checked yet
-- FomoPay (final stretch, deep checks ok) – not checked yet
-- Frog (final stretch, deep checks failed) – not checked yet
-- UP (final stretch, deep checks failed) – not checked yet
-- RUMORS (migrated, deep checks failed) – not checked yet
-- Drobek (migrated, deep checks failed) – not checked yet
-- 2027 (final stretch, deep checks failed) – not checked yet
 - CALLS (migrated, deep checks failed) – not checked yet
 - BELLMAN (final stretch, deep checks failed) – not checked yet
 - RUMORS (final stretch, deep checks failed) – not checked yet
@@ -358,3 +344,24 @@ Lessons: none yet
 - NEW (migrated, deep checks failed) – not checked yet
 - PQC (migrated, deep checks failed) – not checked yet
 - CLAVICULAR (migrated, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- AU79 (migrated, deep checks failed) – not checked yet
+- Clavicular (migrated, deep checks failed) – not checked yet
+- iDown (final stretch, deep checks failed) – not checked yet
+- CLAVICULAR (final stretch, deep checks failed) – not checked yet
+- bp (migrated, deep checks failed) – not checked yet
+- ascend (final stretch, deep checks failed) – not checked yet
+- GITCHECKR (final stretch, deep checks failed) – not checked yet
+- CLAV (migrated, deep checks failed) – not checked yet
+- CLAV (final stretch, deep checks failed) – not checked yet
+- Vaguepost (final stretch, deep checks failed) – not checked yet
+- CLAV (final stretch, deep checks failed) – not checked yet
+- CLAVTOSHI (final stretch, deep checks failed) – not checked yet
+- CLAV (final stretch, deep checks failed) – not checked yet
+- NO DEAL (migrated, deep checks failed) – not checked yet
+- ZOO (final stretch, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- Bridge (final stretch, deep checks failed) – not checked yet
+- IF (final stretch, deep checks failed) – not checked yet
+- CLAV (final stretch, deep checks failed) – not checked yet
+- CLAV (final stretch, deep checks failed) – not checked yet
