@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 19:35 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 20:06 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,27 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TAXRICH (final stretch, deep checks failed) – not checked yet
-- SHED (final stretch, deep checks failed) – not checked yet
-- NEKOMI (final stretch, deep checks failed) – not checked yet
-- DACHSHUND (final stretch, deep checks failed) – not checked yet
-- PLUG (final stretch, deep checks failed) – not checked yet
-- VALLEY (final stretch, deep checks failed) – not checked yet
-- VS (final stretch, deep checks failed) – not checked yet
-- LDOG (final stretch, deep checks failed) – not checked yet
-- POKETTLE (final stretch, deep checks failed) – not checked yet
-- AU79 (migrated, deep checks failed) – not checked yet
-- 401k (final stretch, deep checks failed) – not checked yet
-- NVIDIA (final stretch, deep checks failed) – not checked yet
-- Bailey (final stretch, deep checks failed) – not checked yet
-- DOUG (final stretch, deep checks failed) – not checked yet
-- MATH (final stretch, deep checks failed) – not checked yet
-- Mittens (final stretch, deep checks failed) – not checked yet
-- 401K (final stretch, deep checks failed) – not checked yet
-- BunkMine (final stretch, deep checks failed) – not checked yet
-- HAPPY (final stretch, deep checks failed) – not checked yet
-- smol (final stretch, deep checks failed) – not checked yet
-- あこ (final stretch, deep checks failed) – not checked yet
 - DGEN (migrated, deep checks failed) – not checked yet
 - Jackson (migrated, deep checks failed) – not checked yet
 - WALRUSE (migrated, deep checks failed) – not checked yet
@@ -363,3 +342,15 @@ Lessons: none yet
 - BITCAT (final stretch, deep checks failed) – not checked yet
 - cash (final stretch, deep checks failed) – not checked yet
 - REVBTC (migrated, deep checks failed) – not checked yet
+- GCR (final stretch, deep checks failed) – not checked yet
+- McAfee (final stretch, deep checks failed) – not checked yet
+- PERRY (final stretch, deep checks failed) – not checked yet
+- MCAFEE (final stretch, deep checks ok) – not checked yet
+- cashcow (final stretch, deep checks failed) – not checked yet
+- McAfee (final stretch, deep checks ok) – not checked yet
+- Jackson (migrated, deep checks failed) – not checked yet
+- MCAFEE (final stretch, deep checks failed) – not checked yet
+- 401K9 (final stretch, deep checks failed) – not checked yet
+- McAfee (final stretch, deep checks failed) – not checked yet
+- STORY (final stretch, deep checks failed) – not checked yet
+- McAfee (final stretch, deep checks failed) – not checked yet
