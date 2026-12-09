@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 05:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 05:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- WAGMIMYBRO (final stretch, deep checks failed) – not checked yet
-- ORANGE (final stretch, deep checks failed) – not checked yet
-- TIME (final stretch, deep checks failed) – not checked yet
-- BUNKER (final stretch, deep checks failed) – not checked yet
-- PQ (final stretch, deep checks failed) – not checked yet
-- VAGUEPOST (migrated, deep checks failed) – not checked yet
-- GORF (migrated, deep checks failed) – not checked yet
-- dogtwt  (final stretch, deep checks failed) – not checked yet
-- GEP (migrated, deep checks failed) – not checked yet
-- GG (final stretch, deep checks failed) – not checked yet
-- GOAT (final stretch, deep checks failed) – not checked yet
-- FARTMAS (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- Rake (final stretch, deep checks failed) – not checked yet
-- shit (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
 - SP (final stretch, deep checks failed) – not checked yet
 - WAGMIMYBRO (final stretch, deep checks failed) – not checked yet
 - Zoe (final stretch, deep checks failed) – not checked yet
@@ -353,3 +337,22 @@ Lessons: none yet
 - ACR (migrated, deep checks failed) – not checked yet
 - Clavtoshi (final stretch, deep checks failed) – not checked yet
 - DICE (final stretch, deep checks failed) – not checked yet
+- LDR (final stretch, deep checks failed) – not checked yet
+- HODLMAS (final stretch, deep checks failed) – not checked yet
+- max (migrated, deep checks failed) – not checked yet
+- ASML (final stretch, deep checks failed) – not checked yet
+- ForeFork (final stretch, deep checks failed) – not checked yet
+- Cupsey (migrated, deep checks failed) – not checked yet
+- MIM (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- CAPYMOG (migrated, deep checks failed) – not checked yet
+- ELM (final stretch, deep checks failed) – not checked yet
+- TariffsDon (migrated, deep checks failed) – not checked yet
+- XDC NET (final stretch, deep checks failed) – not checked yet
+- MADDENGIFS (final stretch, deep checks failed) – not checked yet
+- Giferator (final stretch, deep checks failed) – not checked yet
+- BAGWORK (final stretch, deep checks failed) – not checked yet
+- mayhem (final stretch, deep checks failed) – not checked yet
+- SENDOR (final stretch, deep checks ok) – not checked yet
+- STEWIE (final stretch, deep checks failed) – not checked yet
+- dogtwt  (final stretch, deep checks failed) – not checked yet
