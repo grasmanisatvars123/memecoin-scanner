@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 10:06 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 10:35 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Gilbert (migrated, deep checks failed) – not checked yet
-- Social (final stretch, deep checks failed) – not checked yet
-- W&K (migrated, deep checks failed) – not checked yet
-- WLM (migrated, deep checks failed) – not checked yet
-- INUCOIN (final stretch, deep checks failed) – not checked yet
-- BOGE (final stretch, deep checks failed) – not checked yet
-- BATUKO (final stretch, deep checks failed) – not checked yet
-- WLM (migrated, deep checks failed) – not checked yet
-- QOGE (final stretch, deep checks failed) – not checked yet
-- SPCX (final stretch, deep checks failed) – not checked yet
-- Treasures (migrated, deep checks failed) – not checked yet
-- GIF (final stretch, deep checks failed) – not checked yet
-- vaporwave (migrated, deep checks failed) – not checked yet
-- MIRACLETIP (migrated, deep checks failed) – not checked yet
-- AVOIDCAT (final stretch, deep checks failed) – not checked yet
 - LARPLY (final stretch, deep checks failed) – not checked yet
 - ACR (migrated, deep checks failed) – not checked yet
 - W&K (final stretch, deep checks failed) – not checked yet
@@ -350,3 +335,19 @@ Lessons: none yet
 - LATENT (final stretch, deep checks failed) – not checked yet
 - Wahhh (final stretch, deep checks failed) – not checked yet
 - PQC (final stretch, deep checks failed) – not checked yet
+- 杏香 (final stretch, deep checks failed) – not checked yet
+- FOOD (migrated, deep checks failed) – not checked yet
+- Winter (final stretch, deep checks failed) – not checked yet
+- pepepill (final stretch, deep checks failed) – not checked yet
+- Tiggien (final stretch, deep checks failed) – not checked yet
+- Fights (final stretch, deep checks failed) – not checked yet
+- FIGHTTOK (migrated, deep checks failed) – not checked yet
+- ZenoCoin (final stretch, deep checks failed) – not checked yet
+- ZenoCoin (final stretch, deep checks failed) – not checked yet
+- JOSEPH (final stretch, deep checks failed) – not checked yet
+- あこ (final stretch, deep checks ok) – not checked yet
+- BUDDY (final stretch, deep checks failed) – not checked yet
+- あこ (final stretch, deep checks ok) – not checked yet
+- USPR (migrated, deep checks failed) – not checked yet
+- JEET (final stretch, deep checks ok) – not checked yet
+- あこ (final stretch, deep checks failed) – not checked yet
