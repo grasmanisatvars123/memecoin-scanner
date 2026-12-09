@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 04:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 04:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,30 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BITCAT (migrated, deep checks failed) – not checked yet
-- Schit (final stretch, deep checks failed) – not checked yet
-- IBEX (final stretch, deep checks failed) – not checked yet
-- Instagram  (final stretch, deep checks failed) – not checked yet
-- ASML (final stretch, deep checks failed) – not checked yet
-- Zetch (final stretch, deep checks failed) – not checked yet
-- Keyhole (final stretch, deep checks failed) – not checked yet
-- TINYMAS (final stretch, deep checks failed) – not checked yet
-- NERUON (final stretch, deep checks failed) – not checked yet
-- PUMPCARD (final stretch, deep checks failed) – not checked yet
-- Godgwawa (final stretch, deep checks failed) – not checked yet
-- Bleedmas (final stretch, deep checks failed) – not checked yet
-- Dug (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- TINYMAS (migrated, deep checks failed) – not checked yet
-- higher (final stretch, deep checks failed) – not checked yet
-- PORD (migrated, deep checks failed) – not checked yet
-- BOGE (final stretch, deep checks failed) – not checked yet
-- Saturn (final stretch, deep checks failed) – not checked yet
-- nuncy (final stretch, deep checks failed) – not checked yet
-- STILLLEGAL (final stretch, deep checks failed) – not checked yet
-- Saturn (migrated, deep checks failed) – not checked yet
-- Clavtoshi (final stretch, deep checks failed) – not checked yet
-- ALM (final stretch, deep checks failed) – not checked yet
 - Rockstar (final stretch, deep checks failed) – not checked yet
 - DUGE (migrated, deep checks failed) – not checked yet
 - 1BUDCOIN (final stretch, deep checks failed) – not checked yet
@@ -361,3 +337,18 @@ Lessons: none yet
 - SI (final stretch, deep checks failed) – not checked yet
 - SP (final stretch, deep checks failed) – not checked yet
 - WAGMIMYBRO (final stretch, deep checks failed) – not checked yet
+- Zoe (final stretch, deep checks failed) – not checked yet
+- Hal Finney (final stretch, deep checks failed) – not checked yet
+- Retail (migrated, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- OTL (final stretch, deep checks failed) – not checked yet
+- Retail (final stretch, deep checks ok) – not checked yet
+- BOND (final stretch, deep checks failed) – not checked yet
+- PUPS (final stretch, deep checks failed) – not checked yet
+- Godgwawa (final stretch, deep checks failed) – not checked yet
+- ASML (migrated, deep checks failed) – not checked yet
+- Piket (final stretch, deep checks failed) – not checked yet
+- Keyhole (final stretch, deep checks failed) – not checked yet
+- Children (final stretch, deep checks failed) – not checked yet
+- Elevate (final stretch, deep checks failed) – not checked yet
+- Viralmas (final stretch, deep checks failed) – not checked yet
