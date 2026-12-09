@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 18:39 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 19:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,30 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Starknet (final stretch, deep checks failed) – not checked yet
-- BOB (migrated, deep checks failed) – not checked yet
-- BITCAT (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- Onyx (final stretch, deep checks failed) – not checked yet
-- Insurance (final stretch, deep checks failed) – not checked yet
-- SpaceX (final stretch, deep checks failed) – not checked yet
-- SAH (final stretch, deep checks failed) – not checked yet
-- USOV (migrated, deep checks failed) – not checked yet
-- Labeltruth (final stretch, deep checks ok) – not checked yet
-- Panda (final stretch, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- MM (final stretch, deep checks failed) – not checked yet
-- Dead (final stretch, deep checks failed) – not checked yet
-- EGOD黑鬼 (final stretch, deep checks failed) – not checked yet
-- DOGS (final stretch, deep checks failed) – not checked yet
-- TELEPAY (final stretch, deep checks failed) – not checked yet
-- call (final stretch, deep checks ok) – not checked yet
-- Aliens (final stretch, deep checks failed) – not checked yet
-- BITRI0T (final stretch, deep checks failed) – not checked yet
-- SAH (final stretch, deep checks failed) – not checked yet
-- Starknet (migrated, deep checks failed) – not checked yet
-- KOTAKO (migrated, deep checks failed) – not checked yet
-- BISCUITS (migrated, deep checks failed) – not checked yet
 - TYRION (migrated, deep checks failed) – not checked yet
 - SAH (migrated, deep checks failed) – not checked yet
 - SadCat (migrated, deep checks failed) – not checked yet
@@ -366,3 +342,19 @@ Lessons: none yet
 - HAPPY (final stretch, deep checks failed) – not checked yet
 - smol (final stretch, deep checks failed) – not checked yet
 - あこ (final stretch, deep checks failed) – not checked yet
+- DGEN (migrated, deep checks failed) – not checked yet
+- Jackson (migrated, deep checks failed) – not checked yet
+- WALRUSE (migrated, deep checks failed) – not checked yet
+- 2028 (final stretch, deep checks failed) – not checked yet
+- indawall (final stretch, deep checks failed) – not checked yet
+- LOOOOOOOOOONG (final stretch, deep checks failed) – not checked yet
+- FOMC (final stretch, deep checks failed) – not checked yet
+- FOMOCAT (migrated, deep checks failed) – not checked yet
+- pumpmas (final stretch, deep checks ok) – not checked yet
+- guy (final stretch, deep checks failed) – not checked yet
+- NO DEAL (migrated, deep checks failed) – not checked yet
+- BITCAT (final stretch, deep checks failed) – not checked yet
+- REVBTC (migrated, deep checks failed) – not checked yet
+- ​anon (final stretch, deep checks failed) – not checked yet
+- gwekko (final stretch, deep checks ok) – not checked yet
+- ANON (final stretch, deep checks failed) – not checked yet
