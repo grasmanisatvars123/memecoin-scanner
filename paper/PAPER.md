@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 21:20 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 21:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,10 +303,18 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Jackson (migrated, deep checks failed) – not checked yet
-- MCAFEE (final stretch, deep checks failed) – not checked yet
-- 401K9 (final stretch, deep checks failed) – not checked yet
-- McAfee (final stretch, deep checks failed) – not checked yet
-- STORY (final stretch, deep checks failed) – not checked yet
-- McAfee (final stretch, deep checks failed) – not checked yet
 - Stimmy (migrated, deep checks failed) – not checked yet
+- SONIC4 (final stretch, deep checks failed) – not checked yet
+- OCTOPUS (final stretch, deep checks failed) – not checked yet
+- QNTS (final stretch, deep checks failed) – not checked yet
+- QNTS (final stretch, deep checks failed) – not checked yet
+- MIAOMIAO (final stretch, deep checks failed) – not checked yet
+- ELON AGREES (final stretch, deep checks failed) – not checked yet
+- CLAWDE (migrated, deep checks failed) – not checked yet
+- VLX (migrated, deep checks failed) – not checked yet
+- PATRON (final stretch, deep checks failed) – not checked yet
+- 100 (final stretch, deep checks failed) – not checked yet
+- MI (final stretch, deep checks failed) – not checked yet
+- TTT (final stretch, deep checks failed) – not checked yet
+- HOLD (migrated, deep checks failed) – not checked yet
+- Elf (final stretch, deep checks failed) – not checked yet
