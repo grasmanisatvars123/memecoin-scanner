@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-09 22:16 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-09 22:44 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -12,23 +12,24 @@ Updated 2026-12-09 22:16 UTC · from 25 coins running at $30k+ in the last 2 hou
 | **mihao** | mihao |
 | **cate** | CATE |
 | **pois** | Pois |
+| **triplet** | TripleT |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| USOV | USOV | $226.07M |
-| CATE | CATE | $19.47M |
-| CLAUDIA | CLAUDIA | $13.01M |
-| GOLD | GOLD | $3.44M |
+| USOV | USOV | $226.65M |
+| CATE | CATE | $19.69M |
+| CLAUDIA | CLAUDIA | $13.36M |
+| GOLD | GOLD | $3.45M |
 | AU79 | UNITED GOLD RESERVE | $3.43M |
-| JOB | JOB | $3.37M |
-| mihao | mihao | $2.61M |
-| Pois | Pois | $1.36M |
-| HOLD | HOLD Act | $617.3k |
-| CLAWDE | CLAWDE | $508.1k |
-| TWO | TWO | $480.4k |
-| FUNNY | FUNNY | $379.4k |
-| QNTS | Quantiss | $357.0k |
-| Punch | Punch | $325.6k |
-| LIANG | LIANG | $140.4k |
+| JOB | JOB | $3.33M |
+| TripleT | TripleT | $2.68M |
+| mihao | mihao | $2.59M |
+| Pois | Pois | $1.35M |
+| TWO | TWO | $726.6k |
+| QNTS | Quantiss | $642.6k |
+| CLAWDE | CLAWDE | $620.3k |
+| HOLD | HOLD Act | $486.0k |
+| FUNNY | FUNNY | $362.2k |
+| Punch | Punch | $323.8k |
