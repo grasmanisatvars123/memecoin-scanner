@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 08:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 08:41 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Starknet (final stretch, deep checks failed) – not checked yet
-- VIEWPAY (final stretch, deep checks failed) – not checked yet
-- MELONCAT (final stretch, deep checks failed) – not checked yet
-- REGSCRIPT (final stretch, deep checks failed) – not checked yet
-- AMENS (final stretch, deep checks failed) – not checked yet
-- BULL (migrated, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- MelonCat (migrated, deep checks failed) – not checked yet
-- BISON (final stretch, deep checks failed) – not checked yet
-- TINY (final stretch, deep checks failed) – not checked yet
-- REGSCRIPT (final stretch, deep checks failed) – not checked yet
-- Coco (final stretch, deep checks failed) – not checked yet
-- PERPETUA (final stretch, deep checks failed) – not checked yet
-- Retail (migrated, deep checks failed) – not checked yet
-- Starknet (migrated, deep checks failed) – not checked yet
-- W&K (final stretch, deep checks failed) – not checked yet
 - $ (final stretch, deep checks failed) – not checked yet
 - klown (migrated, deep checks failed) – not checked yet
 - 🟩⬜️ (final stretch, deep checks failed) – not checked yet
@@ -340,3 +324,20 @@ Lessons: none yet
 - attention (migrated, deep checks failed) – not checked yet
 - dogtwt (final stretch, deep checks failed) – not checked yet
 - ASAMI (migrated, deep checks failed) – not checked yet
+- ASAMI (final stretch, deep checks failed) – not checked yet
+- BUDDYINU (final stretch, deep checks failed) – not checked yet
+- dogtwt  (migrated, deep checks failed) – not checked yet
+- puter (final stretch, deep checks ok) – not checked yet
+- ® (migrated, deep checks failed) – not checked yet
+- terminal (migrated, deep checks failed) – not checked yet
+- HUSH (final stretch, deep checks failed) – not checked yet
+- FATIGUE (final stretch, deep checks failed) – not checked yet
+- FARTCAM (final stretch, deep checks failed) – not checked yet
+- Warren (migrated, deep checks failed) – not checked yet
+- ZOE (final stretch, deep checks failed) – not checked yet
+- APE (final stretch, deep checks failed) – not checked yet
+- rizomas (final stretch, deep checks ok) – not checked yet
+- rizomas (final stretch, deep checks ok) – not checked yet
+- Gilbert (migrated, deep checks failed) – not checked yet
+- Social (final stretch, deep checks failed) – not checked yet
+- W&K (migrated, deep checks failed) – not checked yet
