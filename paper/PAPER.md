@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 13:54 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 14:22 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,18 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- T37 (final stretch, deep checks ok) – not checked yet
-- Hackcoin (final stretch, deep checks failed) – not checked yet
-- SNАCK (final stretch, deep checks failed) – not checked yet
-- RobRun (final stretch, deep checks failed) – not checked yet
-- ratoshi (final stretch, deep checks failed) – not checked yet
-- BITCAT (migrated, deep checks failed) – not checked yet
-- CLAVICULAR (final stretch, deep checks failed) – not checked yet
-- Guy (final stretch, deep checks failed) – not checked yet
-- cludfler (final stretch, deep checks failed) – not checked yet
-- GIWAdex (final stretch, deep checks failed) – not checked yet
-- TI (final stretch, deep checks ok) – not checked yet
-- STANK (final stretch, deep checks failed) – not checked yet
 - eˣ (final stretch, deep checks failed) – not checked yet
 - Rockstar (final stretch, deep checks failed) – not checked yet
 - Keyhole (migrated, deep checks failed) – not checked yet
@@ -359,3 +347,20 @@ Lessons: none yet
 - Engrave (final stretch, deep checks ok) – not checked yet
 - Karabaş (final stretch, deep checks failed) – not checked yet
 - QC (final stretch, deep checks failed) – not checked yet
+- P (migrated, deep checks failed) – not checked yet
+- JBalls (final stretch, deep checks failed) – not checked yet
+- SPHX (final stretch, deep checks failed) – not checked yet
+- TOPBLAST (final stretch, deep checks failed) – not checked yet
+- one (migrated, deep checks failed) – not checked yet
+- P=MP (final stretch, deep checks ok) – not checked yet
+- BondorDie (final stretch, deep checks failed) – not checked yet
+- one (final stretch, deep checks failed) – not checked yet
+- Rockstar (final stretch, deep checks failed) – not checked yet
+- P=MP (final stretch, deep checks ok) – not checked yet
+- Zebi (final stretch, deep checks failed) – not checked yet
+- QC (final stretch, deep checks failed) – not checked yet
+- CRYPTO (final stretch, deep checks failed) – not checked yet
+- BURNOUT (final stretch, deep checks failed) – not checked yet
+- KOMP (final stretch, deep checks ok) – not checked yet
+- PQC (final stretch, deep checks failed) – not checked yet
+- IBEX (final stretch, deep checks failed) – not checked yet
