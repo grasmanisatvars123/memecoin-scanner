@@ -1,23 +1,24 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-09 12:29 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-09 12:57 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
+| **fund** | DOF, NOAF |
 | **mayhem** | Son, TRUST |
 | **paid** | DOGE PAID, GETPAID |
-| **united** | USPR |
-| **uspr** | USPR |
 | **reserve** | USPR |
-| **states** | USPR |
+| **united** | USPR |
 | **power** | USPR |
+| **uspr** | USPR |
+| **states** | USPR |
 | **asset** | NOAF |
-| **national** | NOAF |
 | **noaf** | NOAF |
-| **fund** | NOAF |
+| **national** | NOAF |
+| **digital** | DOF |
 | **claudia** | CLAUDIA |
-| **mihao** | mihao |
 | **baton** | baton |
+| **mihao** | mihao |
 | **cate** | CATE |
 
 ## Biggest runners
@@ -25,17 +26,17 @@ Updated 2026-12-09 12:29 UTC · from 28 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | NOAF | National Oil Asset Fund | $63.56M |
-| CATE | CATE | $20.28M |
-| CLAUDIA | CLAUDIA | $14.34M |
-| baton | baton | $3.49M |
-| mihao | mihao | $2.65M |
+| CATE | CATE | $20.61M |
+| CLAUDIA | CLAUDIA | $14.39M |
+| baton | baton | $3.56M |
+| DOF | Digital Oil Fund | $3.48M |
+| mihao | mihao | $2.47M |
+| NOAF | National Oil Asset Fund | $1.40M |
 | USPR | United States Power Reserve | $1.23M |
-| ALM | ALM | $829.9k |
-| FOOD | Foodcoin | $553.9k |
-| QI | QI | $516.5k |
-| BITCAT | BITCAT | $421.3k |
-| FUNNY | FUNNY | $404.2k |
-| LAURA | LAURA | $259.9k |
-| LIANG | LIANG | $217.7k |
-| LDR | LDR | $168.9k |
-| Son | MAYHEM Sonic | $140.2k |
+| ALM | ALM | $1.09M |
+| QI | QI | $518.0k |
+| BITCAT | BITCAT | $456.9k |
+| FUNNY | FUNNY | $455.2k |
+| LAURA | LAURA | $273.2k |
+| LIANG | LIANG | $220.6k |
+| Son | MAYHEM Sonic | $140.3k |
