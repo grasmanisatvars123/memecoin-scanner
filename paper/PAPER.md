@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 03:00 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 03:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,29 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Bridge (final stretch, deep checks failed) – not checked yet
-- IF (final stretch, deep checks failed) – not checked yet
-- CLAV (final stretch, deep checks failed) – not checked yet
-- CLAV (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- CLAV (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- AGPAD (final stretch, deep checks failed) – not checked yet
-- MAXI (final stretch, deep checks failed) – not checked yet
-- MAXI (final stretch, deep checks failed) – not checked yet
-- GTAVI (migrated, deep checks failed) – not checked yet
-- OSSI (final stretch, deep checks failed) – not checked yet
-- MAXI (final stretch, deep checks failed) – not checked yet
-- Rockstar (final stretch, deep checks failed) – not checked yet
-- AU79 (migrated, deep checks failed) – not checked yet
-- OSSI (final stretch, deep checks failed) – not checked yet
-- LILPUMP (final stretch, deep checks failed) – not checked yet
-- logoff (final stretch, deep checks failed) – not checked yet
-- Trump (final stretch, deep checks failed) – not checked yet
-- TRUMPEFFECT (final stretch, deep checks failed) – not checked yet
-- USOV (migrated, deep checks failed) – not checked yet
-- CASA (final stretch, deep checks failed) – not checked yet
-- BITCAT (migrated, deep checks failed) – not checked yet
 - Cardout (final stretch, deep checks failed) – not checked yet
 - Satoshinu (final stretch, deep checks failed) – not checked yet
 - USOV (migrated, deep checks failed) – not checked yet
@@ -373,3 +350,23 @@ Lessons: none yet
 - ASML (final stretch, deep checks failed) – not checked yet
 - Zetch (final stretch, deep checks failed) – not checked yet
 - Keyhole (final stretch, deep checks failed) – not checked yet
+- TINYMAS (final stretch, deep checks failed) – not checked yet
+- NERUON (final stretch, deep checks failed) – not checked yet
+- PUMPCARD (final stretch, deep checks failed) – not checked yet
+- Godgwawa (final stretch, deep checks failed) – not checked yet
+- Bleedmas (final stretch, deep checks failed) – not checked yet
+- Dug (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- TINYMAS (migrated, deep checks failed) – not checked yet
+- higher (final stretch, deep checks failed) – not checked yet
+- PORD (migrated, deep checks failed) – not checked yet
+- BOGE (final stretch, deep checks failed) – not checked yet
+- Saturn (final stretch, deep checks failed) – not checked yet
+- nuncy (final stretch, deep checks failed) – not checked yet
+- STILLLEGAL (final stretch, deep checks failed) – not checked yet
+- Saturn (migrated, deep checks failed) – not checked yet
+- Clavtoshi (final stretch, deep checks failed) – not checked yet
+- ALM (final stretch, deep checks failed) – not checked yet
+- Rockstar (final stretch, deep checks failed) – not checked yet
+- DUGE (migrated, deep checks failed) – not checked yet
+- 1BUDCOIN (final stretch, deep checks failed) – not checked yet
