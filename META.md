@@ -1,15 +1,17 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-08 23:40 UTC · from 35 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-09 00:07 UTC · from 33 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **united** | AU79 |
-| **reserve** | AU79 |
+| **party** | AMERICA, TAP |
+| **america** | AMERICA, TAP |
 | **gold** | AU79 |
-| **asian** | ALM |
-| **lives** | ALM |
+| **reserve** | AU79 |
+| **united** | AU79 |
 | **matter** | ALM |
+| **lives** | ALM |
+| **asian** | ALM |
 | **claudia** | CLAUDIA |
 | **mihao** | mihao |
 | **cate** | CATE |
@@ -20,18 +22,18 @@ Updated 2026-12-08 23:40 UTC · from 35 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| AU79 | UNITED GOLD RESERVE | $352.13M |
+| AU79 | UNITED GOLD RESERVE | $356.93M |
 | AU79 | UNITED GOLD RESERVE | $217.54M |
-| ALM | Asian Lives Matter | $32.08M |
-| ANSEM | ANSEM | $20.20M |
-| CATE | CATE | $19.51M |
-| CLAUDIA | CLAUDIA | $13.55M |
-| baton | baton | $3.56M |
-| mihao | mihao | $3.27M |
-| JOB | JOB | $3.13M |
-| ALM | Asian Lives Matter | $950.9k |
-| UEI | Universal Epic Income | $818.3k |
-| QI | QI | $502.1k |
-| PsyopAnime | PsyopAnime | $478.8k |
-| Cepsey | Cepsey | $398.8k |
-| LIANG | LIANG | $390.2k |
+| ALM | Asian Lives Matter | $32.16M |
+| ANSEM | ANSEM | $20.01M |
+| CATE | CATE | $19.32M |
+| CLAUDIA | CLAUDIA | $13.40M |
+| baton | baton | $3.51M |
+| JOB | JOB | $3.21M |
+| mihao | mihao | $3.01M |
+| UEI | Universal Epic Income | $708.8k |
+| QI | QI | $498.7k |
+| PsyopAnime | PsyopAnime | $471.2k |
+| LIANG | LIANG | $383.8k |
+| FUNNY | FUNNY | $367.0k |
+| BITCAT | Bitcoin Cat | $337.2k |

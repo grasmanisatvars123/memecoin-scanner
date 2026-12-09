@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-08 23:40 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 00:08 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,26 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SUNABOZU (final stretch, deep checks failed) – not checked yet
-- CAPY (final stretch, deep checks failed) – not checked yet
-- PAPER (migrated, deep checks failed) – not checked yet
-- DORK (final stretch, deep checks failed) – not checked yet
-- NORMIE (final stretch, deep checks failed) – not checked yet
-- STOIC (migrated, deep checks failed) – not checked yet
-- BUCK (final stretch, deep checks failed) – not checked yet
-- ALM (migrated, deep checks failed) – not checked yet
-- Portnoy (final stretch, deep checks failed) – not checked yet
-- Nicki (final stretch, deep checks failed) – not checked yet
-- ONEWALLET (final stretch, deep checks ok) – not checked yet
-- SFNC (final stretch, deep checks failed) – not checked yet
-- AU79 (migrated, deep checks failed) – not checked yet
-- Tailed (final stretch, deep checks failed) – not checked yet
-- BITCAT (migrated, deep checks failed) – not checked yet
-- Qoin (final stretch, deep checks ok) – not checked yet
-- $ALLIANCE (final stretch, deep checks failed) – not checked yet
-- trumpnite (final stretch, deep checks failed) – not checked yet
-- EPIC UBI (migrated, deep checks failed) – not checked yet
-- AGENT (final stretch, deep checks failed) – not checked yet
 - UDB (final stretch, deep checks ok) – not checked yet
 - Canoe (final stretch, deep checks failed) – not checked yet
 - Pumpmas (final stretch, deep checks failed) – not checked yet
@@ -373,3 +353,15 @@ Lessons: none yet
 - TRADEX (final stretch, deep checks failed) – not checked yet
 - TariffsDon (migrated, deep checks failed) – not checked yet
 - AMERICA (migrated, deep checks failed) – not checked yet
+- TikTok (final stretch, deep checks failed) – not checked yet
+- Mads (final stretch, deep checks ok) – not checked yet
+- Clownflare (final stretch, deep checks failed) – not checked yet
+- SOLODEV (final stretch, deep checks failed) – not checked yet
+- ROACH (final stretch, deep checks failed) – not checked yet
+- FomoPay (final stretch, deep checks ok) – not checked yet
+- Frog (final stretch, deep checks failed) – not checked yet
+- UP (final stretch, deep checks failed) – not checked yet
+- RUMORS (migrated, deep checks failed) – not checked yet
+- Drobek (migrated, deep checks failed) – not checked yet
+- 2027 (final stretch, deep checks failed) – not checked yet
+- CALLS (migrated, deep checks failed) – not checked yet
