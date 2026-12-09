@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 06:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 06:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,19 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Elevate (final stretch, deep checks failed) – not checked yet
-- Viralmas (final stretch, deep checks failed) – not checked yet
-- ALM (final stretch, deep checks failed) – not checked yet
-- PARCIFAL (final stretch, deep checks failed) – not checked yet
-- PUMPIT (final stretch, deep checks failed) – not checked yet
-- DUGE (migrated, deep checks failed) – not checked yet
-- WAGMIMYBRO (final stretch, deep checks failed) – not checked yet
-- niggly (final stretch, deep checks failed) – not checked yet
-- QuanFish (final stretch, deep checks failed) – not checked yet
-- PUMPCHY (final stretch, deep checks failed) – not checked yet
-- AU79 (migrated, deep checks failed) – not checked yet
-- Cupsey (migrated, deep checks failed) – not checked yet
-- GOONLESS (final stretch, deep checks failed) – not checked yet
 - SNACKNARC (migrated, deep checks failed) – not checked yet
 - WAGMIMYBRO (migrated, deep checks failed) – not checked yet
 - PUMPCHY (final stretch, deep checks ok) – not checked yet
@@ -358,3 +345,21 @@ Lessons: none yet
 - BURN (final stretch, deep checks failed) – not checked yet
 - ACR (migrated, deep checks failed) – not checked yet
 - BURN (final stretch, deep checks failed) – not checked yet
+- Derek (final stretch, deep checks failed) – not checked yet
+- ®️ (final stretch, deep checks failed) – not checked yet
+- Pupu (final stretch, deep checks failed) – not checked yet
+- ®️ (migrated, deep checks failed) – not checked yet
+- LLAMA (final stretch, deep checks failed) – not checked yet
+- VETO (final stretch, deep checks failed) – not checked yet
+- Z1PCAT (final stretch, deep checks failed) – not checked yet
+- ®️ (final stretch, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- ®️ (final stretch, deep checks failed) – not checked yet
+- Piket (migrated, deep checks failed) – not checked yet
+- ®️ (final stretch, deep checks ok) – not checked yet
+- Clownflare (migrated, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- VIEWPAY (final stretch, deep checks failed) – not checked yet
+- MELONCAT (final stretch, deep checks failed) – not checked yet
+- REGSCRIPT (final stretch, deep checks failed) – not checked yet
+- AMENS (final stretch, deep checks failed) – not checked yet
