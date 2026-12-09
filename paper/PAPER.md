@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 12:00 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 12:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- USPR (migrated, deep checks failed) – not checked yet
-- JEET (final stretch, deep checks ok) – not checked yet
-- あこ (final stretch, deep checks failed) – not checked yet
-- GIF (migrated, deep checks failed) – not checked yet
-- Clavtoshi (final stretch, deep checks failed) – not checked yet
-- AAPL (final stretch, deep checks failed) – not checked yet
-- Ping (final stretch, deep checks failed) – not checked yet
-- vibeshift (final stretch, deep checks failed) – not checked yet
-- AVOIDCAT (migrated, deep checks failed) – not checked yet
-- NEEB (final stretch, deep checks failed) – not checked yet
-- BAH (final stretch, deep checks failed) – not checked yet
-- PACKLY (final stretch, deep checks failed) – not checked yet
-- Balognese (final stretch, deep checks ok) – not checked yet
-- NOAF (migrated, deep checks failed) – not checked yet
-- Injeolmi (final stretch, deep checks failed) – not checked yet
 - Bolognese (final stretch, deep checks failed) – not checked yet
 - Boar (final stretch, deep checks failed) – not checked yet
 - wizko (migrated, deep checks failed) – not checked yet
@@ -353,3 +338,20 @@ Lessons: none yet
 - Winter (migrated, deep checks failed) – not checked yet
 - Starknet (final stretch, deep checks failed) – not checked yet
 - PQC (final stretch, deep checks failed) – not checked yet
+- Kumar (final stretch, deep checks failed) – not checked yet
+- AAPL (final stretch, deep checks failed) – not checked yet
+- KCAT (final stretch, deep checks failed) – not checked yet
+- Pumptoshi (final stretch, deep checks failed) – not checked yet
+- BUDDY (final stretch, deep checks failed) – not checked yet
+- TWO (final stretch, deep checks failed) – not checked yet
+- DOF (migrated, deep checks failed) – not checked yet
+- DAISY (final stretch, deep checks failed) – not checked yet
+- Rob Run (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- TENEO (final stretch, deep checks failed) – not checked yet
+- ASML (final stretch, deep checks failed) – not checked yet
+- STRN (final stretch, deep checks failed) – not checked yet
+- Mogtoshi (final stretch, deep checks failed) – not checked yet
+- T37 (final stretch, deep checks ok) – not checked yet
+- Hackcoin (final stretch, deep checks failed) – not checked yet
+- SNАCK (final stretch, deep checks failed) – not checked yet
