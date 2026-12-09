@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 05:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 06:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SP (final stretch, deep checks failed) – not checked yet
-- WAGMIMYBRO (final stretch, deep checks failed) – not checked yet
-- Zoe (final stretch, deep checks failed) – not checked yet
-- Hal Finney (final stretch, deep checks failed) – not checked yet
-- Retail (migrated, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- OTL (final stretch, deep checks failed) – not checked yet
-- Retail (final stretch, deep checks ok) – not checked yet
-- BOND (final stretch, deep checks failed) – not checked yet
-- PUPS (final stretch, deep checks failed) – not checked yet
-- Godgwawa (final stretch, deep checks failed) – not checked yet
-- ASML (migrated, deep checks failed) – not checked yet
-- Piket (final stretch, deep checks failed) – not checked yet
-- Keyhole (final stretch, deep checks failed) – not checked yet
-- Children (final stretch, deep checks failed) – not checked yet
 - Elevate (final stretch, deep checks failed) – not checked yet
 - Viralmas (final stretch, deep checks failed) – not checked yet
 - ALM (final stretch, deep checks failed) – not checked yet
@@ -356,3 +341,20 @@ Lessons: none yet
 - SENDOR (final stretch, deep checks ok) – not checked yet
 - STEWIE (final stretch, deep checks failed) – not checked yet
 - dogtwt  (final stretch, deep checks failed) – not checked yet
+- Insider (final stretch, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- DUMBMONEY (final stretch, deep checks ok) – not checked yet
+- vaporwave (final stretch, deep checks failed) – not checked yet
+- AU79 (migrated, deep checks failed) – not checked yet
+- MIM (migrated, deep checks failed) – not checked yet
+- RUBY (final stretch, deep checks failed) – not checked yet
+- WHOPPER (final stretch, deep checks failed) – not checked yet
+- MarioButt (final stretch, deep checks failed) – not checked yet
+- Retail (migrated, deep checks failed) – not checked yet
+- ARC (final stretch, deep checks failed) – not checked yet
+- LETTERBOMB (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- SEAL (final stretch, deep checks failed) – not checked yet
+- BURN (final stretch, deep checks failed) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
+- BURN (final stretch, deep checks failed) – not checked yet
