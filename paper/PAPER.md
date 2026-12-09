@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 03:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 03:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Cardout (final stretch, deep checks failed) – not checked yet
-- Satoshinu (final stretch, deep checks failed) – not checked yet
-- USOV (migrated, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- QUALITY (final stretch, deep checks failed) – not checked yet
-- Neuralese (final stretch, deep checks failed) – not checked yet
-- GLITCH (final stretch, deep checks failed) – not checked yet
-- gm (final stretch, deep checks failed) – not checked yet
-- HALFINNEY (final stretch, deep checks failed) – not checked yet
-- AGENT (migrated, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- Source (final stretch, deep checks failed) – not checked yet
-- BITCARD (final stretch, deep checks ok) – not checked yet
-- Buzzer (migrated, deep checks failed) – not checked yet
-- BORN (final stretch, deep checks failed) – not checked yet
-- wcat (final stretch, deep checks failed) – not checked yet
 - GOAT (final stretch, deep checks failed) – not checked yet
 - LEN (final stretch, deep checks failed) – not checked yet
 - BAGBREACH (final stretch, deep checks failed) – not checked yet
@@ -370,3 +354,18 @@ Lessons: none yet
 - Rockstar (final stretch, deep checks failed) – not checked yet
 - DUGE (migrated, deep checks failed) – not checked yet
 - 1BUDCOIN (final stretch, deep checks failed) – not checked yet
+- topblast (migrated, deep checks failed) – not checked yet
+- MAME (final stretch, deep checks ok) – not checked yet
+- STILLLEGAL (final stretch, deep checks failed) – not checked yet
+- MAME (final stretch, deep checks ok) – not checked yet
+- Gemini (final stretch, deep checks failed) – not checked yet
+- MAME (final stretch, deep checks failed) – not checked yet
+- TOT (migrated, deep checks failed) – not checked yet
+- CIG (final stretch, deep checks failed) – not checked yet
+- GOUDVIUS (final stretch, deep checks failed) – not checked yet
+- Billy (final stretch, deep checks failed) – not checked yet
+- Solmas (final stretch, deep checks failed) – not checked yet
+- BUCK (final stretch, deep checks failed) – not checked yet
+- BITLINGS (final stretch, deep checks ok) – not checked yet
+- WAGMIMYBRO (final stretch, deep checks failed) – not checked yet
+- ORANGE (final stretch, deep checks failed) – not checked yet
