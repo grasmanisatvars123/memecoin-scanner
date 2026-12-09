@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 18:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-09 18:39 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,28 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FATCHY (final stretch, deep checks failed) – not checked yet
-- ALM (final stretch, deep checks failed) – not checked yet
-- STARKX (final stretch, deep checks failed) – not checked yet
-- SNOWZ (final stretch, deep checks failed) – not checked yet
-- ALM (migrated, deep checks failed) – not checked yet
-- Rockstar (final stretch, deep checks failed) – not checked yet
-- SALAD (final stretch, deep checks failed) – not checked yet
-- BLISS (final stretch, deep checks failed) – not checked yet
-- Dugs (final stretch, deep checks failed) – not checked yet
-- Patchup (migrated, deep checks failed) – not checked yet
-- BUFDOG (migrated, deep checks failed) – not checked yet
-- QLOCK (final stretch, deep checks failed) – not checked yet
-- 401K (final stretch, deep checks failed) – not checked yet
-- Bridge (final stretch, deep checks failed) – not checked yet
-- Patchup (final stretch, deep checks failed) – not checked yet
-- Ho-Pe (final stretch, deep checks ok) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- SDOG (final stretch, deep checks failed) – not checked yet
-- Ghost (migrated, deep checks failed) – not checked yet
-- enew (final stretch, deep checks failed) – not checked yet
-- CARD (final stretch, deep checks failed) – not checked yet
-- DOG (final stretch, deep checks failed) – not checked yet
 - Starknet (final stretch, deep checks failed) – not checked yet
 - BOB (migrated, deep checks failed) – not checked yet
 - BITCAT (final stretch, deep checks failed) – not checked yet
@@ -368,3 +346,23 @@ Lessons: none yet
 - ALM (migrated, deep checks failed) – not checked yet
 - BIBINEET (final stretch, deep checks failed) – not checked yet
 - TAXRICH (final stretch, deep checks failed) – not checked yet
+- SHED (final stretch, deep checks failed) – not checked yet
+- NEKOMI (final stretch, deep checks failed) – not checked yet
+- DACHSHUND (final stretch, deep checks failed) – not checked yet
+- PLUG (final stretch, deep checks failed) – not checked yet
+- VALLEY (final stretch, deep checks failed) – not checked yet
+- VS (final stretch, deep checks failed) – not checked yet
+- LDOG (final stretch, deep checks failed) – not checked yet
+- POKETTLE (final stretch, deep checks failed) – not checked yet
+- AU79 (migrated, deep checks failed) – not checked yet
+- 401k (final stretch, deep checks failed) – not checked yet
+- NVIDIA (final stretch, deep checks failed) – not checked yet
+- Bailey (final stretch, deep checks failed) – not checked yet
+- DOUG (final stretch, deep checks failed) – not checked yet
+- MATH (final stretch, deep checks failed) – not checked yet
+- Mittens (final stretch, deep checks failed) – not checked yet
+- 401K (final stretch, deep checks failed) – not checked yet
+- BunkMine (final stretch, deep checks failed) – not checked yet
+- HAPPY (final stretch, deep checks failed) – not checked yet
+- smol (final stretch, deep checks failed) – not checked yet
+- あこ (final stretch, deep checks failed) – not checked yet
