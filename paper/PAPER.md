@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 10:09 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 10:38 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- $1 (final stretch, deep checks failed) – not checked yet
-- DEBTDOG (final stretch, deep checks failed) – not checked yet
-- Debt (final stretch, deep checks failed) – not checked yet
-- NEBULA (final stretch, deep checks failed) – not checked yet
-- מלחמה (migrated, deep checks failed) – not checked yet
-- CBS (final stretch, deep checks failed) – not checked yet
-- Hawkish (final stretch, deep checks failed) – not checked yet
-- Starknet (migrated, deep checks failed) – not checked yet
-- Gemini (migrated, deep checks failed) – not checked yet
-- Neuralese (final stretch, deep checks failed) – not checked yet
-- SB (final stretch, deep checks failed) – not checked yet
-- quantmas (final stretch, deep checks failed) – not checked yet
-- DOUG (final stretch, deep checks failed) – not checked yet
-- quantmas (final stretch, deep checks failed) – not checked yet
-- BONDR (final stretch, deep checks failed) – not checked yet
-- Bunny (final stretch, deep checks failed) – not checked yet
-- EXAFLOPCAT (final stretch, deep checks failed) – not checked yet
 - Treasures (migrated, deep checks failed) – not checked yet
 - CAT (final stretch, deep checks failed) – not checked yet
 - TWO (migrated, deep checks failed) – not checked yet
@@ -355,3 +338,20 @@ Lessons: none yet
 - One (final stretch, deep checks failed) – not checked yet
 - THREE (migrated, deep checks failed) – not checked yet
 - PI (final stretch, deep checks failed) – not checked yet
+- SUKI (final stretch, deep checks failed) – not checked yet
+- TAPPR (migrated, deep checks failed) – not checked yet
+- ANONY (final stretch, deep checks failed) – not checked yet
+- PINU (final stretch, deep checks failed) – not checked yet
+- DEBTDOG (migrated, deep checks failed) – not checked yet
+- WIF (final stretch, deep checks failed) – not checked yet
+- CBS (final stretch, deep checks failed) – not checked yet
+- ouif (final stretch, deep checks ok) – not checked yet
+- QLEAF (final stretch, deep checks ok) – not checked yet
+- Catoshi (final stretch, deep checks failed) – not checked yet
+- PUPU (final stretch, deep checks failed) – not checked yet
+- Miharu (final stretch, deep checks failed) – not checked yet
+- ouif (final stretch, deep checks failed) – not checked yet
+- Koharu (final stretch, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- Miharu (final stretch, deep checks failed) – not checked yet
+- HOT (final stretch, deep checks failed) – not checked yet
