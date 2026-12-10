@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 01:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 01:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- GIVE (final stretch, deep checks failed) – not checked yet
-- QFROG (final stretch, deep checks failed) – not checked yet
-- Assent (final stretch, deep checks failed) – not checked yet
-- QEPE (final stretch, deep checks failed) – not checked yet
-- QEPE (final stretch, deep checks ok) – not checked yet
-- Rhosie (final stretch, deep checks failed) – not checked yet
-- Batcat (final stretch, deep checks failed) – not checked yet
-- YUZU (final stretch, deep checks failed) – not checked yet
-- XWAP (final stretch, deep checks failed) – not checked yet
-- 0Block (final stretch, deep checks failed) – not checked yet
-- satoshi (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- SPRTN (migrated, deep checks failed) – not checked yet
-- satoshi (final stretch, deep checks ok) – not checked yet
-- moin (final stretch, deep checks failed) – not checked yet
-- FOMCWAR (final stretch, deep checks failed) – not checked yet
-- CAPITOL (migrated, deep checks failed) – not checked yet
-- BABYDOGE (final stretch, deep checks failed) – not checked yet
 - GOAT (final stretch, deep checks failed) – not checked yet
 - Apple (final stretch, deep checks failed) – not checked yet
 - FIGHT (migrated, deep checks failed) – not checked yet
@@ -358,3 +340,30 @@ Lessons: none yet
 - CLIT (final stretch, deep checks failed) – not checked yet
 - QCOIN (final stretch, deep checks failed) – not checked yet
 - CLIT (final stretch, deep checks failed) – not checked yet
+- QINU (final stretch, deep checks failed) – not checked yet
+- SCAT (final stretch, deep checks failed) – not checked yet
+- OPCAT (final stretch, deep checks failed) – not checked yet
+- QBLOCK (final stretch, deep checks failed) – not checked yet
+- DEADFRESH (migrated, deep checks failed) – not checked yet
+- GORF (migrated, deep checks failed) – not checked yet
+- QINU (final stretch, deep checks failed) – not checked yet
+- BitCat (final stretch, deep checks failed) – not checked yet
+- primes (final stretch, deep checks failed) – not checked yet
+- WILDFIRE (final stretch, deep checks failed) – not checked yet
+- RESET (final stretch, deep checks failed) – not checked yet
+- MINT (migrated, deep checks failed) – not checked yet
+- QEPE (migrated, deep checks failed) – not checked yet
+- QEPE (final stretch, deep checks ok) – not checked yet
+- SCAT (final stretch, deep checks failed) – not checked yet
+- bro (final stretch, deep checks failed) – not checked yet
+- BALLS (final stretch, deep checks failed) – not checked yet
+- SHRINCSnet (final stretch, deep checks failed) – not checked yet
+- DJT (final stretch, deep checks failed) – not checked yet
+- DSP (migrated, deep checks failed) – not checked yet
+- QPEPE (final stretch, deep checks failed) – not checked yet
+- PING (final stretch, deep checks failed) – not checked yet
+- FORMANT (final stretch, deep checks failed) – not checked yet
+- Bitmas (final stretch, deep checks failed) – not checked yet
+- BALLS (final stretch, deep checks ok) – not checked yet
+- QEPE (final stretch, deep checks failed) – not checked yet
+- CHRIST (final stretch, deep checks failed) – not checked yet
