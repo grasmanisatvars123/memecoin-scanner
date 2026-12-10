@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 22:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 22:59 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CLAVTOSHI (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- eisenkot (final stretch, deep checks failed) – not checked yet
-- FSD INSANE (migrated, deep checks failed) – not checked yet
-- Mogfather (final stretch, deep checks failed) – not checked yet
-- Mogfather (final stretch, deep checks failed) – not checked yet
-- Pumpscribe (final stretch, deep checks failed) – not checked yet
-- Human (final stretch, deep checks failed) – not checked yet
-- CLAVTOSHI (final stretch, deep checks failed) – not checked yet
-- FACTORY (final stretch, deep checks failed) – not checked yet
-- ZOEY (final stretch, deep checks failed) – not checked yet
-- Trader (final stretch, deep checks failed) – not checked yet
-- GTA6 Coin (final stretch, deep checks failed) – not checked yet
-- NOVA (migrated, deep checks failed) – not checked yet
-- NEPTUNE  (final stretch, deep checks failed) – not checked yet
-- OPTIMIST (final stretch, deep checks failed) – not checked yet
 - LARPCOIN (migrated, deep checks failed) – not checked yet
 - NYX (final stretch, deep checks failed) – not checked yet
 - HK47 (migrated, deep checks failed) – not checked yet
@@ -373,3 +357,19 @@ Lessons: none yet
 - minecat (final stretch, deep checks ok) – not checked yet
 - MINECAT (final stretch, deep checks failed) – not checked yet
 - NEMO  (final stretch, deep checks failed) – not checked yet
+- PUMPCHAN (final stretch, deep checks failed) – not checked yet
+- apesik (final stretch, deep checks failed) – not checked yet
+- MCLEAN (final stretch, deep checks failed) – not checked yet
+- BC (final stretch, deep checks failed) – not checked yet
+- Callouts (migrated, deep checks failed) – not checked yet
+- ROCK (final stretch, deep checks failed) – not checked yet
+- early (final stretch, deep checks failed) – not checked yet
+- idk (final stretch, deep checks failed) – not checked yet
+- GI (final stretch, deep checks failed) – not checked yet
+- CALLCAT (final stretch, deep checks ok) – not checked yet
+- TWOVOICES (final stretch, deep checks failed) – not checked yet
+- MCLEAN (final stretch, deep checks failed) – not checked yet
+- HEAT (final stretch, deep checks failed) – not checked yet
+- CAT (final stretch, deep checks failed) – not checked yet
+- QWOJAK (migrated, deep checks failed) – not checked yet
+- VOICES (final stretch, deep checks failed) – not checked yet
