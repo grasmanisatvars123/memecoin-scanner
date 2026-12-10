@@ -1,34 +1,34 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-10 11:06 UTC · from 24 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-10 11:35 UTC · from 21 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
+| **toad** | HypnoToad, TOAD |
 | **claudia** | CLAUDIA |
 | **triplet** | TripleT |
 | **mihao** | mihao |
 | **pino** | PINO |
 | **hold** | HOLD |
 | **cate** | CATE |
-| **ansem** | ANSEM |
 | **cupsey** | Cupsey |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| ANSEM | ANSEM | $21.00M |
-| CATE | CATE | $19.05M |
-| CLAUDIA | CLAUDIA | $11.70M |
-| mihao | mihao | $2.52M |
-| TripleT | TripleT | $2.27M |
-| TWO | TWO | $2.15M |
-| PINO | PINO | $1.72M |
-| Cupsey | Cupsey | $1.65M |
-| HOLD | HOLD | $1.51M |
-| QNTS | QNTS | $571.1k |
-| Punch | Punch | $570.0k |
-| QEPE | QEPE | $514.9k |
-| FUNNY | FUNNY | $340.2k |
-| Pumpball | Pumpball | $146.7k |
-| LDR | LDR | $102.5k |
+| CATE | CATE | $19.14M |
+| CLAUDIA | CLAUDIA | $11.91M |
+| mihao | mihao | $2.50M |
+| TWO | TWO | $2.41M |
+| TripleT | TripleT | $2.30M |
+| PINO | PINO | $1.61M |
+| Cupsey | Cupsey | $1.45M |
+| HOLD | HOLD | $1.27M |
+| Punch | Punch | $676.3k |
+| QEPE | QEPE | $572.3k |
+| QNTS | QNTS | $533.0k |
+| FUNNY | FUNNY | $341.5k |
+| LDR | LDR | $105.5k |
+| MoonaLisa | MoonaLisa | $96.8k |
+| LMAO | LMAO | $88.0k |
