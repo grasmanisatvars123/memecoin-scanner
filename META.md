@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-10 22:59 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-10 23:27 UTC · from 26 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -15,18 +15,18 @@ Updated 2026-12-10 22:59 UTC · from 25 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| GROKTORA | Groktora | $27.40M |
-| CLAUDIA | CLAUDIA | $11.84M |
-| mihao | mihao | $2.33M |
-| TripleT | TripleT | $2.00M |
-| OPCAT | OPCAT | $1.39M |
-| PINO | PINO | $1.33M |
-| TWO | TWO | $1.20M |
-| FUNNY | FUNNY | $606.5k |
-| Punch | Punch | $468.7k |
-| QEPE | QEPE | $396.4k |
-| QNTS | QNTS | $239.9k |
-| bob | bob | $140.2k |
-| LDR | LDR | $133.1k |
+| GROKTORA | Groktora | $27.24M |
+| CLAUDIA | CLAUDIA | $11.83M |
+| mihao | mihao | $2.32M |
+| TripleT | TripleT | $1.98M |
+| OPCAT | OPCAT | $1.40M |
+| PINO | PINO | $1.31M |
+| TWO | TWO | $1.24M |
+| FUNNY | FUNNY | $554.4k |
+| Punch | Punch | $478.6k |
+| QEPE | QEPE | $386.2k |
+| QNTS | QNTS | $231.9k |
+| bob | bob | $149.4k |
+| LDR | LDR | $114.5k |
 | WEIRDCAT | Weird Cat | $110.6k |
 | PAIR | PAIR | $110.4k |

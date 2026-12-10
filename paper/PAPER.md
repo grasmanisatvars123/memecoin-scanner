@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 22:59 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 23:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,29 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- LARPCOIN (migrated, deep checks failed) – not checked yet
-- NYX (final stretch, deep checks failed) – not checked yet
-- HK47 (migrated, deep checks failed) – not checked yet
-- Owed (final stretch, deep checks failed) – not checked yet
-- QWOJAK (migrated, deep checks failed) – not checked yet
-- mike (final stretch, deep checks failed) – not checked yet
-- FIVE (final stretch, deep checks failed) – not checked yet
-- BTC 50K (migrated, deep checks failed) – not checked yet
-- HASHD (final stretch, deep checks failed) – not checked yet
-- JUMP (migrated, deep checks failed) – not checked yet
-- SIGIL (final stretch, deep checks ok) – not checked yet
-- . (final stretch, deep checks failed) – not checked yet
-- QWOJAK (migrated, deep checks failed) – not checked yet
-- PANIK (migrated, deep checks failed) – not checked yet
-- . (final stretch, deep checks ok) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- DonateGG (migrated, deep checks failed) – not checked yet
-- CHIBU (migrated, deep checks failed) – not checked yet
-- MrBeast (migrated, deep checks failed) – not checked yet
-- Charity (final stretch, deep checks failed) – not checked yet
-- Charityfolio (final stretch, deep checks failed) – not checked yet
-- LEAP (final stretch, deep checks failed) – not checked yet
-- QROCK (final stretch, deep checks failed) – not checked yet
 - INKBLADE (final stretch, deep checks failed) – not checked yet
 - cryptoshekel (migrated, deep checks failed) – not checked yet
 - GTA6 Coin (final stretch, deep checks failed) – not checked yet
@@ -373,3 +350,25 @@ Lessons: none yet
 - CAT (final stretch, deep checks failed) – not checked yet
 - QWOJAK (migrated, deep checks failed) – not checked yet
 - VOICES (final stretch, deep checks failed) – not checked yet
+- Eric (final stretch, deep checks failed) – not checked yet
+- QWOJAK (migrated, deep checks failed) – not checked yet
+- Santa (final stretch, deep checks failed) – not checked yet
+- COINFESS (final stretch, deep checks failed) – not checked yet
+- PCN (final stretch, deep checks failed) – not checked yet
+- 3RD (migrated, deep checks failed) – not checked yet
+- SHIBE (final stretch, deep checks failed) – not checked yet
+- AU79 (migrated, deep checks failed) – not checked yet
+- CALL (final stretch, deep checks failed) – not checked yet
+- NETCOIN (final stretch, deep checks ok) – not checked yet
+- CALLOUT (final stretch, deep checks failed) – not checked yet
+- Wilbur (final stretch, deep checks failed) – not checked yet
+- GWOAT (final stretch, deep checks failed) – not checked yet
+- RIP BLIZZ (migrated, deep checks failed) – not checked yet
+- POE2 (migrated, deep checks failed) – not checked yet
+- POC (final stretch, deep checks failed) – not checked yet
+- JOHNNY (migrated, deep checks failed) – not checked yet
+- QSTEINDD (final stretch, deep checks failed) – not checked yet
+- Cola (final stretch, deep checks failed) – not checked yet
+- PQE (final stretch, deep checks failed) – not checked yet
+- EPSTEIN (final stretch, deep checks failed) – not checked yet
+- Chibi (migrated, deep checks failed) – not checked yet
