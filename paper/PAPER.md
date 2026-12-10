@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 17:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 18:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Rake (final stretch, deep checks failed) – not checked yet
-- SOLCORE (final stretch, deep checks failed) – not checked yet
-- .ai (final stretch, deep checks failed) – not checked yet
-- RIP BLIZZ (migrated, deep checks failed) – not checked yet
-- COPYCAT (final stretch, deep checks failed) – not checked yet
-- Satoimo (final stretch, deep checks failed) – not checked yet
-- bob (migrated, deep checks failed) – not checked yet
-- SHT (migrated, deep checks failed) – not checked yet
-- PUMP (final stretch, deep checks failed) – not checked yet
-- call (final stretch, deep checks failed) – not checked yet
-- Amy (final stretch, deep checks failed) – not checked yet
-- HopeBob (migrated, deep checks ok) – not checked yet
-- JEWMAS (final stretch, deep checks failed) – not checked yet
-- Hackoor (final stretch, deep checks failed) – not checked yet
-- MOGS (final stretch, deep checks failed) – not checked yet
-- Spark (final stretch, deep checks failed) – not checked yet
-- Patrick (final stretch, deep checks failed) – not checked yet
 - NBC100 (final stretch, deep checks failed) – not checked yet
 - cap (final stretch, deep checks failed) – not checked yet
 - STAKE (final stretch, deep checks failed) – not checked yet
@@ -371,3 +354,36 @@ Lessons: none yet
 - PQC (migrated, deep checks failed) – not checked yet
 - PUMPCHAN (migrated, deep checks failed) – not checked yet
 - NOPEAPE (final stretch, deep checks failed) – not checked yet
+- Midjourney (final stretch, deep checks failed) – not checked yet
+- FEALA (final stretch, deep checks failed) – not checked yet
+- Neymar (final stretch, deep checks failed) – not checked yet
+- BITPE (migrated, deep checks failed) – not checked yet
+- Castillero (final stretch, deep checks failed) – not checked yet
+- qrBTC (migrated, deep checks failed) – not checked yet
+- LTO (final stretch, deep checks failed) – not checked yet
+- CRYSTAL (final stretch, deep checks failed) – not checked yet
+- PQC (migrated, deep checks failed) – not checked yet
+- STNKR (final stretch, deep checks failed) – not checked yet
+- Tuktak (final stretch, deep checks failed) – not checked yet
+- STRKFUN (migrated, deep checks failed) – not checked yet
+- Slope (final stretch, deep checks failed) – not checked yet
+- GARLIC (final stretch, deep checks failed) – not checked yet
+- CHATGPT (migrated, deep checks failed) – not checked yet
+- ABTC (final stretch, deep checks failed) – not checked yet
+- FUGGLER (final stretch, deep checks failed) – not checked yet
+- levent (final stretch, deep checks failed) – not checked yet
+- SHIPCAT (final stretch, deep checks failed) – not checked yet
+- NEURAWORLD (final stretch, deep checks ok) – not checked yet
+- ALM (migrated, deep checks failed) – not checked yet
+- CATCLIPSE (final stretch, deep checks failed) – not checked yet
+- CNT (migrated, deep checks failed) – not checked yet
+- 1 (migrated, deep checks failed) – not checked yet
+- CNT (migrated, deep checks failed) – not checked yet
+- PQC (migrated, deep checks failed) – not checked yet
+- BOBHOUSE (final stretch, deep checks failed) – not checked yet
+- PUMPCHAN (final stretch, deep checks failed) – not checked yet
+- LOLCOIN (final stretch, deep checks failed) – not checked yet
+- NIGGA (final stretch, deep checks failed) – not checked yet
+- SATSWEEP (final stretch, deep checks failed) – not checked yet
+- OBSIDIAN (final stretch, deep checks failed) – not checked yet
+- LOLCOIN (final stretch, deep checks ok) – not checked yet
