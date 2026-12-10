@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 01:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 02:05 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- GOAT (final stretch, deep checks failed) – not checked yet
-- Apple (final stretch, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- Apple (final stretch, deep checks failed) – not checked yet
-- KIMERA (final stretch, deep checks failed) – not checked yet
-- Apple (final stretch, deep checks failed) – not checked yet
-- Rake (final stretch, deep checks failed) – not checked yet
-- AUCTOR (final stretch, deep checks failed) – not checked yet
-- Satoshinu (final stretch, deep checks ok) – not checked yet
-- SHRINCSnet (final stretch, deep checks failed) – not checked yet
-- Apple (migrated, deep checks failed) – not checked yet
-- Crack (final stretch, deep checks ok) – not checked yet
-- BOARD (final stretch, deep checks failed) – not checked yet
-- TAP (final stretch, deep checks failed) – not checked yet
-- CLICK (final stretch, deep checks failed) – not checked yet
-- Anthropad (final stretch, deep checks failed) – not checked yet
-- SHRINCS (final stretch, deep checks failed) – not checked yet
-- STC (final stretch, deep checks failed) – not checked yet
 - callit (final stretch, deep checks failed) – not checked yet
 - FIGHT (final stretch, deep checks failed) – not checked yet
 - END THE FED (final stretch, deep checks failed) – not checked yet
@@ -367,3 +349,16 @@ Lessons: none yet
 - BALLS (final stretch, deep checks ok) – not checked yet
 - QEPE (final stretch, deep checks failed) – not checked yet
 - CHRIST (final stretch, deep checks failed) – not checked yet
+- krakla (migrated, deep checks failed) – not checked yet
+- USOV (migrated, deep checks failed) – not checked yet
+- ETHCHY (final stretch, deep checks failed) – not checked yet
+- 401K (final stretch, deep checks failed) – not checked yet
+- PRESENTS (migrated, deep checks failed) – not checked yet
+- GORF (migrated, deep checks failed) – not checked yet
+- SCAT (final stretch, deep checks failed) – not checked yet
+- ABR (migrated, deep checks failed) – not checked yet
+- Unstable (final stretch, deep checks failed) – not checked yet
+- Jarang (final stretch, deep checks failed) – not checked yet
+- Plankter (final stretch, deep checks failed) – not checked yet
+- OPCAT (migrated, deep checks failed) – not checked yet
+- qFART (final stretch, deep checks ok) – not checked yet
