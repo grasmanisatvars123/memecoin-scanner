@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-09 23:41 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 00:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,18 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- MAMDANI (final stretch, deep checks failed) – not checked yet
-- SQL (final stretch, deep checks failed) – not checked yet
-- TOGI (migrated, deep checks failed) – not checked yet
-- Onyx (final stretch, deep checks failed) – not checked yet
-- $1 (final stretch, deep checks failed) – not checked yet
-- CHAOS (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- XMOTES (final stretch, deep checks failed) – not checked yet
-- CAT (migrated, deep checks failed) – not checked yet
-- CAT (final stretch, deep checks failed) – not checked yet
-- McHouse (final stretch, deep checks failed) – not checked yet
-- Bridge (final stretch, deep checks failed) – not checked yet
 - CARLOW (final stretch, deep checks failed) – not checked yet
 - SPOT (final stretch, deep checks ok) – not checked yet
 - USOV (migrated, deep checks failed) – not checked yet
@@ -376,3 +364,19 @@ Lessons: none yet
 - Assent (final stretch, deep checks failed) – not checked yet
 - QEPE (final stretch, deep checks failed) – not checked yet
 - QEPE (final stretch, deep checks ok) – not checked yet
+- Rhosie (final stretch, deep checks failed) – not checked yet
+- Batcat (final stretch, deep checks failed) – not checked yet
+- YUZU (final stretch, deep checks failed) – not checked yet
+- XWAP (final stretch, deep checks failed) – not checked yet
+- 0Block (final stretch, deep checks failed) – not checked yet
+- satoshi (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- SPRTN (migrated, deep checks failed) – not checked yet
+- satoshi (final stretch, deep checks ok) – not checked yet
+- moin (final stretch, deep checks failed) – not checked yet
+- FOMCWAR (final stretch, deep checks failed) – not checked yet
+- CAPITOL (migrated, deep checks failed) – not checked yet
+- BABYDOGE (final stretch, deep checks failed) – not checked yet
+- GOAT (final stretch, deep checks failed) – not checked yet
+- Apple (final stretch, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
