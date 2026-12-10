@@ -1,9 +1,11 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-10 22:03 UTC · from 23 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-10 22:30 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
+| **quantum** | $QAI, QWOJAK |
+| **groktora** | GROKTORA |
 | **triplet** | TripleT |
 | **claudia** | CLAUDIA |
 | **pino** | PINO |
@@ -14,18 +16,18 @@ Updated 2026-12-10 22:03 UTC · from 23 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CLAUDIA | CLAUDIA | $12.27M |
-| mihao | mihao | $2.27M |
-| TripleT | TripleT | $2.12M |
-| PINO | PINO | $1.30M |
-| OPCAT | OPCAT | $1.26M |
-| TWO | TWO | $1.12M |
-| FUNNY | FUNNY | $562.6k |
-| Punch | Punch | $455.5k |
-| QNTS | QNTS | $346.8k |
-| QEPE | QEPE | $278.7k |
-| bob | bob | $201.3k |
-| NOVA | nova popstar | $142.7k |
-| ABTC | Anime Bitcoin | $130.0k |
-| LDR | LDR | $127.5k |
-| CCR | Christmas Competition Runner | $108.4k |
+| GROKTORA | Groktora | $27.46M |
+| CLAUDIA | CLAUDIA | $12.21M |
+| mihao | mihao | $2.33M |
+| TripleT | TripleT | $2.14M |
+| PINO | PINO | $1.25M |
+| OPCAT | OPCAT | $1.20M |
+| TWO | TWO | $1.14M |
+| FUNNY | FUNNY | $550.6k |
+| Punch | Punch | $443.6k |
+| QNTS | QNTS | $364.0k |
+| QEPE | QEPE | $304.8k |
+| bob | bob | $188.1k |
+| LDR | LDR | $149.3k |
+| ABTC | Anime Bitcoin | $107.9k |
+| cryptoshekel | cryptoshekel | $78.0k |

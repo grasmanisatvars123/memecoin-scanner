@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 22:03 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 22:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- pat (final stretch, deep checks ok) – not checked yet
-- HODL (final stretch, deep checks failed) – not checked yet
-- 감다살 (final stretch, deep checks failed) – not checked yet
-- Eisenkot (final stretch, deep checks failed) – not checked yet
-- PayBase (final stretch, deep checks failed) – not checked yet
-- TWOD (final stretch, deep checks failed) – not checked yet
-- CHART (final stretch, deep checks failed) – not checked yet
-- GENESIS (final stretch, deep checks failed) – not checked yet
-- QWOJAK (final stretch, deep checks ok) – not checked yet
-- CBS (final stretch, deep checks ok) – not checked yet
-- EISENKOT (final stretch, deep checks failed) – not checked yet
-- CT (final stretch, deep checks ok) – not checked yet
-- Trollflower (final stretch, deep checks failed) – not checked yet
-- ASCII (final stretch, deep checks failed) – not checked yet
-- ENDGAME (final stretch, deep checks failed) – not checked yet
-- QuantOS (final stretch, deep checks failed) – not checked yet
-- Club (final stretch, deep checks failed) – not checked yet
-- Unc (migrated, deep checks failed) – not checked yet
-- smoove (final stretch, deep checks failed) – not checked yet
 - CLAVTOSHI (final stretch, deep checks failed) – not checked yet
 - fomo (final stretch, deep checks failed) – not checked yet
 - eisenkot (final stretch, deep checks failed) – not checked yet
@@ -366,3 +347,29 @@ Lessons: none yet
 - GTA6 Coin (final stretch, deep checks failed) – not checked yet
 - CULTure (final stretch, deep checks failed) – not checked yet
 - MCLEAN (final stretch, deep checks failed) – not checked yet
+- RI (final stretch, deep checks failed) – not checked yet
+- BITBUX (final stretch, deep checks ok) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- BITBUX (final stretch, deep checks ok) – not checked yet
+- PIXIE (final stretch, deep checks ok) – not checked yet
+- BITBUX (final stretch, deep checks failed) – not checked yet
+- TASTE (final stretch, deep checks failed) – not checked yet
+- RTM (migrated, deep checks failed) – not checked yet
+- CAT (final stretch, deep checks failed) – not checked yet
+- FTKC (final stretch, deep checks failed) – not checked yet
+- GLYPH (final stretch, deep checks failed) – not checked yet
+- INVINCIBLE (final stretch, deep checks failed) – not checked yet
+- NEURAHUB (final stretch, deep checks failed) – not checked yet
+- XMAS (final stretch, deep checks failed) – not checked yet
+- RUNE (final stretch, deep checks failed) – not checked yet
+- HOURBID (final stretch, deep checks failed) – not checked yet
+- CryptoCredits (final stretch, deep checks failed) – not checked yet
+- QRCOIN (final stretch, deep checks ok) – not checked yet
+- NEWSCUM (final stretch, deep checks failed) – not checked yet
+- Collect (final stretch, deep checks failed) – not checked yet
+- Banks (final stretch, deep checks ok) – not checked yet
+- MCLEAN (final stretch, deep checks failed) – not checked yet
+- billy (migrated, deep checks failed) – not checked yet
+- minecat (final stretch, deep checks ok) – not checked yet
+- MINECAT (final stretch, deep checks failed) – not checked yet
+- NEMO  (final stretch, deep checks failed) – not checked yet
