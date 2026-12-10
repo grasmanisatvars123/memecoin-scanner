@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 16:49 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 17:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,30 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CHIP (final stretch, deep checks failed) – not checked yet
-- URANUS (final stretch, deep checks failed) – not checked yet
-- ALON (final stretch, deep checks failed) – not checked yet
-- PRISM (final stretch, deep checks failed) – not checked yet
-- Claws (final stretch, deep checks failed) – not checked yet
-- MMaaS (final stretch, deep checks failed) – not checked yet
-- RISE (final stretch, deep checks failed) – not checked yet
-- Anthropad (final stretch, deep checks failed) – not checked yet
-- ALM (final stretch, deep checks failed) – not checked yet
-- QUANTCULAR (final stretch, deep checks failed) – not checked yet
-- DIGGY (final stretch, deep checks failed) – not checked yet
-- Factories (final stretch, deep checks failed) – not checked yet
-- PepsDirect (final stretch, deep checks failed) – not checked yet
-- DOG (final stretch, deep checks failed) – not checked yet
-- PERRY (migrated, deep checks failed) – not checked yet
-- HNDL (final stretch, deep checks failed) – not checked yet
-- 1 (migrated, deep checks failed) – not checked yet
-- TRUMP (final stretch, deep checks failed) – not checked yet
-- 0047 (final stretch, deep checks failed) – not checked yet
-- QOGE (migrated, deep checks failed) – not checked yet
-- UOF (migrated, deep checks failed) – not checked yet
-- BABYBTC (final stretch, deep checks failed) – not checked yet
-- mogged (final stretch, deep checks failed) – not checked yet
-- RICH (migrated, deep checks failed) – not checked yet
 - FACTORY (final stretch, deep checks failed) – not checked yet
 - Nestlé (final stretch, deep checks ok) – not checked yet
 - FACTORY (final stretch, deep checks failed) – not checked yet
@@ -369,3 +345,27 @@ Lessons: none yet
 - NBC100 (final stretch, deep checks failed) – not checked yet
 - cap (final stretch, deep checks failed) – not checked yet
 - STAKE (final stretch, deep checks failed) – not checked yet
+- quant (final stretch, deep checks failed) – not checked yet
+- krab (final stretch, deep checks failed) – not checked yet
+- call (migrated, deep checks failed) – not checked yet
+- QEPE (final stretch, deep checks failed) – not checked yet
+- CHILDREN (final stretch, deep checks ok) – not checked yet
+- QOOP (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- qwog (final stretch, deep checks failed) – not checked yet
+- lil (final stretch, deep checks failed) – not checked yet
+- CALL (final stretch, deep checks failed) – not checked yet
+- pat (final stretch, deep checks failed) – not checked yet
+- BITCOIN (final stretch, deep checks ok) – not checked yet
+- Nestle (final stretch, deep checks failed) – not checked yet
+- bird (final stretch, deep checks ok) – not checked yet
+- QUITRIEVER (migrated, deep checks failed) – not checked yet
+- Bridge (final stretch, deep checks failed) – not checked yet
+- SHRINEX (final stretch, deep checks failed) – not checked yet
+- ATTENTION (migrated, deep checks failed) – not checked yet
+- QOGE (migrated, deep checks failed) – not checked yet
+- CALLGUY (final stretch, deep checks failed) – not checked yet
+- QLAUDIA (migrated, deep checks failed) – not checked yet
+- gary (final stretch, deep checks failed) – not checked yet
+- Nestle (final stretch, deep checks failed) – not checked yet
+- maxing (migrated, deep checks failed) – not checked yet
