@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 05:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 05:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,26 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- Goat (migrated, deep checks failed) – not checked yet
-- QOIN (final stretch, deep checks failed) – not checked yet
-- QRC (final stretch, deep checks failed) – not checked yet
-- QALPACA (final stretch, deep checks failed) – not checked yet
-- MI (migrated, deep checks failed) – not checked yet
-- SIRIUS (final stretch, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- NETOUT (final stretch, deep checks failed) – not checked yet
-- BITCOIN (final stretch, deep checks failed) – not checked yet
-- BITCAT (migrated, deep checks failed) – not checked yet
-- Cupsey (migrated, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- QATE (final stretch, deep checks ok) – not checked yet
-- Mousley (final stretch, deep checks failed) – not checked yet
-- THREE (final stretch, deep checks failed) – not checked yet
-- SCAT (final stretch, deep checks failed) – not checked yet
-- SCAT (final stretch, deep checks failed) – not checked yet
-- SCAT (final stretch, deep checks failed) – not checked yet
-- QATE (final stretch, deep checks failed) – not checked yet
 - SENDMAS (final stretch, deep checks failed) – not checked yet
 - NEBULA (final stretch, deep checks failed) – not checked yet
 - BOXABL (final stretch, deep checks failed) – not checked yet
@@ -362,3 +342,22 @@ Lessons: none yet
 - Qubit (final stretch, deep checks failed) – not checked yet
 - ACT:Q (final stretch, deep checks failed) – not checked yet
 - wely (final stretch, deep checks failed) – not checked yet
+- Gemini (final stretch, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- QFART (final stretch, deep checks failed) – not checked yet
+- ASML (final stretch, deep checks failed) – not checked yet
+- QUM (final stretch, deep checks failed) – not checked yet
+- OMURA (migrated, deep checks failed) – not checked yet
+- JOSE (final stretch, deep checks failed) – not checked yet
+- ALM (final stretch, deep checks failed) – not checked yet
+- UBF (migrated, deep checks failed) – not checked yet
+- Qhiba (final stretch, deep checks failed) – not checked yet
+- coc (migrated, deep checks failed) – not checked yet
+- dodgy (final stretch, deep checks failed) – not checked yet
+- QDIH (final stretch, deep checks failed) – not checked yet
+- mutation (final stretch, deep checks ok) – not checked yet
+- GTA6 Coin (final stretch, deep checks failed) – not checked yet
+- PumpScribe (final stretch, deep checks failed) – not checked yet
+- DOGEMAS (final stretch, deep checks failed) – not checked yet
+- HOLDMFORK (migrated, deep checks failed) – not checked yet
+- AC (final stretch, deep checks failed) – not checked yet
