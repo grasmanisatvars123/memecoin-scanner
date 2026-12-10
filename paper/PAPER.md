@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 03:02 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 03:30 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,17 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- QEPE (final stretch, deep checks failed) – not checked yet
-- CHRIST (final stretch, deep checks failed) – not checked yet
-- krakla (migrated, deep checks failed) – not checked yet
-- USOV (migrated, deep checks failed) – not checked yet
-- ETHCHY (final stretch, deep checks failed) – not checked yet
-- 401K (final stretch, deep checks failed) – not checked yet
-- PRESENTS (migrated, deep checks failed) – not checked yet
-- GORF (migrated, deep checks failed) – not checked yet
-- SCAT (final stretch, deep checks failed) – not checked yet
-- ABR (migrated, deep checks failed) – not checked yet
-- Unstable (final stretch, deep checks failed) – not checked yet
 - Jarang (final stretch, deep checks failed) – not checked yet
 - Plankter (final stretch, deep checks failed) – not checked yet
 - OPCAT (migrated, deep checks failed) – not checked yet
@@ -346,3 +335,20 @@ Lessons: none yet
 - CRN (final stretch, deep checks ok) – not checked yet
 - FIGHT (final stretch, deep checks failed) – not checked yet
 - Trader (migrated, deep checks failed) – not checked yet
+- ◎ (migrated, deep checks failed) – not checked yet
+- Noob (final stretch, deep checks failed) – not checked yet
+- pet (migrated, deep checks failed) – not checked yet
+- QUANTICULAR (migrated, deep checks failed) – not checked yet
+- Starknet (migrated, deep checks failed) – not checked yet
+- XHORSE (final stretch, deep checks failed) – not checked yet
+- HWELLA (final stretch, deep checks failed) – not checked yet
+- SHRINCSnet (migrated, deep checks failed) – not checked yet
+- ACR (migrated, deep checks failed) – not checked yet
+- BITCOIN (final stretch, deep checks failed) – not checked yet
+- BEETC (final stretch, deep checks failed) – not checked yet
+- XHORSE (final stretch, deep checks failed) – not checked yet
+- HWELLA (final stretch, deep checks failed) – not checked yet
+- QOGE (final stretch, deep checks failed) – not checked yet
+- Qoge (final stretch, deep checks failed) – not checked yet
+- HODL (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
