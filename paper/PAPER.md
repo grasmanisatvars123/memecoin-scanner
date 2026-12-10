@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 15:52 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 16:20 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SOLSEC (migrated, deep checks failed) – not checked yet
-- NETs (final stretch, deep checks ok) – not checked yet
-- AtomDebt (migrated, deep checks failed) – not checked yet
-- Pumpball (final stretch, deep checks failed) – not checked yet
-- EPSTEIN (final stretch, deep checks failed) – not checked yet
-- QROGE (final stretch, deep checks failed) – not checked yet
-- QGUY (final stretch, deep checks failed) – not checked yet
-- POPEN (final stretch, deep checks failed) – not checked yet
-- mote (final stretch, deep checks failed) – not checked yet
-- Pumpball (migrated, deep checks failed) – not checked yet
-- NASDANQ (final stretch, deep checks failed) – not checked yet
-- QTC (migrated, deep checks failed) – not checked yet
-- FURCHIN (migrated, deep checks failed) – not checked yet
-- PQS (final stretch, deep checks failed) – not checked yet
-- SolEpochs (final stretch, deep checks failed) – not checked yet
-- QI (final stretch, deep checks failed) – not checked yet
-- ALM (migrated, deep checks failed) – not checked yet
-- ETCH (final stretch, deep checks ok) – not checked yet
-- UOF (migrated, deep checks failed) – not checked yet
 - Netunyehu (migrated, deep checks failed) – not checked yet
 - QTUNG (final stretch, deep checks failed) – not checked yet
 - APOLLO (final stretch, deep checks failed) – not checked yet
@@ -365,3 +346,24 @@ Lessons: none yet
 - FACTORY (final stretch, deep checks failed) – not checked yet
 - Nestlé (final stretch, deep checks ok) – not checked yet
 - FACTORY (final stretch, deep checks failed) – not checked yet
+- Risk (final stretch, deep checks failed) – not checked yet
+- TWO (final stretch, deep checks failed) – not checked yet
+- PUMPOMEGLE (final stretch, deep checks failed) – not checked yet
+- AGENT47 (final stretch, deep checks failed) – not checked yet
+- bbCоin (migrated, deep checks failed) – not checked yet
+- TripleB (final stretch, deep checks failed) – not checked yet
+- AGENT47 (final stretch, deep checks failed) – not checked yet
+- BBB (migrated, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- WRAPPED (final stretch, deep checks failed) – not checked yet
+- ₪ (final stretch, deep checks failed) – not checked yet
+- Kitler (migrated, deep checks failed) – not checked yet
+- BIBI (migrated, deep checks failed) – not checked yet
+- PUMPFILES (migrated, deep checks failed) – not checked yet
+- QPM (final stretch, deep checks ok) – not checked yet
+- QPM (final stretch, deep checks failed) – not checked yet
+- PANIC (migrated, deep checks failed) – not checked yet
+- SOLQBIT (migrated, deep checks failed) – not checked yet
+- Copycat (final stretch, deep checks ok) – not checked yet
+- Rake (final stretch, deep checks failed) – not checked yet
+- SOLCORE (final stretch, deep checks failed) – not checked yet
