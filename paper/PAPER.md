@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 03:30 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 03:59 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,17 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Jarang (final stretch, deep checks failed) – not checked yet
-- Plankter (final stretch, deep checks failed) – not checked yet
-- OPCAT (migrated, deep checks failed) – not checked yet
-- qFART (final stretch, deep checks ok) – not checked yet
-- NICKY (final stretch, deep checks failed) – not checked yet
-- UKFLMS (migrated, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- qFART (final stretch, deep checks failed) – not checked yet
-- Juanma (final stretch, deep checks failed) – not checked yet
-- PQA (final stretch, deep checks failed) – not checked yet
-- ANI (migrated, deep checks failed) – not checked yet
 - kim (final stretch, deep checks failed) – not checked yet
 - Flokimas (final stretch, deep checks failed) – not checked yet
 - FEETCI (final stretch, deep checks failed) – not checked yet
@@ -352,3 +341,26 @@ Lessons: none yet
 - Qoge (final stretch, deep checks failed) – not checked yet
 - HODL (final stretch, deep checks failed) – not checked yet
 - Starknet (final stretch, deep checks failed) – not checked yet
+- BITCAT (final stretch, deep checks failed) – not checked yet
+- SHRINCS (final stretch, deep checks failed) – not checked yet
+- PEQE (migrated, deep checks failed) – not checked yet
+- QPC (final stretch, deep checks failed) – not checked yet
+- QALPACA (final stretch, deep checks ok) – not checked yet
+- qubit (final stretch, deep checks failed) – not checked yet
+- QOGE (final stretch, deep checks failed) – not checked yet
+- FROWNIX (migrated, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- BAIT (final stretch, deep checks ok) – not checked yet
+- TITTIES (final stretch, deep checks failed) – not checked yet
+- BALLHOG (final stretch, deep checks failed) – not checked yet
+- MrComputer (final stretch, deep checks ok) – not checked yet
+- PILLED (final stretch, deep checks failed) – not checked yet
+- AAPL (migrated, deep checks failed) – not checked yet
+- QFART (final stretch, deep checks failed) – not checked yet
+- QOOMER (final stretch, deep checks failed) – not checked yet
+- Clavmas (final stretch, deep checks failed) – not checked yet
+- Gemini (final stretch, deep checks failed) – not checked yet
+- Call (final stretch, deep checks failed) – not checked yet
+- callinu (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- Goat (migrated, deep checks failed) – not checked yet
