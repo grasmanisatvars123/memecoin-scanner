@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 14:55 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 15:23 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,35 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- 4REAL (final stretch, deep checks failed) – not checked yet
-- END THE FED (migrated, deep checks failed) – not checked yet
-- GRU (final stretch, deep checks failed) – not checked yet
-- LEVY (final stretch, deep checks failed) – not checked yet
-- GARLIC (final stretch, deep checks failed) – not checked yet
-- Risk (final stretch, deep checks failed) – not checked yet
-- Calypso (migrated, deep checks failed) – not checked yet
-- Shitcoin (final stretch, deep checks failed) – not checked yet
-- qBTC (final stretch, deep checks failed) – not checked yet
-- BUDDY (final stretch, deep checks failed) – not checked yet
-- ETHPAD (final stretch, deep checks failed) – not checked yet
-- QBTC (final stretch, deep checks failed) – not checked yet
-- STILLLEGAL (final stretch, deep checks failed) – not checked yet
-- FOLDSALUTE (migrated, deep checks failed) – not checked yet
-- Snowball (migrated, deep checks failed) – not checked yet
-- NigerTech (final stretch, deep checks failed) – not checked yet
-- TOM (final stretch, deep checks ok) – not checked yet
-- PUMPMAS (migrated, deep checks failed) – not checked yet
-- STILLLEGAL (final stretch, deep checks failed) – not checked yet
-- SOLQBIT (final stretch, deep checks failed) – not checked yet
-- Netunyehu (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- BITLEN (final stretch, deep checks failed) – not checked yet
-- TwoTrenchers (final stretch, deep checks failed) – not checked yet
-- ALM (final stretch, deep checks failed) – not checked yet
-- Shitcoin (migrated, deep checks failed) – not checked yet
-- TOGI (final stretch, deep checks failed) – not checked yet
-- FELT (final stretch, deep checks failed) – not checked yet
-- Olive (final stretch, deep checks failed) – not checked yet
 - QIM (final stretch, deep checks ok) – not checked yet
 - Jeff (final stretch, deep checks failed) – not checked yet
 - PRIVLY (final stretch, deep checks failed) – not checked yet
@@ -370,3 +341,21 @@ Lessons: none yet
 - Netunyehu (migrated, deep checks failed) – not checked yet
 - QTUNG (final stretch, deep checks failed) – not checked yet
 - APOLLO (final stretch, deep checks failed) – not checked yet
+- LEVERAGE (final stretch, deep checks failed) – not checked yet
+- 白色雄鹰 (final stretch, deep checks failed) – not checked yet
+- ZDC (migrated, deep checks failed) – not checked yet
+- NETOUT (migrated, deep checks failed) – not checked yet
+- durio  (final stretch, deep checks ok) – not checked yet
+- SHIA (final stretch, deep checks failed) – not checked yet
+- QPASS (migrated, deep checks failed) – not checked yet
+- MCAFEE (final stretch, deep checks failed) – not checked yet
+- GOLD (migrated, deep checks failed) – not checked yet
+- TOEVID19 (migrated, deep checks failed) – not checked yet
+- TESORO (final stretch, deep checks failed) – not checked yet
+- QUANTSEM (final stretch, deep checks ok) – not checked yet
+- GILLA (final stretch, deep checks failed) – not checked yet
+- CHIP (final stretch, deep checks failed) – not checked yet
+- URANUS (final stretch, deep checks failed) – not checked yet
+- ALON (final stretch, deep checks failed) – not checked yet
+- PRISM (final stretch, deep checks failed) – not checked yet
+- Claws (final stretch, deep checks failed) – not checked yet

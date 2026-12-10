@@ -1,34 +1,34 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-10 14:55 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-10 15:23 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
+| **mayhem** | Myhm, TRUST |
 | **claudia** | CLAUDIA |
 | **triplet** | TripleT |
 | **pino** | PINO |
 | **mihao** | mihao |
 | **hold** | HOLD |
 | **cupsey** | Cupsey |
-| **ansem** | ANSEM |
 | **cate** | CATE |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| ANSEM | ANSEM | $20.47M |
-| CATE | CATE | $18.50M |
-| CLAUDIA | CLAUDIA | $12.31M |
-| mihao | mihao | $2.55M |
-| TripleT | TripleT | $2.26M |
-| TWO | TWO | $2.02M |
-| Cupsey | Cupsey | $1.61M |
-| PINO | PINO | $1.43M |
-| HOLD | HOLD | $1.02M |
-| QEPE | QEPE | $599.0k |
-| Punch | Punch | $504.8k |
-| QNTS | QNTS | $493.2k |
-| FUNNY | FUNNY | $400.6k |
-| SHRINCS | SHRINCS | $172.3k |
-| EVIL | EVILcoin | $117.8k |
+| CATE | CATE | $18.15M |
+| CLAUDIA | CLAUDIA | $12.14M |
+| mihao | mihao | $2.44M |
+| TripleT | TripleT | $2.24M |
+| TWO | TWO | $1.90M |
+| Cupsey | Cupsey | $1.65M |
+| PINO | PINO | $1.46M |
+| HOLD | HOLD | $1.00M |
+| UOF | UOF | $534.5k |
+| Punch | Punch | $515.8k |
+| QNTS | QNTS | $464.9k |
+| QEPE | QEPE | $456.1k |
+| FUNNY | FUNNY | $389.9k |
+| SHRINCS | SHRINCS | $172.7k |
+| Moon | MOON Inu | $114.5k |
