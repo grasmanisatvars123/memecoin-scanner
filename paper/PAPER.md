@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 09:41 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 10:09 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,16 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Haaland (migrated, deep checks failed) – not checked yet
-- dcock (final stretch, deep checks ok) – not checked yet
-- AU79 (migrated, deep checks failed) – not checked yet
-- Pablo  (migrated, deep checks failed) – not checked yet
-- Downyahu (migrated, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- Pablo (migrated, deep checks failed) – not checked yet
-- NEURABOOK (migrated, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- QEDRA (final stretch, deep checks ok) – not checked yet
 - $1 (final stretch, deep checks failed) – not checked yet
 - DEBTDOG (final stretch, deep checks failed) – not checked yet
 - Debt (final stretch, deep checks failed) – not checked yet
@@ -351,3 +341,17 @@ Lessons: none yet
 - Runes (final stretch, deep checks failed) – not checked yet
 - SATOSHI (final stretch, deep checks failed) – not checked yet
 - SC (final stretch, deep checks failed) – not checked yet
+- NUPU (final stretch, deep checks failed) – not checked yet
+- MOGGED (final stretch, deep checks failed) – not checked yet
+- MOGGED (final stretch, deep checks failed) – not checked yet
+- Pumpball (final stretch, deep checks failed) – not checked yet
+- MOGGED (final stretch, deep checks ok) – not checked yet
+- TOH (final stretch, deep checks failed) – not checked yet
+- NEURABRAIN (final stretch, deep checks failed) – not checked yet
+- pigeon (final stretch, deep checks failed) – not checked yet
+- LOSS (final stretch, deep checks failed) – not checked yet
+- Dodgy (final stretch, deep checks ok) – not checked yet
+- Pumpball (final stretch, deep checks failed) – not checked yet
+- One (final stretch, deep checks failed) – not checked yet
+- THREE (migrated, deep checks failed) – not checked yet
+- PI (final stretch, deep checks failed) – not checked yet
