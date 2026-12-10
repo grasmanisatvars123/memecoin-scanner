@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 20:09 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 20:37 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- STC (final stretch, deep checks failed) – not checked yet
-- lilpump (final stretch, deep checks failed) – not checked yet
-- HO HO HOLD (final stretch, deep checks failed) – not checked yet
-- Caesar (final stretch, deep checks failed) – not checked yet
-- trust (final stretch, deep checks failed) – not checked yet
-- $QBTC (final stretch, deep checks failed) – not checked yet
-- RUNE (final stretch, deep checks failed) – not checked yet
-- Arlo (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- DFC (final stretch, deep checks ok) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- FREEMAP (final stretch, deep checks failed) – not checked yet
-- TwoHolders (final stretch, deep checks failed) – not checked yet
-- MIRA (final stretch, deep checks failed) – not checked yet
-- FSD INSANE (migrated, deep checks failed) – not checked yet
 - PumpTube (migrated, deep checks failed) – not checked yet
 - WHITEPAPER (final stretch, deep checks ok) – not checked yet
 - Unc (final stretch, deep checks failed) – not checked yet
@@ -354,3 +339,18 @@ Lessons: none yet
 - 2026 (final stretch, deep checks failed) – not checked yet
 - MOON (final stretch, deep checks failed) – not checked yet
 - NMC (final stretch, deep checks ok) – not checked yet
+- CC (final stretch, deep checks failed) – not checked yet
+- JASON (migrated, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- Artifact (final stretch, deep checks failed) – not checked yet
+- TAILWATCH (final stretch, deep checks failed) – not checked yet
+- MINER (final stretch, deep checks ok) – not checked yet
+- HASH (final stretch, deep checks failed) – not checked yet
+- UBM (migrated, deep checks ok) – not checked yet
+- fartball (final stretch, deep checks failed) – not checked yet
+- ABTC (migrated, deep checks failed) – not checked yet
+- netenyehu (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- Callpad (final stretch, deep checks failed) – not checked yet
+- pat (final stretch, deep checks ok) – not checked yet
+- HODL (final stretch, deep checks failed) – not checked yet
