@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 02:05 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 02:33 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,20 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- callit (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- END THE FED (final stretch, deep checks failed) – not checked yet
-- TRENCH  (final stretch, deep checks failed) – not checked yet
-- G0TF (migrated, deep checks failed) – not checked yet
-- Archive  (final stretch, deep checks failed) – not checked yet
-- mcap (final stretch, deep checks failed) – not checked yet
-- Netflix (migrated, deep checks failed) – not checked yet
-- NETANYACHTHU (final stretch, deep checks failed) – not checked yet
-- Catoshi (final stretch, deep checks failed) – not checked yet
-- CLIT (final stretch, deep checks ok) – not checked yet
-- SHRINCS (final stretch, deep checks failed) – not checked yet
-- DOF (migrated, deep checks failed) – not checked yet
-- Gate (final stretch, deep checks failed) – not checked yet
 - qCOIN (final stretch, deep checks failed) – not checked yet
 - HL (final stretch, deep checks failed) – not checked yet
 - CLIT (final stretch, deep checks failed) – not checked yet
@@ -362,3 +348,13 @@ Lessons: none yet
 - Plankter (final stretch, deep checks failed) – not checked yet
 - OPCAT (migrated, deep checks failed) – not checked yet
 - qFART (final stretch, deep checks ok) – not checked yet
+- NICKY (final stretch, deep checks failed) – not checked yet
+- UKFLMS (migrated, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- qFART (final stretch, deep checks failed) – not checked yet
+- Juanma (final stretch, deep checks failed) – not checked yet
+- PQA (final stretch, deep checks failed) – not checked yet
+- ANI (migrated, deep checks failed) – not checked yet
+- kim (final stretch, deep checks failed) – not checked yet
+- Flokimas (final stretch, deep checks failed) – not checked yet
+- FEETCI (final stretch, deep checks failed) – not checked yet

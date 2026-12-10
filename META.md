@@ -1,42 +1,46 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-10 02:05 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-10 02:33 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **gold** | GOLD, UGR |
-| **reserve** | ABR, UGR |
-| **united** | UGR |
-| **digital** | DOF |
 | **fund** | DOF |
+| **digital** | DOF |
 | **gorf** | GORF |
-| **mint** | MINT |
 | **movemint** | MINT |
+| **mint** | MINT |
 | **doshipepe** | DSP |
-| **american** | ABR |
-| **bitcoin** | ABR |
+| **reserve** | ACR |
+| **american** | ACR |
+| **united** | USOV |
+| **usov** | USOV |
+| **ventures** | USOV |
+| **states** | USOV |
+| **crypto** | ACR |
+| **opcat** | OPCAT |
 | **claudia** | CLAUDIA |
 | **mihao** | mihao |
 | **triplet** | TripleT |
 | **cate** | CATE |
 | **pois** | Pois |
+| **bitcoin** |  |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| UGR | UNITED GOLD RESERVE | $128.97M |
-| CATE | CATE | $19.50M |
+| ABR | ABR | $129.59M |
+| ACR | American Crypto Reserve | $87.94M |
+| GORF | GORF | $87.60M |
+| CATE | CATE | $19.98M |
 | DSP | DoShiPepe | $18.44M |
 | DOF | Digital Oil Fund | $12.90M |
-| CLAUDIA | CLAUDIA | $11.99M |
+| CLAUDIA | CLAUDIA | $12.54M |
 | ABR | American Bitcoin Reserve | $11.45M |
-| GORF | GORF | $7.16M |
-| MINT | MoveMint | $7.15M |
+| MINT | MoveMint | $7.24M |
+| GORF | GORF | $7.19M |
 | G0TF | G0TF | $7.14M |
-| GOLD | GOLD | $3.30M |
-| JOB | JOB | $3.17M |
-| TripleT | TripleT | $2.74M |
-| mihao | mihao | $2.40M |
-| Pois | Pois | $1.29M |
-| TWO | TWO | $674.7k |
+| USOV | United States Oil Ventures | $3.95M |
+| JOB | JOB | $3.21M |
+| TripleT | TripleT | $2.84M |
+| mihao | mihao | $2.45M |
