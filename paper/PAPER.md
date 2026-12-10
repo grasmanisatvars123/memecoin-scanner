@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 14:26 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 14:55 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,33 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Hybrid (final stretch, deep checks failed) – not checked yet
-- Claws (final stretch, deep checks ok) – not checked yet
-- $1 (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- 0xTraction (final stretch, deep checks failed) – not checked yet
-- TwoDegens (final stretch, deep checks failed) – not checked yet
-- Dogfood (final stretch, deep checks failed) – not checked yet
-- $MOOTS (migrated, deep checks failed) – not checked yet
-- MATH (final stretch, deep checks failed) – not checked yet
-- T800 (final stretch, deep checks failed) – not checked yet
-- QWG (migrated, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- REPLY (final stretch, deep checks failed) – not checked yet
-- Zeta (final stretch, deep checks failed) – not checked yet
-- SSAI (final stretch, deep checks failed) – not checked yet
-- JASON (final stretch, deep checks failed) – not checked yet
-- JtgFlix (final stretch, deep checks failed) – not checked yet
-- QTC (migrated, deep checks failed) – not checked yet
-- TWOLAUNCH (final stretch, deep checks failed) – not checked yet
-- DEGEN (final stretch, deep checks failed) – not checked yet
-- Skip (final stretch, deep checks failed) – not checked yet
-- CT (final stretch, deep checks failed) – not checked yet
-- TOEVID19 (final stretch, deep checks failed) – not checked yet
-- meep (final stretch, deep checks failed) – not checked yet
-- Skip (final stretch, deep checks failed) – not checked yet
-- Dario (final stretch, deep checks failed) – not checked yet
-- STILLLEGAL (final stretch, deep checks failed) – not checked yet
 - 4REAL (final stretch, deep checks failed) – not checked yet
 - END THE FED (migrated, deep checks failed) – not checked yet
 - GRU (final stretch, deep checks failed) – not checked yet
@@ -378,3 +351,22 @@ Lessons: none yet
 - SOLSEC (migrated, deep checks failed) – not checked yet
 - NETs (final stretch, deep checks ok) – not checked yet
 - AtomDebt (migrated, deep checks failed) – not checked yet
+- Pumpball (final stretch, deep checks failed) – not checked yet
+- EPSTEIN (final stretch, deep checks failed) – not checked yet
+- QROGE (final stretch, deep checks failed) – not checked yet
+- QGUY (final stretch, deep checks failed) – not checked yet
+- POPEN (final stretch, deep checks failed) – not checked yet
+- mote (final stretch, deep checks failed) – not checked yet
+- Pumpball (migrated, deep checks failed) – not checked yet
+- NASDANQ (final stretch, deep checks failed) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
+- FURCHIN (migrated, deep checks failed) – not checked yet
+- PQS (final stretch, deep checks failed) – not checked yet
+- SolEpochs (final stretch, deep checks failed) – not checked yet
+- QI (final stretch, deep checks failed) – not checked yet
+- ALM (migrated, deep checks failed) – not checked yet
+- ETCH (final stretch, deep checks ok) – not checked yet
+- UOF (migrated, deep checks failed) – not checked yet
+- Netunyehu (migrated, deep checks failed) – not checked yet
+- QTUNG (final stretch, deep checks failed) – not checked yet
+- APOLLO (final stretch, deep checks failed) – not checked yet
