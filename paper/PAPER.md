@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 18:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 18:43 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,30 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- NBC100 (final stretch, deep checks failed) – not checked yet
-- cap (final stretch, deep checks failed) – not checked yet
-- STAKE (final stretch, deep checks failed) – not checked yet
-- quant (final stretch, deep checks failed) – not checked yet
-- krab (final stretch, deep checks failed) – not checked yet
-- call (migrated, deep checks failed) – not checked yet
-- QEPE (final stretch, deep checks failed) – not checked yet
-- CHILDREN (final stretch, deep checks ok) – not checked yet
-- QOOP (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- qwog (final stretch, deep checks failed) – not checked yet
-- lil (final stretch, deep checks failed) – not checked yet
-- CALL (final stretch, deep checks failed) – not checked yet
-- pat (final stretch, deep checks failed) – not checked yet
-- BITCOIN (final stretch, deep checks ok) – not checked yet
-- Nestle (final stretch, deep checks failed) – not checked yet
-- bird (final stretch, deep checks ok) – not checked yet
-- QUITRIEVER (migrated, deep checks failed) – not checked yet
-- Bridge (final stretch, deep checks failed) – not checked yet
-- SHRINEX (final stretch, deep checks failed) – not checked yet
-- ATTENTION (migrated, deep checks failed) – not checked yet
-- QOGE (migrated, deep checks failed) – not checked yet
-- CALLGUY (final stretch, deep checks failed) – not checked yet
-- QLAUDIA (migrated, deep checks failed) – not checked yet
 - gary (final stretch, deep checks failed) – not checked yet
 - Nestle (final stretch, deep checks failed) – not checked yet
 - maxing (migrated, deep checks failed) – not checked yet
@@ -387,3 +363,21 @@ Lessons: none yet
 - SATSWEEP (final stretch, deep checks failed) – not checked yet
 - OBSIDIAN (final stretch, deep checks failed) – not checked yet
 - LOLCOIN (final stretch, deep checks ok) – not checked yet
+- 5 (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- Satoshi (final stretch, deep checks failed) – not checked yet
+- EZHUTHACHAN (final stretch, deep checks failed) – not checked yet
+- Satoshi (final stretch, deep checks failed) – not checked yet
+- TRENCHES (migrated, deep checks failed) – not checked yet
+- SparkNet (final stretch, deep checks failed) – not checked yet
+- Solmas (final stretch, deep checks failed) – not checked yet
+- Mogtoshi (final stretch, deep checks failed) – not checked yet
+- $5 (final stretch, deep checks ok) – not checked yet
+- Prisoners (final stretch, deep checks failed) – not checked yet
+- PHALANX (final stretch, deep checks failed) – not checked yet
+- STC (migrated, deep checks failed) – not checked yet
+- H2D2 (final stretch, deep checks failed) – not checked yet
+- QDAY (final stretch, deep checks failed) – not checked yet
+- BC (final stretch, deep checks failed) – not checked yet
+- Enabler (final stretch, deep checks failed) – not checked yet
+- STC (final stretch, deep checks failed) – not checked yet
