@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 13:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 13:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,27 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- CC (final stretch, deep checks failed) – not checked yet
-- Snowball (final stretch, deep checks failed) – not checked yet
-- Dogfood (final stretch, deep checks failed) – not checked yet
-- SANTAHAT (migrated, deep checks failed) – not checked yet
-- JEJE (final stretch, deep checks failed) – not checked yet
-- LOSS (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- Quiz (final stretch, deep checks failed) – not checked yet
-- jef (final stretch, deep checks failed) – not checked yet
-- NUPU (migrated, deep checks failed) – not checked yet
-- Yukichi (final stretch, deep checks failed) – not checked yet
-- TWODRAWERS (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- TWODRAWERS (final stretch, deep checks failed) – not checked yet
-- TWODRAWERS (final stretch, deep checks failed) – not checked yet
-- TWODRAWERS (final stretch, deep checks failed) – not checked yet
-- MINECRAFT (final stretch, deep checks failed) – not checked yet
-- Fairy (final stretch, deep checks failed) – not checked yet
-- Jockey (final stretch, deep checks failed) – not checked yet
-- CHAN (final stretch, deep checks failed) – not checked yet
 - WOJAK (final stretch, deep checks failed) – not checked yet
 - tBTC (final stretch, deep checks failed) – not checked yet
 - STILLLEGAL (final stretch, deep checks failed) – not checked yet
@@ -372,3 +351,31 @@ Lessons: none yet
 - END THE FED (migrated, deep checks failed) – not checked yet
 - GRU (final stretch, deep checks failed) – not checked yet
 - LEVY (final stretch, deep checks failed) – not checked yet
+- GARLIC (final stretch, deep checks failed) – not checked yet
+- Risk (final stretch, deep checks failed) – not checked yet
+- Calypso (migrated, deep checks failed) – not checked yet
+- Shitcoin (final stretch, deep checks failed) – not checked yet
+- qBTC (final stretch, deep checks failed) – not checked yet
+- BUDDY (final stretch, deep checks failed) – not checked yet
+- ETHPAD (final stretch, deep checks failed) – not checked yet
+- QBTC (final stretch, deep checks failed) – not checked yet
+- STILLLEGAL (final stretch, deep checks failed) – not checked yet
+- FOLDSALUTE (migrated, deep checks failed) – not checked yet
+- Snowball (migrated, deep checks failed) – not checked yet
+- NigerTech (final stretch, deep checks failed) – not checked yet
+- TOM (final stretch, deep checks ok) – not checked yet
+- PUMPMAS (migrated, deep checks failed) – not checked yet
+- STILLLEGAL (final stretch, deep checks failed) – not checked yet
+- SOLQBIT (final stretch, deep checks failed) – not checked yet
+- Netunyehu (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- BITLEN (final stretch, deep checks failed) – not checked yet
+- TwoTrenchers (final stretch, deep checks failed) – not checked yet
+- ALM (final stretch, deep checks failed) – not checked yet
+- Shitcoin (migrated, deep checks failed) – not checked yet
+- TOGI (final stretch, deep checks failed) – not checked yet
+- FELT (final stretch, deep checks failed) – not checked yet
+- Olive (final stretch, deep checks failed) – not checked yet
+- QIM (final stretch, deep checks ok) – not checked yet
+- Jeff (final stretch, deep checks failed) – not checked yet
+- PRIVLY (final stretch, deep checks failed) – not checked yet
