@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 06:22 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 06:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- q/acc (final stretch, deep checks failed) – not checked yet
-- NEURABOOK (final stretch, deep checks failed) – not checked yet
-- quant (final stretch, deep checks failed) – not checked yet
-- BOXABL (migrated, deep checks failed) – not checked yet
-- qSHIB (final stretch, deep checks failed) – not checked yet
-- QIGGA (final stretch, deep checks failed) – not checked yet
-- Qubit (final stretch, deep checks failed) – not checked yet
-- BrokeFish (final stretch, deep checks failed) – not checked yet
-- CRN  (final stretch, deep checks failed) – not checked yet
-- MELOMOON (final stretch, deep checks failed) – not checked yet
-- PURRBED (final stretch, deep checks failed) – not checked yet
-- BTCD (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- btcfarm (final stretch, deep checks failed) – not checked yet
-- ASML (final stretch, deep checks failed) – not checked yet
-- STAMP (final stretch, deep checks ok) – not checked yet
-- Qubit (final stretch, deep checks failed) – not checked yet
 - ACT:Q (final stretch, deep checks failed) – not checked yet
 - wely (final stretch, deep checks failed) – not checked yet
 - Gemini (final stretch, deep checks failed) – not checked yet
@@ -357,3 +340,15 @@ Lessons: none yet
 - FIGHT (migrated, deep checks failed) – not checked yet
 - TWEET (final stretch, deep checks failed) – not checked yet
 - SPCX48K (migrated, deep checks failed) – not checked yet
+- jewnald (final stretch, deep checks ok) – not checked yet
+- QALL (final stretch, deep checks failed) – not checked yet
+- DJT (final stretch, deep checks failed) – not checked yet
+- ALM (final stretch, deep checks failed) – not checked yet
+- Downyahu (final stretch, deep checks failed) – not checked yet
+- ZIONDON (final stretch, deep checks failed) – not checked yet
+- QIGGA (final stretch, deep checks failed) – not checked yet
+- VIRUS (final stretch, deep checks failed) – not checked yet
+- Shrinema (final stretch, deep checks failed) – not checked yet
+- YouTube (final stretch, deep checks failed) – not checked yet
+- PREDICT (final stretch, deep checks failed) – not checked yet
+- POOLSHIELD (final stretch, deep checks failed) – not checked yet
