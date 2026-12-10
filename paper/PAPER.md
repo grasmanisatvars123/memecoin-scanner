@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 06:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 07:19 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,20 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ACT:Q (final stretch, deep checks failed) – not checked yet
-- wely (final stretch, deep checks failed) – not checked yet
-- Gemini (final stretch, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- QFART (final stretch, deep checks failed) – not checked yet
-- ASML (final stretch, deep checks failed) – not checked yet
-- QUM (final stretch, deep checks failed) – not checked yet
-- OMURA (migrated, deep checks failed) – not checked yet
-- JOSE (final stretch, deep checks failed) – not checked yet
-- ALM (final stretch, deep checks failed) – not checked yet
-- UBF (migrated, deep checks failed) – not checked yet
-- Qhiba (final stretch, deep checks failed) – not checked yet
-- coc (migrated, deep checks failed) – not checked yet
-- dodgy (final stretch, deep checks failed) – not checked yet
 - QDIH (final stretch, deep checks failed) – not checked yet
 - mutation (final stretch, deep checks ok) – not checked yet
 - GTA6 Coin (final stretch, deep checks failed) – not checked yet
@@ -352,3 +338,20 @@ Lessons: none yet
 - YouTube (final stretch, deep checks failed) – not checked yet
 - PREDICT (final stretch, deep checks failed) – not checked yet
 - POOLSHIELD (final stretch, deep checks failed) – not checked yet
+- 2027 (final stretch, deep checks failed) – not checked yet
+- Qsmile (final stretch, deep checks failed) – not checked yet
+- 2027 (final stretch, deep checks failed) – not checked yet
+- AnyEtch (final stretch, deep checks failed) – not checked yet
+- PURRBED (migrated, deep checks failed) – not checked yet
+- Hermonica (final stretch, deep checks failed) – not checked yet
+- CLAIRBOT (final stretch, deep checks failed) – not checked yet
+- Pablo  (final stretch, deep checks failed) – not checked yet
+- ALM (final stretch, deep checks failed) – not checked yet
+- ASML (migrated, deep checks failed) – not checked yet
+- satoshipad (final stretch, deep checks failed) – not checked yet
+- STICK (final stretch, deep checks failed) – not checked yet
+- HNDL (final stretch, deep checks failed) – not checked yet
+- NEBULA (final stretch, deep checks failed) – not checked yet
+- Dolly (final stretch, deep checks failed) – not checked yet
+- QUCK (final stretch, deep checks failed) – not checked yet
+- SB (final stretch, deep checks failed) – not checked yet
