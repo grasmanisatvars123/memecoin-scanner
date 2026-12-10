@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-10 07:19 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-10 07:47 UTC · from 26 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -10,7 +10,6 @@ Updated 2026-12-10 07:19 UTC · from 31 coins running at $30k+ in the last 2 hou
 | **triplet** | TripleT |
 | **mihao** | mihao |
 | **cate** | CATE |
-| **pois** | Pois |
 | **ansem** | ANSEM |
 
 ## Biggest runners
@@ -18,17 +17,17 @@ Updated 2026-12-10 07:19 UTC · from 31 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | UBF | UBF | $87.67M |
-| ANSEM | ANSEM | $20.99M |
-| CATE | CATE | $19.27M |
-| CLAUDIA | CLAUDIA | $12.28M |
-| SPCX48K | SPCX48K | $11.86M |
+| ANSEM | ANSEM | $20.94M |
+| CATE | CATE | $19.23M |
+| CLAUDIA | CLAUDIA | $12.22M |
+| SPCX48K | SPCX48K | $11.78M |
 | mihao | mihao | $2.46M |
-| TripleT | TripleT | $2.40M |
-| PINO | PINO | $1.50M |
-| Pois | Pois | $1.24M |
-| TWO | TWO | $1.09M |
-| QEPE | QEPE | $535.8k |
-| FUNNY | FUNNY | $377.6k |
-| Punch | Punch | $346.5k |
-| ch | chair | $134.4k |
-| JSTR | JSTR | $114.5k |
+| TripleT | TripleT | $2.41M |
+| PINO | PINO | $1.56M |
+| TWO | TWO | $1.11M |
+| QEPE | QEPE | $498.6k |
+| Punch | Punch | $412.9k |
+| FUNNY | FUNNY | $371.9k |
+| LIANG | LIANG | $117.1k |
+| JSTR | JSTR | $114.3k |
+| YouTube | YouTube | $107.1k |

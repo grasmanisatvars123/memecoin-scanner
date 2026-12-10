@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 07:19 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 07:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,28 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- QDIH (final stretch, deep checks failed) – not checked yet
-- mutation (final stretch, deep checks ok) – not checked yet
-- GTA6 Coin (final stretch, deep checks failed) – not checked yet
-- PumpScribe (final stretch, deep checks failed) – not checked yet
-- DOGEMAS (final stretch, deep checks failed) – not checked yet
-- HOLDMFORK (migrated, deep checks failed) – not checked yet
-- AC (final stretch, deep checks failed) – not checked yet
-- ROCKY (final stretch, deep checks failed) – not checked yet
-- Pubkey (final stretch, deep checks failed) – not checked yet
-- QATE (final stretch, deep checks failed) – not checked yet
-- מלחמה (final stretch, deep checks failed) – not checked yet
-- dog (final stretch, deep checks failed) – not checked yet
-- NEBULA (migrated, deep checks failed) – not checked yet
-- Mousley (migrated, deep checks failed) – not checked yet
-- Inkborn (final stretch, deep checks failed) – not checked yet
-- QENIS (final stretch, deep checks ok) – not checked yet
-- MEMOJI (final stretch, deep checks failed) – not checked yet
-- QUIRK (final stretch, deep checks failed) – not checked yet
-- RUMORS (migrated, deep checks failed) – not checked yet
-- QUBITRIFT (final stretch, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- TWEET (final stretch, deep checks failed) – not checked yet
 - SPCX48K (migrated, deep checks failed) – not checked yet
 - jewnald (final stretch, deep checks ok) – not checked yet
 - QALL (final stretch, deep checks failed) – not checked yet
@@ -355,3 +333,18 @@ Lessons: none yet
 - Dolly (final stretch, deep checks failed) – not checked yet
 - QUCK (final stretch, deep checks failed) – not checked yet
 - SB (final stretch, deep checks failed) – not checked yet
+- ALM (migrated, deep checks failed) – not checked yet
+- QUANTUMGUY (final stretch, deep checks failed) – not checked yet
+- BankPump (final stretch, deep checks failed) – not checked yet
+- EA (final stretch, deep checks ok) – not checked yet
+- TUNKAT (final stretch, deep checks failed) – not checked yet
+- HOLDMFORK (migrated, deep checks failed) – not checked yet
+- SHRIMPS (final stretch, deep checks failed) – not checked yet
+- INCS (final stretch, deep checks failed) – not checked yet
+- SATOESHI (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- satoshi (final stretch, deep checks failed) – not checked yet
+- Haji (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- SCAT (final stretch, deep checks ok) – not checked yet
+- מלחמה (migrated, deep checks failed) – not checked yet
