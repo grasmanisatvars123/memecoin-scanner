@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 13:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 14:26 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- WOJAK (final stretch, deep checks failed) – not checked yet
-- tBTC (final stretch, deep checks failed) – not checked yet
-- STILLLEGAL (final stretch, deep checks failed) – not checked yet
-- Wojak (final stretch, deep checks failed) – not checked yet
-- STILLLEGAL (final stretch, deep checks failed) – not checked yet
-- CATS (final stretch, deep checks failed) – not checked yet
-- chris (final stretch, deep checks failed) – not checked yet
-- TOEVID19 (final stretch, deep checks ok) – not checked yet
-- Walking (final stretch, deep checks failed) – not checked yet
-- FOUR (final stretch, deep checks failed) – not checked yet
-- Spark (final stretch, deep checks failed) – not checked yet
-- TRENCHES (migrated, deep checks failed) – not checked yet
-- FREEGRINCH (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- Steel (final stretch, deep checks failed) – not checked yet
-- CONFESS (migrated, deep checks failed) – not checked yet
-- DEXTER (final stretch, deep checks failed) – not checked yet
 - Hybrid (final stretch, deep checks failed) – not checked yet
 - Claws (final stretch, deep checks ok) – not checked yet
 - $1 (final stretch, deep checks failed) – not checked yet
@@ -379,3 +362,19 @@ Lessons: none yet
 - QIM (final stretch, deep checks ok) – not checked yet
 - Jeff (final stretch, deep checks failed) – not checked yet
 - PRIVLY (final stretch, deep checks failed) – not checked yet
+- TWODRAWERS (migrated, deep checks failed) – not checked yet
+- MINECRAFT (final stretch, deep checks failed) – not checked yet
+- DLD (migrated, deep checks failed) – not checked yet
+- kim (final stretch, deep checks failed) – not checked yet
+- cumpute (final stretch, deep checks failed) – not checked yet
+- kitler (final stretch, deep checks failed) – not checked yet
+- DRIVEL (final stretch, deep checks failed) – not checked yet
+- LEONIDA  (final stretch, deep checks failed) – not checked yet
+- NCI6900 (final stretch, deep checks failed) – not checked yet
+- NETs (final stretch, deep checks failed) – not checked yet
+- NET (final stretch, deep checks failed) – not checked yet
+- NET (final stretch, deep checks failed) – not checked yet
+- SUPERBOWL (migrated, deep checks failed) – not checked yet
+- SOLSEC (migrated, deep checks failed) – not checked yet
+- NETs (final stretch, deep checks ok) – not checked yet
+- AtomDebt (migrated, deep checks failed) – not checked yet

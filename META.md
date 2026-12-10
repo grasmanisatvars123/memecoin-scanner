@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-10 13:57 UTC · from 23 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-10 14:26 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -17,18 +17,18 @@ Updated 2026-12-10 13:57 UTC · from 23 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| ANSEM | ANSEM | $20.57M |
-| CLAUDIA | CLAUDIA | $12.90M |
+| ANSEM | ANSEM | $20.49M |
+| CLAUDIA | CLAUDIA | $12.82M |
 | SANTAHAT | Santa Hat | $2.57M |
-| mihao | mihao | $2.52M |
-| TripleT | TripleT | $2.20M |
-| TWO | TWO | $1.85M |
-| Cupsey | Cupsey | $1.64M |
-| PINO | PINO | $1.58M |
-| HOLD | HOLD | $937.0k |
-| QEPE | QEPE | $577.8k |
-| QNTS | QNTS | $500.6k |
-| Punch | Punch | $479.2k |
-| FUNNY | FUNNY | $421.2k |
-| SHRINCS | SHRINCS | $282.3k |
-| LDR | LDR | $102.1k |
+| mihao | mihao | $2.56M |
+| TripleT | TripleT | $2.21M |
+| TWO | TWO | $2.02M |
+| Cupsey | Cupsey | $1.62M |
+| PINO | PINO | $1.60M |
+| HOLD | HOLD | $979.5k |
+| QEPE | QEPE | $579.1k |
+| QNTS | QNTS | $471.4k |
+| Punch | Punch | $460.9k |
+| FUNNY | FUNNY | $407.9k |
+| SHRINCS | SHRINCS | $193.2k |
+| Moon | MOON Inu | $114.5k |
