@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 16:20 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 16:49 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Netunyehu (migrated, deep checks failed) – not checked yet
-- QTUNG (final stretch, deep checks failed) – not checked yet
-- APOLLO (final stretch, deep checks failed) – not checked yet
-- LEVERAGE (final stretch, deep checks failed) – not checked yet
-- 白色雄鹰 (final stretch, deep checks failed) – not checked yet
-- ZDC (migrated, deep checks failed) – not checked yet
-- NETOUT (migrated, deep checks failed) – not checked yet
-- durio  (final stretch, deep checks ok) – not checked yet
-- SHIA (final stretch, deep checks failed) – not checked yet
-- QPASS (migrated, deep checks failed) – not checked yet
-- MCAFEE (final stretch, deep checks failed) – not checked yet
-- GOLD (migrated, deep checks failed) – not checked yet
-- TOEVID19 (migrated, deep checks failed) – not checked yet
-- TESORO (final stretch, deep checks failed) – not checked yet
-- QUANTSEM (final stretch, deep checks ok) – not checked yet
-- GILLA (final stretch, deep checks failed) – not checked yet
 - CHIP (final stretch, deep checks failed) – not checked yet
 - URANUS (final stretch, deep checks failed) – not checked yet
 - ALON (final stretch, deep checks failed) – not checked yet
@@ -367,3 +351,21 @@ Lessons: none yet
 - Copycat (final stretch, deep checks ok) – not checked yet
 - Rake (final stretch, deep checks failed) – not checked yet
 - SOLCORE (final stretch, deep checks failed) – not checked yet
+- .ai (final stretch, deep checks failed) – not checked yet
+- RIP BLIZZ (migrated, deep checks failed) – not checked yet
+- COPYCAT (final stretch, deep checks failed) – not checked yet
+- Satoimo (final stretch, deep checks failed) – not checked yet
+- bob (migrated, deep checks failed) – not checked yet
+- SHT (migrated, deep checks failed) – not checked yet
+- PUMP (final stretch, deep checks failed) – not checked yet
+- call (final stretch, deep checks failed) – not checked yet
+- Amy (final stretch, deep checks failed) – not checked yet
+- HopeBob (migrated, deep checks ok) – not checked yet
+- JEWMAS (final stretch, deep checks failed) – not checked yet
+- Hackoor (final stretch, deep checks failed) – not checked yet
+- MOGS (final stretch, deep checks failed) – not checked yet
+- Spark (final stretch, deep checks failed) – not checked yet
+- Patrick (final stretch, deep checks failed) – not checked yet
+- NBC100 (final stretch, deep checks failed) – not checked yet
+- cap (final stretch, deep checks failed) – not checked yet
+- STAKE (final stretch, deep checks failed) – not checked yet
