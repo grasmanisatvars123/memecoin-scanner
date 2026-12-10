@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 12:32 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 13:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- sOTC (final stretch, deep checks failed) – not checked yet
-- HYPNOTOAD (final stretch, deep checks failed) – not checked yet
-- TRENCHES (final stretch, deep checks failed) – not checked yet
-- Treasures (migrated, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
-- POS (final stretch, deep checks failed) – not checked yet
-- HYPNOTOAD (final stretch, deep checks failed) – not checked yet
-- FOUR (final stretch, deep checks failed) – not checked yet
-- POS (final stretch, deep checks failed) – not checked yet
-- POS (final stretch, deep checks failed) – not checked yet
-- Goonman (final stretch, deep checks failed) – not checked yet
-- QEPE (final stretch, deep checks failed) – not checked yet
-- Goonman (final stretch, deep checks failed) – not checked yet
-- CONFESS (final stretch, deep checks failed) – not checked yet
-- LOLCOIN (final stretch, deep checks failed) – not checked yet
-- JtgFlix (final stretch, deep checks failed) – not checked yet
-- Milton (final stretch, deep checks failed) – not checked yet
-- $MOOTS (final stretch, deep checks failed) – not checked yet
-- QWG (final stretch, deep checks failed) – not checked yet
 - NEBULA (final stretch, deep checks failed) – not checked yet
 - NAKAMOTO (final stretch, deep checks failed) – not checked yet
 - KOVA (final stretch, deep checks failed) – not checked yet
@@ -372,3 +353,22 @@ Lessons: none yet
 - tBTC (final stretch, deep checks failed) – not checked yet
 - STILLLEGAL (final stretch, deep checks failed) – not checked yet
 - Wojak (final stretch, deep checks failed) – not checked yet
+- STILLLEGAL (final stretch, deep checks failed) – not checked yet
+- CATS (final stretch, deep checks failed) – not checked yet
+- chris (final stretch, deep checks failed) – not checked yet
+- TOEVID19 (final stretch, deep checks ok) – not checked yet
+- Walking (final stretch, deep checks failed) – not checked yet
+- FOUR (final stretch, deep checks failed) – not checked yet
+- Spark (final stretch, deep checks failed) – not checked yet
+- TRENCHES (migrated, deep checks failed) – not checked yet
+- FREEGRINCH (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- Steel (final stretch, deep checks failed) – not checked yet
+- CONFESS (migrated, deep checks failed) – not checked yet
+- DEXTER (final stretch, deep checks failed) – not checked yet
+- Hybrid (final stretch, deep checks failed) – not checked yet
+- Claws (final stretch, deep checks ok) – not checked yet
+- $1 (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- 0xTraction (final stretch, deep checks failed) – not checked yet
+- TwoDegens (final stretch, deep checks failed) – not checked yet
