@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 21:05 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 21:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PYRO (final stretch, deep checks failed) – not checked yet
-- SOLSEARCH (final stretch, deep checks ok) – not checked yet
-- DontJeet (migrated, deep checks failed) – not checked yet
-- STNKR (migrated, deep checks failed) – not checked yet
-- OUROBOROS (final stretch, deep checks failed) – not checked yet
-- HK47 (final stretch, deep checks failed) – not checked yet
-- UNC (final stretch, deep checks failed) – not checked yet
-- NIGGER (final stretch, deep checks failed) – not checked yet
-- SATPAIR (final stretch, deep checks failed) – not checked yet
-- ClearST (final stretch, deep checks failed) – not checked yet
-- MMGA (migrated, deep checks failed) – not checked yet
-- memestock (final stretch, deep checks failed) – not checked yet
-- NHI (final stretch, deep checks failed) – not checked yet
-- TAXDOG (final stretch, deep checks failed) – not checked yet
-- Police (final stretch, deep checks failed) – not checked yet
-- NOVA (migrated, deep checks failed) – not checked yet
 - WIN (final stretch, deep checks failed) – not checked yet
 - 2026 (final stretch, deep checks failed) – not checked yet
 - MOON (final stretch, deep checks failed) – not checked yet
@@ -358,3 +342,18 @@ Lessons: none yet
 - CLAVTOSHI (final stretch, deep checks failed) – not checked yet
 - fomo (final stretch, deep checks failed) – not checked yet
 - eisenkot (final stretch, deep checks failed) – not checked yet
+- FSD INSANE (migrated, deep checks failed) – not checked yet
+- Mogfather (final stretch, deep checks failed) – not checked yet
+- Mogfather (final stretch, deep checks failed) – not checked yet
+- Pumpscribe (final stretch, deep checks failed) – not checked yet
+- Human (final stretch, deep checks failed) – not checked yet
+- CLAVTOSHI (final stretch, deep checks failed) – not checked yet
+- FACTORY (final stretch, deep checks failed) – not checked yet
+- ZOEY (final stretch, deep checks failed) – not checked yet
+- Trader (final stretch, deep checks failed) – not checked yet
+- GTA6 Coin (final stretch, deep checks failed) – not checked yet
+- NOVA (migrated, deep checks failed) – not checked yet
+- NEPTUNE  (final stretch, deep checks failed) – not checked yet
+- OPTIMIST (final stretch, deep checks failed) – not checked yet
+- LARPCOIN (migrated, deep checks failed) – not checked yet
+- NYX (final stretch, deep checks failed) – not checked yet
