@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 08:44 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 09:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Dolly (final stretch, deep checks failed) – not checked yet
-- QUCK (final stretch, deep checks failed) – not checked yet
-- SB (final stretch, deep checks failed) – not checked yet
-- ALM (migrated, deep checks failed) – not checked yet
-- QUANTUMGUY (final stretch, deep checks failed) – not checked yet
-- BankPump (final stretch, deep checks failed) – not checked yet
-- EA (final stretch, deep checks ok) – not checked yet
-- TUNKAT (final stretch, deep checks failed) – not checked yet
-- HOLDMFORK (migrated, deep checks failed) – not checked yet
-- SHRIMPS (final stretch, deep checks failed) – not checked yet
-- INCS (final stretch, deep checks failed) – not checked yet
-- SATOESHI (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- satoshi (final stretch, deep checks failed) – not checked yet
-- Haji (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- SCAT (final stretch, deep checks ok) – not checked yet
 - מלחמה (migrated, deep checks failed) – not checked yet
 - TWEET (final stretch, deep checks failed) – not checked yet
 - Starknet (final stretch, deep checks failed) – not checked yet
@@ -343,3 +326,19 @@ Lessons: none yet
 - Debt (final stretch, deep checks failed) – not checked yet
 - NEBULA (final stretch, deep checks failed) – not checked yet
 - מלחמה (migrated, deep checks failed) – not checked yet
+- CBS (final stretch, deep checks failed) – not checked yet
+- Hawkish (final stretch, deep checks failed) – not checked yet
+- Starknet (migrated, deep checks failed) – not checked yet
+- Gemini (migrated, deep checks failed) – not checked yet
+- Neuralese (final stretch, deep checks failed) – not checked yet
+- SB (final stretch, deep checks failed) – not checked yet
+- quantmas (final stretch, deep checks failed) – not checked yet
+- DOUG (final stretch, deep checks failed) – not checked yet
+- quantmas (final stretch, deep checks failed) – not checked yet
+- BONDR (final stretch, deep checks failed) – not checked yet
+- Bunny (final stretch, deep checks failed) – not checked yet
+- EXAFLOPCAT (final stretch, deep checks failed) – not checked yet
+- Treasures (migrated, deep checks failed) – not checked yet
+- CAT (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- Horsefart (final stretch, deep checks failed) – not checked yet
