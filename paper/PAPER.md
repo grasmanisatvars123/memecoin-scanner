@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 12:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 12:32 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- HOT (final stretch, deep checks failed) – not checked yet
-- Police (final stretch, deep checks failed) – not checked yet
-- moots (migrated, deep checks failed) – not checked yet
-- HypnoToad (final stretch, deep checks ok) – not checked yet
-- PVE (final stretch, deep checks failed) – not checked yet
-- INGOT (final stretch, deep checks failed) – not checked yet
-- twoapes (final stretch, deep checks failed) – not checked yet
-- Catoshi (final stretch, deep checks failed) – not checked yet
-- Soul (final stretch, deep checks failed) – not checked yet
-- HYPNOTOAD (final stretch, deep checks failed) – not checked yet
-- moots (final stretch, deep checks ok) – not checked yet
-- SIP-360 (final stretch, deep checks failed) – not checked yet
-- NEBULA (migrated, deep checks failed) – not checked yet
-- TRENCHES (final stretch, deep checks failed) – not checked yet
-- POS (final stretch, deep checks failed) – not checked yet
-- ARC (final stretch, deep checks failed) – not checked yet
-- TRENCHES (final stretch, deep checks failed) – not checked yet
 - sOTC (final stretch, deep checks failed) – not checked yet
 - HYPNOTOAD (final stretch, deep checks failed) – not checked yet
 - TRENCHES (final stretch, deep checks failed) – not checked yet
@@ -370,3 +353,22 @@ Lessons: none yet
 - Dogfood (final stretch, deep checks failed) – not checked yet
 - SANTAHAT (migrated, deep checks failed) – not checked yet
 - JEJE (final stretch, deep checks failed) – not checked yet
+- LOSS (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- Quiz (final stretch, deep checks failed) – not checked yet
+- jef (final stretch, deep checks failed) – not checked yet
+- NUPU (migrated, deep checks failed) – not checked yet
+- Yukichi (final stretch, deep checks failed) – not checked yet
+- TWODRAWERS (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- TWODRAWERS (final stretch, deep checks failed) – not checked yet
+- TWODRAWERS (final stretch, deep checks failed) – not checked yet
+- TWODRAWERS (final stretch, deep checks failed) – not checked yet
+- MINECRAFT (final stretch, deep checks failed) – not checked yet
+- Fairy (final stretch, deep checks failed) – not checked yet
+- Jockey (final stretch, deep checks failed) – not checked yet
+- CHAN (final stretch, deep checks failed) – not checked yet
+- WOJAK (final stretch, deep checks failed) – not checked yet
+- tBTC (final stretch, deep checks failed) – not checked yet
+- STILLLEGAL (final stretch, deep checks failed) – not checked yet
+- Wojak (final stretch, deep checks failed) – not checked yet
