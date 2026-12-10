@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 19:11 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 19:40 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,41 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SENSITIVEGIRL (final stretch, deep checks failed) – not checked yet
-- BLOQ (final stretch, deep checks failed) – not checked yet
-- PQC (migrated, deep checks failed) – not checked yet
-- PUMPCHAN (migrated, deep checks failed) – not checked yet
-- NOPEAPE (final stretch, deep checks failed) – not checked yet
-- Midjourney (final stretch, deep checks failed) – not checked yet
-- FEALA (final stretch, deep checks failed) – not checked yet
-- Neymar (final stretch, deep checks failed) – not checked yet
-- BITPE (migrated, deep checks failed) – not checked yet
-- Castillero (final stretch, deep checks failed) – not checked yet
-- qrBTC (migrated, deep checks failed) – not checked yet
-- LTO (final stretch, deep checks failed) – not checked yet
-- CRYSTAL (final stretch, deep checks failed) – not checked yet
-- PQC (migrated, deep checks failed) – not checked yet
-- STNKR (final stretch, deep checks failed) – not checked yet
-- Tuktak (final stretch, deep checks failed) – not checked yet
-- STRKFUN (migrated, deep checks failed) – not checked yet
-- Slope (final stretch, deep checks failed) – not checked yet
-- GARLIC (final stretch, deep checks failed) – not checked yet
-- CHATGPT (migrated, deep checks failed) – not checked yet
-- ABTC (final stretch, deep checks failed) – not checked yet
-- FUGGLER (final stretch, deep checks failed) – not checked yet
-- levent (final stretch, deep checks failed) – not checked yet
-- SHIPCAT (final stretch, deep checks failed) – not checked yet
-- NEURAWORLD (final stretch, deep checks ok) – not checked yet
-- ALM (migrated, deep checks failed) – not checked yet
-- CATCLIPSE (final stretch, deep checks failed) – not checked yet
-- CNT (migrated, deep checks failed) – not checked yet
-- 1 (migrated, deep checks failed) – not checked yet
-- CNT (migrated, deep checks failed) – not checked yet
-- PQC (migrated, deep checks failed) – not checked yet
-- BOBHOUSE (final stretch, deep checks failed) – not checked yet
-- PUMPCHAN (final stretch, deep checks failed) – not checked yet
-- LOLCOIN (final stretch, deep checks failed) – not checked yet
-- NIGGA (final stretch, deep checks failed) – not checked yet
 - SATSWEEP (final stretch, deep checks failed) – not checked yet
 - OBSIDIAN (final stretch, deep checks failed) – not checked yet
 - LOLCOIN (final stretch, deep checks ok) – not checked yet
@@ -376,3 +341,22 @@ Lessons: none yet
 - PumpTube (migrated, deep checks failed) – not checked yet
 - WHITEPAPER (final stretch, deep checks ok) – not checked yet
 - Unc (final stretch, deep checks failed) – not checked yet
+- QuantOS (final stretch, deep checks failed) – not checked yet
+- subagent (migrated, deep checks failed) – not checked yet
+- BOB (final stretch, deep checks failed) – not checked yet
+- Massdriver (final stretch, deep checks failed) – not checked yet
+- PUMPCHAN (migrated, deep checks failed) – not checked yet
+- MOVIE (final stretch, deep checks failed) – not checked yet
+- ENDGAME (final stretch, deep checks failed) – not checked yet
+- MrBeast (migrated, deep checks failed) – not checked yet
+- MEME (final stretch, deep checks failed) – not checked yet
+- Durio (final stretch, deep checks failed) – not checked yet
+- SHRINCS (final stretch, deep checks failed) – not checked yet
+- HO HO HOLD (final stretch, deep checks failed) – not checked yet
+- Pumpscribe (final stretch, deep checks failed) – not checked yet
+- PYRO (final stretch, deep checks failed) – not checked yet
+- SOLSEARCH (final stretch, deep checks ok) – not checked yet
+- DontJeet (migrated, deep checks failed) – not checked yet
+- STNKR (migrated, deep checks failed) – not checked yet
+- OUROBOROS (final stretch, deep checks failed) – not checked yet
+- HK47 (final stretch, deep checks failed) – not checked yet
