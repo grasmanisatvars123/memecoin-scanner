@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 07:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 08:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,16 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SPCX48K (migrated, deep checks failed) – not checked yet
-- jewnald (final stretch, deep checks ok) – not checked yet
-- QALL (final stretch, deep checks failed) – not checked yet
-- DJT (final stretch, deep checks failed) – not checked yet
-- ALM (final stretch, deep checks failed) – not checked yet
-- Downyahu (final stretch, deep checks failed) – not checked yet
-- ZIONDON (final stretch, deep checks failed) – not checked yet
-- QIGGA (final stretch, deep checks failed) – not checked yet
-- VIRUS (final stretch, deep checks failed) – not checked yet
-- Shrinema (final stretch, deep checks failed) – not checked yet
 - YouTube (final stretch, deep checks failed) – not checked yet
 - PREDICT (final stretch, deep checks failed) – not checked yet
 - POOLSHIELD (final stretch, deep checks failed) – not checked yet
@@ -348,3 +338,13 @@ Lessons: none yet
 - Starknet (final stretch, deep checks failed) – not checked yet
 - SCAT (final stretch, deep checks ok) – not checked yet
 - מלחמה (migrated, deep checks failed) – not checked yet
+- TWEET (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- サンペイ (final stretch, deep checks failed) – not checked yet
+- Satoshi (final stretch, deep checks failed) – not checked yet
+- SC (final stretch, deep checks failed) – not checked yet
+- NLS (migrated, deep checks failed) – not checked yet
+- RUNEBELL (final stretch, deep checks failed) – not checked yet
+- Haaland (migrated, deep checks failed) – not checked yet
+- dcock (final stretch, deep checks ok) – not checked yet
+- AU79 (migrated, deep checks failed) – not checked yet
