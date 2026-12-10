@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 00:38 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 01:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,29 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- VYRO (migrated, deep checks failed) – not checked yet
-- Vyro (migrated, deep checks failed) – not checked yet
-- anneal (final stretch, deep checks failed) – not checked yet
-- NEWASML (final stretch, deep checks failed) – not checked yet
-- UNICEF (final stretch, deep checks failed) – not checked yet
-- PLANKTON (final stretch, deep checks ok) – not checked yet
-- BILLBOARD (final stretch, deep checks failed) – not checked yet
-- QTC (migrated, deep checks failed) – not checked yet
-- DEKO (final stretch, deep checks failed) – not checked yet
-- PUMPBALL (final stretch, deep checks failed) – not checked yet
-- QEPE (final stretch, deep checks failed) – not checked yet
-- MARRIAGE (final stretch, deep checks failed) – not checked yet
-- GU (final stretch, deep checks failed) – not checked yet
-- Lift (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- bun (final stretch, deep checks failed) – not checked yet
-- qFROG (final stretch, deep checks failed) – not checked yet
-- QEPE (final stretch, deep checks failed) – not checked yet
-- NVIDIA (migrated, deep checks failed) – not checked yet
-- qFROG (final stretch, deep checks failed) – not checked yet
-- iPay (final stretch, deep checks failed) – not checked yet
-- Pengi (final stretch, deep checks failed) – not checked yet
-- DOG (final stretch, deep checks failed) – not checked yet
 - GIVE (final stretch, deep checks failed) – not checked yet
 - QFROG (final stretch, deep checks failed) – not checked yet
 - Assent (final stretch, deep checks failed) – not checked yet
@@ -363,3 +340,21 @@ Lessons: none yet
 - SHRINCS (final stretch, deep checks failed) – not checked yet
 - STC (final stretch, deep checks failed) – not checked yet
 - callit (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- END THE FED (final stretch, deep checks failed) – not checked yet
+- TRENCH  (final stretch, deep checks failed) – not checked yet
+- G0TF (migrated, deep checks failed) – not checked yet
+- Archive  (final stretch, deep checks failed) – not checked yet
+- mcap (final stretch, deep checks failed) – not checked yet
+- Netflix (migrated, deep checks failed) – not checked yet
+- NETANYACHTHU (final stretch, deep checks failed) – not checked yet
+- Catoshi (final stretch, deep checks failed) – not checked yet
+- CLIT (final stretch, deep checks ok) – not checked yet
+- SHRINCS (final stretch, deep checks failed) – not checked yet
+- DOF (migrated, deep checks failed) – not checked yet
+- Gate (final stretch, deep checks failed) – not checked yet
+- qCOIN (final stretch, deep checks failed) – not checked yet
+- HL (final stretch, deep checks failed) – not checked yet
+- CLIT (final stretch, deep checks failed) – not checked yet
+- QCOIN (final stretch, deep checks failed) – not checked yet
+- CLIT (final stretch, deep checks failed) – not checked yet
