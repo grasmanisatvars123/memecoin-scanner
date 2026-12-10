@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 05:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 06:22 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,26 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SENDMAS (final stretch, deep checks failed) – not checked yet
-- NEBULA (final stretch, deep checks failed) – not checked yet
-- BOXABL (final stretch, deep checks failed) – not checked yet
-- FUZMOUF (final stretch, deep checks failed) – not checked yet
-- PUMP  (final stretch, deep checks failed) – not checked yet
-- ONEPIECE (final stretch, deep checks failed) – not checked yet
-- HOLD (final stretch, deep checks failed) – not checked yet
-- Mousley (migrated, deep checks failed) – not checked yet
-- RUMORS (migrated, deep checks failed) – not checked yet
-- SEPE (final stretch, deep checks failed) – not checked yet
-- SEPE (final stretch, deep checks failed) – not checked yet
-- PEQE (migrated, deep checks failed) – not checked yet
-- QUMP (final stretch, deep checks failed) – not checked yet
-- q/acc (final stretch, deep checks failed) – not checked yet
-- QINU (final stretch, deep checks ok) – not checked yet
-- qDave (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- Degenmas (final stretch, deep checks failed) – not checked yet
-- qGuy (final stretch, deep checks failed) – not checked yet
-- QSOL (final stretch, deep checks failed) – not checked yet
 - q/acc (final stretch, deep checks failed) – not checked yet
 - NEURABOOK (final stretch, deep checks failed) – not checked yet
 - quant (final stretch, deep checks failed) – not checked yet
@@ -361,3 +341,19 @@ Lessons: none yet
 - DOGEMAS (final stretch, deep checks failed) – not checked yet
 - HOLDMFORK (migrated, deep checks failed) – not checked yet
 - AC (final stretch, deep checks failed) – not checked yet
+- ROCKY (final stretch, deep checks failed) – not checked yet
+- Pubkey (final stretch, deep checks failed) – not checked yet
+- QATE (final stretch, deep checks failed) – not checked yet
+- מלחמה (final stretch, deep checks failed) – not checked yet
+- dog (final stretch, deep checks failed) – not checked yet
+- NEBULA (migrated, deep checks failed) – not checked yet
+- Mousley (migrated, deep checks failed) – not checked yet
+- Inkborn (final stretch, deep checks failed) – not checked yet
+- QENIS (final stretch, deep checks ok) – not checked yet
+- MEMOJI (final stretch, deep checks failed) – not checked yet
+- QUIRK (final stretch, deep checks failed) – not checked yet
+- RUMORS (migrated, deep checks failed) – not checked yet
+- QUBITRIFT (final stretch, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- TWEET (final stretch, deep checks failed) – not checked yet
+- SPCX48K (migrated, deep checks failed) – not checked yet
