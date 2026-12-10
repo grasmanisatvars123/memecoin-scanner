@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 13:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 13:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,31 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- NEBULA (final stretch, deep checks failed) – not checked yet
-- NAKAMOTO (final stretch, deep checks failed) – not checked yet
-- KOVA (final stretch, deep checks failed) – not checked yet
-- Kumar (migrated, deep checks failed) – not checked yet
-- Topblast (final stretch, deep checks failed) – not checked yet
-- SANYUE (final stretch, deep checks failed) – not checked yet
-- DDS (final stretch, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- ni-woof (final stretch, deep checks failed) – not checked yet
-- REPLY (final stretch, deep checks failed) – not checked yet
-- NEURABRAIN (final stretch, deep checks failed) – not checked yet
-- Demoncoin (final stretch, deep checks failed) – not checked yet
-- RUMORS (final stretch, deep checks failed) – not checked yet
-- Demoncoin (final stretch, deep checks failed) – not checked yet
-- Demoncoin (final stretch, deep checks failed) – not checked yet
-- Beta (final stretch, deep checks failed) – not checked yet
-- TAPPR (migrated, deep checks failed) – not checked yet
-- ALM (final stretch, deep checks failed) – not checked yet
-- SUKI (final stretch, deep checks failed) – not checked yet
-- Bitmas (final stretch, deep checks failed) – not checked yet
-- BUDDY (final stretch, deep checks failed) – not checked yet
-- MFP (final stretch, deep checks failed) – not checked yet
-- Beta (final stretch, deep checks failed) – not checked yet
-- ALM (migrated, deep checks failed) – not checked yet
-- Judas (final stretch, deep checks failed) – not checked yet
 - SATOSHI (final stretch, deep checks failed) – not checked yet
 - CC (final stretch, deep checks failed) – not checked yet
 - Snowball (final stretch, deep checks failed) – not checked yet
@@ -372,3 +347,28 @@ Lessons: none yet
 - FIGHT (final stretch, deep checks failed) – not checked yet
 - 0xTraction (final stretch, deep checks failed) – not checked yet
 - TwoDegens (final stretch, deep checks failed) – not checked yet
+- Dogfood (final stretch, deep checks failed) – not checked yet
+- $MOOTS (migrated, deep checks failed) – not checked yet
+- MATH (final stretch, deep checks failed) – not checked yet
+- T800 (final stretch, deep checks failed) – not checked yet
+- QWG (migrated, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- REPLY (final stretch, deep checks failed) – not checked yet
+- Zeta (final stretch, deep checks failed) – not checked yet
+- SSAI (final stretch, deep checks failed) – not checked yet
+- JASON (final stretch, deep checks failed) – not checked yet
+- JtgFlix (final stretch, deep checks failed) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
+- TWOLAUNCH (final stretch, deep checks failed) – not checked yet
+- DEGEN (final stretch, deep checks failed) – not checked yet
+- Skip (final stretch, deep checks failed) – not checked yet
+- CT (final stretch, deep checks failed) – not checked yet
+- TOEVID19 (final stretch, deep checks failed) – not checked yet
+- meep (final stretch, deep checks failed) – not checked yet
+- Skip (final stretch, deep checks failed) – not checked yet
+- Dario (final stretch, deep checks failed) – not checked yet
+- STILLLEGAL (final stretch, deep checks failed) – not checked yet
+- 4REAL (final stretch, deep checks failed) – not checked yet
+- END THE FED (migrated, deep checks failed) – not checked yet
+- GRU (final stretch, deep checks failed) – not checked yet
+- LEVY (final stretch, deep checks failed) – not checked yet
