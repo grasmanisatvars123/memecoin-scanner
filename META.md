@@ -1,10 +1,12 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-10 08:15 UTC · from 22 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-10 08:43 UTC · from 21 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **spcx** | SPCX48K |
+| **united** | AU79 |
+| **reserve** | AU79 |
+| **gold** | AU79 |
 | **claudia** | CLAUDIA |
 | **triplet** | TripleT |
 | **mihao** | mihao |
@@ -16,18 +18,18 @@ Updated 2026-12-10 08:15 UTC · from 22 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| ANSEM | ANSEM | $20.68M |
-| CATE | CATE | $19.32M |
-| CLAUDIA | CLAUDIA | $11.93M |
-| SPCX48K | SPCX48K | $11.78M |
-| mihao | mihao | $2.50M |
-| TripleT | TripleT | $2.43M |
-| PINO | PINO | $1.37M |
-| TWO | TWO | $1.11M |
-| QNTS | QNTS | $638.7k |
-| QEPE | QEPE | $608.0k |
-| Punch | Punch | $420.3k |
-| FUNNY | FUNNY | $378.4k |
-| PREDICT | predict | $124.5k |
-| YouTube | YouTube | $122.8k |
-| LIANG | LIANG | $115.5k |
+| AU79 | UNITED GOLD RESERVE | $683.14M |
+| ANSEM | ANSEM | $20.69M |
+| CATE | CATE | $19.16M |
+| CLAUDIA | CLAUDIA | $12.05M |
+| mihao | mihao | $2.47M |
+| TripleT | TripleT | $2.40M |
+| PINO | PINO | $1.44M |
+| TWO | TWO | $1.10M |
+| QNTS | QNTS | $648.8k |
+| QEPE | QEPE | $519.8k |
+| Punch | Punch | $405.4k |
+| FUNNY | FUNNY | $375.3k |
+| PREDICT | predict | $203.9k |
+| LIANG | LIANG | $129.7k |
+| JSTR | JSTR | $114.3k |
