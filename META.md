@@ -1,45 +1,41 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-10 03:59 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-10 04:27 UTC · from 26 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **reserve** | ACR |
-| **american** | ACR |
-| **gorf** | GORF |
-| **united** | USOV |
-| **ventures** | USOV |
-| **usov** | USOV |
-| **states** | USOV |
-| **crypto** | ACR |
+| **quantum** | QALPACA, QFART, QOGE |
 | **opcat** | OPCAT |
+| **moonshot** | UKFLMS |
 | **financial** | UKFLMS |
 | **ukflms** | UKFLMS |
-| **moonshot** | UKFLMS |
+| **american** | ACR |
+| **crypto** | ACR |
+| **reserve** | ACR |
 | **claudia** | CLAUDIA |
-| **mihao** | mihao |
 | **triplet** | TripleT |
+| **mihao** | mihao |
 | **cate** | CATE |
 | **pois** | Pois |
 | **revbtc** | REVBTC |
-| **bitcoin** |  |
+| **ansem** | ANSEM |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| ABR | ABR | $129.59M |
-| ACR | American Crypto Reserve | $126.02M |
-| ACR | American Crypto Reserve | $88.77M |
-| GORF | GORF | $87.60M |
+| ACR | American Crypto Reserve | $125.87M |
 | UKFLMS | UK FINANCIAL MOONSHOT TOKEN | $84.85M |
-| CATE | CATE | $19.62M |
-| CLAUDIA | CLAUDIA | $12.41M |
-| ABR | American Bitcoin Reserve | $11.45M |
-| USOV | United States Oil Ventures | $3.95M |
-| TripleT | TripleT | $2.52M |
+| ANSEM | ANSEM | $20.61M |
+| CATE | CATE | $19.71M |
+| CLAUDIA | CLAUDIA | $12.86M |
+| TripleT | TripleT | $2.49M |
+| REVBTC | REVBTC | $2.41M |
 | mihao | mihao | $2.29M |
-| REVBTC | REVBTC | $2.13M |
 | OPCAT | OP_CAT | $1.77M |
-| Pois | Pois | $1.22M |
-| TWO | TWO | $787.0k |
+| Pois | Pois | $1.26M |
+| TWO | TWO | $685.5k |
+| FUNNY | FUNNY | $382.8k |
+| Punch | Punch | $339.3k |
+| LIANG | LIANG | $137.9k |
+| TOAD | The Toad Cat | $119.1k |

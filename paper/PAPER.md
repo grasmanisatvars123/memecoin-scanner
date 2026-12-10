@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 03:59 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 04:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- kim (final stretch, deep checks failed) – not checked yet
-- Flokimas (final stretch, deep checks failed) – not checked yet
-- FEETCI (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- FROWNIX (final stretch, deep checks failed) – not checked yet
-- qFART (final stretch, deep checks failed) – not checked yet
-- QUANTICULAR (final stretch, deep checks failed) – not checked yet
-- DEADFRESH (migrated, deep checks failed) – not checked yet
-- SOLmas (final stretch, deep checks failed) – not checked yet
-- QEPE (final stretch, deep checks failed) – not checked yet
-- DFI (migrated, deep checks failed) – not checked yet
-- BTC (migrated, deep checks failed) – not checked yet
-- QUANTICULAR (final stretch, deep checks failed) – not checked yet
-- xQc (final stretch, deep checks failed) – not checked yet
-- HOLD (final stretch, deep checks failed) – not checked yet
-- blockchain (final stretch, deep checks failed) – not checked yet
-- QBTC (final stretch, deep checks failed) – not checked yet
-- lil (final stretch, deep checks failed) – not checked yet
 - CRN (final stretch, deep checks ok) – not checked yet
 - FIGHT (final stretch, deep checks failed) – not checked yet
 - Trader (migrated, deep checks failed) – not checked yet
@@ -364,3 +346,26 @@ Lessons: none yet
 - callinu (final stretch, deep checks failed) – not checked yet
 - FIGHT (final stretch, deep checks failed) – not checked yet
 - Goat (migrated, deep checks failed) – not checked yet
+- QOIN (final stretch, deep checks failed) – not checked yet
+- QRC (final stretch, deep checks failed) – not checked yet
+- QALPACA (final stretch, deep checks failed) – not checked yet
+- MI (migrated, deep checks failed) – not checked yet
+- SIRIUS (final stretch, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- NETOUT (final stretch, deep checks failed) – not checked yet
+- BITCOIN (final stretch, deep checks failed) – not checked yet
+- BITCAT (migrated, deep checks failed) – not checked yet
+- Cupsey (migrated, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- QATE (final stretch, deep checks ok) – not checked yet
+- Mousley (final stretch, deep checks failed) – not checked yet
+- THREE (final stretch, deep checks failed) – not checked yet
+- SCAT (final stretch, deep checks failed) – not checked yet
+- SCAT (final stretch, deep checks failed) – not checked yet
+- SCAT (final stretch, deep checks failed) – not checked yet
+- QATE (final stretch, deep checks failed) – not checked yet
+- SENDMAS (final stretch, deep checks failed) – not checked yet
+- NEBULA (final stretch, deep checks failed) – not checked yet
+- BOXABL (final stretch, deep checks failed) – not checked yet
+- FUZMOUF (final stretch, deep checks failed) – not checked yet
+- PUMP  (final stretch, deep checks failed) – not checked yet
