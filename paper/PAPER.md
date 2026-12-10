@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 00:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 00:38 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,39 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CARLOW (final stretch, deep checks failed) – not checked yet
-- SPOT (final stretch, deep checks ok) – not checked yet
-- USOV (migrated, deep checks failed) – not checked yet
-- frens (migrated, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- ALT (migrated, deep checks failed) – not checked yet
-- Miles (final stretch, deep checks failed) – not checked yet
-- Holosol (final stretch, deep checks failed) – not checked yet
-- SWARM (final stretch, deep checks failed) – not checked yet
-- FOLDS (final stretch, deep checks failed) – not checked yet
-- JACKIE (final stretch, deep checks failed) – not checked yet
-- NRLS (migrated, deep checks failed) – not checked yet
-- NLS (final stretch, deep checks failed) – not checked yet
-- Spiderman (final stretch, deep checks failed) – not checked yet
-- WLM (migrated, deep checks failed) – not checked yet
-- BJ (final stretch, deep checks failed) – not checked yet
-- SPATE (final stretch, deep checks failed) – not checked yet
-- SANTTTA (final stretch, deep checks failed) – not checked yet
-- Charlie (migrated, deep checks failed) – not checked yet
-- $1 (final stretch, deep checks failed) – not checked yet
-- what (final stretch, deep checks ok) – not checked yet
-- HFM (final stretch, deep checks ok) – not checked yet
-- Satoshi (final stretch, deep checks failed) – not checked yet
-- inu (final stretch, deep checks failed) – not checked yet
-- W&K (final stretch, deep checks failed) – not checked yet
-- PROGENY (final stretch, deep checks failed) – not checked yet
-- Starknet (migrated, deep checks failed) – not checked yet
-- PTSD (final stretch, deep checks failed) – not checked yet
-- CTO (migrated, deep checks failed) – not checked yet
-- Dollar (final stretch, deep checks failed) – not checked yet
-- SpiderMan (final stretch, deep checks failed) – not checked yet
-- onboard (final stretch, deep checks failed) – not checked yet
-- CAT (final stretch, deep checks failed) – not checked yet
 - VYRO (migrated, deep checks failed) – not checked yet
 - Vyro (migrated, deep checks failed) – not checked yet
 - anneal (final stretch, deep checks failed) – not checked yet
@@ -380,3 +347,19 @@ Lessons: none yet
 - GOAT (final stretch, deep checks failed) – not checked yet
 - Apple (final stretch, deep checks failed) – not checked yet
 - FIGHT (migrated, deep checks failed) – not checked yet
+- Apple (final stretch, deep checks failed) – not checked yet
+- KIMERA (final stretch, deep checks failed) – not checked yet
+- Apple (final stretch, deep checks failed) – not checked yet
+- Rake (final stretch, deep checks failed) – not checked yet
+- AUCTOR (final stretch, deep checks failed) – not checked yet
+- Satoshinu (final stretch, deep checks ok) – not checked yet
+- SHRINCSnet (final stretch, deep checks failed) – not checked yet
+- Apple (migrated, deep checks failed) – not checked yet
+- Crack (final stretch, deep checks ok) – not checked yet
+- BOARD (final stretch, deep checks failed) – not checked yet
+- TAP (final stretch, deep checks failed) – not checked yet
+- CLICK (final stretch, deep checks failed) – not checked yet
+- Anthropad (final stretch, deep checks failed) – not checked yet
+- SHRINCS (final stretch, deep checks failed) – not checked yet
+- STC (final stretch, deep checks failed) – not checked yet
+- callit (final stretch, deep checks failed) – not checked yet
