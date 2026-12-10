@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-10 19:40 UTC · from 35 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-10 20:09 UTC · from 33 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -15,18 +15,18 @@ Updated 2026-12-10 19:40 UTC · from 35 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CLAUDIA | CLAUDIA | $12.48M |
-| mihao | mihao | $2.33M |
-| TripleT | TripleT | $2.24M |
-| TWO | TWO | $1.52M |
+| CLAUDIA | CLAUDIA | $12.40M |
+| mihao | mihao | $2.35M |
+| TripleT | TripleT | $2.28M |
+| TWO | TWO | $1.53M |
 | PINO | PINO | $1.36M |
-| BITPE | Bitcoin Pepe | $669.1k |
-| PQC | Post-Quantum Cat | $575.8k |
-| QNTS | QNTS | $447.4k |
-| FUNNY | FUNNY | $445.3k |
-| qrBTC | Quantum-Resistant Bitcoin | $427.1k |
-| Punch | Punch | $421.8k |
-| QEPE | QEPE | $415.9k |
-| Mittens | Mittens | $163.8k |
-| LDR | LDR | $130.3k |
+| BITPE | Bitcoin Pepe | $926.2k |
+| FUNNY | FUNNY | $592.8k |
+| PQC | Post-Quantum Cat | $517.4k |
+| Punch | Punch | $434.4k |
+| QNTS | QNTS | $399.1k |
+| QEPE | QEPE | $391.0k |
+| qrBTC | Quantum-Resistant Bitcoin | $382.1k |
+| bob | bob | $314.1k |
+| LDR | LDR | $135.0k |
 | CCR | Christmas Competition Runner | $128.1k |

@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 19:40 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 20:09 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,26 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SATSWEEP (final stretch, deep checks failed) – not checked yet
-- OBSIDIAN (final stretch, deep checks failed) – not checked yet
-- LOLCOIN (final stretch, deep checks ok) – not checked yet
-- 5 (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- Satoshi (final stretch, deep checks failed) – not checked yet
-- EZHUTHACHAN (final stretch, deep checks failed) – not checked yet
-- Satoshi (final stretch, deep checks failed) – not checked yet
-- TRENCHES (migrated, deep checks failed) – not checked yet
-- SparkNet (final stretch, deep checks failed) – not checked yet
-- Solmas (final stretch, deep checks failed) – not checked yet
-- Mogtoshi (final stretch, deep checks failed) – not checked yet
-- $5 (final stretch, deep checks ok) – not checked yet
-- Prisoners (final stretch, deep checks failed) – not checked yet
-- PHALANX (final stretch, deep checks failed) – not checked yet
-- STC (migrated, deep checks failed) – not checked yet
-- H2D2 (final stretch, deep checks failed) – not checked yet
-- QDAY (final stretch, deep checks failed) – not checked yet
-- BC (final stretch, deep checks failed) – not checked yet
-- Enabler (final stretch, deep checks failed) – not checked yet
 - STC (final stretch, deep checks failed) – not checked yet
 - lilpump (final stretch, deep checks failed) – not checked yet
 - HO HO HOLD (final stretch, deep checks failed) – not checked yet
@@ -360,3 +340,17 @@ Lessons: none yet
 - STNKR (migrated, deep checks failed) – not checked yet
 - OUROBOROS (final stretch, deep checks failed) – not checked yet
 - HK47 (final stretch, deep checks failed) – not checked yet
+- UNC (final stretch, deep checks failed) – not checked yet
+- NIGGER (final stretch, deep checks failed) – not checked yet
+- SATPAIR (final stretch, deep checks failed) – not checked yet
+- ClearST (final stretch, deep checks failed) – not checked yet
+- MMGA (migrated, deep checks failed) – not checked yet
+- memestock (final stretch, deep checks failed) – not checked yet
+- NHI (final stretch, deep checks failed) – not checked yet
+- TAXDOG (final stretch, deep checks failed) – not checked yet
+- Police (final stretch, deep checks failed) – not checked yet
+- NOVA (migrated, deep checks failed) – not checked yet
+- WIN (final stretch, deep checks failed) – not checked yet
+- 2026 (final stretch, deep checks failed) – not checked yet
+- MOON (final stretch, deep checks failed) – not checked yet
+- NMC (final stretch, deep checks ok) – not checked yet
