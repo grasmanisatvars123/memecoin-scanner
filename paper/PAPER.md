@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 11:35 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 12:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PI (final stretch, deep checks failed) – not checked yet
-- SUKI (final stretch, deep checks failed) – not checked yet
-- TAPPR (migrated, deep checks failed) – not checked yet
-- ANONY (final stretch, deep checks failed) – not checked yet
-- PINU (final stretch, deep checks failed) – not checked yet
-- DEBTDOG (migrated, deep checks failed) – not checked yet
-- WIF (final stretch, deep checks failed) – not checked yet
-- CBS (final stretch, deep checks failed) – not checked yet
-- ouif (final stretch, deep checks ok) – not checked yet
-- QLEAF (final stretch, deep checks ok) – not checked yet
-- Catoshi (final stretch, deep checks failed) – not checked yet
-- PUPU (final stretch, deep checks failed) – not checked yet
-- Miharu (final stretch, deep checks failed) – not checked yet
-- ouif (final stretch, deep checks failed) – not checked yet
-- Koharu (final stretch, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
-- Miharu (final stretch, deep checks failed) – not checked yet
 - HOT (final stretch, deep checks failed) – not checked yet
 - Police (final stretch, deep checks failed) – not checked yet
 - moots (migrated, deep checks failed) – not checked yet
@@ -362,3 +345,28 @@ Lessons: none yet
 - Kumar (migrated, deep checks failed) – not checked yet
 - Topblast (final stretch, deep checks failed) – not checked yet
 - SANYUE (final stretch, deep checks failed) – not checked yet
+- DDS (final stretch, deep checks failed) – not checked yet
+- PQC (final stretch, deep checks failed) – not checked yet
+- ni-woof (final stretch, deep checks failed) – not checked yet
+- REPLY (final stretch, deep checks failed) – not checked yet
+- NEURABRAIN (final stretch, deep checks failed) – not checked yet
+- Demoncoin (final stretch, deep checks failed) – not checked yet
+- RUMORS (final stretch, deep checks failed) – not checked yet
+- Demoncoin (final stretch, deep checks failed) – not checked yet
+- Demoncoin (final stretch, deep checks failed) – not checked yet
+- Beta (final stretch, deep checks failed) – not checked yet
+- TAPPR (migrated, deep checks failed) – not checked yet
+- ALM (final stretch, deep checks failed) – not checked yet
+- SUKI (final stretch, deep checks failed) – not checked yet
+- Bitmas (final stretch, deep checks failed) – not checked yet
+- BUDDY (final stretch, deep checks failed) – not checked yet
+- MFP (final stretch, deep checks failed) – not checked yet
+- Beta (final stretch, deep checks failed) – not checked yet
+- ALM (migrated, deep checks failed) – not checked yet
+- Judas (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- CC (final stretch, deep checks failed) – not checked yet
+- Snowball (final stretch, deep checks failed) – not checked yet
+- Dogfood (final stretch, deep checks failed) – not checked yet
+- SANTAHAT (migrated, deep checks failed) – not checked yet
+- JEJE (final stretch, deep checks failed) – not checked yet
