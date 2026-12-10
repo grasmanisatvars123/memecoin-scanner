@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 04:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 04:56 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CRN (final stretch, deep checks ok) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- Trader (migrated, deep checks failed) – not checked yet
-- ◎ (migrated, deep checks failed) – not checked yet
-- Noob (final stretch, deep checks failed) – not checked yet
-- pet (migrated, deep checks failed) – not checked yet
-- QUANTICULAR (migrated, deep checks failed) – not checked yet
-- Starknet (migrated, deep checks failed) – not checked yet
-- XHORSE (final stretch, deep checks failed) – not checked yet
-- HWELLA (final stretch, deep checks failed) – not checked yet
-- SHRINCSnet (migrated, deep checks failed) – not checked yet
-- ACR (migrated, deep checks failed) – not checked yet
-- BITCOIN (final stretch, deep checks failed) – not checked yet
-- BEETC (final stretch, deep checks failed) – not checked yet
-- XHORSE (final stretch, deep checks failed) – not checked yet
-- HWELLA (final stretch, deep checks failed) – not checked yet
-- QOGE (final stretch, deep checks failed) – not checked yet
-- Qoge (final stretch, deep checks failed) – not checked yet
 - HODL (final stretch, deep checks failed) – not checked yet
 - Starknet (final stretch, deep checks failed) – not checked yet
 - BITCAT (final stretch, deep checks failed) – not checked yet
@@ -369,3 +351,19 @@ Lessons: none yet
 - BOXABL (final stretch, deep checks failed) – not checked yet
 - FUZMOUF (final stretch, deep checks failed) – not checked yet
 - PUMP  (final stretch, deep checks failed) – not checked yet
+- ONEPIECE (final stretch, deep checks failed) – not checked yet
+- HOLD (final stretch, deep checks failed) – not checked yet
+- Mousley (migrated, deep checks failed) – not checked yet
+- RUMORS (migrated, deep checks failed) – not checked yet
+- SEPE (final stretch, deep checks failed) – not checked yet
+- SEPE (final stretch, deep checks failed) – not checked yet
+- PEQE (migrated, deep checks failed) – not checked yet
+- QUMP (final stretch, deep checks failed) – not checked yet
+- q/acc (final stretch, deep checks failed) – not checked yet
+- QINU (final stretch, deep checks ok) – not checked yet
+- qDave (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- Degenmas (final stretch, deep checks failed) – not checked yet
+- qGuy (final stretch, deep checks failed) – not checked yet
+- QSOL (final stretch, deep checks failed) – not checked yet
+- q/acc (final stretch, deep checks failed) – not checked yet

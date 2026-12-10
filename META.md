@@ -1,23 +1,19 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-10 04:27 UTC · from 26 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-10 04:55 UTC · from 27 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **quantum** | QALPACA, QFART, QOGE |
-| **opcat** | OPCAT |
-| **moonshot** | UKFLMS |
-| **financial** | UKFLMS |
-| **ukflms** | UKFLMS |
 | **american** | ACR |
-| **crypto** | ACR |
 | **reserve** | ACR |
+| **crypto** | ACR |
+| **groktora** | GROKTORA |
 | **claudia** | CLAUDIA |
 | **triplet** | TripleT |
 | **mihao** | mihao |
 | **cate** | CATE |
-| **pois** | Pois |
 | **revbtc** | REVBTC |
+| **pois** | Pois |
 | **ansem** | ANSEM |
 
 ## Biggest runners
@@ -25,17 +21,17 @@ Updated 2026-12-10 04:27 UTC · from 26 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | ACR | American Crypto Reserve | $125.87M |
-| UKFLMS | UK FINANCIAL MOONSHOT TOKEN | $84.85M |
-| ANSEM | ANSEM | $20.61M |
-| CATE | CATE | $19.71M |
-| CLAUDIA | CLAUDIA | $12.86M |
-| TripleT | TripleT | $2.49M |
-| REVBTC | REVBTC | $2.41M |
-| mihao | mihao | $2.29M |
-| OPCAT | OP_CAT | $1.77M |
-| Pois | Pois | $1.26M |
-| TWO | TWO | $685.5k |
-| FUNNY | FUNNY | $382.8k |
-| Punch | Punch | $339.3k |
-| LIANG | LIANG | $137.9k |
+| GROKTORA | Groktora | $32.67M |
+| ANSEM | ANSEM | $20.60M |
+| CATE | CATE | $19.67M |
+| CLAUDIA | CLAUDIA | $12.52M |
+| TripleT | TripleT | $2.52M |
+| mihao | mihao | $2.32M |
+| REVBTC | REVBTC | $1.79M |
+| Pois | Pois | $1.29M |
+| TWO | TWO | $888.8k |
+| FUNNY | FUNNY | $375.7k |
+| Punch | Punch | $335.9k |
+| LIANG | LIANG | $130.2k |
 | TOAD | The Toad Cat | $119.1k |
+| pillo | pillo | $116.2k |
