@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 21:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 22:03 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- WIN (final stretch, deep checks failed) – not checked yet
-- 2026 (final stretch, deep checks failed) – not checked yet
-- MOON (final stretch, deep checks failed) – not checked yet
-- NMC (final stretch, deep checks ok) – not checked yet
-- CC (final stretch, deep checks failed) – not checked yet
-- JASON (migrated, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- Artifact (final stretch, deep checks failed) – not checked yet
-- TAILWATCH (final stretch, deep checks failed) – not checked yet
-- MINER (final stretch, deep checks ok) – not checked yet
-- HASH (final stretch, deep checks failed) – not checked yet
-- UBM (migrated, deep checks ok) – not checked yet
-- fartball (final stretch, deep checks failed) – not checked yet
-- ABTC (migrated, deep checks failed) – not checked yet
-- netenyehu (final stretch, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- Callpad (final stretch, deep checks failed) – not checked yet
 - pat (final stretch, deep checks ok) – not checked yet
 - HODL (final stretch, deep checks failed) – not checked yet
 - 감다살 (final stretch, deep checks failed) – not checked yet
@@ -357,3 +340,29 @@ Lessons: none yet
 - OPTIMIST (final stretch, deep checks failed) – not checked yet
 - LARPCOIN (migrated, deep checks failed) – not checked yet
 - NYX (final stretch, deep checks failed) – not checked yet
+- HK47 (migrated, deep checks failed) – not checked yet
+- Owed (final stretch, deep checks failed) – not checked yet
+- QWOJAK (migrated, deep checks failed) – not checked yet
+- mike (final stretch, deep checks failed) – not checked yet
+- FIVE (final stretch, deep checks failed) – not checked yet
+- BTC 50K (migrated, deep checks failed) – not checked yet
+- HASHD (final stretch, deep checks failed) – not checked yet
+- JUMP (migrated, deep checks failed) – not checked yet
+- SIGIL (final stretch, deep checks ok) – not checked yet
+- . (final stretch, deep checks failed) – not checked yet
+- QWOJAK (migrated, deep checks failed) – not checked yet
+- PANIK (migrated, deep checks failed) – not checked yet
+- . (final stretch, deep checks ok) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- DonateGG (migrated, deep checks failed) – not checked yet
+- CHIBU (migrated, deep checks failed) – not checked yet
+- MrBeast (migrated, deep checks failed) – not checked yet
+- Charity (final stretch, deep checks failed) – not checked yet
+- Charityfolio (final stretch, deep checks failed) – not checked yet
+- LEAP (final stretch, deep checks failed) – not checked yet
+- QROCK (final stretch, deep checks failed) – not checked yet
+- INKBLADE (final stretch, deep checks failed) – not checked yet
+- cryptoshekel (migrated, deep checks failed) – not checked yet
+- GTA6 Coin (final stretch, deep checks failed) – not checked yet
+- CULTure (final stretch, deep checks failed) – not checked yet
+- MCLEAN (final stretch, deep checks failed) – not checked yet
