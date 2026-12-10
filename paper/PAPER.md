@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 04:56 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 05:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,29 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- HODL (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- BITCAT (final stretch, deep checks failed) – not checked yet
-- SHRINCS (final stretch, deep checks failed) – not checked yet
-- PEQE (migrated, deep checks failed) – not checked yet
-- QPC (final stretch, deep checks failed) – not checked yet
-- QALPACA (final stretch, deep checks ok) – not checked yet
-- qubit (final stretch, deep checks failed) – not checked yet
-- QOGE (final stretch, deep checks failed) – not checked yet
-- FROWNIX (migrated, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- BAIT (final stretch, deep checks ok) – not checked yet
-- TITTIES (final stretch, deep checks failed) – not checked yet
-- BALLHOG (final stretch, deep checks failed) – not checked yet
-- MrComputer (final stretch, deep checks ok) – not checked yet
-- PILLED (final stretch, deep checks failed) – not checked yet
-- AAPL (migrated, deep checks failed) – not checked yet
-- QFART (final stretch, deep checks failed) – not checked yet
-- QOOMER (final stretch, deep checks failed) – not checked yet
-- Clavmas (final stretch, deep checks failed) – not checked yet
-- Gemini (final stretch, deep checks failed) – not checked yet
-- Call (final stretch, deep checks failed) – not checked yet
-- callinu (final stretch, deep checks failed) – not checked yet
 - FIGHT (final stretch, deep checks failed) – not checked yet
 - Goat (migrated, deep checks failed) – not checked yet
 - QOIN (final stretch, deep checks failed) – not checked yet
@@ -367,3 +344,21 @@ Lessons: none yet
 - qGuy (final stretch, deep checks failed) – not checked yet
 - QSOL (final stretch, deep checks failed) – not checked yet
 - q/acc (final stretch, deep checks failed) – not checked yet
+- NEURABOOK (final stretch, deep checks failed) – not checked yet
+- quant (final stretch, deep checks failed) – not checked yet
+- BOXABL (migrated, deep checks failed) – not checked yet
+- qSHIB (final stretch, deep checks failed) – not checked yet
+- QIGGA (final stretch, deep checks failed) – not checked yet
+- Qubit (final stretch, deep checks failed) – not checked yet
+- BrokeFish (final stretch, deep checks failed) – not checked yet
+- CRN  (final stretch, deep checks failed) – not checked yet
+- MELOMOON (final stretch, deep checks failed) – not checked yet
+- PURRBED (final stretch, deep checks failed) – not checked yet
+- BTCD (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- btcfarm (final stretch, deep checks failed) – not checked yet
+- ASML (final stretch, deep checks failed) – not checked yet
+- STAMP (final stretch, deep checks ok) – not checked yet
+- Qubit (final stretch, deep checks failed) – not checked yet
+- ACT:Q (final stretch, deep checks failed) – not checked yet
+- wely (final stretch, deep checks failed) – not checked yet
