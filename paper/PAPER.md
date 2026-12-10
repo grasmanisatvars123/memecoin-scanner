@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 15:23 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 15:52 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- QIM (final stretch, deep checks ok) – not checked yet
-- Jeff (final stretch, deep checks failed) – not checked yet
-- PRIVLY (final stretch, deep checks failed) – not checked yet
-- TWODRAWERS (migrated, deep checks failed) – not checked yet
-- MINECRAFT (final stretch, deep checks failed) – not checked yet
-- DLD (migrated, deep checks failed) – not checked yet
-- kim (final stretch, deep checks failed) – not checked yet
-- cumpute (final stretch, deep checks failed) – not checked yet
-- kitler (final stretch, deep checks failed) – not checked yet
-- DRIVEL (final stretch, deep checks failed) – not checked yet
-- LEONIDA  (final stretch, deep checks failed) – not checked yet
-- NCI6900 (final stretch, deep checks failed) – not checked yet
-- NETs (final stretch, deep checks failed) – not checked yet
-- NET (final stretch, deep checks failed) – not checked yet
-- NET (final stretch, deep checks failed) – not checked yet
-- SUPERBOWL (migrated, deep checks failed) – not checked yet
 - SOLSEC (migrated, deep checks failed) – not checked yet
 - NETs (final stretch, deep checks ok) – not checked yet
 - AtomDebt (migrated, deep checks failed) – not checked yet
@@ -359,3 +343,25 @@ Lessons: none yet
 - ALON (final stretch, deep checks failed) – not checked yet
 - PRISM (final stretch, deep checks failed) – not checked yet
 - Claws (final stretch, deep checks failed) – not checked yet
+- MMaaS (final stretch, deep checks failed) – not checked yet
+- RISE (final stretch, deep checks failed) – not checked yet
+- Anthropad (final stretch, deep checks failed) – not checked yet
+- ALM (final stretch, deep checks failed) – not checked yet
+- QUANTCULAR (final stretch, deep checks failed) – not checked yet
+- DIGGY (final stretch, deep checks failed) – not checked yet
+- Factories (final stretch, deep checks failed) – not checked yet
+- PepsDirect (final stretch, deep checks failed) – not checked yet
+- DOG (final stretch, deep checks failed) – not checked yet
+- PERRY (migrated, deep checks failed) – not checked yet
+- HNDL (final stretch, deep checks failed) – not checked yet
+- 1 (migrated, deep checks failed) – not checked yet
+- TRUMP (final stretch, deep checks failed) – not checked yet
+- 0047 (final stretch, deep checks failed) – not checked yet
+- QOGE (migrated, deep checks failed) – not checked yet
+- UOF (migrated, deep checks failed) – not checked yet
+- BABYBTC (final stretch, deep checks failed) – not checked yet
+- mogged (final stretch, deep checks failed) – not checked yet
+- RICH (migrated, deep checks failed) – not checked yet
+- FACTORY (final stretch, deep checks failed) – not checked yet
+- Nestlé (final stretch, deep checks ok) – not checked yet
+- FACTORY (final stretch, deep checks failed) – not checked yet
