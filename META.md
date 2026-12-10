@@ -1,36 +1,36 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-10 09:12 UTC · from 22 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-10 09:40 UTC · from 22 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
+| **reserve** | AU79 |
 | **gold** | AU79 |
 | **united** | AU79 |
-| **reserve** | AU79 |
 | **claudia** | CLAUDIA |
 | **triplet** | TripleT |
 | **mihao** | mihao |
 | **pino** | PINO |
 | **cate** | CATE |
-| **ansem** | ANSEM |
 | **cupsey** | Cupsey |
+| **hold** | HOLD |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| AU79 | UNITED GOLD RESERVE | $690.10M |
-| ANSEM | ANSEM | $20.48M |
-| CATE | CATE | $18.75M |
-| CLAUDIA | CLAUDIA | $11.51M |
-| mihao | mihao | $2.44M |
-| TripleT | TripleT | $2.42M |
-| PINO | PINO | $1.69M |
-| Cupsey | Cupsey | $1.65M |
-| TWO | TWO | $986.9k |
-| QNTS | QNTS | $645.4k |
-| QEPE | QEPE | $449.5k |
-| Punch | Punch | $394.0k |
-| FUNNY | FUNNY | $371.4k |
-| מלחמה | Israeli Civil War | $136.7k |
-| LIANG | LIANG | $120.8k |
+| AU79 | UNITED GOLD RESERVE | $697.31M |
+| CATE | CATE | $18.73M |
+| CLAUDIA | CLAUDIA | $11.54M |
+| TripleT | TripleT | $2.49M |
+| mihao | mihao | $2.47M |
+| Cupsey | Cupsey | $1.67M |
+| PINO | PINO | $1.58M |
+| HOLD | HOLD | $1.52M |
+| TWO | TWO | $1.16M |
+| QNTS | QNTS | $627.8k |
+| QEPE | QEPE | $412.0k |
+| Punch | Punch | $402.0k |
+| FUNNY | FUNNY | $380.5k |
+| מלחמה | Israeli Civil War | $114.8k |
+| LIANG | LIANG | $114.3k |

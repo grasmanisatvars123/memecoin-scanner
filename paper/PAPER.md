@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 09:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 09:41 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,14 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- מלחמה (migrated, deep checks failed) – not checked yet
-- TWEET (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- サンペイ (final stretch, deep checks failed) – not checked yet
-- Satoshi (final stretch, deep checks failed) – not checked yet
-- SC (final stretch, deep checks failed) – not checked yet
-- NLS (migrated, deep checks failed) – not checked yet
-- RUNEBELL (final stretch, deep checks failed) – not checked yet
 - Haaland (migrated, deep checks failed) – not checked yet
 - dcock (final stretch, deep checks ok) – not checked yet
 - AU79 (migrated, deep checks failed) – not checked yet
@@ -342,3 +334,20 @@ Lessons: none yet
 - CAT (final stretch, deep checks failed) – not checked yet
 - TWO (migrated, deep checks failed) – not checked yet
 - Horsefart (final stretch, deep checks failed) – not checked yet
+- Canoe (final stretch, deep checks failed) – not checked yet
+- NEURABOOK (migrated, deep checks failed) – not checked yet
+- Soul (final stretch, deep checks failed) – not checked yet
+- INCS (final stretch, deep checks failed) – not checked yet
+- TTS (final stretch, deep checks ok) – not checked yet
+- ARC (final stretch, deep checks failed) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
+- TANGYUAN (final stretch, deep checks failed) – not checked yet
+- WISDOM (final stretch, deep checks failed) – not checked yet
+- Starknet (migrated, deep checks failed) – not checked yet
+- Grok Bot (final stretch, deep checks failed) – not checked yet
+- BLUEBOY (final stretch, deep checks failed) – not checked yet
+- Treasures (final stretch, deep checks failed) – not checked yet
+- NVFILES (final stretch, deep checks failed) – not checked yet
+- Runes (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- SC (final stretch, deep checks failed) – not checked yet
