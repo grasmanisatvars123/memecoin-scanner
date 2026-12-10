@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 23:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 23:56 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,34 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- INKBLADE (final stretch, deep checks failed) – not checked yet
-- cryptoshekel (migrated, deep checks failed) – not checked yet
-- GTA6 Coin (final stretch, deep checks failed) – not checked yet
-- CULTure (final stretch, deep checks failed) – not checked yet
-- MCLEAN (final stretch, deep checks failed) – not checked yet
-- RI (final stretch, deep checks failed) – not checked yet
-- BITBUX (final stretch, deep checks ok) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- BITBUX (final stretch, deep checks ok) – not checked yet
-- PIXIE (final stretch, deep checks ok) – not checked yet
-- BITBUX (final stretch, deep checks failed) – not checked yet
-- TASTE (final stretch, deep checks failed) – not checked yet
-- RTM (migrated, deep checks failed) – not checked yet
-- CAT (final stretch, deep checks failed) – not checked yet
-- FTKC (final stretch, deep checks failed) – not checked yet
-- GLYPH (final stretch, deep checks failed) – not checked yet
-- INVINCIBLE (final stretch, deep checks failed) – not checked yet
-- NEURAHUB (final stretch, deep checks failed) – not checked yet
-- XMAS (final stretch, deep checks failed) – not checked yet
-- RUNE (final stretch, deep checks failed) – not checked yet
-- HOURBID (final stretch, deep checks failed) – not checked yet
-- CryptoCredits (final stretch, deep checks failed) – not checked yet
-- QRCOIN (final stretch, deep checks ok) – not checked yet
-- NEWSCUM (final stretch, deep checks failed) – not checked yet
-- Collect (final stretch, deep checks failed) – not checked yet
-- Banks (final stretch, deep checks ok) – not checked yet
-- MCLEAN (final stretch, deep checks failed) – not checked yet
-- billy (migrated, deep checks failed) – not checked yet
 - minecat (final stretch, deep checks ok) – not checked yet
 - MINECAT (final stretch, deep checks failed) – not checked yet
 - NEMO  (final stretch, deep checks failed) – not checked yet
@@ -372,3 +344,21 @@ Lessons: none yet
 - PQE (final stretch, deep checks failed) – not checked yet
 - EPSTEIN (final stretch, deep checks failed) – not checked yet
 - Chibi (migrated, deep checks failed) – not checked yet
+- PQE (final stretch, deep checks failed) – not checked yet
+- RSI (final stretch, deep checks failed) – not checked yet
+- SAVER (final stretch, deep checks failed) – not checked yet
+- CLAVTOSHI (migrated, deep checks failed) – not checked yet
+- FORMAL (final stretch, deep checks failed) – not checked yet
+- QWOJAK (migrated, deep checks failed) – not checked yet
+- SpaceBeyond (final stretch, deep checks failed) – not checked yet
+- BLOCX (final stretch, deep checks failed) – not checked yet
+- PROFIT (final stretch, deep checks ok) – not checked yet
+- FACTORY (final stretch, deep checks failed) – not checked yet
+- CLAVTOSHI (migrated, deep checks failed) – not checked yet
+- HOURSALE (final stretch, deep checks failed) – not checked yet
+- Poppy (migrated, deep checks failed) – not checked yet
+- PoE2 (migrated, deep checks failed) – not checked yet
+- CUP (migrated, deep checks failed) – not checked yet
+- Gogo (migrated, deep checks failed) – not checked yet
+- RANDSEND (final stretch, deep checks failed) – not checked yet
+- Graham (final stretch, deep checks failed) – not checked yet
