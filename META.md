@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-10 18:43 UTC · from 35 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-10 19:11 UTC · from 36 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -16,18 +16,18 @@ Updated 2026-12-10 18:43 UTC · from 35 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CLAUDIA | CLAUDIA | $11.57M |
-| mihao | mihao | $2.43M |
-| TripleT | TripleT | $2.36M |
-| OPCAT | OPCAT | $1.54M |
+| CLAUDIA | CLAUDIA | $12.06M |
+| mihao | mihao | $2.40M |
+| TripleT | TripleT | $2.29M |
+| OPCAT | OPCAT | $1.46M |
+| TWO | TWO | $1.45M |
 | PINO | PINO | $1.39M |
-| TWO | TWO | $1.34M |
-| PQC | Post-Quantum Cat | $566.4k |
-| BITPE | Bitcoin Pepe | $561.5k |
-| QNTS | QNTS | $447.0k |
-| FUNNY | FUNNY | $422.6k |
-| Punch | Punch | $417.5k |
-| qrBTC | Quantum-Resistant Bitcoin | $381.0k |
-| QEPE | QEPE | $354.7k |
-| QLAUDIA | Quantum Claudia | $313.1k |
-| NBC100 | NBC100: The Live Celebration | $309.5k |
+| QLAUDIA | Quantum Claudia | $553.5k |
+| BITPE | Bitcoin Pepe | $536.7k |
+| QNTS | QNTS | $455.6k |
+| FUNNY | FUNNY | $453.1k |
+| qrBTC | Quantum-Resistant Bitcoin | $444.6k |
+| Punch | Punch | $429.0k |
+| QEPE | QEPE | $389.6k |
+| PQC | Post-Quantum Cat | $298.4k |
+| Mittens | Mittens | $220.9k |

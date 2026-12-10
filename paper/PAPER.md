@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 18:43 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-10 19:11 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,28 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- gary (final stretch, deep checks failed) – not checked yet
-- Nestle (final stretch, deep checks failed) – not checked yet
-- maxing (migrated, deep checks failed) – not checked yet
-- Geekedward (final stretch, deep checks failed) – not checked yet
-- FOMOCAT (migrated, deep checks failed) – not checked yet
-- knob bob (final stretch, deep checks failed) – not checked yet
-- Trenchmas (final stretch, deep checks failed) – not checked yet
-- AGENT47 (final stretch, deep checks failed) – not checked yet
-- S&P500 (final stretch, deep checks ok) – not checked yet
-- USD (final stretch, deep checks failed) – not checked yet
-- ICE (final stretch, deep checks failed) – not checked yet
-- PUMPCHAN (final stretch, deep checks ok) – not checked yet
-- COMBO (final stretch, deep checks failed) – not checked yet
-- IRIAM (final stretch, deep checks failed) – not checked yet
-- 8WARS  (final stretch, deep checks failed) – not checked yet
-- PUMPCHAN (final stretch, deep checks failed) – not checked yet
-- LOLA (final stretch, deep checks failed) – not checked yet
-- Mittens (migrated, deep checks failed) – not checked yet
-- IENA (final stretch, deep checks failed) – not checked yet
-- MARIN (final stretch, deep checks failed) – not checked yet
-- ALPHABET (final stretch, deep checks failed) – not checked yet
-- Satoimo (migrated, deep checks failed) – not checked yet
 - SENSITIVEGIRL (final stretch, deep checks failed) – not checked yet
 - BLOQ (final stretch, deep checks failed) – not checked yet
 - PQC (migrated, deep checks failed) – not checked yet
@@ -381,3 +359,20 @@ Lessons: none yet
 - BC (final stretch, deep checks failed) – not checked yet
 - Enabler (final stretch, deep checks failed) – not checked yet
 - STC (final stretch, deep checks failed) – not checked yet
+- lilpump (final stretch, deep checks failed) – not checked yet
+- HO HO HOLD (final stretch, deep checks failed) – not checked yet
+- Caesar (final stretch, deep checks failed) – not checked yet
+- trust (final stretch, deep checks failed) – not checked yet
+- $QBTC (final stretch, deep checks failed) – not checked yet
+- RUNE (final stretch, deep checks failed) – not checked yet
+- Arlo (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- DFC (final stretch, deep checks ok) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- FREEMAP (final stretch, deep checks failed) – not checked yet
+- TwoHolders (final stretch, deep checks failed) – not checked yet
+- MIRA (final stretch, deep checks failed) – not checked yet
+- FSD INSANE (migrated, deep checks failed) – not checked yet
+- PumpTube (migrated, deep checks failed) – not checked yet
+- WHITEPAPER (final stretch, deep checks ok) – not checked yet
+- Unc (final stretch, deep checks failed) – not checked yet
