@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 21:17 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 21:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- NARUTO (final stretch, deep checks failed) – not checked yet
-- STARMAN (final stretch, deep checks failed) – not checked yet
-- UOX (migrated, deep checks failed) – not checked yet
-- Spaceplug (final stretch, deep checks failed) – not checked yet
-- Pepe (migrated, deep checks failed) – not checked yet
-- PRSNT (final stretch, deep checks failed) – not checked yet
-- luck (final stretch, deep checks failed) – not checked yet
-- Hangsi (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- pepeinu (final stretch, deep checks failed) – not checked yet
-- wwwbtc (final stretch, deep checks failed) – not checked yet
-- XAI (final stretch, deep checks ok) – not checked yet
-- Hank  (final stretch, deep checks failed) – not checked yet
-- XAI (final stretch, deep checks ok) – not checked yet
-- zkgbo (final stretch, deep checks failed) – not checked yet
-- BITPENGU (migrated, deep checks failed) – not checked yet
-- BALD BET (migrated, deep checks failed) – not checked yet
-- STRANGERS (final stretch, deep checks failed) – not checked yet
-- APOCALYPSE (final stretch, deep checks failed) – not checked yet
 - PINA (final stretch, deep checks failed) – not checked yet
 - 1000X (final stretch, deep checks failed) – not checked yet
 - kmch (final stretch, deep checks failed) – not checked yet
@@ -357,3 +338,21 @@ Lessons: none yet
 - ASI (migrated, deep checks failed) – not checked yet
 - JAWISLAW (final stretch, deep checks failed) – not checked yet
 - Anthropic (final stretch, deep checks failed) – not checked yet
+- TKNS (final stretch, deep checks failed) – not checked yet
+- CALYPSO (migrated, deep checks failed) – not checked yet
+- DREAM (migrated, deep checks failed) – not checked yet
+- TA (migrated, deep checks failed) – not checked yet
+- MEW (final stretch, deep checks failed) – not checked yet
+- GTA6 Coin (final stretch, deep checks failed) – not checked yet
+- Tuktak (final stretch, deep checks failed) – not checked yet
+- CALYPSO (final stretch, deep checks failed) – not checked yet
+- VStrangers (final stretch, deep checks failed) – not checked yet
+- TAC (migrated, deep checks failed) – not checked yet
+- GRAB (migrated, deep checks failed) – not checked yet
+- BABYTRUMP (migrated, deep checks failed) – not checked yet
+- DREAM (final stretch, deep checks failed) – not checked yet
+- DACALY (migrated, deep checks failed) – not checked yet
+- OR (final stretch, deep checks failed) – not checked yet
+- DRAGON2 (final stretch, deep checks failed) – not checked yet
+- OTChy (migrated, deep checks failed) – not checked yet
+- SPARK (final stretch, deep checks failed) – not checked yet
