@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-11 20:48 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-11 21:17 UTC · from 32 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -19,18 +19,18 @@ Updated 2026-12-11 20:48 UTC · from 30 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| UOX | United Oil Exchange | $81.15M |
+| UOX | United Oil Exchange | $81.47M |
 | DOF | Digital Oil Fund | $31.64M |
-| CATE | CATE | $18.42M |
-| UOF | UOF | $13.78M |
-| CLAUDIA | CLAUDIA | $9.92M |
+| CATE | CATE | $18.51M |
+| UOF | UOF | $13.85M |
+| CLAUDIA | CLAUDIA | $10.08M |
 | CoT | CoT | $3.97M |
-| Punch | Punch | $3.08M |
-| mihao | mihao | $2.56M |
-| TWO | TWO | $1.04M |
-| PENGUIN | PENGUIN | $628.9k |
-| FUNNY | FUNNY | $447.7k |
-| Poppy | Poppy | $329.5k |
-| QEPE | QEPE | $286.3k |
-| MOONCAT | MOONCAT | $200.3k |
-| BITPENGU | Bitcoin Penguin | $133.9k |
+| Punch | Punch | $2.73M |
+| mihao | mihao | $2.50M |
+| TWO | TWO | $988.6k |
+| PENGUIN | PENGUIN | $600.5k |
+| FUNNY | FUNNY | $400.2k |
+| Poppy | Poppy | $305.9k |
+| QEPE | QEPE | $277.7k |
+| MOONCAT | MOONCAT | $179.1k |
+| LDR | LDR | $132.0k |
