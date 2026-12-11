@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 22:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 23:11 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,29 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CALYPSO (final stretch, deep checks failed) – not checked yet
-- ASTRA (final stretch, deep checks failed) – not checked yet
-- JOYCAT (migrated, deep checks failed) – not checked yet
-- CALYPSO (final stretch, deep checks failed) – not checked yet
-- ASI (migrated, deep checks failed) – not checked yet
-- JAWISLAW (final stretch, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- TKNS (final stretch, deep checks failed) – not checked yet
-- CALYPSO (migrated, deep checks failed) – not checked yet
-- DREAM (migrated, deep checks failed) – not checked yet
-- TA (migrated, deep checks failed) – not checked yet
-- MEW (final stretch, deep checks failed) – not checked yet
-- GTA6 Coin (final stretch, deep checks failed) – not checked yet
-- Tuktak (final stretch, deep checks failed) – not checked yet
-- CALYPSO (final stretch, deep checks failed) – not checked yet
-- VStrangers (final stretch, deep checks failed) – not checked yet
-- TAC (migrated, deep checks failed) – not checked yet
-- GRAB (migrated, deep checks failed) – not checked yet
-- BABYTRUMP (migrated, deep checks failed) – not checked yet
-- DREAM (final stretch, deep checks failed) – not checked yet
-- DACALY (migrated, deep checks failed) – not checked yet
-- OR (final stretch, deep checks failed) – not checked yet
-- DRAGON2 (final stretch, deep checks failed) – not checked yet
 - OTChy (migrated, deep checks failed) – not checked yet
 - SPARK (final stretch, deep checks failed) – not checked yet
 - JACK (final stretch, deep checks failed) – not checked yet
@@ -358,3 +335,25 @@ Lessons: none yet
 - QWERTY (migrated, deep checks failed) – not checked yet
 - CALYPSO (final stretch, deep checks failed) – not checked yet
 - MM (final stretch, deep checks failed) – not checked yet
+- Glyph (final stretch, deep checks failed) – not checked yet
+- ROOM (final stretch, deep checks failed) – not checked yet
+- Mouth (final stretch, deep checks failed) – not checked yet
+- QPANIC (migrated, deep checks failed) – not checked yet
+- CALYPSO (final stretch, deep checks failed) – not checked yet
+- 柴犬 (migrated, deep checks failed) – not checked yet
+- btcball (final stretch, deep checks failed) – not checked yet
+- Jackson (migrated, deep checks failed) – not checked yet
+- OTTO (final stretch, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- 柴犬 (final stretch, deep checks failed) – not checked yet
+- GPT6.3 (final stretch, deep checks failed) – not checked yet
+- MoonBoy (migrated, deep checks failed) – not checked yet
+- FAVELA  (final stretch, deep checks failed) – not checked yet
+- Pumpflix (final stretch, deep checks failed) – not checked yet
+- CORKY (final stretch, deep checks failed) – not checked yet
+- AMC (migrated, deep checks failed) – not checked yet
+- HAL (migrated, deep checks failed) – not checked yet
+- zDOG (final stretch, deep checks failed) – not checked yet
+- CALYPSO (final stretch, deep checks failed) – not checked yet
+- FRST (final stretch, deep checks failed) – not checked yet
+- HASHCOVER (final stretch, deep checks failed) – not checked yet
