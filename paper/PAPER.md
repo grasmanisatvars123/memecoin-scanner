@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 14:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 14:38 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,33 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BAXTER (final stretch, deep checks failed) – not checked yet
-- CALLIT (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- NEURAPAUSE (final stretch, deep checks failed) – not checked yet
-- HIGHER (final stretch, deep checks failed) – not checked yet
-- catmas (final stretch, deep checks failed) – not checked yet
-- NYANCAT (migrated, deep checks failed) – not checked yet
-- FLEDGLING (migrated, deep checks failed) – not checked yet
-- HIGHER (final stretch, deep checks ok) – not checked yet
-- QPANIC (final stretch, deep checks failed) – not checked yet
-- BAXTER (final stretch, deep checks failed) – not checked yet
-- NYANCAT (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- EZHUTHACHAN (final stretch, deep checks failed) – not checked yet
-- HIGHER (final stretch, deep checks ok) – not checked yet
-- PANIC (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- pain (final stretch, deep checks failed) – not checked yet
-- pain (final stretch, deep checks failed) – not checked yet
-- GTA6 Coin (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- MOONCAT (final stretch, deep checks failed) – not checked yet
-- CALLIT (final stretch, deep checks failed) – not checked yet
-- PANIC (final stretch, deep checks failed) – not checked yet
-- STRANGER (migrated, deep checks failed) – not checked yet
-- SATGLYPH (migrated, deep checks failed) – not checked yet
-- ragebait (final stretch, deep checks failed) – not checked yet
 - Keyboard (final stretch, deep checks failed) – not checked yet
 - HEART (migrated, deep checks failed) – not checked yet
 - dca (final stretch, deep checks failed) – not checked yet
@@ -367,3 +340,20 @@ Lessons: none yet
 - UFCCAT (final stretch, deep checks failed) – not checked yet
 - SpaceX (migrated, deep checks failed) – not checked yet
 - B (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- MOONCAT (migrated, deep checks failed) – not checked yet
+- OTChy (final stretch, deep checks failed) – not checked yet
+- EVOLUTION (final stretch, deep checks failed) – not checked yet
+- BITPE (migrated, deep checks failed) – not checked yet
+- TANGYUAN (final stretch, deep checks failed) – not checked yet
+- CHILLBORN (final stretch, deep checks failed) – not checked yet
+- BEYHIVE (final stretch, deep checks failed) – not checked yet
+- MAVUNO (migrated, deep checks failed) – not checked yet
+- SOLPRINT (final stretch, deep checks failed) – not checked yet
+- MAVUNO (final stretch, deep checks failed) – not checked yet
+- puchi (final stretch, deep checks failed) – not checked yet
+- Paul (final stretch, deep checks failed) – not checked yet
+- LARP (migrated, deep checks failed) – not checked yet
+- MemeMovie (final stretch, deep checks failed) – not checked yet
+- Hamilton (final stretch, deep checks failed) – not checked yet
