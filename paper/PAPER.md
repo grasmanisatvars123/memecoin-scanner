@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 00:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 01:22 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,27 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- QSTEINDD (final stretch, deep checks failed) – not checked yet
-- Cola (final stretch, deep checks failed) – not checked yet
-- PQE (final stretch, deep checks failed) – not checked yet
-- EPSTEIN (final stretch, deep checks failed) – not checked yet
-- Chibi (migrated, deep checks failed) – not checked yet
-- PQE (final stretch, deep checks failed) – not checked yet
-- RSI (final stretch, deep checks failed) – not checked yet
-- SAVER (final stretch, deep checks failed) – not checked yet
-- CLAVTOSHI (migrated, deep checks failed) – not checked yet
-- FORMAL (final stretch, deep checks failed) – not checked yet
-- QWOJAK (migrated, deep checks failed) – not checked yet
-- SpaceBeyond (final stretch, deep checks failed) – not checked yet
-- BLOCX (final stretch, deep checks failed) – not checked yet
-- PROFIT (final stretch, deep checks ok) – not checked yet
-- FACTORY (final stretch, deep checks failed) – not checked yet
-- CLAVTOSHI (migrated, deep checks failed) – not checked yet
-- HOURSALE (final stretch, deep checks failed) – not checked yet
-- Poppy (migrated, deep checks failed) – not checked yet
-- PoE2 (migrated, deep checks failed) – not checked yet
-- CUP (migrated, deep checks failed) – not checked yet
-- Gogo (migrated, deep checks failed) – not checked yet
 - RANDSEND (final stretch, deep checks failed) – not checked yet
 - Graham (final stretch, deep checks failed) – not checked yet
 - Gogo (final stretch, deep checks failed) – not checked yet
@@ -378,3 +357,23 @@ Lessons: none yet
 - BLUEY (final stretch, deep checks failed) – not checked yet
 - BULL (migrated, deep checks failed) – not checked yet
 - CALLBALL (final stretch, deep checks failed) – not checked yet
+- LOOONG (final stretch, deep checks failed) – not checked yet
+- Starknet (migrated, deep checks failed) – not checked yet
+- NBR (migrated, deep checks failed) – not checked yet
+- 1B (migrated, deep checks failed) – not checked yet
+- LAMBO (final stretch, deep checks failed) – not checked yet
+- CallPool (final stretch, deep checks failed) – not checked yet
+- tradition (final stretch, deep checks failed) – not checked yet
+- FSD INSANE (migrated, deep checks failed) – not checked yet
+- UOF (migrated, deep checks failed) – not checked yet
+- MOONCAT (final stretch, deep checks failed) – not checked yet
+- MOONCAT (final stretch, deep checks failed) – not checked yet
+- DRAWLINE (final stretch, deep checks ok) – not checked yet
+- POF (final stretch, deep checks failed) – not checked yet
+- NBR (migrated, deep checks failed) – not checked yet
+- PEPE (final stretch, deep checks failed) – not checked yet
+- PEPE (final stretch, deep checks failed) – not checked yet
+- ABTC (final stretch, deep checks failed) – not checked yet
+- GIGLPRESS (migrated, deep checks failed) – not checked yet
+- billy (migrated, deep checks failed) – not checked yet
+- UOF (migrated, deep checks failed) – not checked yet
