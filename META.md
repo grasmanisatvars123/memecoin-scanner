@@ -1,12 +1,10 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-11 08:57 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-11 09:26 UTC · from 24 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **punch** | Punch, パンチ |
-| **united** | UOF |
-| **fund** | UOF |
 | **bitpe** | BITPE |
 | **claudia** | CLAUDIA |
 | **pino** | PINO |
@@ -18,18 +16,18 @@ Updated 2026-12-11 08:57 UTC · from 28 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| UOF | United Oil Fund | $207.84M |
 | UOX | UOX | $81.74M |
-| CATE | CATE | $17.46M |
-| CLAUDIA | CLAUDIA | $10.48M |
-| Punch | Punch | $4.76M |
-| mihao | mihao | $2.54M |
-| TripleT | TripleT | $2.10M |
-| BITPE | BITPE | $1.54M |
+| CATE | CATE | $17.37M |
+| CLAUDIA | CLAUDIA | $10.28M |
+| Punch | Punch | $5.14M |
+| mihao | mihao | $2.57M |
+| TripleT | TripleT | $2.14M |
+| BITPE | BITPE | $1.63M |
 | PINO | PINO | $1.20M |
-| TWO | TWO | $727.3k |
-| Poppy | Poppy | $465.8k |
-| FUNNY | FUNNY | $421.3k |
-| MOONCAT | MOONCAT | $364.5k |
-| QEPE | QEPE | $196.1k |
-| LDR | LDR | $114.7k |
+| TWO | TWO | $722.2k |
+| Poppy | Poppy | $434.6k |
+| FUNNY | FUNNY | $424.3k |
+| MOONCAT | MOONCAT | $354.7k |
+| QEPE | QEPE | $188.7k |
+| パンチ | Justice for punch | $178.6k |
+| LDR | LDR | $121.1k |
