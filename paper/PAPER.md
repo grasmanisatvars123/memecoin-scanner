@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 04:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 04:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- HODLER (final stretch, deep checks failed) – not checked yet
-- 0X (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- SKETCHY (final stretch, deep checks ok) – not checked yet
-- Bubblana (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- CIRUS (final stretch, deep checks failed) – not checked yet
-- peeb (final stretch, deep checks failed) – not checked yet
-- BQC (final stretch, deep checks failed) – not checked yet
-- COILSON (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- BMONEY (final stretch, deep checks ok) – not checked yet
-- MOSH (final stretch, deep checks failed) – not checked yet
-- PEPECASH (final stretch, deep checks failed) – not checked yet
-- OW (final stretch, deep checks failed) – not checked yet
-- JokeBear (final stretch, deep checks failed) – not checked yet
 - UOF (migrated, deep checks failed) – not checked yet
 - Washington (migrated, deep checks failed) – not checked yet
 - Gemini (final stretch, deep checks failed) – not checked yet
@@ -357,3 +341,17 @@ Lessons: none yet
 - RATS (final stretch, deep checks failed) – not checked yet
 - DOWNSIN (migrated, deep checks failed) – not checked yet
 - ONE (final stretch, deep checks failed) – not checked yet
+- Grok (final stretch, deep checks failed) – not checked yet
+- MM (final stretch, deep checks failed) – not checked yet
+- BITPE (migrated, deep checks failed) – not checked yet
+- althea (final stretch, deep checks failed) – not checked yet
+- CI (final stretch, deep checks ok) – not checked yet
+- Bubblana (migrated, deep checks failed) – not checked yet
+- HPD (final stretch, deep checks failed) – not checked yet
+- STATUS (final stretch, deep checks failed) – not checked yet
+- DOTAXO (migrated, deep checks failed) – not checked yet
+- coin (final stretch, deep checks failed) – not checked yet
+- UOF (migrated, deep checks failed) – not checked yet
+- UOF (migrated, deep checks failed) – not checked yet
+- BQC (final stretch, deep checks failed) – not checked yet
+- BOB (final stretch, deep checks failed) – not checked yet
