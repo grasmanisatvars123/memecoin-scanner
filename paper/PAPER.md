@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 17:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 17:58 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TIME (final stretch, deep checks failed) – not checked yet
-- Bumpfun (migrated, deep checks failed) – not checked yet
-- Bumpfun (migrated, deep checks failed) – not checked yet
-- Hedgemas (migrated, deep checks failed) – not checked yet
-- Plushie (migrated, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- RIPSOROS (final stretch, deep checks failed) – not checked yet
-- 	SHLEG (migrated, deep checks failed) – not checked yet
-- monk (final stretch, deep checks failed) – not checked yet
-- FOOL (final stretch, deep checks failed) – not checked yet
-- FOOL (migrated, deep checks failed) – not checked yet
-- FOOL (final stretch, deep checks failed) – not checked yet
-- FOOL (final stretch, deep checks failed) – not checked yet
-- BARNEY (final stretch, deep checks failed) – not checked yet
-- FOOL (final stretch, deep checks failed) – not checked yet
-- ROUNDTABLE (final stretch, deep checks failed) – not checked yet
-- FOOL (final stretch, deep checks failed) – not checked yet
-- FOOL (migrated, deep checks failed) – not checked yet
 - AMC (final stretch, deep checks failed) – not checked yet
 - PKAI (final stretch, deep checks failed) – not checked yet
 - SATOSHI (final stretch, deep checks ok) – not checked yet
@@ -357,3 +339,22 @@ Lessons: none yet
 - fomo (final stretch, deep checks failed) – not checked yet
 - PAYOLA (final stretch, deep checks failed) – not checked yet
 - GUTES (final stretch, deep checks failed) – not checked yet
+- OranMama (migrated, deep checks failed) – not checked yet
+- Pedro (final stretch, deep checks failed) – not checked yet
+- PFG (final stretch, deep checks failed) – not checked yet
+- RABBI (final stretch, deep checks ok) – not checked yet
+- SMANY (final stretch, deep checks failed) – not checked yet
+- SHORT (final stretch, deep checks failed) – not checked yet
+- BAGWORKER (migrated, deep checks failed) – not checked yet
+- High Poly (final stretch, deep checks failed) – not checked yet
+- Bagworkoor (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- EZHUTHACHAN (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- TURTLES (final stretch, deep checks failed) – not checked yet
+- Starknet (migrated, deep checks failed) – not checked yet
+- GENNY (final stretch, deep checks ok) – not checked yet
+- BF (final stretch, deep checks failed) – not checked yet
+- FACEREVEAL (final stretch, deep checks failed) – not checked yet
+- hako (final stretch, deep checks failed) – not checked yet
+- QUANTMEME (final stretch, deep checks failed) – not checked yet
