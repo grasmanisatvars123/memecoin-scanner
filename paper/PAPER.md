@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 20:20 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 20:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ENSHRINC (final stretch, deep checks failed) – not checked yet
-- WCR (final stretch, deep checks failed) – not checked yet
-- CHIP LOCK (migrated, deep checks failed) – not checked yet
-- TWOPILLS (final stretch, deep checks failed) – not checked yet
-- ECASH (final stretch, deep checks ok) – not checked yet
-- TENSO (final stretch, deep checks failed) – not checked yet
-- SELENE (final stretch, deep checks failed) – not checked yet
-- DOGE2 (final stretch, deep checks failed) – not checked yet
-- FIPUNCH (final stretch, deep checks failed) – not checked yet
-- DOGE2 (final stretch, deep checks failed) – not checked yet
-- TERVON (final stretch, deep checks failed) – not checked yet
-- https (migrated, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- DOF (migrated, deep checks failed) – not checked yet
-- QBADGER (final stretch, deep checks failed) – not checked yet
-- BADGER (final stretch, deep checks failed) – not checked yet
 - WARIOLON (final stretch, deep checks failed) – not checked yet
 - QHB (final stretch, deep checks failed) – not checked yet
 - Up (migrated, deep checks failed) – not checked yet
@@ -353,3 +337,21 @@ Lessons: none yet
 - BALD BET (migrated, deep checks failed) – not checked yet
 - STRANGERS (final stretch, deep checks failed) – not checked yet
 - APOCALYPSE (final stretch, deep checks failed) – not checked yet
+- PINA (final stretch, deep checks failed) – not checked yet
+- 1000X (final stretch, deep checks failed) – not checked yet
+- kmch (final stretch, deep checks failed) – not checked yet
+- MILL (final stretch, deep checks failed) – not checked yet
+- $1M (final stretch, deep checks failed) – not checked yet
+- RCH (migrated, deep checks failed) – not checked yet
+- CALYPSO (migrated, deep checks failed) – not checked yet
+- pumpmas (final stretch, deep checks ok) – not checked yet
+- ASTRA (final stretch, deep checks failed) – not checked yet
+- CALYPSO (migrated, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- QSATOSHI (migrated, deep checks failed) – not checked yet
+- CALYPSO (final stretch, deep checks failed) – not checked yet
+- SLNH (final stretch, deep checks failed) – not checked yet
+- honse (final stretch, deep checks failed) – not checked yet
+- 420 (final stretch, deep checks failed) – not checked yet
+- Milwaukee (final stretch, deep checks failed) – not checked yet
+- FAB (final stretch, deep checks failed) – not checked yet
