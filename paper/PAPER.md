@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 12:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 12:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,27 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Punch (final stretch, deep checks failed) – not checked yet
-- Dune (migrated, deep checks failed) – not checked yet
-- pain (final stretch, deep checks failed) – not checked yet
-- CARDCUDDLE (migrated, deep checks failed) – not checked yet
-- BITPE (final stretch, deep checks failed) – not checked yet
-- PANIC (final stretch, deep checks failed) – not checked yet
-- 4 (final stretch, deep checks failed) – not checked yet
-- BITPE (final stretch, deep checks failed) – not checked yet
-- PETA (final stretch, deep checks failed) – not checked yet
-- QFISH (final stretch, deep checks failed) – not checked yet
-- ORDILINK (final stretch, deep checks failed) – not checked yet
-- WIZARD (final stretch, deep checks failed) – not checked yet
-- Dune (migrated, deep checks failed) – not checked yet
-- TOLY (final stretch, deep checks ok) – not checked yet
-- パンチ (migrated, deep checks ok) – not checked yet
-- mumu (final stretch, deep checks failed) – not checked yet
-- SK (final stretch, deep checks failed) – not checked yet
-- ARM (final stretch, deep checks failed) – not checked yet
-- Cultcoin (final stretch, deep checks failed) – not checked yet
-- monke (final stretch, deep checks failed) – not checked yet
-- $LOAD (final stretch, deep checks failed) – not checked yet
 - QLINK (final stretch, deep checks failed) – not checked yet
 - QLINK (final stretch, deep checks failed) – not checked yet
 - Mobile (final stretch, deep checks failed) – not checked yet
@@ -352,3 +331,25 @@ Lessons: none yet
 - QPANIC (final stretch, deep checks failed) – not checked yet
 - QPANIC (final stretch, deep checks failed) – not checked yet
 - 짤코인 (final stretch, deep checks failed) – not checked yet
+- NYANCAT (final stretch, deep checks ok) – not checked yet
+- Callout (final stretch, deep checks failed) – not checked yet
+- LAUFEY (final stretch, deep checks failed) – not checked yet
+- xQc (final stretch, deep checks failed) – not checked yet
+- mumu (final stretch, deep checks failed) – not checked yet
+- namidanuki (final stretch, deep checks failed) – not checked yet
+- mumu (final stretch, deep checks failed) – not checked yet
+- APOLLO (final stretch, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- apeinu (final stretch, deep checks failed) – not checked yet
+- HI (final stretch, deep checks failed) – not checked yet
+- Cheeky (final stretch, deep checks failed) – not checked yet
+- PI (final stretch, deep checks failed) – not checked yet
+- Ginbato (final stretch, deep checks failed) – not checked yet
+- BAXTER (final stretch, deep checks failed) – not checked yet
+- CALLIT (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- NEURAPAUSE (final stretch, deep checks failed) – not checked yet
+- HIGHER (final stretch, deep checks failed) – not checked yet
+- catmas (final stretch, deep checks failed) – not checked yet
+- NYANCAT (migrated, deep checks failed) – not checked yet
+- FLEDGLING (migrated, deep checks failed) – not checked yet
