@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-10 23:56 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 00:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- minecat (final stretch, deep checks ok) – not checked yet
-- MINECAT (final stretch, deep checks failed) – not checked yet
-- NEMO  (final stretch, deep checks failed) – not checked yet
-- PUMPCHAN (final stretch, deep checks failed) – not checked yet
-- apesik (final stretch, deep checks failed) – not checked yet
-- MCLEAN (final stretch, deep checks failed) – not checked yet
-- BC (final stretch, deep checks failed) – not checked yet
-- Callouts (migrated, deep checks failed) – not checked yet
-- ROCK (final stretch, deep checks failed) – not checked yet
-- early (final stretch, deep checks failed) – not checked yet
-- idk (final stretch, deep checks failed) – not checked yet
-- GI (final stretch, deep checks failed) – not checked yet
-- CALLCAT (final stretch, deep checks ok) – not checked yet
-- TWOVOICES (final stretch, deep checks failed) – not checked yet
-- MCLEAN (final stretch, deep checks failed) – not checked yet
-- HEAT (final stretch, deep checks failed) – not checked yet
-- CAT (final stretch, deep checks failed) – not checked yet
-- QWOJAK (migrated, deep checks failed) – not checked yet
 - VOICES (final stretch, deep checks failed) – not checked yet
 - Eric (final stretch, deep checks failed) – not checked yet
 - QWOJAK (migrated, deep checks failed) – not checked yet
@@ -362,3 +344,25 @@ Lessons: none yet
 - Gogo (migrated, deep checks failed) – not checked yet
 - RANDSEND (final stretch, deep checks failed) – not checked yet
 - Graham (final stretch, deep checks failed) – not checked yet
+- Gogo (final stretch, deep checks failed) – not checked yet
+- TESLA (final stretch, deep checks failed) – not checked yet
+- QWG (migrated, deep checks failed) – not checked yet
+- CATI (migrated, deep checks failed) – not checked yet
+- TELETUBBIES (final stretch, deep checks failed) – not checked yet
+- RANDSEND (final stretch, deep checks failed) – not checked yet
+- RANT (final stretch, deep checks failed) – not checked yet
+- AMG (final stretch, deep checks failed) – not checked yet
+- TUNES (final stretch, deep checks failed) – not checked yet
+- EI (final stretch, deep checks failed) – not checked yet
+- HNDL (final stretch, deep checks failed) – not checked yet
+- WildEXP (final stretch, deep checks failed) – not checked yet
+- HNDL (final stretch, deep checks failed) – not checked yet
+- HNDL (final stretch, deep checks failed) – not checked yet
+- SCF (final stretch, deep checks failed) – not checked yet
+- HNDL (final stretch, deep checks failed) – not checked yet
+- AGENCBALL (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- HNDL (final stretch, deep checks failed) – not checked yet
+- BOTJI (final stretch, deep checks failed) – not checked yet
+- PUMPMAXING (final stretch, deep checks failed) – not checked yet
+- FORK (migrated, deep checks failed) – not checked yet
