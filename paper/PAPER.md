@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 03:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 04:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,39 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FOREST (final stretch, deep checks failed) – not checked yet
-- PEPE (final stretch, deep checks failed) – not checked yet
-- Queen (final stretch, deep checks failed) – not checked yet
-- TQI (final stretch, deep checks failed) – not checked yet
-- MOONCAT (migrated, deep checks failed) – not checked yet
-- BUDDY (final stretch, deep checks failed) – not checked yet
-- RIP BLIZZ (migrated, deep checks failed) – not checked yet
-- MOONDOG (migrated, deep checks failed) – not checked yet
-- CLAVTOSHI (migrated, deep checks failed) – not checked yet
-- LLP (final stretch, deep checks failed) – not checked yet
-- ASS (final stretch, deep checks failed) – not checked yet
-- Bubblana (final stretch, deep checks failed) – not checked yet
-- ASS (final stretch, deep checks failed) – not checked yet
-- HODL (final stretch, deep checks failed) – not checked yet
-- JIZZMAS2 (final stretch, deep checks failed) – not checked yet
-- FOOLCOIN (final stretch, deep checks ok) – not checked yet
-- PIZZA (final stretch, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- MIM (final stretch, deep checks failed) – not checked yet
-- MOONCAT (final stretch, deep checks failed) – not checked yet
-- OS (final stretch, deep checks ok) – not checked yet
-- GROKU (final stretch, deep checks failed) – not checked yet
-- OWLS (migrated, deep checks failed) – not checked yet
-- KNTX (final stretch, deep checks failed) – not checked yet
-- YHWH (migrated, deep checks failed) – not checked yet
-- BABYPEPE (final stretch, deep checks failed) – not checked yet
-- ALPACAS (final stretch, deep checks ok) – not checked yet
-- Minechy (final stretch, deep checks failed) – not checked yet
-- TEENY (migrated, deep checks failed) – not checked yet
-- TEENY (migrated, deep checks failed) – not checked yet
-- DOOROC (final stretch, deep checks failed) – not checked yet
-- SIRIUS (final stretch, deep checks ok) – not checked yet
-- Qards (final stretch, deep checks failed) – not checked yet
 - HODLER (final stretch, deep checks failed) – not checked yet
 - 0X (final stretch, deep checks failed) – not checked yet
 - Starknet (final stretch, deep checks failed) – not checked yet
@@ -372,3 +339,21 @@ Lessons: none yet
 - WSOP (final stretch, deep checks failed) – not checked yet
 - TWO (migrated, deep checks failed) – not checked yet
 - Reddrax (final stretch, deep checks failed) – not checked yet
+- BITCHAN (final stretch, deep checks failed) – not checked yet
+- LMEOW (final stretch, deep checks failed) – not checked yet
+- Degenmas (final stretch, deep checks failed) – not checked yet
+- SPCX8F (migrated, deep checks failed) – not checked yet
+- CLAUDIABATON (final stretch, deep checks failed) – not checked yet
+- RESET (final stretch, deep checks failed) – not checked yet
+- Z0 (final stretch, deep checks failed) – not checked yet
+- MOONCAT (final stretch, deep checks failed) – not checked yet
+- SHADE (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- MOONCAT (migrated, deep checks failed) – not checked yet
+- kash (final stretch, deep checks failed) – not checked yet
+- btcrooms (final stretch, deep checks failed) – not checked yet
+- MOONCAT (migrated, deep checks failed) – not checked yet
+- P2Z (final stretch, deep checks failed) – not checked yet
+- RATS (final stretch, deep checks failed) – not checked yet
+- DOWNSIN (migrated, deep checks failed) – not checked yet
+- ONE (final stretch, deep checks failed) – not checked yet
