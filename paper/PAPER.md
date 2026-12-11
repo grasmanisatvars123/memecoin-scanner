@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 06:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 07:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- keith (migrated, deep checks failed) – not checked yet
-- NEMESIIS (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- FTKC (migrated, deep checks failed) – not checked yet
-- R9KOIN (final stretch, deep checks failed) – not checked yet
-- Holodisc (final stretch, deep checks ok) – not checked yet
-- CORE (migrated, deep checks failed) – not checked yet
-- Inu (final stretch, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- PI (final stretch, deep checks failed) – not checked yet
-- SWIPR (final stretch, deep checks failed) – not checked yet
-- toshi (final stretch, deep checks ok) – not checked yet
-- BITPE (migrated, deep checks failed) – not checked yet
-- INU (final stretch, deep checks failed) – not checked yet
-- AAAC (final stretch, deep checks failed) – not checked yet
-- CLAUDIABATON (final stretch, deep checks failed) – not checked yet
 - wifmas (final stretch, deep checks failed) – not checked yet
 - Meta (migrated, deep checks failed) – not checked yet
 - BTC (final stretch, deep checks failed) – not checked yet
@@ -343,3 +327,21 @@ Lessons: none yet
 - Claude AI (final stretch, deep checks failed) – not checked yet
 - kolkart (final stretch, deep checks failed) – not checked yet
 - Solvicular (final stretch, deep checks failed) – not checked yet
+- 1 (final stretch, deep checks ok) – not checked yet
+- CERTIFICATE (final stretch, deep checks failed) – not checked yet
+- DOTSPAD (final stretch, deep checks failed) – not checked yet
+- COMM (migrated, deep checks failed) – not checked yet
+- trench (final stretch, deep checks failed) – not checked yet
+- GILLA (migrated, deep checks failed) – not checked yet
+- 1 (final stretch, deep checks failed) – not checked yet
+- WCR (final stretch, deep checks failed) – not checked yet
+- McLovin (final stretch, deep checks failed) – not checked yet
+- NextStranger (final stretch, deep checks failed) – not checked yet
+- Punch (migrated, deep checks failed) – not checked yet
+- BONSAI (final stretch, deep checks failed) – not checked yet
+- BTCBALL (final stretch, deep checks failed) – not checked yet
+- BITPE (migrated, deep checks failed) – not checked yet
+- q-MOAT (final stretch, deep checks failed) – not checked yet
+- PUPU (final stretch, deep checks failed) – not checked yet
+- minecat (final stretch, deep checks failed) – not checked yet
+- シド (final stretch, deep checks failed) – not checked yet
