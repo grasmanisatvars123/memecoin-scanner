@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 07:32 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 08:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,17 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- HH (final stretch, deep checks failed) – not checked yet
-- POGE (final stretch, deep checks failed) – not checked yet
-- Ho-Pe (final stretch, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- XCAT (final stretch, deep checks failed) – not checked yet
-- 𝕏CAT (final stretch, deep checks ok) – not checked yet
-- QROK (final stretch, deep checks failed) – not checked yet
-- 🔪 (final stretch, deep checks failed) – not checked yet
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- kolkart (final stretch, deep checks failed) – not checked yet
-- Solvicular (final stretch, deep checks failed) – not checked yet
 - 1 (final stretch, deep checks ok) – not checked yet
 - CERTIFICATE (final stretch, deep checks failed) – not checked yet
 - DOTSPAD (final stretch, deep checks failed) – not checked yet
@@ -343,3 +332,20 @@ Lessons: none yet
 - EWWO (final stretch, deep checks failed) – not checked yet
 - PUMPBEANS (final stretch, deep checks failed) – not checked yet
 - GOAT (final stretch, deep checks failed) – not checked yet
+- got (final stretch, deep checks failed) – not checked yet
+- GOAT (final stretch, deep checks failed) – not checked yet
+- 401JK (migrated, deep checks failed) – not checked yet
+- 0X (final stretch, deep checks ok) – not checked yet
+- UOX (migrated, deep checks failed) – not checked yet
+- QOGE (migrated, deep checks failed) – not checked yet
+- BMC (final stretch, deep checks failed) – not checked yet
+- POTETOLANG (final stretch, deep checks failed) – not checked yet
+- BMC (final stretch, deep checks failed) – not checked yet
+- Punch (final stretch, deep checks failed) – not checked yet
+- パンチ (final stretch, deep checks failed) – not checked yet
+- Bullmas (final stretch, deep checks failed) – not checked yet
+- PREDICT (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- bc1r (final stretch, deep checks failed) – not checked yet
+- SuperEye (final stretch, deep checks failed) – not checked yet
+- maggie (migrated, deep checks failed) – not checked yet
