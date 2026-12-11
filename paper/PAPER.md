@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 15:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 15:35 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Solar (final stretch, deep checks failed) – not checked yet
-- Bitcoinicular (final stretch, deep checks failed) – not checked yet
-- Nuanju (final stretch, deep checks failed) – not checked yet
-- BOB (final stretch, deep checks failed) – not checked yet
-- QPI (final stretch, deep checks failed) – not checked yet
-- CASASCIUS (final stretch, deep checks failed) – not checked yet
-- CAPSULE (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- Gemini (migrated, deep checks failed) – not checked yet
-- Nyunyut (final stretch, deep checks failed) – not checked yet
-- LAURA (final stretch, deep checks failed) – not checked yet
-- NOTACARROT (final stretch, deep checks failed) – not checked yet
-- CHILLBORN (final stretch, deep checks failed) – not checked yet
-- Xingxing (final stretch, deep checks failed) – not checked yet
-- BITPE (migrated, deep checks failed) – not checked yet
 - Plumber (final stretch, deep checks failed) – not checked yet
 - UFCCAT (final stretch, deep checks failed) – not checked yet
 - SpaceX (migrated, deep checks failed) – not checked yet
@@ -356,3 +341,23 @@ Lessons: none yet
 - NOIR (migrated, deep checks failed) – not checked yet
 - QWG (final stretch, deep checks failed) – not checked yet
 - eelslap (final stretch, deep checks failed) – not checked yet
+- QPANIC (migrated, deep checks failed) – not checked yet
+- ABR (migrated, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- SPROTO (migrated, deep checks failed) – not checked yet
+- INKLOW (migrated, deep checks failed) – not checked yet
+- PARI (migrated, deep checks failed) – not checked yet
+- Pat (migrated, deep checks failed) – not checked yet
+- Hedgemas (final stretch, deep checks ok) – not checked yet
+- PUNCH (final stretch, deep checks failed) – not checked yet
+- CUDDLE (migrated, deep checks failed) – not checked yet
+- OBS (migrated, deep checks failed) – not checked yet
+- HULL (final stretch, deep checks failed) – not checked yet
+- babyshrek (migrated, deep checks failed) – not checked yet
+- BOWLENTINE (final stretch, deep checks failed) – not checked yet
+- TL (final stretch, deep checks failed) – not checked yet
+- TESLA ERA (final stretch, deep checks failed) – not checked yet
+- PlanetComp (migrated, deep checks failed) – not checked yet
+- BCAT (final stretch, deep checks failed) – not checked yet
+- BULLISH (migrated, deep checks failed) – not checked yet
+- CUDDLE (migrated, deep checks failed) – not checked yet
