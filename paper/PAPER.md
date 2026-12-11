@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 19:52 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 20:20 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,16 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Glow (final stretch, deep checks ok) – not checked yet
-- MAX (migrated, deep checks failed) – not checked yet
-- Grogneur (migrated, deep checks failed) – not checked yet
-- TWODEVS (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- Ballchy (final stretch, deep checks failed) – not checked yet
-- PUMPY (final stretch, deep checks failed) – not checked yet
-- TELL (final stretch, deep checks failed) – not checked yet
-- BITPENGU (migrated, deep checks failed) – not checked yet
-- PunchFund (final stretch, deep checks failed) – not checked yet
 - ENSHRINC (final stretch, deep checks failed) – not checked yet
 - WCR (final stretch, deep checks failed) – not checked yet
 - CHIP LOCK (migrated, deep checks failed) – not checked yet
@@ -349,3 +339,17 @@ Lessons: none yet
 - UOX (migrated, deep checks failed) – not checked yet
 - Spaceplug (final stretch, deep checks failed) – not checked yet
 - Pepe (migrated, deep checks failed) – not checked yet
+- PRSNT (final stretch, deep checks failed) – not checked yet
+- luck (final stretch, deep checks failed) – not checked yet
+- Hangsi (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- pepeinu (final stretch, deep checks failed) – not checked yet
+- wwwbtc (final stretch, deep checks failed) – not checked yet
+- XAI (final stretch, deep checks ok) – not checked yet
+- Hank  (final stretch, deep checks failed) – not checked yet
+- XAI (final stretch, deep checks ok) – not checked yet
+- zkgbo (final stretch, deep checks failed) – not checked yet
+- BITPENGU (migrated, deep checks failed) – not checked yet
+- BALD BET (migrated, deep checks failed) – not checked yet
+- STRANGERS (final stretch, deep checks failed) – not checked yet
+- APOCALYPSE (final stretch, deep checks failed) – not checked yet
