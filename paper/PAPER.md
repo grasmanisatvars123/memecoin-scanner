@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 05:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 05:39 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Neurafarm (final stretch, deep checks failed) – not checked yet
-- WSOP (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- Reddrax (final stretch, deep checks failed) – not checked yet
-- BITCHAN (final stretch, deep checks failed) – not checked yet
-- LMEOW (final stretch, deep checks failed) – not checked yet
-- Degenmas (final stretch, deep checks failed) – not checked yet
-- SPCX8F (migrated, deep checks failed) – not checked yet
-- CLAUDIABATON (final stretch, deep checks failed) – not checked yet
-- RESET (final stretch, deep checks failed) – not checked yet
-- Z0 (final stretch, deep checks failed) – not checked yet
-- MOONCAT (final stretch, deep checks failed) – not checked yet
-- SHADE (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- MOONCAT (migrated, deep checks failed) – not checked yet
-- kash (final stretch, deep checks failed) – not checked yet
-- btcrooms (final stretch, deep checks failed) – not checked yet
-- MOONCAT (migrated, deep checks failed) – not checked yet
 - P2Z (final stretch, deep checks failed) – not checked yet
 - RATS (final stretch, deep checks failed) – not checked yet
 - DOWNSIN (migrated, deep checks failed) – not checked yet
@@ -352,3 +334,20 @@ Lessons: none yet
 - memecoins (migrated, deep checks failed) – not checked yet
 - MOONCAT (final stretch, deep checks failed) – not checked yet
 - keith (migrated, deep checks failed) – not checked yet
+- NEMESIIS (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- FTKC (migrated, deep checks failed) – not checked yet
+- R9KOIN (final stretch, deep checks failed) – not checked yet
+- Holodisc (final stretch, deep checks ok) – not checked yet
+- CORE (migrated, deep checks failed) – not checked yet
+- Inu (final stretch, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- PI (final stretch, deep checks failed) – not checked yet
+- SWIPR (final stretch, deep checks failed) – not checked yet
+- toshi (final stretch, deep checks ok) – not checked yet
+- BITPE (migrated, deep checks failed) – not checked yet
+- INU (final stretch, deep checks failed) – not checked yet
+- AAAC (final stretch, deep checks failed) – not checked yet
+- CLAUDIABATON (final stretch, deep checks failed) – not checked yet
+- wifmas (final stretch, deep checks failed) – not checked yet
+- Meta (migrated, deep checks failed) – not checked yet
