@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 17:58 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 18:26 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- AMC (final stretch, deep checks failed) – not checked yet
-- PKAI (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks ok) – not checked yet
-- Plushie (final stretch, deep checks failed) – not checked yet
-- FLC (final stretch, deep checks failed) – not checked yet
-- DONATEGG (final stretch, deep checks failed) – not checked yet
-- Hidey (final stretch, deep checks failed) – not checked yet
-- UOF (migrated, deep checks failed) – not checked yet
-- FOOL (final stretch, deep checks failed) – not checked yet
-- FoolCoin (final stretch, deep checks failed) – not checked yet
-- TIX (final stretch, deep checks failed) – not checked yet
-- quield (final stretch, deep checks failed) – not checked yet
-- Parodycoin (final stretch, deep checks failed) – not checked yet
-- FOOL (final stretch, deep checks failed) – not checked yet
-- ASTROCEO (migrated, deep checks failed) – not checked yet
 - BTC (final stretch, deep checks failed) – not checked yet
 - 404 (migrated, deep checks failed) – not checked yet
 - PUNCH (migrated, deep checks failed) – not checked yet
@@ -358,3 +343,25 @@ Lessons: none yet
 - FACEREVEAL (final stretch, deep checks failed) – not checked yet
 - hako (final stretch, deep checks failed) – not checked yet
 - QUANTMEME (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- Vagueposting (migrated, deep checks failed) – not checked yet
+- q=9 (final stretch, deep checks failed) – not checked yet
+- XBOBOYCOTT (final stretch, deep checks failed) – not checked yet
+- BELIEVE (migrated, deep checks failed) – not checked yet
+- minecat (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- ETHEL (final stretch, deep checks failed) – not checked yet
+- Solly (final stretch, deep checks failed) – not checked yet
+- MOONCAT (migrated, deep checks failed) – not checked yet
+- Q=9 (final stretch, deep checks failed) – not checked yet
+- NUTMEG (final stretch, deep checks ok) – not checked yet
+- Nimoza (final stretch, deep checks failed) – not checked yet
+- OpenBook (migrated, deep checks failed) – not checked yet
+- Rent (final stretch, deep checks failed) – not checked yet
+- Peace (final stretch, deep checks failed) – not checked yet
+- TESLA XMAS (migrated, deep checks failed) – not checked yet
+- TM (final stretch, deep checks failed) – not checked yet
+- BAOLA (final stretch, deep checks failed) – not checked yet
+- TOKK (final stretch, deep checks failed) – not checked yet
+- Glow (final stretch, deep checks ok) – not checked yet
+- MAX (migrated, deep checks failed) – not checked yet
