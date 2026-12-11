@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 07:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 07:32 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,19 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- wifmas (final stretch, deep checks failed) – not checked yet
-- Meta (migrated, deep checks failed) – not checked yet
-- BTC (final stretch, deep checks failed) – not checked yet
-- RATS (final stretch, deep checks failed) – not checked yet
-- Cloudchat (final stretch, deep checks failed) – not checked yet
-- CRYSTAL (final stretch, deep checks failed) – not checked yet
-- 401JK (final stretch, deep checks failed) – not checked yet
-- UP (migrated, deep checks failed) – not checked yet
-- FOLD (final stretch, deep checks failed) – not checked yet
-- FOLD (migrated, deep checks failed) – not checked yet
-- ELON (migrated, deep checks failed) – not checked yet
-- GIF (final stretch, deep checks failed) – not checked yet
-- UOF (migrated, deep checks failed) – not checked yet
 - HH (final stretch, deep checks failed) – not checked yet
 - POGE (final stretch, deep checks failed) – not checked yet
 - Ho-Pe (final stretch, deep checks failed) – not checked yet
@@ -345,3 +332,14 @@ Lessons: none yet
 - PUPU (final stretch, deep checks failed) – not checked yet
 - minecat (final stretch, deep checks failed) – not checked yet
 - シド (final stretch, deep checks failed) – not checked yet
+- BIRD (final stretch, deep checks failed) – not checked yet
+- NOZLO (final stretch, deep checks failed) – not checked yet
+- BITPOP (final stretch, deep checks ok) – not checked yet
+- potato (final stretch, deep checks failed) – not checked yet
+- poteto (final stretch, deep checks failed) – not checked yet
+- poteto (final stretch, deep checks failed) – not checked yet
+- ChatGPT (migrated, deep checks failed) – not checked yet
+- AMY (final stretch, deep checks failed) – not checked yet
+- EWWO (final stretch, deep checks failed) – not checked yet
+- PUMPBEANS (final stretch, deep checks failed) – not checked yet
+- GOAT (final stretch, deep checks failed) – not checked yet
