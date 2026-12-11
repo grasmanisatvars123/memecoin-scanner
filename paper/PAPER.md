@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 13:41 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 14:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- 짤코인 (final stretch, deep checks failed) – not checked yet
-- NYANCAT (final stretch, deep checks ok) – not checked yet
-- Callout (final stretch, deep checks failed) – not checked yet
-- LAUFEY (final stretch, deep checks failed) – not checked yet
-- xQc (final stretch, deep checks failed) – not checked yet
-- mumu (final stretch, deep checks failed) – not checked yet
-- namidanuki (final stretch, deep checks failed) – not checked yet
-- mumu (final stretch, deep checks failed) – not checked yet
-- APOLLO (final stretch, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
-- apeinu (final stretch, deep checks failed) – not checked yet
-- HI (final stretch, deep checks failed) – not checked yet
-- Cheeky (final stretch, deep checks failed) – not checked yet
-- PI (final stretch, deep checks failed) – not checked yet
-- Ginbato (final stretch, deep checks failed) – not checked yet
 - BAXTER (final stretch, deep checks failed) – not checked yet
 - CALLIT (final stretch, deep checks failed) – not checked yet
 - fomo (final stretch, deep checks failed) – not checked yet
@@ -366,3 +351,19 @@ Lessons: none yet
 - Solar (final stretch, deep checks failed) – not checked yet
 - Bitcoinicular (final stretch, deep checks failed) – not checked yet
 - Nuanju (final stretch, deep checks failed) – not checked yet
+- BOB (final stretch, deep checks failed) – not checked yet
+- QPI (final stretch, deep checks failed) – not checked yet
+- CASASCIUS (final stretch, deep checks failed) – not checked yet
+- CAPSULE (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- Gemini (migrated, deep checks failed) – not checked yet
+- Nyunyut (final stretch, deep checks failed) – not checked yet
+- LAURA (final stretch, deep checks failed) – not checked yet
+- NOTACARROT (final stretch, deep checks failed) – not checked yet
+- CHILLBORN (final stretch, deep checks failed) – not checked yet
+- Xingxing (final stretch, deep checks failed) – not checked yet
+- BITPE (migrated, deep checks failed) – not checked yet
+- Plumber (final stretch, deep checks failed) – not checked yet
+- UFCCAT (final stretch, deep checks failed) – not checked yet
+- SpaceX (migrated, deep checks failed) – not checked yet
+- B (final stretch, deep checks failed) – not checked yet
