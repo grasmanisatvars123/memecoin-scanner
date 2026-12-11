@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 11:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 12:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Shillers (final stretch, deep checks failed) – not checked yet
-- Punchmas (final stretch, deep checks failed) – not checked yet
-- APE (final stretch, deep checks failed) – not checked yet
-- Dune (final stretch, deep checks failed) – not checked yet
-- STABLES (final stretch, deep checks failed) – not checked yet
-- TRASHCOIN (final stretch, deep checks failed) – not checked yet
-- PUNCH (final stretch, deep checks failed) – not checked yet
-- Dune (final stretch, deep checks failed) – not checked yet
-- パンチ (migrated, deep checks failed) – not checked yet
-- パンチ (final stretch, deep checks failed) – not checked yet
-- CMYKRGB (final stretch, deep checks failed) – not checked yet
-- mank (final stretch, deep checks failed) – not checked yet
-- Rockstar (final stretch, deep checks failed) – not checked yet
-- BANANA (final stretch, deep checks failed) – not checked yet
-- Jack (final stretch, deep checks failed) – not checked yet
 - Punch (final stretch, deep checks failed) – not checked yet
 - Dune (migrated, deep checks failed) – not checked yet
 - pain (final stretch, deep checks failed) – not checked yet
@@ -354,3 +339,16 @@ Lessons: none yet
 - Qianwen (final stretch, deep checks failed) – not checked yet
 - QPANIC (final stretch, deep checks failed) – not checked yet
 - Dotcrew (final stretch, deep checks failed) – not checked yet
+- QPANIC (final stretch, deep checks failed) – not checked yet
+- AICOIN (migrated, deep checks failed) – not checked yet
+- QPANIC (final stretch, deep checks failed) – not checked yet
+- TOYS (final stretch, deep checks failed) – not checked yet
+- Grogus (final stretch, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- QPANIC (final stretch, deep checks failed) – not checked yet
+- xQc (migrated, deep checks failed) – not checked yet
+- CATMAS (final stretch, deep checks failed) – not checked yet
+- Calypso (final stretch, deep checks failed) – not checked yet
+- QPANIC (final stretch, deep checks failed) – not checked yet
+- QPANIC (final stretch, deep checks failed) – not checked yet
+- 짤코인 (final stretch, deep checks failed) – not checked yet
