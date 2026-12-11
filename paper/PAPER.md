@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 10:51 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 11:19 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -304,27 +304,6 @@ Lessons: none yet
 ## Watching for entries
 
 - PREDICT (final stretch, deep checks failed) – not checked yet
-- Ichikawa (final stretch, deep checks failed) – not checked yet
-- パンチ (migrated, deep checks failed) – not checked yet
-- LONGBLINK (final stretch, deep checks failed) – not checked yet
-- YAGI (final stretch, deep checks failed) – not checked yet
-- Punch (migrated, deep checks failed) – not checked yet
-- PAIR (final stretch, deep checks ok) – not checked yet
-- Karabaş (migrated, deep checks failed) – not checked yet
-- maggie (migrated, deep checks failed) – not checked yet
-- ONE (final stretch, deep checks failed) – not checked yet
-- SÉGUIN (final stretch, deep checks ok) – not checked yet
-- QPUNCH (final stretch, deep checks ok) – not checked yet
-- AnimalsFund (final stretch, deep checks failed) – not checked yet
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- PTOCAT (final stretch, deep checks failed) – not checked yet
-- peta (final stretch, deep checks ok) – not checked yet
-- Koji (final stretch, deep checks failed) – not checked yet
-- HASHBACK (final stretch, deep checks failed) – not checked yet
-- 01coin (final stretch, deep checks failed) – not checked yet
-- peta (final stretch, deep checks failed) – not checked yet
-- PREDICT (final stretch, deep checks failed) – not checked yet
-- PREDICT (final stretch, deep checks failed) – not checked yet
 - Police (final stretch, deep checks failed) – not checked yet
 - Ichikawa (final stretch, deep checks failed) – not checked yet
 - Dune (final stretch, deep checks failed) – not checked yet
@@ -361,3 +340,27 @@ Lessons: none yet
 - Punch (final stretch, deep checks failed) – not checked yet
 - Dune (migrated, deep checks failed) – not checked yet
 - pain (final stretch, deep checks failed) – not checked yet
+- CARDCUDDLE (migrated, deep checks failed) – not checked yet
+- BITPE (final stretch, deep checks failed) – not checked yet
+- PANIC (final stretch, deep checks failed) – not checked yet
+- 4 (final stretch, deep checks failed) – not checked yet
+- BITPE (final stretch, deep checks failed) – not checked yet
+- PETA (final stretch, deep checks failed) – not checked yet
+- QFISH (final stretch, deep checks failed) – not checked yet
+- ORDILINK (final stretch, deep checks failed) – not checked yet
+- WIZARD (final stretch, deep checks failed) – not checked yet
+- Dune (migrated, deep checks failed) – not checked yet
+- TOLY (final stretch, deep checks ok) – not checked yet
+- パンチ (migrated, deep checks ok) – not checked yet
+- mumu (final stretch, deep checks failed) – not checked yet
+- SK (final stretch, deep checks failed) – not checked yet
+- ARM (final stretch, deep checks failed) – not checked yet
+- Cultcoin (final stretch, deep checks failed) – not checked yet
+- monke (final stretch, deep checks failed) – not checked yet
+- $LOAD (final stretch, deep checks failed) – not checked yet
+- QLINK (final stretch, deep checks failed) – not checked yet
+- QLINK (final stretch, deep checks failed) – not checked yet
+- Mobile (final stretch, deep checks failed) – not checked yet
+- TWO (final stretch, deep checks failed) – not checked yet
+- PANIC (final stretch, deep checks failed) – not checked yet
+- QLINK (final stretch, deep checks failed) – not checked yet
