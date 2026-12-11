@@ -1,12 +1,12 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-11 19:23 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-11 19:51 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **punch** | PUNCH, Punch, PunchFund |
-| **penguin** | BITPENGU, PENGUIN |
-| **bitpe** | BITPE, BITPENGU |
+| **fund** | DOF, PunchFund |
+| **digital** | DOF |
 | **claudia** | CLAUDIA |
 | **cate** | CATE |
 | **mihao** | mihao |
@@ -15,18 +15,18 @@ Updated 2026-12-11 19:23 UTC · from 30 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CATE | CATE | $18.83M |
-| CLAUDIA | CLAUDIA | $10.31M |
+| DOF | Digital Oil Fund | $31.92M |
+| CATE | CATE | $18.64M |
+| CLAUDIA | CLAUDIA | $10.15M |
 | CoT | CoT | $3.97M |
-| Punch | Punch | $3.38M |
-| mihao | mihao | $2.61M |
-| TWO | TWO | $1.07M |
-| PENGUIN | PENGUIN | $705.6k |
-| FUNNY | FUNNY | $415.7k |
-| QEPE | QEPE | $382.7k |
-| Poppy | Poppy | $354.9k |
-| MOONCAT | MOONCAT | $278.2k |
-| BITPE | BITPE | $120.8k |
-| LDR | LDR | $111.2k |
-| bob | bob | $101.7k |
-| XBOBOYCOTT | Xbox Boycott | $96.9k |
+| Punch | Punch | $3.45M |
+| mihao | mihao | $2.71M |
+| TWO | TWO | $1.12M |
+| PENGUIN | PENGUIN | $697.9k |
+| FUNNY | FUNNY | $504.3k |
+| Poppy | Poppy | $355.9k |
+| QEPE | QEPE | $314.4k |
+| XBOBOYCOTT | Xbox Boycott | $302.0k |
+| MOONCAT | MOONCAT | $230.1k |
+| Up | Up | $146.4k |
+| DOLLARGA | Dollar Gang | $118.3k |
