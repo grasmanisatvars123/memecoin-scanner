@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 02:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 03:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- UOF (migrated, deep checks failed) – not checked yet
-- BEENZ (final stretch, deep checks failed) – not checked yet
-- OPENFACE (final stretch, deep checks failed) – not checked yet
-- OPENFACE (migrated, deep checks failed) – not checked yet
-- OPENFACE (final stretch, deep checks failed) – not checked yet
-- Boycott (final stretch, deep checks failed) – not checked yet
-- Asteroid (migrated, deep checks failed) – not checked yet
-- OPENFACE (final stretch, deep checks failed) – not checked yet
-- FATCAT (final stretch, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
-- BTCSENPAI (final stretch, deep checks failed) – not checked yet
-- PLUMBER (final stretch, deep checks failed) – not checked yet
-- BI (final stretch, deep checks failed) – not checked yet
-- BI (final stretch, deep checks failed) – not checked yet
-- hearsay (migrated, deep checks failed) – not checked yet
 - SNACK (final stretch, deep checks failed) – not checked yet
 - Asteroid (final stretch, deep checks failed) – not checked yet
 - SILK (final stretch, deep checks failed) – not checked yet
@@ -372,3 +357,20 @@ Lessons: none yet
 - Qards (final stretch, deep checks failed) – not checked yet
 - HODLER (final stretch, deep checks failed) – not checked yet
 - 0X (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- SKETCHY (final stretch, deep checks ok) – not checked yet
+- Bubblana (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- CIRUS (final stretch, deep checks failed) – not checked yet
+- peeb (final stretch, deep checks failed) – not checked yet
+- BQC (final stretch, deep checks failed) – not checked yet
+- COILSON (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- BMONEY (final stretch, deep checks ok) – not checked yet
+- MOSH (final stretch, deep checks failed) – not checked yet
+- PEPECASH (final stretch, deep checks failed) – not checked yet
+- OW (final stretch, deep checks failed) – not checked yet
+- JokeBear (final stretch, deep checks failed) – not checked yet
+- UOF (migrated, deep checks failed) – not checked yet
+- Washington (migrated, deep checks failed) – not checked yet
+- Gemini (final stretch, deep checks failed) – not checked yet
