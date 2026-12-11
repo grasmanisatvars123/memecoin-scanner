@@ -1,14 +1,13 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-11 16:32 UTC · from 35 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-11 17:01 UTC · from 38 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **punch** | FIPUNCH, Punch, UNPUNCH |
+| **quantum** | BCAT, QWG |
 | **cate** | BPCATE, CATE |
-| **bitcoin** | ABR, BCAT |
 | **gotf** | GOTF |
-| **bitpe** | BITPE |
+| **punch** | Punch |
 | **claudia** | CLAUDIA |
 | **mihao** | mihao |
 
@@ -17,17 +16,17 @@ Updated 2026-12-11 16:32 UTC · from 35 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | GOTF | GOTF | $85.61M |
-| CATE | CATE | $18.01M |
+| CATE | CATE | $17.87M |
+| CLAUDIA | CLAUDIA | $10.13M |
 | G0TF | G0TF | $9.80M |
-| CLAUDIA | CLAUDIA | $9.77M |
-| CoT | CoT | $3.95M |
-| Punch | Punch | $3.65M |
-| mihao | mihao | $2.58M |
-| BITPE | BITPE | $1.22M |
-| PENGUIN | PENGUIN | $812.5k |
-| TWO | TWO | $782.8k |
+| CoT | CoT | $3.97M |
+| Punch | Punch | $3.86M |
+| mihao | mihao | $2.64M |
+| TWO | TWO | $827.9k |
+| PENGUIN | PENGUIN | $822.3k |
+| BITPE | BITPE | $595.5k |
 | ABR | American Bitcoin Reserve | $521.7k |
-| FUNNY | FUNNY | $447.7k |
-| QEPE | QEPE | $312.3k |
-| Poppy | Poppy | $288.9k |
-| MOONCAT | MOONCAT | $269.7k |
+| FUNNY | FUNNY | $448.7k |
+| Poppy | Poppy | $312.8k |
+| MOONCAT | MOONCAT | $303.7k |
+| QEPE | QEPE | $273.2k |

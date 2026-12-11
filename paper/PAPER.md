@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 16:32 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 17:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- NOIR (migrated, deep checks failed) – not checked yet
-- QWG (final stretch, deep checks failed) – not checked yet
-- eelslap (final stretch, deep checks failed) – not checked yet
-- QPANIC (migrated, deep checks failed) – not checked yet
-- ABR (migrated, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- SPROTO (migrated, deep checks failed) – not checked yet
-- INKLOW (migrated, deep checks failed) – not checked yet
-- PARI (migrated, deep checks failed) – not checked yet
-- Pat (migrated, deep checks failed) – not checked yet
-- Hedgemas (final stretch, deep checks ok) – not checked yet
-- PUNCH (final stretch, deep checks failed) – not checked yet
-- CUDDLE (migrated, deep checks failed) – not checked yet
-- OBS (migrated, deep checks failed) – not checked yet
-- HULL (final stretch, deep checks failed) – not checked yet
-- babyshrek (migrated, deep checks failed) – not checked yet
-- BOWLENTINE (final stretch, deep checks failed) – not checked yet
-- TL (final stretch, deep checks failed) – not checked yet
-- TESLA ERA (final stretch, deep checks failed) – not checked yet
 - PlanetComp (migrated, deep checks failed) – not checked yet
 - BCAT (final stretch, deep checks failed) – not checked yet
 - BULLISH (migrated, deep checks failed) – not checked yet
@@ -364,3 +345,15 @@ Lessons: none yet
 - PKAI (final stretch, deep checks failed) – not checked yet
 - SATOSHI (final stretch, deep checks ok) – not checked yet
 - Plushie (final stretch, deep checks failed) – not checked yet
+- FLC (final stretch, deep checks failed) – not checked yet
+- DONATEGG (final stretch, deep checks failed) – not checked yet
+- Hidey (final stretch, deep checks failed) – not checked yet
+- UOF (migrated, deep checks failed) – not checked yet
+- FOOL (final stretch, deep checks failed) – not checked yet
+- FoolCoin (final stretch, deep checks failed) – not checked yet
+- TIX (final stretch, deep checks failed) – not checked yet
+- quield (final stretch, deep checks failed) – not checked yet
+- Parodycoin (final stretch, deep checks failed) – not checked yet
+- FOOL (final stretch, deep checks failed) – not checked yet
+- ASTROCEO (migrated, deep checks failed) – not checked yet
+- BTC (final stretch, deep checks failed) – not checked yet
