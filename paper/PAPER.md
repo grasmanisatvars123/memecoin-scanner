@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 16:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 16:32 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Paul (final stretch, deep checks failed) – not checked yet
-- LARP (migrated, deep checks failed) – not checked yet
-- MemeMovie (final stretch, deep checks failed) – not checked yet
-- Hamilton (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- PO (migrated, deep checks failed) – not checked yet
-- Capsule (final stretch, deep checks failed) – not checked yet
-- MAVUNO (migrated, deep checks failed) – not checked yet
-- Lilpepe (migrated, deep checks failed) – not checked yet
-- FIPUNCH (final stretch, deep checks failed) – not checked yet
-- LIONKING (final stretch, deep checks failed) – not checked yet
-- Starknet (migrated, deep checks failed) – not checked yet
-- Simba (final stretch, deep checks ok) – not checked yet
-- Wobbling (migrated, deep checks failed) – not checked yet
-- PO (final stretch, deep checks failed) – not checked yet
-- Runiverse (final stretch, deep checks failed) – not checked yet
-- BCAT (final stretch, deep checks failed) – not checked yet
-- Capsule (final stretch, deep checks failed) – not checked yet
 - NOIR (migrated, deep checks failed) – not checked yet
 - QWG (final stretch, deep checks failed) – not checked yet
 - eelslap (final stretch, deep checks failed) – not checked yet
@@ -363,3 +345,22 @@ Lessons: none yet
 - TIME (final stretch, deep checks failed) – not checked yet
 - Bumpfun (migrated, deep checks failed) – not checked yet
 - Bumpfun (migrated, deep checks failed) – not checked yet
+- Hedgemas (migrated, deep checks failed) – not checked yet
+- Plushie (migrated, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- RIPSOROS (final stretch, deep checks failed) – not checked yet
+- 	SHLEG (migrated, deep checks failed) – not checked yet
+- monk (final stretch, deep checks failed) – not checked yet
+- FOOL (final stretch, deep checks failed) – not checked yet
+- FOOL (migrated, deep checks failed) – not checked yet
+- FOOL (final stretch, deep checks failed) – not checked yet
+- FOOL (final stretch, deep checks failed) – not checked yet
+- BARNEY (final stretch, deep checks failed) – not checked yet
+- FOOL (final stretch, deep checks failed) – not checked yet
+- ROUNDTABLE (final stretch, deep checks failed) – not checked yet
+- FOOL (final stretch, deep checks failed) – not checked yet
+- FOOL (migrated, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- PKAI (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks ok) – not checked yet
+- Plushie (final stretch, deep checks failed) – not checked yet
