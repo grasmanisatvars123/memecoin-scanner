@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 18:55 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 19:23 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- OranMama (migrated, deep checks failed) – not checked yet
-- Pedro (final stretch, deep checks failed) – not checked yet
-- PFG (final stretch, deep checks failed) – not checked yet
-- RABBI (final stretch, deep checks ok) – not checked yet
-- SMANY (final stretch, deep checks failed) – not checked yet
-- SHORT (final stretch, deep checks failed) – not checked yet
-- BAGWORKER (migrated, deep checks failed) – not checked yet
-- High Poly (final stretch, deep checks failed) – not checked yet
-- Bagworkoor (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- EZHUTHACHAN (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- TURTLES (final stretch, deep checks failed) – not checked yet
-- Starknet (migrated, deep checks failed) – not checked yet
-- GENNY (final stretch, deep checks ok) – not checked yet
-- BF (final stretch, deep checks failed) – not checked yet
-- FACEREVEAL (final stretch, deep checks failed) – not checked yet
 - hako (final stretch, deep checks failed) – not checked yet
 - QUANTMEME (final stretch, deep checks failed) – not checked yet
 - fomo (final stretch, deep checks failed) – not checked yet
@@ -355,3 +338,22 @@ Lessons: none yet
 - ENSHRINC (final stretch, deep checks failed) – not checked yet
 - WCR (final stretch, deep checks failed) – not checked yet
 - CHIP LOCK (migrated, deep checks failed) – not checked yet
+- TWOPILLS (final stretch, deep checks failed) – not checked yet
+- ECASH (final stretch, deep checks ok) – not checked yet
+- TENSO (final stretch, deep checks failed) – not checked yet
+- SELENE (final stretch, deep checks failed) – not checked yet
+- DOGE2 (final stretch, deep checks failed) – not checked yet
+- FIPUNCH (final stretch, deep checks failed) – not checked yet
+- DOGE2 (final stretch, deep checks failed) – not checked yet
+- TERVON (final stretch, deep checks failed) – not checked yet
+- https (migrated, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- DOF (migrated, deep checks failed) – not checked yet
+- QBADGER (final stretch, deep checks failed) – not checked yet
+- BADGER (final stretch, deep checks failed) – not checked yet
+- WARIOLON (final stretch, deep checks failed) – not checked yet
+- QHB (final stretch, deep checks failed) – not checked yet
+- Up (migrated, deep checks failed) – not checked yet
+- Up (migrated, deep checks failed) – not checked yet
+- BINGUS (final stretch, deep checks failed) – not checked yet
+- Goatcoin (migrated, deep checks failed) – not checked yet
