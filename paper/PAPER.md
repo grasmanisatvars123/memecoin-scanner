@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 00:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 00:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- VOICES (final stretch, deep checks failed) – not checked yet
-- Eric (final stretch, deep checks failed) – not checked yet
-- QWOJAK (migrated, deep checks failed) – not checked yet
-- Santa (final stretch, deep checks failed) – not checked yet
-- COINFESS (final stretch, deep checks failed) – not checked yet
-- PCN (final stretch, deep checks failed) – not checked yet
-- 3RD (migrated, deep checks failed) – not checked yet
-- SHIBE (final stretch, deep checks failed) – not checked yet
-- AU79 (migrated, deep checks failed) – not checked yet
-- CALL (final stretch, deep checks failed) – not checked yet
-- NETCOIN (final stretch, deep checks ok) – not checked yet
-- CALLOUT (final stretch, deep checks failed) – not checked yet
-- Wilbur (final stretch, deep checks failed) – not checked yet
-- GWOAT (final stretch, deep checks failed) – not checked yet
-- RIP BLIZZ (migrated, deep checks failed) – not checked yet
-- POE2 (migrated, deep checks failed) – not checked yet
-- POC (final stretch, deep checks failed) – not checked yet
-- JOHNNY (migrated, deep checks failed) – not checked yet
 - QSTEINDD (final stretch, deep checks failed) – not checked yet
 - Cola (final stretch, deep checks failed) – not checked yet
 - PQE (final stretch, deep checks failed) – not checked yet
@@ -366,3 +348,33 @@ Lessons: none yet
 - BOTJI (final stretch, deep checks failed) – not checked yet
 - PUMPMAXING (final stretch, deep checks failed) – not checked yet
 - FORK (migrated, deep checks failed) – not checked yet
+- Plane (final stretch, deep checks failed) – not checked yet
+- TESLA (migrated, deep checks failed) – not checked yet
+- QWOJAK (migrated, deep checks failed) – not checked yet
+- JESTCOIN (final stretch, deep checks failed) – not checked yet
+- VOICES (migrated, deep checks failed) – not checked yet
+- STABLERONALDO (migrated, deep checks failed) – not checked yet
+- UOF (migrated, deep checks failed) – not checked yet
+- WEC (migrated, deep checks failed) – not checked yet
+- RON (migrated, deep checks failed) – not checked yet
+- BURGER (migrated, deep checks failed) – not checked yet
+- BURGER (migrated, deep checks failed) – not checked yet
+- slh-dsa (final stretch, deep checks ok) – not checked yet
+- SOLucky (migrated, deep checks failed) – not checked yet
+- GOAT (final stretch, deep checks failed) – not checked yet
+- P/ACC (final stretch, deep checks failed) – not checked yet
+- KAI (migrated, deep checks failed) – not checked yet
+- TESLA (migrated, deep checks failed) – not checked yet
+- LFG (migrated, deep checks failed) – not checked yet
+- BURGER (final stretch, deep checks failed) – not checked yet
+- RON (migrated, deep checks failed) – not checked yet
+- Smirkcat (final stretch, deep checks failed) – not checked yet
+- PROSP (migrated, deep checks failed) – not checked yet
+- ENDGAME (migrated, deep checks failed) – not checked yet
+- OBSID (final stretch, deep checks failed) – not checked yet
+- SRC (final stretch, deep checks failed) – not checked yet
+- NBR (migrated, deep checks failed) – not checked yet
+- SPACEMOON (final stretch, deep checks failed) – not checked yet
+- BLUEY (final stretch, deep checks failed) – not checked yet
+- BULL (migrated, deep checks failed) – not checked yet
+- CALLBALL (final stretch, deep checks failed) – not checked yet
