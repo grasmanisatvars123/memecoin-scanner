@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 04:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 05:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- UOF (migrated, deep checks failed) – not checked yet
-- Washington (migrated, deep checks failed) – not checked yet
-- Gemini (final stretch, deep checks failed) – not checked yet
-- CUM (final stretch, deep checks failed) – not checked yet
-- WILBUR (final stretch, deep checks failed) – not checked yet
-- SIRIUS (final stretch, deep checks ok) – not checked yet
-- WSOP (migrated, deep checks failed) – not checked yet
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- SHRINCS (final stretch, deep checks failed) – not checked yet
-- Sblock (final stretch, deep checks failed) – not checked yet
-- keith (final stretch, deep checks failed) – not checked yet
-- BPC (final stretch, deep checks ok) – not checked yet
-- quantmas (final stretch, deep checks failed) – not checked yet
-- HOOKED (final stretch, deep checks failed) – not checked yet
-- CORE (migrated, deep checks failed) – not checked yet
 - Neurafarm (final stretch, deep checks failed) – not checked yet
 - WSOP (final stretch, deep checks failed) – not checked yet
 - TWO (migrated, deep checks failed) – not checked yet
@@ -355,3 +339,16 @@ Lessons: none yet
 - UOF (migrated, deep checks failed) – not checked yet
 - BQC (final stretch, deep checks failed) – not checked yet
 - BOB (final stretch, deep checks failed) – not checked yet
+- PRORATA (final stretch, deep checks failed) – not checked yet
+- Runiverse (migrated, deep checks failed) – not checked yet
+- CALL (final stretch, deep checks failed) – not checked yet
+- JokeBear (final stretch, deep checks failed) – not checked yet
+- Etchscan (final stretch, deep checks failed) – not checked yet
+- ENERGY (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- memecoins (migrated, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- CI (final stretch, deep checks failed) – not checked yet
+- memecoins (migrated, deep checks failed) – not checked yet
+- MOONCAT (final stretch, deep checks failed) – not checked yet
+- keith (migrated, deep checks failed) – not checked yet
