@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 17:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 17:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,26 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PlanetComp (migrated, deep checks failed) – not checked yet
-- BCAT (final stretch, deep checks failed) – not checked yet
-- BULLISH (migrated, deep checks failed) – not checked yet
-- CUDDLE (migrated, deep checks failed) – not checked yet
-- WSOP (migrated, deep checks failed) – not checked yet
-- BCAT (final stretch, deep checks ok) – not checked yet
-- REDOFNOSE (final stretch, deep checks failed) – not checked yet
-- EXPLORER (migrated, deep checks failed) – not checked yet
-- BCAT (final stretch, deep checks failed) – not checked yet
-- FSA (final stretch, deep checks failed) – not checked yet
-- FALCON9 (final stretch, deep checks failed) – not checked yet
-- CUDDLE (migrated, deep checks failed) – not checked yet
-- AGARMOON (migrated, deep checks failed) – not checked yet
-- Patrick (migrated, deep checks failed) – not checked yet
-- MOONCAT (migrated, deep checks failed) – not checked yet
-- Mochi (final stretch, deep checks failed) – not checked yet
-- KAG (migrated, deep checks failed) – not checked yet
-- PERIODMODE (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- UNPUNCH (migrated, deep checks failed) – not checked yet
 - TIME (final stretch, deep checks failed) – not checked yet
 - Bumpfun (migrated, deep checks failed) – not checked yet
 - Bumpfun (migrated, deep checks failed) – not checked yet
@@ -357,3 +337,23 @@ Lessons: none yet
 - FOOL (final stretch, deep checks failed) – not checked yet
 - ASTROCEO (migrated, deep checks failed) – not checked yet
 - BTC (final stretch, deep checks failed) – not checked yet
+- 404 (migrated, deep checks failed) – not checked yet
+- PUNCH (migrated, deep checks failed) – not checked yet
+- lean (final stretch, deep checks failed) – not checked yet
+- GUILD (final stretch, deep checks failed) – not checked yet
+- PUNCH (migrated, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- Tapp (final stretch, deep checks failed) – not checked yet
+- BITMAN (final stretch, deep checks ok) – not checked yet
+- Mog (migrated, deep checks failed) – not checked yet
+- GGUP (migrated, deep checks failed) – not checked yet
+- ESCAN (final stretch, deep checks failed) – not checked yet
+- face (final stretch, deep checks failed) – not checked yet
+- FoolPad (final stretch, deep checks failed) – not checked yet
+- NOTHING (migrated, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- 2PILLS (final stretch, deep checks failed) – not checked yet
+- ZENPAW (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- PAYOLA (final stretch, deep checks failed) – not checked yet
+- GUTES (final stretch, deep checks failed) – not checked yet
