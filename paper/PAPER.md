@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 21:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 22:14 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PINA (final stretch, deep checks failed) – not checked yet
-- 1000X (final stretch, deep checks failed) – not checked yet
-- kmch (final stretch, deep checks failed) – not checked yet
-- MILL (final stretch, deep checks failed) – not checked yet
-- $1M (final stretch, deep checks failed) – not checked yet
-- RCH (migrated, deep checks failed) – not checked yet
-- CALYPSO (migrated, deep checks failed) – not checked yet
-- pumpmas (final stretch, deep checks ok) – not checked yet
-- ASTRA (final stretch, deep checks failed) – not checked yet
-- CALYPSO (migrated, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- QSATOSHI (migrated, deep checks failed) – not checked yet
-- CALYPSO (final stretch, deep checks failed) – not checked yet
-- SLNH (final stretch, deep checks failed) – not checked yet
-- honse (final stretch, deep checks failed) – not checked yet
 - 420 (final stretch, deep checks failed) – not checked yet
 - Milwaukee (final stretch, deep checks failed) – not checked yet
 - FAB (final stretch, deep checks failed) – not checked yet
@@ -356,3 +341,18 @@ Lessons: none yet
 - DRAGON2 (final stretch, deep checks failed) – not checked yet
 - OTChy (migrated, deep checks failed) – not checked yet
 - SPARK (final stretch, deep checks failed) – not checked yet
+- JACK (final stretch, deep checks failed) – not checked yet
+- SANTA (final stretch, deep checks failed) – not checked yet
+- $CCOW (migrated, deep checks failed) – not checked yet
+- BTSV (final stretch, deep checks failed) – not checked yet
+- Muffin (final stretch, deep checks failed) – not checked yet
+- CASHPAD (final stretch, deep checks failed) – not checked yet
+- Gates (migrated, deep checks failed) – not checked yet
+- Kaiden (final stretch, deep checks failed) – not checked yet
+- AI (migrated, deep checks failed) – not checked yet
+- TI (final stretch, deep checks failed) – not checked yet
+- Ape (final stretch, deep checks failed) – not checked yet
+- HASHCOVER (final stretch, deep checks failed) – not checked yet
+- $YUZUAI (final stretch, deep checks failed) – not checked yet
+- BOWIE (final stretch, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
