@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 23:11 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-11 23:39 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,20 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- OTChy (migrated, deep checks failed) – not checked yet
-- SPARK (final stretch, deep checks failed) – not checked yet
-- JACK (final stretch, deep checks failed) – not checked yet
-- SANTA (final stretch, deep checks failed) – not checked yet
-- $CCOW (migrated, deep checks failed) – not checked yet
-- BTSV (final stretch, deep checks failed) – not checked yet
-- Muffin (final stretch, deep checks failed) – not checked yet
-- CASHPAD (final stretch, deep checks failed) – not checked yet
-- Gates (migrated, deep checks failed) – not checked yet
-- Kaiden (final stretch, deep checks failed) – not checked yet
-- AI (migrated, deep checks failed) – not checked yet
-- TI (final stretch, deep checks failed) – not checked yet
-- Ape (final stretch, deep checks failed) – not checked yet
-- HASHCOVER (final stretch, deep checks failed) – not checked yet
 - $YUZUAI (final stretch, deep checks failed) – not checked yet
 - BOWIE (final stretch, deep checks failed) – not checked yet
 - MrBeast (final stretch, deep checks failed) – not checked yet
@@ -357,3 +343,17 @@ Lessons: none yet
 - CALYPSO (final stretch, deep checks failed) – not checked yet
 - FRST (final stretch, deep checks failed) – not checked yet
 - HASHCOVER (final stretch, deep checks failed) – not checked yet
+- GTA6 Coin (final stretch, deep checks failed) – not checked yet
+- DevilGates (final stretch, deep checks failed) – not checked yet
+- Starknet (migrated, deep checks failed) – not checked yet
+- SPACE GIFT (final stretch, deep checks failed) – not checked yet
+- SEINFELD (final stretch, deep checks ok) – not checked yet
+- OFFSWITCH (final stretch, deep checks failed) – not checked yet
+- GIFCAT (final stretch, deep checks failed) – not checked yet
+- HAL (final stretch, deep checks failed) – not checked yet
+- GPT6.3 (final stretch, deep checks failed) – not checked yet
+- QPANIC (final stretch, deep checks failed) – not checked yet
+- FAUCET (final stretch, deep checks failed) – not checked yet
+- BITPE (migrated, deep checks failed) – not checked yet
+- FRIENDS (final stretch, deep checks failed) – not checked yet
+- Aftershock (final stretch, deep checks failed) – not checked yet
