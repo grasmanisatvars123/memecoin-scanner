@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 02:58 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 03:27 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,28 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- STEAL (final stretch, deep checks ok) – not checked yet
-- 979555 (migrated, deep checks failed) – not checked yet
-- BI (final stretch, deep checks failed) – not checked yet
-- STAB (final stretch, deep checks failed) – not checked yet
-- HIJAB (final stretch, deep checks failed) – not checked yet
-- NOF (migrated, deep checks failed) – not checked yet
-- 979555 (migrated, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- GOAT (migrated, deep checks failed) – not checked yet
-- EMZMEQ (final stretch, deep checks failed) – not checked yet
-- HIJABIES (final stretch, deep checks failed) – not checked yet
-- KEEGAN (migrated, deep checks failed) – not checked yet
-- CLAVICULAR (final stretch, deep checks ok) – not checked yet
-- pepeinu (final stretch, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
-- Sloperator (final stretch, deep checks failed) – not checked yet
-- CLAVICULAR (migrated, deep checks failed) – not checked yet
-- QDAY (migrated, deep checks failed) – not checked yet
-- EMZMEQ (migrated, deep checks failed) – not checked yet
-- CLAVICULAR (migrated, deep checks failed) – not checked yet
-- KAIDEN (final stretch, deep checks failed) – not checked yet
-- RIPP (final stretch, deep checks failed) – not checked yet
 - lpfarm (final stretch, deep checks failed) – not checked yet
 - lpfarm (final stretch, deep checks failed) – not checked yet
 - AU79 (migrated, deep checks failed) – not checked yet
@@ -361,3 +339,15 @@ Lessons: none yet
 - Believe (final stretch, deep checks failed) – not checked yet
 - Sunwind (final stretch, deep checks failed) – not checked yet
 - CHIP LOCK (migrated, deep checks failed) – not checked yet
+- NVIDIA (final stretch, deep checks failed) – not checked yet
+- NBR (migrated, deep checks failed) – not checked yet
+- GRIPKEEP (migrated, deep checks failed) – not checked yet
+- PANIC (migrated, deep checks failed) – not checked yet
+- ashvane (migrated, deep checks failed) – not checked yet
+- doge64 (migrated, deep checks failed) – not checked yet
+- GENESISCAT (final stretch, deep checks ok) – not checked yet
+- Hubro (final stretch, deep checks failed) – not checked yet
+- Hamunigiri (migrated, deep checks failed) – not checked yet
+- SOCIAL (final stretch, deep checks failed) – not checked yet
+- Pedo (migrated, deep checks failed) – not checked yet
+- Kimchi (final stretch, deep checks failed) – not checked yet
