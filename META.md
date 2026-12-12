@@ -1,10 +1,10 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-12 08:40 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-12 09:08 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **noaf** | NOAF |
+| **christmas** | CHRISTMAS |
 | **punch** | Punch |
 | **calypso** | CALYPSO |
 | **claudia** | CLAUDIA |
@@ -14,18 +14,18 @@ Updated 2026-12-12 08:40 UTC · from 30 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| NOAF | NOAF | $83.75M |
-| CLAUDIA | CLAUDIA | $11.18M |
-| mihao | mihao | $2.96M |
-| Punch | Punch | $2.70M |
-| JOB | JOB | $2.59M |
-| TWO | TWO | $1.31M |
-| CALYPSO | CALYPSO | $1.22M |
-| BEAT | BEAT | $717.9k |
-| PENGUIN | PENGUIN | $549.3k |
+| NBR | NBR | $2097.58M |
+| CLAUDIA | CLAUDIA | $11.30M |
+| mihao | mihao | $2.90M |
+| JOB | JOB | $2.57M |
+| Punch | Punch | $2.49M |
+| CHRISTMAS | Christmas | $2.47M |
+| CALYPSO | CALYPSO | $1.54M |
+| TWO | TWO | $1.40M |
+| BEAT | BEAT | $686.5k |
+| PENGUIN | PENGUIN | $622.1k |
+| swordcat | swordcat | $483.4k |
 | UOF | UOF | $452.3k |
-| TA | TA | $263.7k |
-| QEPE | QEPE | $229.2k |
-| FIONA | FIONA | $221.2k |
-| LDR | LDR | $144.1k |
-| Aliens | Aliens | $140.4k |
+| TA | TA | $237.3k |
+| QEPE | QEPE | $232.7k |
+| FIONA | FIONA | $220.3k |
