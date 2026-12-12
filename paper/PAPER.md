@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 15:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 16:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,20 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- EGOD (final stretch, deep checks failed) – not checked yet
-- Haaland (final stretch, deep checks failed) – not checked yet
-- Doomsday (final stretch, deep checks failed) – not checked yet
-- man (final stretch, deep checks failed) – not checked yet
-- S&P500 (final stretch, deep checks failed) – not checked yet
-- モエ (final stretch, deep checks failed) – not checked yet
-- monke (final stretch, deep checks failed) – not checked yet
-- monke (final stretch, deep checks failed) – not checked yet
-- WSOP (final stretch, deep checks failed) – not checked yet
-- Quantleak (final stretch, deep checks failed) – not checked yet
-- FFM (migrated, deep checks failed) – not checked yet
-- BEAT (final stretch, deep checks failed) – not checked yet
-- Forecast (final stretch, deep checks failed) – not checked yet
-- FALQ (final stretch, deep checks failed) – not checked yet
 - MOPWHEEL (final stretch, deep checks failed) – not checked yet
 - Mymo (final stretch, deep checks failed) – not checked yet
 - echo (final stretch, deep checks failed) – not checked yet
@@ -355,3 +341,29 @@ Lessons: none yet
 - GOAT (final stretch, deep checks failed) – not checked yet
 - GPT6.3 (final stretch, deep checks failed) – not checked yet
 - OBBY (final stretch, deep checks ok) – not checked yet
+- GPT6.3 (final stretch, deep checks failed) – not checked yet
+- BLOX (final stretch, deep checks failed) – not checked yet
+- DilBitcoin (migrated, deep checks failed) – not checked yet
+- ROBUX (final stretch, deep checks failed) – not checked yet
+- Rog (migrated, deep checks failed) – not checked yet
+- ZachXBT (migrated, deep checks failed) – not checked yet
+- ZachXBT (migrated, deep checks failed) – not checked yet
+- PUMPMAS (migrated, deep checks failed) – not checked yet
+- FAUCAT (final stretch, deep checks failed) – not checked yet
+- JARED (final stretch, deep checks failed) – not checked yet
+- ZachXBT (final stretch, deep checks ok) – not checked yet
+- CALYPSO (migrated, deep checks failed) – not checked yet
+- CHKS (migrated, deep checks failed) – not checked yet
+- Taylor (final stretch, deep checks failed) – not checked yet
+- SERBS (final stretch, deep checks failed) – not checked yet
+- Zetch (final stretch, deep checks failed) – not checked yet
+- ROBUX (migrated, deep checks failed) – not checked yet
+- S&P500 (migrated, deep checks failed) – not checked yet
+- dodgy (final stretch, deep checks failed) – not checked yet
+- SNIFFCAT (migrated, deep checks failed) – not checked yet
+- USFF (migrated, deep checks failed) – not checked yet
+- SPY (final stretch, deep checks failed) – not checked yet
+- WSOP (final stretch, deep checks failed) – not checked yet
+- SKYLINK737 (final stretch, deep checks failed) – not checked yet
+- FAUCAT (migrated, deep checks failed) – not checked yet
+- BLOXKINS (final stretch, deep checks ok) – not checked yet
