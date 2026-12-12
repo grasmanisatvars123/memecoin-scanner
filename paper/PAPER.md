@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 12:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 12:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,15 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TA (migrated, deep checks failed) – not checked yet
-- GOATFACE (final stretch, deep checks failed) – not checked yet
-- JACK (final stretch, deep checks failed) – not checked yet
-- Bert (final stretch, deep checks failed) – not checked yet
-- Papita (final stretch, deep checks failed) – not checked yet
-- Bert (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- BEAT (final stretch, deep checks failed) – not checked yet
-- Haaland (final stretch, deep checks failed) – not checked yet
 - NBR (migrated, deep checks failed) – not checked yet
 - EROSION (final stretch, deep checks failed) – not checked yet
 - BEAT (migrated, deep checks failed) – not checked yet
@@ -338,3 +329,20 @@ Lessons: none yet
 - BSP (final stretch, deep checks ok) – not checked yet
 - PAUSEBIRD (final stretch, deep checks failed) – not checked yet
 - Cyber (final stretch, deep checks failed) – not checked yet
+- Jaga (final stretch, deep checks failed) – not checked yet
+- Boola (final stretch, deep checks ok) – not checked yet
+- TA (migrated, deep checks failed) – not checked yet
+- BUMBA (final stretch, deep checks failed) – not checked yet
+- HOLD (final stretch, deep checks failed) – not checked yet
+- PLUG (final stretch, deep checks failed) – not checked yet
+- WIPEOUT (final stretch, deep checks failed) – not checked yet
+- HOLD (final stretch, deep checks failed) – not checked yet
+- BOBOSNAIL (final stretch, deep checks failed) – not checked yet
+- Speed (final stretch, deep checks failed) – not checked yet
+- JACK (migrated, deep checks failed) – not checked yet
+- DEPTH (final stretch, deep checks failed) – not checked yet
+- Bert (migrated, deep checks failed) – not checked yet
+- BUMBA (final stretch, deep checks failed) – not checked yet
+- PumpScribe (final stretch, deep checks failed) – not checked yet
+- BUMBA (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
