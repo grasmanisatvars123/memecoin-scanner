@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-11 23:39 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 00:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- $YUZUAI (final stretch, deep checks failed) – not checked yet
-- BOWIE (final stretch, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
-- Calypso (final stretch, deep checks failed) – not checked yet
-- RENT (final stretch, deep checks failed) – not checked yet
-- TA (final stretch, deep checks failed) – not checked yet
-- WAGMI (final stretch, deep checks failed) – not checked yet
-- GODVALLEY (final stretch, deep checks failed) – not checked yet
-- QR (final stretch, deep checks failed) – not checked yet
-- PRIVACY (final stretch, deep checks failed) – not checked yet
-- GTA (final stretch, deep checks failed) – not checked yet
-- PI (final stretch, deep checks failed) – not checked yet
-- psyopcat (final stretch, deep checks failed) – not checked yet
-- TIME (final stretch, deep checks failed) – not checked yet
-- niggly (final stretch, deep checks failed) – not checked yet
 - QWERTY (migrated, deep checks failed) – not checked yet
 - CALYPSO (final stretch, deep checks failed) – not checked yet
 - MM (final stretch, deep checks failed) – not checked yet
@@ -357,3 +342,19 @@ Lessons: none yet
 - BITPE (migrated, deep checks failed) – not checked yet
 - FRIENDS (final stretch, deep checks failed) – not checked yet
 - Aftershock (final stretch, deep checks failed) – not checked yet
+- Bulltardio (migrated, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- Paidchy (final stretch, deep checks ok) – not checked yet
+- Spark (final stretch, deep checks failed) – not checked yet
+- 짤코인 (migrated, deep checks failed) – not checked yet
+- WIT (final stretch, deep checks ok) – not checked yet
+- HOLDMAS (final stretch, deep checks failed) – not checked yet
+- SATCAT (migrated, deep checks failed) – not checked yet
+- BITCOIN (final stretch, deep checks failed) – not checked yet
+- MLCode (final stretch, deep checks failed) – not checked yet
+- Calls (final stretch, deep checks failed) – not checked yet
+- CHIP LOCK (final stretch, deep checks failed) – not checked yet
+- Tapp (final stretch, deep checks failed) – not checked yet
+- AURUM (final stretch, deep checks failed) – not checked yet
+- Crypto (final stretch, deep checks failed) – not checked yet
+- HMC (final stretch, deep checks failed) – not checked yet
