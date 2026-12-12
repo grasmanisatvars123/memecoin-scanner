@@ -1,9 +1,15 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-12 16:16 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-12 16:45 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
+| **astra** | ASTRA, GPT6.3 |
+| **states** | USFF |
+| **united** | USFF |
+| **usff** | USFF |
+| **federal** | USFF |
+| **fund** | USFF |
 | **beat** | BEAT |
 | **calypso** | CALYPSO |
 | **punch** | Punch |
@@ -15,18 +21,18 @@ Updated 2026-12-12 16:16 UTC · from 29 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CLAUDIA | CLAUDIA | $11.95M |
-| mihao | mihao | $3.27M |
-| Punch | Punch | $2.77M |
-| JOB | JOB | $2.02M |
-| CALYPSO | CALYPSO | $1.62M |
-| AgenC | AgenC | $1.44M |
-| TWO | TWO | $1.25M |
-| BEAT | BEAT | $1.11M |
-| PENGUIN | PENGUIN | $973.3k |
-| TA | TA | $374.8k |
-| QEPE | QEPE | $216.8k |
-| UNCLEMILO | Milo in Uncle Mode | $202.8k |
-| LDR | LDR | $129.3k |
-| Aliens | Aliens | $127.8k |
-| Suzy | Suzy | $116.8k |
+| USFF | United States Federal Fund | $16.63M |
+| CLAUDIA | CLAUDIA | $11.78M |
+| mihao | mihao | $3.18M |
+| Punch | Punch | $2.63M |
+| JOB | JOB | $1.94M |
+| CALYPSO | CALYPSO | $1.83M |
+| AgenC | AgenC | $1.42M |
+| BEAT | BEAT | $1.34M |
+| TWO | TWO | $1.22M |
+| PENGUIN | PENGUIN | $987.3k |
+| TA | TA | $338.1k |
+| JARED | Jaredfromsubway.eth | $298.5k |
+| FIONA | FIONA | $220.1k |
+| QEPE | QEPE | $182.7k |
+| FAUCAT | Faucat | $161.9k |
