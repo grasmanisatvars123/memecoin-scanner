@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 14:22 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 14:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PumpScribe (final stretch, deep checks failed) – not checked yet
-- BUMBA (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- STORYLENS (final stretch, deep checks ok) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- FLOOR (final stretch, deep checks failed) – not checked yet
-- FLOCK (final stretch, deep checks failed) – not checked yet
-- DEPTH (final stretch, deep checks ok) – not checked yet
-- HASHCASH (final stretch, deep checks failed) – not checked yet
-- JACK (final stretch, deep checks failed) – not checked yet
-- TA (final stretch, deep checks failed) – not checked yet
-- HIGHER (migrated, deep checks failed) – not checked yet
-- BROK (migrated, deep checks failed) – not checked yet
-- SABERGUY (final stretch, deep checks failed) – not checked yet
-- NMC (final stretch, deep checks failed) – not checked yet
-- CATE (final stretch, deep checks failed) – not checked yet
-- qpepe (final stretch, deep checks failed) – not checked yet
 - HEPE (final stretch, deep checks failed) – not checked yet
 - Anthropad (final stretch, deep checks failed) – not checked yet
 - BROK (final stretch, deep checks failed) – not checked yet
@@ -344,3 +327,21 @@ Lessons: none yet
 - DERP (migrated, deep checks failed) – not checked yet
 - peguen (final stretch, deep checks failed) – not checked yet
 - EGOD (final stretch, deep checks failed) – not checked yet
+- Haaland (final stretch, deep checks failed) – not checked yet
+- Doomsday (final stretch, deep checks failed) – not checked yet
+- man (final stretch, deep checks failed) – not checked yet
+- S&P500 (final stretch, deep checks failed) – not checked yet
+- モエ (final stretch, deep checks failed) – not checked yet
+- monke (final stretch, deep checks failed) – not checked yet
+- monke (final stretch, deep checks failed) – not checked yet
+- WSOP (final stretch, deep checks failed) – not checked yet
+- Quantleak (final stretch, deep checks failed) – not checked yet
+- FFM (migrated, deep checks failed) – not checked yet
+- BEAT (final stretch, deep checks failed) – not checked yet
+- Forecast (final stretch, deep checks failed) – not checked yet
+- FALQ (final stretch, deep checks failed) – not checked yet
+- MOPWHEEL (final stretch, deep checks failed) – not checked yet
+- Mymo (final stretch, deep checks failed) – not checked yet
+- echo (final stretch, deep checks failed) – not checked yet
+- WSOP (final stretch, deep checks failed) – not checked yet
+- leap (final stretch, deep checks failed) – not checked yet
