@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 14:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 15:19 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,16 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- HEPE (final stretch, deep checks failed) – not checked yet
-- Anthropad (final stretch, deep checks failed) – not checked yet
-- BROK (final stretch, deep checks failed) – not checked yet
-- briefed (migrated, deep checks failed) – not checked yet
-- TT (final stretch, deep checks failed) – not checked yet
-- TWIN (migrated, deep checks failed) – not checked yet
-- Callout (final stretch, deep checks failed) – not checked yet
-- Kita (final stretch, deep checks failed) – not checked yet
-- MANK (final stretch, deep checks failed) – not checked yet
-- FALCON (final stretch, deep checks failed) – not checked yet
 - Etch (final stretch, deep checks failed) – not checked yet
 - Zetch (final stretch, deep checks ok) – not checked yet
 - BEAT (final stretch, deep checks failed) – not checked yet
@@ -345,3 +335,19 @@ Lessons: none yet
 - echo (final stretch, deep checks failed) – not checked yet
 - WSOP (final stretch, deep checks failed) – not checked yet
 - leap (final stretch, deep checks failed) – not checked yet
+- WSOP (final stretch, deep checks failed) – not checked yet
+- :D (final stretch, deep checks failed) – not checked yet
+- NOSWAPS (final stretch, deep checks failed) – not checked yet
+- CALYPSO (migrated, deep checks failed) – not checked yet
+- MotionCoin (final stretch, deep checks failed) – not checked yet
+- motioncat (final stretch, deep checks failed) – not checked yet
+- BLOXIOM (migrated, deep checks failed) – not checked yet
+- ポッポ (final stretch, deep checks failed) – not checked yet
+- BLOXIOM (final stretch, deep checks ok) – not checked yet
+- アトマル (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- ANGRY (final stretch, deep checks failed) – not checked yet
+- PRSNT (migrated, deep checks failed) – not checked yet
+- Starknet (migrated, deep checks failed) – not checked yet
+- WORK (migrated, deep checks failed) – not checked yet
+- BEAT (final stretch, deep checks failed) – not checked yet
