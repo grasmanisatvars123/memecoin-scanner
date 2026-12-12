@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 18:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 18:39 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,26 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- LBX (final stretch, deep checks failed) – not checked yet
-- BankPump (migrated, deep checks failed) – not checked yet
-- NBR (migrated, deep checks failed) – not checked yet
-- NBR (migrated, deep checks failed) – not checked yet
-- ANSEM (migrated, deep checks failed) – not checked yet
-- CATE (final stretch, deep checks failed) – not checked yet
-- FRUADLON (migrated, deep checks failed) – not checked yet
-- CALL (final stretch, deep checks failed) – not checked yet
-- Djungelskog (final stretch, deep checks failed) – not checked yet
-- Buttigieg  (migrated, deep checks failed) – not checked yet
-- good (final stretch, deep checks ok) – not checked yet
-- KET (final stretch, deep checks failed) – not checked yet
-- MLNA (migrated, deep checks failed) – not checked yet
-- LINKSWAP (final stretch, deep checks failed) – not checked yet
-- FOMOCAT (final stretch, deep checks failed) – not checked yet
-- Tim (final stretch, deep checks failed) – not checked yet
-- Grokia (migrated, deep checks failed) – not checked yet
-- UOF (migrated, deep checks failed) – not checked yet
-- Grokia (final stretch, deep checks failed) – not checked yet
-- TAOTAO (final stretch, deep checks failed) – not checked yet
 - Memecoin (final stretch, deep checks failed) – not checked yet
 - Daju  (final stretch, deep checks failed) – not checked yet
 - TPB (migrated, deep checks failed) – not checked yet
@@ -345,3 +325,24 @@ Lessons: none yet
 - WHITE (final stretch, deep checks failed) – not checked yet
 - SUNNY (final stretch, deep checks failed) – not checked yet
 - CRAP (final stretch, deep checks failed) – not checked yet
+- Krillion (migrated, deep checks failed) – not checked yet
+- nestegg (final stretch, deep checks failed) – not checked yet
+- BEAT (final stretch, deep checks failed) – not checked yet
+- SI (migrated, deep checks failed) – not checked yet
+- Pairchy (final stretch, deep checks failed) – not checked yet
+- WSOP (final stretch, deep checks failed) – not checked yet
+- Krillion (final stretch, deep checks failed) – not checked yet
+- QJERK (final stretch, deep checks failed) – not checked yet
+- FIPUNCH (migrated, deep checks failed) – not checked yet
+- 401K9 (migrated, deep checks failed) – not checked yet
+- TA (migrated, deep checks failed) – not checked yet
+- GULP (migrated, deep checks failed) – not checked yet
+- PCAT (final stretch, deep checks failed) – not checked yet
+- Pickles (final stretch, deep checks ok) – not checked yet
+- UEI (migrated, deep checks failed) – not checked yet
+- BINARY (final stretch, deep checks failed) – not checked yet
+- Lob (final stretch, deep checks failed) – not checked yet
+- Krillion (final stretch, deep checks failed) – not checked yet
+- HYRAX (final stretch, deep checks failed) – not checked yet
+- RICH (migrated, deep checks failed) – not checked yet
+- TASTEBUDS (migrated, deep checks failed) – not checked yet
