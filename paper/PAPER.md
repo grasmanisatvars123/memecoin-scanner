@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 02:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 02:30 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,26 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CALYPSO (final stretch, deep checks failed) – not checked yet
-- clanker (final stretch, deep checks failed) – not checked yet
-- QPANIC (migrated, deep checks failed) – not checked yet
-- HANDS (final stretch, deep checks failed) – not checked yet
-- GPT6.3 (final stretch, deep checks failed) – not checked yet
-- TINU (migrated, deep checks failed) – not checked yet
-- gat (final stretch, deep checks failed) – not checked yet
-- EC (final stretch, deep checks failed) – not checked yet
-- got (migrated, deep checks failed) – not checked yet
-- Aura (final stretch, deep checks failed) – not checked yet
-- DRAKECURSE  (final stretch, deep checks failed) – not checked yet
-- 0tx (migrated, deep checks failed) – not checked yet
-- mayaworld (final stretch, deep checks failed) – not checked yet
-- 暖居 (migrated, deep checks failed) – not checked yet
-- 山羊 (final stretch, deep checks failed) – not checked yet
-- Nuanju (final stretch, deep checks failed) – not checked yet
-- Snowball (migrated, deep checks failed) – not checked yet
-- GIFT (final stretch, deep checks failed) – not checked yet
-- TINU (migrated, deep checks failed) – not checked yet
-- GTA6 Coin (final stretch, deep checks failed) – not checked yet
 - 小神仙 (migrated, deep checks failed) – not checked yet
 - momosik (final stretch, deep checks failed) – not checked yet
 - Calypsius (migrated, deep checks failed) – not checked yet
@@ -364,3 +344,21 @@ Lessons: none yet
 - KAIDEN (final stretch, deep checks failed) – not checked yet
 - RIPP (final stretch, deep checks failed) – not checked yet
 - lpfarm (final stretch, deep checks failed) – not checked yet
+- lpfarm (final stretch, deep checks failed) – not checked yet
+- AU79 (migrated, deep checks failed) – not checked yet
+- TRUMPMAS (migrated, deep checks failed) – not checked yet
+- NVIDIA (final stretch, deep checks failed) – not checked yet
+- WARRIOR (migrated, deep checks failed) – not checked yet
+- USFF (migrated, deep checks failed) – not checked yet
+- UKFLMS (migrated, deep checks failed) – not checked yet
+- TRUMPMAS (migrated, deep checks failed) – not checked yet
+- QCAT (final stretch, deep checks failed) – not checked yet
+- QUANTUM (final stretch, deep checks failed) – not checked yet
+- ELON (final stretch, deep checks failed) – not checked yet
+- QOGE (migrated, deep checks failed) – not checked yet
+- Fury (final stretch, deep checks failed) – not checked yet
+- PANIC (migrated, deep checks failed) – not checked yet
+- HITLER (migrated, deep checks failed) – not checked yet
+- APE (final stretch, deep checks failed) – not checked yet
+- NEURABOTS (final stretch, deep checks failed) – not checked yet
+- DOOMPAUSE (migrated, deep checks failed) – not checked yet
