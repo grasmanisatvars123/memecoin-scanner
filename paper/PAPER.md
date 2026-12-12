@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 22:27 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 22:55 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,27 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Hyeomgyu (final stretch, deep checks failed) – not checked yet
-- POPPY (migrated, deep checks failed) – not checked yet
-- DevilGates (final stretch, deep checks failed) – not checked yet
-- PCAT (final stretch, deep checks failed) – not checked yet
-- Nubo (final stretch, deep checks failed) – not checked yet
-- SANOPY (migrated, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
-- Brok (final stretch, deep checks failed) – not checked yet
-- GOAT (final stretch, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- BROK (final stretch, deep checks failed) – not checked yet
-- QRL (final stretch, deep checks failed) – not checked yet
-- HIGHER (final stretch, deep checks failed) – not checked yet
-- GAS (final stretch, deep checks failed) – not checked yet
-- SUPER (final stretch, deep checks failed) – not checked yet
-- GOAT (final stretch, deep checks failed) – not checked yet
-- Poppy (final stretch, deep checks failed) – not checked yet
-- BRIDGE (final stretch, deep checks ok) – not checked yet
-- peng (final stretch, deep checks failed) – not checked yet
-- Vodka (final stretch, deep checks failed) – not checked yet
-- CYBERCAT (migrated, deep checks failed) – not checked yet
 - DilBitcoin (migrated, deep checks failed) – not checked yet
 - HEAT (final stretch, deep checks failed) – not checked yet
 - CYBERCAT (migrated, deep checks failed) – not checked yet
@@ -371,3 +350,23 @@ Lessons: none yet
 - AUAI (migrated, deep checks failed) – not checked yet
 - PUMPBEAT (migrated, deep checks failed) – not checked yet
 - VYTH (final stretch, deep checks failed) – not checked yet
+- BITCOIN (final stretch, deep checks failed) – not checked yet
+- Crypto (final stretch, deep checks failed) – not checked yet
+- BITCOIN (final stretch, deep checks failed) – not checked yet
+- EvilGPT (final stretch, deep checks failed) – not checked yet
+- GPT-5.6 (migrated, deep checks failed) – not checked yet
+- TikTok US (final stretch, deep checks failed) – not checked yet
+- MAKERS (final stretch, deep checks failed) – not checked yet
+- APEXPEAK (final stretch, deep checks failed) – not checked yet
+- CONCENTRIC (final stretch, deep checks failed) – not checked yet
+- BOOM (migrated, deep checks failed) – not checked yet
+- Town (final stretch, deep checks failed) – not checked yet
+- Swarm (final stretch, deep checks failed) – not checked yet
+- Unplug (migrated, deep checks failed) – not checked yet
+- RIFT (migrated, deep checks failed) – not checked yet
+- Boring (final stretch, deep checks failed) – not checked yet
+- throwing (final stretch, deep checks failed) – not checked yet
+- CFC (final stretch, deep checks failed) – not checked yet
+- PUMPMAS (migrated, deep checks failed) – not checked yet
+- up (final stretch, deep checks failed) – not checked yet
+- NWB (migrated, deep checks failed) – not checked yet
