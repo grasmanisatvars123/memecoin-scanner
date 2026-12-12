@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 16:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 17:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- WORK (migrated, deep checks failed) – not checked yet
-- BEAT (final stretch, deep checks failed) – not checked yet
-- UCA (migrated, deep checks failed) – not checked yet
-- pump64 (final stretch, deep checks failed) – not checked yet
-- ASTRA (final stretch, deep checks failed) – not checked yet
-- UNCLEMILO (migrated, deep checks failed) – not checked yet
-- TA (migrated, deep checks failed) – not checked yet
-- Robloxrot (final stretch, deep checks failed) – not checked yet
-- Sand Runner (migrated, deep checks failed) – not checked yet
-- SANDLÖPARE (final stretch, deep checks ok) – not checked yet
-- derp (final stretch, deep checks failed) – not checked yet
-- SOMETHING (final stretch, deep checks failed) – not checked yet
-- IVY (final stretch, deep checks failed) – not checked yet
-- UCA (migrated, deep checks failed) – not checked yet
-- PANIC (final stretch, deep checks failed) – not checked yet
-- JKL (final stretch, deep checks failed) – not checked yet
 - GOAT (final stretch, deep checks failed) – not checked yet
 - GPT6.3 (final stretch, deep checks failed) – not checked yet
 - OBBY (final stretch, deep checks ok) – not checked yet
@@ -362,3 +346,21 @@ Lessons: none yet
 - BankPump (migrated, deep checks failed) – not checked yet
 - NBR (migrated, deep checks failed) – not checked yet
 - NBR (migrated, deep checks failed) – not checked yet
+- ANSEM (migrated, deep checks failed) – not checked yet
+- CATE (final stretch, deep checks failed) – not checked yet
+- FRUADLON (migrated, deep checks failed) – not checked yet
+- CALL (final stretch, deep checks failed) – not checked yet
+- Djungelskog (final stretch, deep checks failed) – not checked yet
+- Buttigieg  (migrated, deep checks failed) – not checked yet
+- good (final stretch, deep checks ok) – not checked yet
+- KET (final stretch, deep checks failed) – not checked yet
+- MLNA (migrated, deep checks failed) – not checked yet
+- LINKSWAP (final stretch, deep checks failed) – not checked yet
+- FOMOCAT (final stretch, deep checks failed) – not checked yet
+- Tim (final stretch, deep checks failed) – not checked yet
+- Grokia (migrated, deep checks failed) – not checked yet
+- UOF (migrated, deep checks failed) – not checked yet
+- Grokia (final stretch, deep checks failed) – not checked yet
+- TAOTAO (final stretch, deep checks failed) – not checked yet
+- Memecoin (final stretch, deep checks failed) – not checked yet
+- Daju  (final stretch, deep checks failed) – not checked yet
