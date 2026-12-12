@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 03:55 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 04:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- APE (final stretch, deep checks failed) – not checked yet
-- NEURABOTS (final stretch, deep checks failed) – not checked yet
-- DOOMPAUSE (migrated, deep checks failed) – not checked yet
-- ELON (migrated, deep checks failed) – not checked yet
-- QPANIC (migrated, deep checks failed) – not checked yet
-- SOMETHING (final stretch, deep checks failed) – not checked yet
-- gpu unlock (final stretch, deep checks failed) – not checked yet
-- Mansnail (final stretch, deep checks failed) – not checked yet
-- Jackson (migrated, deep checks failed) – not checked yet
-- NVIDIA (final stretch, deep checks failed) – not checked yet
-- MoonPepe (migrated, deep checks failed) – not checked yet
-- POM (final stretch, deep checks failed) – not checked yet
-- TRUMP (migrated, deep checks failed) – not checked yet
-- CALYPSO (final stretch, deep checks failed) – not checked yet
-- PERPS (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
 - IMMORTAL (final stretch, deep checks failed) – not checked yet
 - Believe (final stretch, deep checks failed) – not checked yet
 - Sunwind (final stretch, deep checks failed) – not checked yet
@@ -353,3 +337,27 @@ Lessons: none yet
 - HORSE (migrated, deep checks failed) – not checked yet
 - Fog (final stretch, deep checks failed) – not checked yet
 - UnblockMe (final stretch, deep checks failed) – not checked yet
+- Gondola (final stretch, deep checks failed) – not checked yet
+- DOOMPAUSE (migrated, deep checks failed) – not checked yet
+- BALLBIRB (migrated, deep checks failed) – not checked yet
+- ELON (final stretch, deep checks failed) – not checked yet
+- OS (final stretch, deep checks failed) – not checked yet
+- PUMPCAT (final stretch, deep checks failed) – not checked yet
+- ASTRA (migrated, deep checks failed) – not checked yet
+- ELON (migrated, deep checks failed) – not checked yet
+- HANDVIDIA (final stretch, deep checks failed) – not checked yet
+- Wagie (final stretch, deep checks failed) – not checked yet
+- SESAME (final stretch, deep checks failed) – not checked yet
+- ignite (final stretch, deep checks ok) – not checked yet
+- STARLINKFINDR (final stretch, deep checks failed) – not checked yet
+- Smirkcat (final stretch, deep checks failed) – not checked yet
+- ASTRA (migrated, deep checks failed) – not checked yet
+- PAXG (migrated, deep checks failed) – not checked yet
+- ASTRA (final stretch, deep checks failed) – not checked yet
+- ASTRA (migrated, deep checks failed) – not checked yet
+- Tutu (final stretch, deep checks failed) – not checked yet
+- DOF (migrated, deep checks failed) – not checked yet
+- 0tx (final stretch, deep checks failed) – not checked yet
+- NVIDIA (migrated, deep checks failed) – not checked yet
+- QPANIC (migrated, deep checks failed) – not checked yet
+- DAVID (final stretch, deep checks failed) – not checked yet
