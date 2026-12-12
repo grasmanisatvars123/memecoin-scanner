@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 22:55 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 23:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,29 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- DilBitcoin (migrated, deep checks failed) – not checked yet
-- HEAT (final stretch, deep checks failed) – not checked yet
-- CYBERCAT (migrated, deep checks failed) – not checked yet
-- unfazed (final stretch, deep checks failed) – not checked yet
-- wifmas (final stretch, deep checks failed) – not checked yet
-- GAS (final stretch, deep checks failed) – not checked yet
-- SHARTCOIN (migrated, deep checks failed) – not checked yet
-- DEED (final stretch, deep checks failed) – not checked yet
-- BURN (migrated, deep checks failed) – not checked yet
-- eee (migrated, deep checks failed) – not checked yet
-- 1K8S (final stretch, deep checks failed) – not checked yet
-- 2027 (migrated, deep checks failed) – not checked yet
-- Ultimate (final stretch, deep checks failed) – not checked yet
-- CONCENTRIC (migrated, deep checks failed) – not checked yet
-- AGENTMODE (final stretch, deep checks failed) – not checked yet
-- QTN (final stretch, deep checks failed) – not checked yet
-- AGENTMODE (final stretch, deep checks failed) – not checked yet
-- FATCAT (final stretch, deep checks failed) – not checked yet
-- 航思 (final stretch, deep checks ok) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- CONCENTRIC (final stretch, deep checks ok) – not checked yet
-- Rines (final stretch, deep checks failed) – not checked yet
-- GOLD (migrated, deep checks failed) – not checked yet
 - SPARK (migrated, deep checks failed) – not checked yet
 - DevilGates (final stretch, deep checks failed) – not checked yet
 - APEX (final stretch, deep checks failed) – not checked yet
@@ -370,3 +347,27 @@ Lessons: none yet
 - PUMPMAS (migrated, deep checks failed) – not checked yet
 - up (final stretch, deep checks failed) – not checked yet
 - NWB (migrated, deep checks failed) – not checked yet
+- 犬DOGE (migrated, deep checks failed) – not checked yet
+- chaneque (final stretch, deep checks ok) – not checked yet
+- Ł (migrated, deep checks failed) – not checked yet
+- NWB (migrated, deep checks failed) – not checked yet
+- BABYCATE (final stretch, deep checks failed) – not checked yet
+- 犬DOGE (final stretch, deep checks failed) – not checked yet
+- OBBY (final stretch, deep checks failed) – not checked yet
+- Santa (final stretch, deep checks failed) – not checked yet
+- MAKER (final stretch, deep checks failed) – not checked yet
+- DOOMERBENCH (migrated, deep checks failed) – not checked yet
+- Cirg (migrated, deep checks failed) – not checked yet
+- DECINTERN (migrated, deep checks failed) – not checked yet
+- Amber (final stretch, deep checks failed) – not checked yet
+- ORISIK (final stretch, deep checks failed) – not checked yet
+- PS6SX2 (final stretch, deep checks ok) – not checked yet
+- BEATCAT (migrated, deep checks failed) – not checked yet
+- replaced (final stretch, deep checks ok) – not checked yet
+- PANIC (final stretch, deep checks failed) – not checked yet
+- LOOP (final stretch, deep checks failed) – not checked yet
+- CENTED (final stretch, deep checks failed) – not checked yet
+- CIRG (final stretch, deep checks failed) – not checked yet
+- NIKE (migrated, deep checks failed) – not checked yet
+- BOOM (migrated, deep checks failed) – not checked yet
+- ELON (final stretch, deep checks failed) – not checked yet
