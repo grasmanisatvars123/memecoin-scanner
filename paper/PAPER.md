@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 10:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 11:03 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,34 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- WSBULL (final stretch, deep checks failed) – not checked yet
-- SAFE (final stretch, deep checks failed) – not checked yet
-- FOOM (final stretch, deep checks failed) – not checked yet
-- WDOG (migrated, deep checks failed) – not checked yet
-- UPIRL (final stretch, deep checks failed) – not checked yet
-- BTK (final stretch, deep checks failed) – not checked yet
-- BTK (final stretch, deep checks failed) – not checked yet
-- BITTY (final stretch, deep checks failed) – not checked yet
-- PAIRS (final stretch, deep checks failed) – not checked yet
-- DI (final stretch, deep checks failed) – not checked yet
-- Speed (final stretch, deep checks failed) – not checked yet
-- PAIRS (final stretch, deep checks failed) – not checked yet
-- CLAVTOSHI (final stretch, deep checks ok) – not checked yet
-- topblast (final stretch, deep checks failed) – not checked yet
-- DI (final stretch, deep checks failed) – not checked yet
-- BTT (final stretch, deep checks failed) – not checked yet
-- SCORCH (final stretch, deep checks failed) – not checked yet
-- ClownFlare (final stretch, deep checks failed) – not checked yet
-- BTT (final stretch, deep checks failed) – not checked yet
-- si (migrated, deep checks failed) – not checked yet
-- Zoë (migrated, deep checks failed) – not checked yet
-- DUBS (final stretch, deep checks failed) – not checked yet
-- POINTLESS (final stretch, deep checks ok) – not checked yet
-- TRUMPMAS (migrated, deep checks failed) – not checked yet
-- POINT (final stretch, deep checks failed) – not checked yet
-- si (final stretch, deep checks failed) – not checked yet
-- Papita (final stretch, deep checks failed) – not checked yet
-- Ginbato (final stretch, deep checks failed) – not checked yet
 - PRUNCE (final stretch, deep checks failed) – not checked yet
 - USOV (migrated, deep checks failed) – not checked yet
 - INU (final stretch, deep checks failed) – not checked yet
@@ -364,3 +336,13 @@ Lessons: none yet
 - XAI (final stretch, deep checks failed) – not checked yet
 - fun (final stretch, deep checks failed) – not checked yet
 - QTC (migrated, deep checks failed) – not checked yet
+- Haaland (final stretch, deep checks failed) – not checked yet
+- MII (final stretch, deep checks failed) – not checked yet
+- USPR (migrated, deep checks failed) – not checked yet
+- 金羊 (final stretch, deep checks failed) – not checked yet
+- XAI (final stretch, deep checks failed) – not checked yet
+- Imani (final stretch, deep checks failed) – not checked yet
+- Imani (final stretch, deep checks failed) – not checked yet
+- FALQON (final stretch, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- TA (migrated, deep checks failed) – not checked yet
