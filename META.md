@@ -1,12 +1,13 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-12 09:37 UTC · from 32 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-12 10:05 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **christmas** | CHRISTMAS |
-| **exchange** | UOX |
 | **united** | UOX |
+| **exchange** | UOX |
+| **usov** | USOV |
 | **punch** | Punch |
 | **calypso** | CALYPSO |
 | **mihao** | mihao |
@@ -18,17 +19,17 @@ Updated 2026-12-12 09:37 UTC · from 32 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | NBR | NBR | $2097.58M |
-| UOX | United Oil Exchange | $122.80M |
-| CLAUDIA | CLAUDIA | $11.38M |
-| mihao | mihao | $2.98M |
-| CHRISTMAS | Christmas | $2.49M |
-| Punch | Punch | $2.41M |
-| JOB | JOB | $2.32M |
-| CALYPSO | CALYPSO | $1.61M |
-| TWO | TWO | $1.35M |
+| UOX | United Oil Exchange | $123.81M |
+| USOV | USOV | $103.71M |
+| CLAUDIA | CLAUDIA | $11.37M |
+| mihao | mihao | $2.94M |
+| CHRISTMAS | Christmas | $2.50M |
+| Punch | Punch | $2.43M |
+| JOB | JOB | $2.34M |
+| CALYPSO | CALYPSO | $1.71M |
+| TWO | TWO | $1.48M |
 | AgenC | AgenC | $1.31M |
-| PENGUIN | PENGUIN | $776.6k |
-| BEAT | BEAT | $670.4k |
-| swordcat | swordcat | $479.7k |
-| UOF | UOF | $452.3k |
-| TA | TA | $257.5k |
+| PENGUIN | PENGUIN | $764.3k |
+| BEAT | BEAT | $653.4k |
+| TA | TA | $263.6k |
+| FIONA | FIONA | $230.9k |
