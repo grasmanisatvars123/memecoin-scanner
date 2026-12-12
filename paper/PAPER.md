@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 08:12 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 08:40 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- WIN (final stretch, deep checks failed) – not checked yet
-- TA (final stretch, deep checks failed) – not checked yet
-- Xi (final stretch, deep checks failed) – not checked yet
-- BURN (migrated, deep checks failed) – not checked yet
-- MOMMALIEN (migrated, deep checks failed) – not checked yet
-- WSBULL (final stretch, deep checks failed) – not checked yet
-- SHLONG (final stretch, deep checks failed) – not checked yet
-- RELAY (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- MM (final stretch, deep checks failed) – not checked yet
-- YING (final stretch, deep checks ok) – not checked yet
-- MM (final stretch, deep checks failed) – not checked yet
-- YANG (final stretch, deep checks failed) – not checked yet
-- Tuzki (migrated, deep checks failed) – not checked yet
-- ANSEM (final stretch, deep checks failed) – not checked yet
-- PASCAL (final stretch, deep checks ok) – not checked yet
-- SNOWBALL (final stretch, deep checks failed) – not checked yet
-- Caarige (final stretch, deep checks failed) – not checked yet
 - SNOWBALL (final stretch, deep checks failed) – not checked yet
 - WYRLO (final stretch, deep checks failed) – not checked yet
 - Pablo (migrated, deep checks failed) – not checked yet
@@ -363,3 +345,26 @@ Lessons: none yet
 - BEATCOIN (final stretch, deep checks failed) – not checked yet
 - Kiko (final stretch, deep checks failed) – not checked yet
 - HORSEPOWER (final stretch, deep checks failed) – not checked yet
+- MM (migrated, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- BAGSI (final stretch, deep checks failed) – not checked yet
+- NBR (migrated, deep checks failed) – not checked yet
+- CHINADOGE (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- SIPHON (final stretch, deep checks ok) – not checked yet
+- GOLDSOL (final stretch, deep checks failed) – not checked yet
+- PUNCH (migrated, deep checks failed) – not checked yet
+- CATOSHI (final stretch, deep checks failed) – not checked yet
+- MOMMALIEN (migrated, deep checks failed) – not checked yet
+- ezra (final stretch, deep checks ok) – not checked yet
+- HOU (final stretch, deep checks failed) – not checked yet
+- 山羊 (final stretch, deep checks failed) – not checked yet
+- NEARMATE (final stretch, deep checks failed) – not checked yet
+- ANGRY (final stretch, deep checks failed) – not checked yet
+- Boar (final stretch, deep checks failed) – not checked yet
+- bc1r (final stretch, deep checks failed) – not checked yet
+- 丁未 (final stretch, deep checks failed) – not checked yet
+- WSBULL (final stretch, deep checks failed) – not checked yet
+- CLOUT (final stretch, deep checks failed) – not checked yet
+- Haaland (final stretch, deep checks failed) – not checked yet
+- CHRISTMAS (migrated, deep checks failed) – not checked yet
