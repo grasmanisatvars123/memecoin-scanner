@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 13:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 13:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PARTNER (final stretch, deep checks failed) – not checked yet
-- Wow (final stretch, deep checks failed) – not checked yet
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- Satoshi (final stretch, deep checks failed) – not checked yet
-- Speed (final stretch, deep checks failed) – not checked yet
-- law (final stretch, deep checks failed) – not checked yet
-- Tar (final stretch, deep checks failed) – not checked yet
-- Leap (final stretch, deep checks failed) – not checked yet
-- UGR (migrated, deep checks failed) – not checked yet
-- corvin (final stretch, deep checks ok) – not checked yet
-- SAT (final stretch, deep checks ok) – not checked yet
-- CALLPOOL (final stretch, deep checks failed) – not checked yet
-- Speed (final stretch, deep checks failed) – not checked yet
-- DOOMSDAY (final stretch, deep checks failed) – not checked yet
-- ACTD (final stretch, deep checks failed) – not checked yet
-- BSP (final stretch, deep checks ok) – not checked yet
 - PAUSEBIRD (final stretch, deep checks failed) – not checked yet
 - Cyber (final stretch, deep checks failed) – not checked yet
 - Jaga (final stretch, deep checks failed) – not checked yet
@@ -354,3 +338,14 @@ Lessons: none yet
 - qpepe (final stretch, deep checks failed) – not checked yet
 - HEPE (final stretch, deep checks failed) – not checked yet
 - Anthropad (final stretch, deep checks failed) – not checked yet
+- BROK (final stretch, deep checks failed) – not checked yet
+- briefed (migrated, deep checks failed) – not checked yet
+- TT (final stretch, deep checks failed) – not checked yet
+- TWIN (migrated, deep checks failed) – not checked yet
+- Callout (final stretch, deep checks failed) – not checked yet
+- Kita (final stretch, deep checks failed) – not checked yet
+- MANK (final stretch, deep checks failed) – not checked yet
+- FALCON (final stretch, deep checks failed) – not checked yet
+- Etch (final stretch, deep checks failed) – not checked yet
+- Zetch (final stretch, deep checks ok) – not checked yet
+- BEAT (final stretch, deep checks failed) – not checked yet
