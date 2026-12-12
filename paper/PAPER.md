@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 05:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 06:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,28 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Tutu (final stretch, deep checks failed) – not checked yet
-- DOF (migrated, deep checks failed) – not checked yet
-- 0tx (final stretch, deep checks failed) – not checked yet
-- NVIDIA (migrated, deep checks failed) – not checked yet
-- QPANIC (migrated, deep checks failed) – not checked yet
-- DAVID (final stretch, deep checks failed) – not checked yet
-- Cade (final stretch, deep checks failed) – not checked yet
-- bob (final stretch, deep checks failed) – not checked yet
-- PERPS (final stretch, deep checks failed) – not checked yet
-- CALYPSO (migrated, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- ASTRA (final stretch, deep checks failed) – not checked yet
-- Existence (final stretch, deep checks failed) – not checked yet
-- FEES (migrated, deep checks failed) – not checked yet
-- punch64 (final stretch, deep checks failed) – not checked yet
-- Punchmas (final stretch, deep checks failed) – not checked yet
-- QOGE (migrated, deep checks failed) – not checked yet
-- COOP (migrated, deep checks failed) – not checked yet
-- TRUMPMAS (migrated, deep checks failed) – not checked yet
-- Sunwind (final stretch, deep checks failed) – not checked yet
-- AAASHOE (final stretch, deep checks failed) – not checked yet
-- 404K (final stretch, deep checks failed) – not checked yet
 - PANIC (migrated, deep checks failed) – not checked yet
 - Google (final stretch, deep checks failed) – not checked yet
 - SAM (final stretch, deep checks failed) – not checked yet
@@ -366,3 +344,21 @@ Lessons: none yet
 - motion (final stretch, deep checks failed) – not checked yet
 - LIQUITTY (final stretch, deep checks failed) – not checked yet
 - BAILEY (final stretch, deep checks failed) – not checked yet
+- PayAI (final stretch, deep checks failed) – not checked yet
+- stranger (final stretch, deep checks failed) – not checked yet
+- Tutu (final stretch, deep checks failed) – not checked yet
+- RAREGLYPH (final stretch, deep checks failed) – not checked yet
+- ADAM (final stretch, deep checks failed) – not checked yet
+- MOMMALIEN (final stretch, deep checks failed) – not checked yet
+- VCAT (final stretch, deep checks failed) – not checked yet
+- MLM (final stretch, deep checks failed) – not checked yet
+- MOMMALIEN (final stretch, deep checks failed) – not checked yet
+- SCAT (migrated, deep checks failed) – not checked yet
+- pigeon (final stretch, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- QATS (final stretch, deep checks failed) – not checked yet
+- FAUCAT (final stretch, deep checks failed) – not checked yet
+- COOP (migrated, deep checks failed) – not checked yet
+- QOGE (migrated, deep checks failed) – not checked yet
+- MOMMALIEN (final stretch, deep checks failed) – not checked yet
+- ADAM (final stretch, deep checks failed) – not checked yet
