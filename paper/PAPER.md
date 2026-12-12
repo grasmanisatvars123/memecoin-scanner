@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 23:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 23:52 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,28 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SPARK (migrated, deep checks failed) – not checked yet
-- DevilGates (final stretch, deep checks failed) – not checked yet
-- APEX (final stretch, deep checks failed) – not checked yet
-- SHOVEL (final stretch, deep checks failed) – not checked yet
-- LIQUIDITTY (final stretch, deep checks failed) – not checked yet
-- strata (final stretch, deep checks ok) – not checked yet
-- MUTA (final stretch, deep checks failed) – not checked yet
-- Callbeat (final stretch, deep checks ok) – not checked yet
-- DOG (migrated, deep checks failed) – not checked yet
-- BEAT (migrated, deep checks failed) – not checked yet
-- CONCENTRIC (final stretch, deep checks failed) – not checked yet
-- ONE (final stretch, deep checks failed) – not checked yet
-- TITHES (final stretch, deep checks failed) – not checked yet
-- GOON (migrated, deep checks failed) – not checked yet
-- TCAT (migrated, deep checks failed) – not checked yet
-- SKYLINK737 (final stretch, deep checks failed) – not checked yet
-- inucorn (final stretch, deep checks failed) – not checked yet
-- FALCON (migrated, deep checks failed) – not checked yet
-- Doomsday (final stretch, deep checks failed) – not checked yet
-- SKYLINK737 (final stretch, deep checks failed) – not checked yet
-- BANK (final stretch, deep checks failed) – not checked yet
-- AUAI (migrated, deep checks failed) – not checked yet
 - PUMPBEAT (migrated, deep checks failed) – not checked yet
 - VYTH (final stretch, deep checks failed) – not checked yet
 - BITCOIN (final stretch, deep checks failed) – not checked yet
@@ -371,3 +349,21 @@ Lessons: none yet
 - NIKE (migrated, deep checks failed) – not checked yet
 - BOOM (migrated, deep checks failed) – not checked yet
 - ELON (final stretch, deep checks failed) – not checked yet
+- Buddies (migrated, deep checks failed) – not checked yet
+- ballpit (migrated, deep checks failed) – not checked yet
+- TWINE (final stretch, deep checks failed) – not checked yet
+- PQS (migrated, deep checks failed) – not checked yet
+- AMM (migrated, deep checks failed) – not checked yet
+- Jack (migrated, deep checks failed) – not checked yet
+- BLASTER (final stretch, deep checks failed) – not checked yet
+- HAVANA (migrated, deep checks failed) – not checked yet
+- BOOM (migrated, deep checks failed) – not checked yet
+- ballpit (final stretch, deep checks failed) – not checked yet
+- HEARTBALL (final stretch, deep checks failed) – not checked yet
+- Meatball (final stretch, deep checks failed) – not checked yet
+- Perpchy (final stretch, deep checks failed) – not checked yet
+- BURNBALL (migrated, deep checks failed) – not checked yet
+- 2026 (final stretch, deep checks failed) – not checked yet
+- AGI (final stretch, deep checks failed) – not checked yet
+- RETURN (final stretch, deep checks failed) – not checked yet
+- ket (migrated, deep checks failed) – not checked yet
