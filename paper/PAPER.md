@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 06:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 07:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,20 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BRUNO (final stretch, deep checks failed) – not checked yet
-- Quorlean (final stretch, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
-- USFF (migrated, deep checks failed) – not checked yet
-- RUNEHEAD (final stretch, deep checks ok) – not checked yet
-- MoonPepe (migrated, deep checks failed) – not checked yet
-- Pablo (final stretch, deep checks failed) – not checked yet
-- HCAT (final stretch, deep checks failed) – not checked yet
-- GOAT (final stretch, deep checks failed) – not checked yet
-- ILY (final stretch, deep checks failed) – not checked yet
-- Rudolph (final stretch, deep checks failed) – not checked yet
-- PUMPBEANS (final stretch, deep checks failed) – not checked yet
-- BEAT (migrated, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
 - PUMPCAT (migrated, deep checks failed) – not checked yet
 - OS (final stretch, deep checks failed) – not checked yet
 - AMC (final stretch, deep checks failed) – not checked yet
@@ -361,3 +347,22 @@ Lessons: none yet
 - WIN (final stretch, deep checks failed) – not checked yet
 - TA (final stretch, deep checks failed) – not checked yet
 - Xi (final stretch, deep checks failed) – not checked yet
+- BURN (migrated, deep checks failed) – not checked yet
+- MOMMALIEN (migrated, deep checks failed) – not checked yet
+- WSBULL (final stretch, deep checks failed) – not checked yet
+- SHLONG (final stretch, deep checks failed) – not checked yet
+- RELAY (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- MM (final stretch, deep checks failed) – not checked yet
+- YING (final stretch, deep checks ok) – not checked yet
+- MM (final stretch, deep checks failed) – not checked yet
+- YANG (final stretch, deep checks failed) – not checked yet
+- Tuzki (migrated, deep checks failed) – not checked yet
+- ANSEM (final stretch, deep checks failed) – not checked yet
+- PASCAL (final stretch, deep checks ok) – not checked yet
+- SNOWBALL (final stretch, deep checks failed) – not checked yet
+- Caarige (final stretch, deep checks failed) – not checked yet
+- SNOWBALL (final stretch, deep checks failed) – not checked yet
+- WYRLO (final stretch, deep checks failed) – not checked yet
+- Pablo (migrated, deep checks failed) – not checked yet
+- WSBULL (final stretch, deep checks failed) – not checked yet
