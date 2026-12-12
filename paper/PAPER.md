@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 19:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 20:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,28 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SUNNY (final stretch, deep checks failed) – not checked yet
-- CRAP (final stretch, deep checks failed) – not checked yet
-- Krillion (migrated, deep checks failed) – not checked yet
-- nestegg (final stretch, deep checks failed) – not checked yet
-- BEAT (final stretch, deep checks failed) – not checked yet
-- SI (migrated, deep checks failed) – not checked yet
-- Pairchy (final stretch, deep checks failed) – not checked yet
-- WSOP (final stretch, deep checks failed) – not checked yet
-- Krillion (final stretch, deep checks failed) – not checked yet
-- QJERK (final stretch, deep checks failed) – not checked yet
-- FIPUNCH (migrated, deep checks failed) – not checked yet
-- 401K9 (migrated, deep checks failed) – not checked yet
-- TA (migrated, deep checks failed) – not checked yet
-- GULP (migrated, deep checks failed) – not checked yet
-- PCAT (final stretch, deep checks failed) – not checked yet
-- Pickles (final stretch, deep checks ok) – not checked yet
-- UEI (migrated, deep checks failed) – not checked yet
-- BINARY (final stretch, deep checks failed) – not checked yet
-- Lob (final stretch, deep checks failed) – not checked yet
-- Krillion (final stretch, deep checks failed) – not checked yet
-- HYRAX (final stretch, deep checks failed) – not checked yet
-- RICH (migrated, deep checks failed) – not checked yet
 - TASTEBUDS (migrated, deep checks failed) – not checked yet
 - Linda (final stretch, deep checks failed) – not checked yet
 - SANDWICH (migrated, deep checks failed) – not checked yet
@@ -356,3 +334,26 @@ Lessons: none yet
 - APCY (migrated, deep checks failed) – not checked yet
 - NITZ (migrated, deep checks failed) – not checked yet
 - TSM6900 (migrated, deep checks failed) – not checked yet
+- DOOM (final stretch, deep checks failed) – not checked yet
+- MOVING (final stretch, deep checks failed) – not checked yet
+- nullp0int (final stretch, deep checks failed) – not checked yet
+- KOTH (final stretch, deep checks failed) – not checked yet
+- QEEP (final stretch, deep checks failed) – not checked yet
+- PJN-1 (final stretch, deep checks failed) – not checked yet
+- CALYPSO (migrated, deep checks failed) – not checked yet
+- PIGEON (migrated, deep checks failed) – not checked yet
+- GPT6.3 (final stretch, deep checks failed) – not checked yet
+- PIGEON (final stretch, deep checks failed) – not checked yet
+- Ultimate (final stretch, deep checks failed) – not checked yet
+- CALYPSO (migrated, deep checks failed) – not checked yet
+- MORPH (final stretch, deep checks failed) – not checked yet
+- GIFT (final stretch, deep checks failed) – not checked yet
+- GPT6.3 (final stretch, deep checks failed) – not checked yet
+- CALYPSO (final stretch, deep checks failed) – not checked yet
+- LEPTON (final stretch, deep checks failed) – not checked yet
+- WCM (migrated, deep checks failed) – not checked yet
+- CYBERHAMSTER (migrated, deep checks failed) – not checked yet
+- CYBERHAMSTER (final stretch, deep checks failed) – not checked yet
+- CALLOOOR (final stretch, deep checks failed) – not checked yet
+- DFM (final stretch, deep checks ok) – not checked yet
+- HP (final stretch, deep checks ok) – not checked yet
