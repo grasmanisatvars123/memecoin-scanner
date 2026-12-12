@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 00:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 00:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,27 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- QWERTY (migrated, deep checks failed) – not checked yet
-- CALYPSO (final stretch, deep checks failed) – not checked yet
-- MM (final stretch, deep checks failed) – not checked yet
-- Glyph (final stretch, deep checks failed) – not checked yet
-- ROOM (final stretch, deep checks failed) – not checked yet
-- Mouth (final stretch, deep checks failed) – not checked yet
-- QPANIC (migrated, deep checks failed) – not checked yet
-- CALYPSO (final stretch, deep checks failed) – not checked yet
-- 柴犬 (migrated, deep checks failed) – not checked yet
-- btcball (final stretch, deep checks failed) – not checked yet
-- Jackson (migrated, deep checks failed) – not checked yet
-- OTTO (final stretch, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
-- 柴犬 (final stretch, deep checks failed) – not checked yet
-- GPT6.3 (final stretch, deep checks failed) – not checked yet
-- MoonBoy (migrated, deep checks failed) – not checked yet
-- FAVELA  (final stretch, deep checks failed) – not checked yet
-- Pumpflix (final stretch, deep checks failed) – not checked yet
-- CORKY (final stretch, deep checks failed) – not checked yet
-- AMC (migrated, deep checks failed) – not checked yet
-- HAL (migrated, deep checks failed) – not checked yet
 - zDOG (final stretch, deep checks failed) – not checked yet
 - CALYPSO (final stretch, deep checks failed) – not checked yet
 - FRST (final stretch, deep checks failed) – not checked yet
@@ -358,3 +337,17 @@ Lessons: none yet
 - AURUM (final stretch, deep checks failed) – not checked yet
 - Crypto (final stretch, deep checks failed) – not checked yet
 - HMC (final stretch, deep checks failed) – not checked yet
+- GPT6.3 (final stretch, deep checks failed) – not checked yet
+- NHO (migrated, deep checks failed) – not checked yet
+- Qsafe (migrated, deep checks failed) – not checked yet
+- EI (final stretch, deep checks failed) – not checked yet
+- NOF (migrated, deep checks failed) – not checked yet
+- 0Block (final stretch, deep checks failed) – not checked yet
+- ENERGY (final stretch, deep checks failed) – not checked yet
+- WBR (migrated, deep checks failed) – not checked yet
+- QPANIC (migrated, deep checks failed) – not checked yet
+- CUPSEY (final stretch, deep checks failed) – not checked yet
+- CHIP LOCK (final stretch, deep checks failed) – not checked yet
+- MCU (migrated, deep checks failed) – not checked yet
+- CALYPSO (final stretch, deep checks failed) – not checked yet
+- clanker (final stretch, deep checks failed) – not checked yet
