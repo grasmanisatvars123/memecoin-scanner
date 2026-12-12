@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 03:27 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 03:55 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- lpfarm (final stretch, deep checks failed) – not checked yet
-- lpfarm (final stretch, deep checks failed) – not checked yet
-- AU79 (migrated, deep checks failed) – not checked yet
-- TRUMPMAS (migrated, deep checks failed) – not checked yet
-- NVIDIA (final stretch, deep checks failed) – not checked yet
-- WARRIOR (migrated, deep checks failed) – not checked yet
-- USFF (migrated, deep checks failed) – not checked yet
-- UKFLMS (migrated, deep checks failed) – not checked yet
-- TRUMPMAS (migrated, deep checks failed) – not checked yet
-- QCAT (final stretch, deep checks failed) – not checked yet
-- QUANTUM (final stretch, deep checks failed) – not checked yet
-- ELON (final stretch, deep checks failed) – not checked yet
-- QOGE (migrated, deep checks failed) – not checked yet
-- Fury (final stretch, deep checks failed) – not checked yet
-- PANIC (migrated, deep checks failed) – not checked yet
-- HITLER (migrated, deep checks failed) – not checked yet
 - APE (final stretch, deep checks failed) – not checked yet
 - NEURABOTS (final stretch, deep checks failed) – not checked yet
 - DOOMPAUSE (migrated, deep checks failed) – not checked yet
@@ -351,3 +335,21 @@ Lessons: none yet
 - SOCIAL (final stretch, deep checks failed) – not checked yet
 - Pedo (migrated, deep checks failed) – not checked yet
 - Kimchi (final stretch, deep checks failed) – not checked yet
+- Pedo (final stretch, deep checks ok) – not checked yet
+- BRUCE (migrated, deep checks failed) – not checked yet
+- Genome (final stretch, deep checks failed) – not checked yet
+- Gomer (final stretch, deep checks failed) – not checked yet
+- MYRON (final stretch, deep checks failed) – not checked yet
+- MoonPepe (migrated, deep checks failed) – not checked yet
+- JEWDOLPH (final stretch, deep checks failed) – not checked yet
+- Cityport (final stretch, deep checks failed) – not checked yet
+- COK (final stretch, deep checks failed) – not checked yet
+- TRUMPMAS (migrated, deep checks failed) – not checked yet
+- InuPnutDeng (final stretch, deep checks failed) – not checked yet
+- RIZZMAS (final stretch, deep checks failed) – not checked yet
+- bob (migrated, deep checks failed) – not checked yet
+- AOF (migrated, deep checks failed) – not checked yet
+- PUNCH (final stretch, deep checks failed) – not checked yet
+- HORSE (migrated, deep checks failed) – not checked yet
+- Fog (final stretch, deep checks failed) – not checked yet
+- UnblockMe (final stretch, deep checks failed) – not checked yet
