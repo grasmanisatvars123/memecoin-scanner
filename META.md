@@ -1,39 +1,37 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-12 11:31 UTC · from 32 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-12 12:00 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **united** | UOX, USPR |
-| **usov** | USOV |
 | **exchange** | UOX |
-| **uspr** | USPR |
+| **states** | USPR |
 | **reserve** | USPR |
 | **power** | USPR |
-| **states** | USPR |
+| **uspr** | USPR |
 | **punch** | Punch |
 | **calypso** | CALYPSO |
 | **mihao** | mihao |
 | **claudia** | CLAUDIA |
 | **agenc** | AgenC |
-| **jimothy** | Jimothy |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| UOX | United Oil Exchange | $228.78M |
-| USOV | USOV | $103.71M |
+| UOX | United Oil Exchange | $229.02M |
 | USPR | United States Power Reserve | $83.99M |
-| CLAUDIA | CLAUDIA | $11.22M |
-| mihao | mihao | $2.90M |
-| Punch | Punch | $2.67M |
-| JOB | JOB | $2.35M |
-| Jimothy | Jimothy | $1.57M |
-| TWO | TWO | $1.54M |
-| CALYPSO | CALYPSO | $1.43M |
-| AgenC | AgenC | $1.35M |
-| BEAT | BEAT | $748.8k |
-| PENGUIN | PENGUIN | $662.3k |
-| WhiteWhale | WhiteWhale | $606.1k |
-| TA | TA | $282.8k |
+| NBR | NBR | $24.68M |
+| CLAUDIA | CLAUDIA | $11.10M |
+| mihao | mihao | $2.93M |
+| Punch | Punch | $2.63M |
+| JOB | JOB | $2.37M |
+| NBR | NBR | $1.97M |
+| TWO | TWO | $1.56M |
+| CALYPSO | CALYPSO | $1.48M |
+| AgenC | AgenC | $1.34M |
+| BEAT | BEAT | $740.3k |
+| PENGUIN | PENGUIN | $679.0k |
+| WhiteWhale | WhiteWhale | $614.4k |
+| TA | TA | $289.9k |
