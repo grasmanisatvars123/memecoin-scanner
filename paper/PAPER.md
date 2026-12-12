@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 07:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 07:43 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PUMPCAT (migrated, deep checks failed) – not checked yet
-- OS (final stretch, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- motion (final stretch, deep checks failed) – not checked yet
-- LIQUITTY (final stretch, deep checks failed) – not checked yet
-- BAILEY (final stretch, deep checks failed) – not checked yet
-- PayAI (final stretch, deep checks failed) – not checked yet
-- stranger (final stretch, deep checks failed) – not checked yet
-- Tutu (final stretch, deep checks failed) – not checked yet
-- RAREGLYPH (final stretch, deep checks failed) – not checked yet
-- ADAM (final stretch, deep checks failed) – not checked yet
-- MOMMALIEN (final stretch, deep checks failed) – not checked yet
-- VCAT (final stretch, deep checks failed) – not checked yet
-- MLM (final stretch, deep checks failed) – not checked yet
-- MOMMALIEN (final stretch, deep checks failed) – not checked yet
-- SCAT (migrated, deep checks failed) – not checked yet
-- pigeon (final stretch, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
 - QATS (final stretch, deep checks failed) – not checked yet
 - FAUCAT (final stretch, deep checks failed) – not checked yet
 - COOP (migrated, deep checks failed) – not checked yet
@@ -366,3 +348,28 @@ Lessons: none yet
 - WYRLO (final stretch, deep checks failed) – not checked yet
 - Pablo (migrated, deep checks failed) – not checked yet
 - WSBULL (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- USMS (final stretch, deep checks failed) – not checked yet
+- HOP (final stretch, deep checks failed) – not checked yet
+- VI (final stretch, deep checks ok) – not checked yet
+- BEAT (migrated (trending), deep checks failed) – not checked yet
+- HI (final stretch, deep checks failed) – not checked yet
+- UOF (migrated, deep checks failed) – not checked yet
+- VI (final stretch, deep checks ok) – not checked yet
+- gudtek (final stretch, deep checks failed) – not checked yet
+- HOP (final stretch, deep checks ok) – not checked yet
+- Rockstar (final stretch, deep checks failed) – not checked yet
+- RELAY (final stretch, deep checks failed) – not checked yet
+- Gambloors (final stretch, deep checks failed) – not checked yet
+- TA (migrated, deep checks failed) – not checked yet
+- MM (final stretch, deep checks failed) – not checked yet
+- ADAM (final stretch, deep checks failed) – not checked yet
+- WDOG (final stretch, deep checks failed) – not checked yet
+- EZRA (final stretch, deep checks ok) – not checked yet
+- PayAI (final stretch, deep checks failed) – not checked yet
+- stranger (migrated, deep checks failed) – not checked yet
+- BLOOD (final stretch, deep checks failed) – not checked yet
+- launchpup (final stretch, deep checks failed) – not checked yet
+- LOTTO (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
