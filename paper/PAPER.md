@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 19:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 19:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TPB (migrated, deep checks failed) – not checked yet
-- SNIFFCAT (migrated, deep checks failed) – not checked yet
-- Tiebreak (final stretch, deep checks failed) – not checked yet
-- MEIMEI (migrated, deep checks failed) – not checked yet
-- Snowball (migrated, deep checks failed) – not checked yet
-- SERBIA (final stretch, deep checks ok) – not checked yet
-- パンチ (final stretch, deep checks failed) – not checked yet
-- Cock (final stretch, deep checks failed) – not checked yet
-- CRM (migrated, deep checks failed) – not checked yet
-- CRM (migrated, deep checks failed) – not checked yet
-- BEAT (migrated, deep checks failed) – not checked yet
-- CRM (migrated, deep checks failed) – not checked yet
-- MABEL (final stretch, deep checks failed) – not checked yet
-- CWORK (final stretch, deep checks failed) – not checked yet
-- CRM (final stretch, deep checks failed) – not checked yet
-- WHITE (final stretch, deep checks failed) – not checked yet
-- GBH (final stretch, deep checks failed) – not checked yet
-- WHITE (final stretch, deep checks failed) – not checked yet
 - SUNNY (final stretch, deep checks failed) – not checked yet
 - CRAP (final stretch, deep checks failed) – not checked yet
 - Krillion (migrated, deep checks failed) – not checked yet
@@ -358,3 +340,19 @@ Lessons: none yet
 - BALL (migrated, deep checks failed) – not checked yet
 - ScamCoin (final stretch, deep checks ok) – not checked yet
 - CLOUDFLARE (migrated, deep checks failed) – not checked yet
+- CNN (final stretch, deep checks failed) – not checked yet
+- PULSE (final stretch, deep checks failed) – not checked yet
+- ANONGUY54 (final stretch, deep checks failed) – not checked yet
+- BLOXPAY (migrated, deep checks failed) – not checked yet
+- Eagle (migrated, deep checks failed) – not checked yet
+- PIXEL (final stretch, deep checks failed) – not checked yet
+- MOONCAT (final stretch, deep checks failed) – not checked yet
+- OTTER (final stretch, deep checks failed) – not checked yet
+- Sonar (final stretch, deep checks failed) – not checked yet
+- Elypay (final stretch, deep checks failed) – not checked yet
+- Reservoir (final stretch, deep checks failed) – not checked yet
+- HOLD (final stretch, deep checks failed) – not checked yet
+- XQC (final stretch, deep checks failed) – not checked yet
+- APCY (migrated, deep checks failed) – not checked yet
+- NITZ (migrated, deep checks failed) – not checked yet
+- TSM6900 (migrated, deep checks failed) – not checked yet
