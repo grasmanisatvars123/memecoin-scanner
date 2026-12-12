@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 20:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 20:33 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,19 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TASTEBUDS (migrated, deep checks failed) – not checked yet
-- Linda (final stretch, deep checks failed) – not checked yet
-- SANDWICH (migrated, deep checks failed) – not checked yet
-- STARLINK (final stretch, deep checks failed) – not checked yet
-- SOLAGATCHI (final stretch, deep checks failed) – not checked yet
-- Taylor (final stretch, deep checks failed) – not checked yet
-- SNOW (final stretch, deep checks failed) – not checked yet
-- USC (final stretch, deep checks ok) – not checked yet
-- MOUTH  (final stretch, deep checks failed) – not checked yet
-- GPT6.3 (migrated, deep checks failed) – not checked yet
-- HALF (final stretch, deep checks failed) – not checked yet
-- PINKY (final stretch, deep checks failed) – not checked yet
-- BALL (migrated, deep checks failed) – not checked yet
 - ScamCoin (final stretch, deep checks ok) – not checked yet
 - CLOUDFLARE (migrated, deep checks failed) – not checked yet
 - CNN (final stretch, deep checks failed) – not checked yet
@@ -357,3 +344,20 @@ Lessons: none yet
 - CALLOOOR (final stretch, deep checks failed) – not checked yet
 - DFM (final stretch, deep checks ok) – not checked yet
 - HP (final stretch, deep checks ok) – not checked yet
+- JARVIS (migrated, deep checks failed) – not checked yet
+- SOAR (migrated, deep checks failed) – not checked yet
+- tek (final stretch, deep checks failed) – not checked yet
+- AI (migrated, deep checks failed) – not checked yet
+- AMC (migrated, deep checks failed) – not checked yet
+- Sulley (final stretch, deep checks failed) – not checked yet
+- DOUBLE (final stretch, deep checks failed) – not checked yet
+- BEATCAT (migrated, deep checks failed) – not checked yet
+- Python (final stretch, deep checks failed) – not checked yet
+- PLAY (final stretch, deep checks failed) – not checked yet
+- MONTY (migrated, deep checks failed) – not checked yet
+- MONTY (migrated, deep checks failed) – not checked yet
+- PULSE (final stretch, deep checks failed) – not checked yet
+- TRIP (final stretch, deep checks failed) – not checked yet
+- Simoleon (final stretch, deep checks failed) – not checked yet
+- Ghostbot (final stretch, deep checks failed) – not checked yet
+- ⏸️ (migrated, deep checks failed) – not checked yet
