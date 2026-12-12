@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 04:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 04:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,20 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- IMMORTAL (final stretch, deep checks failed) – not checked yet
-- Believe (final stretch, deep checks failed) – not checked yet
-- Sunwind (final stretch, deep checks failed) – not checked yet
-- CHIP LOCK (migrated, deep checks failed) – not checked yet
-- NVIDIA (final stretch, deep checks failed) – not checked yet
-- NBR (migrated, deep checks failed) – not checked yet
-- GRIPKEEP (migrated, deep checks failed) – not checked yet
-- PANIC (migrated, deep checks failed) – not checked yet
-- ashvane (migrated, deep checks failed) – not checked yet
-- doge64 (migrated, deep checks failed) – not checked yet
-- GENESISCAT (final stretch, deep checks ok) – not checked yet
-- Hubro (final stretch, deep checks failed) – not checked yet
-- Hamunigiri (migrated, deep checks failed) – not checked yet
-- SOCIAL (final stretch, deep checks failed) – not checked yet
 - Pedo (migrated, deep checks failed) – not checked yet
 - Kimchi (final stretch, deep checks failed) – not checked yet
 - Pedo (final stretch, deep checks ok) – not checked yet
@@ -361,3 +347,23 @@ Lessons: none yet
 - NVIDIA (migrated, deep checks failed) – not checked yet
 - QPANIC (migrated, deep checks failed) – not checked yet
 - DAVID (final stretch, deep checks failed) – not checked yet
+- Cade (final stretch, deep checks failed) – not checked yet
+- bob (final stretch, deep checks failed) – not checked yet
+- PERPS (final stretch, deep checks failed) – not checked yet
+- CALYPSO (migrated, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- ASTRA (final stretch, deep checks failed) – not checked yet
+- Existence (final stretch, deep checks failed) – not checked yet
+- FEES (migrated, deep checks failed) – not checked yet
+- punch64 (final stretch, deep checks failed) – not checked yet
+- Punchmas (final stretch, deep checks failed) – not checked yet
+- QOGE (migrated, deep checks failed) – not checked yet
+- COOP (migrated, deep checks failed) – not checked yet
+- TRUMPMAS (migrated, deep checks failed) – not checked yet
+- Sunwind (final stretch, deep checks failed) – not checked yet
+- AAASHOE (final stretch, deep checks failed) – not checked yet
+- 404K (final stretch, deep checks failed) – not checked yet
+- PANIC (migrated, deep checks failed) – not checked yet
+- Google (final stretch, deep checks failed) – not checked yet
+- SAM (final stretch, deep checks failed) – not checked yet
+- BrainLLM (final stretch, deep checks failed) – not checked yet
