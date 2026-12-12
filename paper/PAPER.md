@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 21:58 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 22:27 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Ghostbot (final stretch, deep checks failed) – not checked yet
-- ⏸️ (migrated, deep checks failed) – not checked yet
-- BAGS (migrated, deep checks failed) – not checked yet
-- TOGETHER  (final stretch, deep checks failed) – not checked yet
-- Token (final stretch, deep checks failed) – not checked yet
-- CFC (final stretch, deep checks failed) – not checked yet
-- Clavicooler (final stretch, deep checks failed) – not checked yet
-- Pausers (migrated, deep checks failed) – not checked yet
-- DEPTH (final stretch, deep checks failed) – not checked yet
-- BEATCAT (final stretch, deep checks failed) – not checked yet
-- Cephalon (final stretch, deep checks failed) – not checked yet
-- TORTURE (final stretch, deep checks failed) – not checked yet
-- PAWSERS (migrated, deep checks failed) – not checked yet
-- Niggers (final stretch, deep checks failed) – not checked yet
-- OTTER (final stretch, deep checks failed) – not checked yet
-- Hoodie (migrated, deep checks failed) – not checked yet
-- Olive (final stretch, deep checks failed) – not checked yet
-- FLOCK (final stretch, deep checks failed) – not checked yet
-- MAKERS (migrated, deep checks failed) – not checked yet
 - Hyeomgyu (final stretch, deep checks failed) – not checked yet
 - POPPY (migrated, deep checks failed) – not checked yet
 - DevilGates (final stretch, deep checks failed) – not checked yet
@@ -371,3 +352,22 @@ Lessons: none yet
 - APEX (final stretch, deep checks failed) – not checked yet
 - SHOVEL (final stretch, deep checks failed) – not checked yet
 - LIQUIDITTY (final stretch, deep checks failed) – not checked yet
+- strata (final stretch, deep checks ok) – not checked yet
+- MUTA (final stretch, deep checks failed) – not checked yet
+- Callbeat (final stretch, deep checks ok) – not checked yet
+- DOG (migrated, deep checks failed) – not checked yet
+- BEAT (migrated, deep checks failed) – not checked yet
+- CONCENTRIC (final stretch, deep checks failed) – not checked yet
+- ONE (final stretch, deep checks failed) – not checked yet
+- TITHES (final stretch, deep checks failed) – not checked yet
+- GOON (migrated, deep checks failed) – not checked yet
+- TCAT (migrated, deep checks failed) – not checked yet
+- SKYLINK737 (final stretch, deep checks failed) – not checked yet
+- inucorn (final stretch, deep checks failed) – not checked yet
+- FALCON (migrated, deep checks failed) – not checked yet
+- Doomsday (final stretch, deep checks failed) – not checked yet
+- SKYLINK737 (final stretch, deep checks failed) – not checked yet
+- BANK (final stretch, deep checks failed) – not checked yet
+- AUAI (migrated, deep checks failed) – not checked yet
+- PUMPBEAT (migrated, deep checks failed) – not checked yet
+- VYTH (final stretch, deep checks failed) – not checked yet
