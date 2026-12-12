@@ -1,14 +1,10 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-12 07:42 UTC · from 27 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-12 08:12 UTC · from 33 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **usff** | USFF |
-| **united** | USFF |
-| **fund** | USFF |
-| **states** | USFF |
-| **federal** | USFF |
+| **bitcoin** | ADAM, CLAVICULAR |
 | **noaf** | NOAF |
 | **punch** | Punch |
 | **calypso** | CALYPSO |
@@ -20,18 +16,18 @@ Updated 2026-12-12 07:42 UTC · from 27 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| NOAF | NOAF | $83.27M |
-| USFF | United States Federal Fund | $22.02M |
-| CATE | CATE | $18.77M |
-| CLAUDIA | CLAUDIA | $11.26M |
-| mihao | mihao | $2.90M |
-| Punch | Punch | $2.50M |
-| CALYPSO | CALYPSO | $1.15M |
-| TWO | TWO | $1.11M |
-| BEAT | BEAT | $647.7k |
-| PENGUIN | PENGUIN | $561.5k |
-| TA | TA | $242.8k |
-| QEPE | QEPE | $224.8k |
-| FIONA | FIONA | $214.9k |
-| Aliens | Aliens | $142.6k |
-| LDR | LDR | $137.2k |
+| NOAF | NOAF | $83.75M |
+| CATE | CATE | $18.72M |
+| CLAUDIA | CLAUDIA | $11.23M |
+| mihao | mihao | $2.85M |
+| Punch | Punch | $2.70M |
+| JOB | JOB | $2.36M |
+| CALYPSO | CALYPSO | $1.23M |
+| TWO | TWO | $1.02M |
+| BEAT | BEAT | $574.7k |
+| PENGUIN | PENGUIN | $532.0k |
+| UOF | UOF | $455.2k |
+| QEPE | QEPE | $226.6k |
+| FIONA | FIONA | $218.5k |
+| TA | TA | $218.1k |
+| LDR | LDR | $149.7k |

@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 07:43 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 08:12 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,29 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- QATS (final stretch, deep checks failed) – not checked yet
-- FAUCAT (final stretch, deep checks failed) – not checked yet
-- COOP (migrated, deep checks failed) – not checked yet
-- QOGE (migrated, deep checks failed) – not checked yet
-- MOMMALIEN (final stretch, deep checks failed) – not checked yet
-- ADAM (final stretch, deep checks failed) – not checked yet
-- ADAM (migrated, deep checks failed) – not checked yet
-- HINU (final stretch, deep checks ok) – not checked yet
-- RCH (migrated, deep checks failed) – not checked yet
-- CLAVICULAR (final stretch, deep checks failed) – not checked yet
-- BASEXF (final stretch, deep checks failed) – not checked yet
-- Evolve (final stretch, deep checks ok) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- orangutan (final stretch, deep checks failed) – not checked yet
-- UNOMY (final stretch, deep checks failed) – not checked yet
-- GRAVITY (migrated, deep checks failed) – not checked yet
-- CHILLDEER (final stretch, deep checks failed) – not checked yet
-- snowball (final stretch, deep checks failed) – not checked yet
-- TIGER (final stretch, deep checks failed) – not checked yet
-- TA (final stretch, deep checks failed) – not checked yet
-- Cardchy (final stretch, deep checks ok) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- $SHIFT (migrated, deep checks failed) – not checked yet
 - WIN (final stretch, deep checks failed) – not checked yet
 - TA (final stretch, deep checks failed) – not checked yet
 - Xi (final stretch, deep checks failed) – not checked yet
@@ -373,3 +350,16 @@ Lessons: none yet
 - launchpup (final stretch, deep checks failed) – not checked yet
 - LOTTO (final stretch, deep checks failed) – not checked yet
 - AMC (final stretch, deep checks failed) – not checked yet
+- 2026 (final stretch, deep checks failed) – not checked yet
+- JoyFunPad95 (final stretch, deep checks ok) – not checked yet
+- Zoë (final stretch, deep checks failed) – not checked yet
+- 2026 (migrated, deep checks failed) – not checked yet
+- GAS (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- DRUM (final stretch, deep checks failed) – not checked yet
+- BROK (final stretch, deep checks failed) – not checked yet
+- CLAVICULAR (migrated, deep checks failed) – not checked yet
+- TRUMPMAS (migrated, deep checks failed) – not checked yet
+- BEATCOIN (final stretch, deep checks failed) – not checked yet
+- Kiko (final stretch, deep checks failed) – not checked yet
+- HORSEPOWER (final stretch, deep checks failed) – not checked yet
