@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 11:03 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 11:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PRUNCE (final stretch, deep checks failed) – not checked yet
-- USOV (migrated, deep checks failed) – not checked yet
-- INU (final stretch, deep checks failed) – not checked yet
-- BADGER (final stretch, deep checks failed) – not checked yet
-- UOX (migrated, deep checks failed) – not checked yet
-- PUMP (final stretch, deep checks failed) – not checked yet
-- HORSEPOWER (migrated, deep checks failed) – not checked yet
-- Haaland (final stretch, deep checks failed) – not checked yet
-- INUSIDER (final stretch, deep checks ok) – not checked yet
-- APOLLO (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- Matoky (final stretch, deep checks failed) – not checked yet
-- PUMP (final stretch, deep checks failed) – not checked yet
-- AU79 (migrated, deep checks failed) – not checked yet
-- Ghosti (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
 - SESAME (final stretch, deep checks ok) – not checked yet
 - BEAT (final stretch, deep checks failed) – not checked yet
 - Pizza (final stretch, deep checks failed) – not checked yet
@@ -346,3 +330,12 @@ Lessons: none yet
 - FALQON (final stretch, deep checks failed) – not checked yet
 - FIGHT (migrated, deep checks failed) – not checked yet
 - TA (migrated, deep checks failed) – not checked yet
+- GOATFACE (final stretch, deep checks failed) – not checked yet
+- JACK (final stretch, deep checks failed) – not checked yet
+- Bert (final stretch, deep checks failed) – not checked yet
+- Papita (final stretch, deep checks failed) – not checked yet
+- Bert (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- BEAT (final stretch, deep checks failed) – not checked yet
+- Haaland (final stretch, deep checks failed) – not checked yet
+- NBR (migrated, deep checks failed) – not checked yet
