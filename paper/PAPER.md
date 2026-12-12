@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 10:06 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 10:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,32 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CLOUT (final stretch, deep checks failed) – not checked yet
-- Haaland (final stretch, deep checks failed) – not checked yet
-- CHRISTMAS (migrated, deep checks failed) – not checked yet
-- Tuzki (migrated, deep checks failed) – not checked yet
-- GOAT (final stretch, deep checks failed) – not checked yet
-- TRUMPMAS (final stretch, deep checks failed) – not checked yet
-- SATS (final stretch, deep checks failed) – not checked yet
-- GOAT (final stretch, deep checks failed) – not checked yet
-- Haaland (final stretch, deep checks failed) – not checked yet
-- COT (final stretch, deep checks failed) – not checked yet
-- GOAT (final stretch, deep checks failed) – not checked yet
-- WSBULL (final stretch, deep checks failed) – not checked yet
-- GOAT (final stretch, deep checks failed) – not checked yet
-- T-Brawl (final stretch, deep checks failed) – not checked yet
-- snowball (final stretch, deep checks failed) – not checked yet
-- BITCOIN (final stretch, deep checks failed) – not checked yet
-- BITCOIN (final stretch, deep checks failed) – not checked yet
-- Hashcover (final stretch, deep checks failed) – not checked yet
-- COT (final stretch, deep checks failed) – not checked yet
-- BITCOIN (final stretch, deep checks ok) – not checked yet
-- ₿ (final stretch, deep checks failed) – not checked yet
-- Hashcover (final stretch, deep checks failed) – not checked yet
-- HODL (final stretch, deep checks failed) – not checked yet
-- BEAT (migrated (trending), deep checks failed) – not checked yet
-- Inuposter (final stretch, deep checks failed) – not checked yet
-- PULSE (migrated, deep checks failed) – not checked yet
 - WSBULL (final stretch, deep checks failed) – not checked yet
 - SAFE (final stretch, deep checks failed) – not checked yet
 - FOOM (final stretch, deep checks failed) – not checked yet
@@ -374,3 +348,19 @@ Lessons: none yet
 - Ghosti (final stretch, deep checks failed) – not checked yet
 - Starknet (final stretch, deep checks failed) – not checked yet
 - SESAME (final stretch, deep checks ok) – not checked yet
+- BEAT (final stretch, deep checks failed) – not checked yet
+- Pizza (final stretch, deep checks failed) – not checked yet
+- Speed (final stretch, deep checks failed) – not checked yet
+- NANA (final stretch, deep checks failed) – not checked yet
+- Wow (final stretch, deep checks failed) – not checked yet
+- Oyakata (migrated, deep checks failed) – not checked yet
+- BEAT (migrated, deep checks failed) – not checked yet
+- LEVEL (final stretch, deep checks failed) – not checked yet
+- ULTRA (migrated, deep checks failed) – not checked yet
+- Oyakata (final stretch, deep checks failed) – not checked yet
+- Haaland (final stretch, deep checks failed) – not checked yet
+- AMAZON (final stretch, deep checks failed) – not checked yet
+- COT (migrated, deep checks failed) – not checked yet
+- XAI (final stretch, deep checks failed) – not checked yet
+- fun (final stretch, deep checks failed) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
