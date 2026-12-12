@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 21:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 21:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,27 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- APCY (migrated, deep checks failed) – not checked yet
-- NITZ (migrated, deep checks failed) – not checked yet
-- TSM6900 (migrated, deep checks failed) – not checked yet
-- DOOM (final stretch, deep checks failed) – not checked yet
-- MOVING (final stretch, deep checks failed) – not checked yet
-- nullp0int (final stretch, deep checks failed) – not checked yet
-- KOTH (final stretch, deep checks failed) – not checked yet
-- QEEP (final stretch, deep checks failed) – not checked yet
-- PJN-1 (final stretch, deep checks failed) – not checked yet
-- CALYPSO (migrated, deep checks failed) – not checked yet
-- PIGEON (migrated, deep checks failed) – not checked yet
-- GPT6.3 (final stretch, deep checks failed) – not checked yet
-- PIGEON (final stretch, deep checks failed) – not checked yet
-- Ultimate (final stretch, deep checks failed) – not checked yet
-- CALYPSO (migrated, deep checks failed) – not checked yet
-- MORPH (final stretch, deep checks failed) – not checked yet
-- GIFT (final stretch, deep checks failed) – not checked yet
-- GPT6.3 (final stretch, deep checks failed) – not checked yet
-- CALYPSO (final stretch, deep checks failed) – not checked yet
-- LEPTON (final stretch, deep checks failed) – not checked yet
-- WCM (migrated, deep checks failed) – not checked yet
 - CYBERHAMSTER (migrated, deep checks failed) – not checked yet
 - CYBERHAMSTER (final stretch, deep checks failed) – not checked yet
 - CALLOOOR (final stretch, deep checks failed) – not checked yet
@@ -363,3 +342,29 @@ Lessons: none yet
 - Olive (final stretch, deep checks failed) – not checked yet
 - FLOCK (final stretch, deep checks failed) – not checked yet
 - MAKERS (migrated, deep checks failed) – not checked yet
+- Hyeomgyu (final stretch, deep checks failed) – not checked yet
+- POPPY (migrated, deep checks failed) – not checked yet
+- DevilGates (final stretch, deep checks failed) – not checked yet
+- PCAT (final stretch, deep checks failed) – not checked yet
+- Nubo (final stretch, deep checks failed) – not checked yet
+- SANOPY (migrated, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- Brok (final stretch, deep checks failed) – not checked yet
+- GOAT (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- BROK (final stretch, deep checks failed) – not checked yet
+- QRL (final stretch, deep checks failed) – not checked yet
+- HIGHER (final stretch, deep checks failed) – not checked yet
+- GAS (final stretch, deep checks failed) – not checked yet
+- SUPER (final stretch, deep checks failed) – not checked yet
+- GOAT (final stretch, deep checks failed) – not checked yet
+- Poppy (final stretch, deep checks failed) – not checked yet
+- BRIDGE (final stretch, deep checks ok) – not checked yet
+- peng (final stretch, deep checks failed) – not checked yet
+- Vodka (final stretch, deep checks failed) – not checked yet
+- CYBERCAT (migrated, deep checks failed) – not checked yet
+- DilBitcoin (migrated, deep checks failed) – not checked yet
+- HEAT (final stretch, deep checks failed) – not checked yet
+- CYBERCAT (migrated, deep checks failed) – not checked yet
+- unfazed (final stretch, deep checks failed) – not checked yet
+- wifmas (final stretch, deep checks failed) – not checked yet
