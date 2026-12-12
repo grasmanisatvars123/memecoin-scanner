@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 12:00 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 12:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,17 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- fun (final stretch, deep checks failed) – not checked yet
-- QTC (migrated, deep checks failed) – not checked yet
-- Haaland (final stretch, deep checks failed) – not checked yet
-- MII (final stretch, deep checks failed) – not checked yet
-- USPR (migrated, deep checks failed) – not checked yet
-- 金羊 (final stretch, deep checks failed) – not checked yet
-- XAI (final stretch, deep checks failed) – not checked yet
-- Imani (final stretch, deep checks failed) – not checked yet
-- Imani (final stretch, deep checks failed) – not checked yet
-- FALQON (final stretch, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
 - TA (migrated, deep checks failed) – not checked yet
 - GOATFACE (final stretch, deep checks failed) – not checked yet
 - JACK (final stretch, deep checks failed) – not checked yet
@@ -335,3 +324,17 @@ Lessons: none yet
 - Wow (final stretch, deep checks failed) – not checked yet
 - SATOSHI (final stretch, deep checks failed) – not checked yet
 - Satoshi (final stretch, deep checks failed) – not checked yet
+- Speed (final stretch, deep checks failed) – not checked yet
+- law (final stretch, deep checks failed) – not checked yet
+- Tar (final stretch, deep checks failed) – not checked yet
+- Leap (final stretch, deep checks failed) – not checked yet
+- UGR (migrated, deep checks failed) – not checked yet
+- corvin (final stretch, deep checks ok) – not checked yet
+- SAT (final stretch, deep checks ok) – not checked yet
+- CALLPOOL (final stretch, deep checks failed) – not checked yet
+- Speed (final stretch, deep checks failed) – not checked yet
+- DOOMSDAY (final stretch, deep checks failed) – not checked yet
+- ACTD (final stretch, deep checks failed) – not checked yet
+- BSP (final stretch, deep checks ok) – not checked yet
+- PAUSEBIRD (final stretch, deep checks failed) – not checked yet
+- Cyber (final stretch, deep checks failed) – not checked yet
