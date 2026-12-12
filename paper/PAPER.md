@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 01:33 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 02:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- AURUM (final stretch, deep checks failed) – not checked yet
-- Crypto (final stretch, deep checks failed) – not checked yet
-- HMC (final stretch, deep checks failed) – not checked yet
-- GPT6.3 (final stretch, deep checks failed) – not checked yet
-- NHO (migrated, deep checks failed) – not checked yet
-- Qsafe (migrated, deep checks failed) – not checked yet
-- EI (final stretch, deep checks failed) – not checked yet
-- NOF (migrated, deep checks failed) – not checked yet
-- 0Block (final stretch, deep checks failed) – not checked yet
-- ENERGY (final stretch, deep checks failed) – not checked yet
-- WBR (migrated, deep checks failed) – not checked yet
-- QPANIC (migrated, deep checks failed) – not checked yet
-- CUPSEY (final stretch, deep checks failed) – not checked yet
-- CHIP LOCK (final stretch, deep checks failed) – not checked yet
-- MCU (migrated, deep checks failed) – not checked yet
 - CALYPSO (final stretch, deep checks failed) – not checked yet
 - clanker (final stretch, deep checks failed) – not checked yet
 - QPANIC (migrated, deep checks failed) – not checked yet
@@ -361,3 +346,21 @@ Lessons: none yet
 - BI (final stretch, deep checks failed) – not checked yet
 - STAB (final stretch, deep checks failed) – not checked yet
 - HIJAB (final stretch, deep checks failed) – not checked yet
+- NOF (migrated, deep checks failed) – not checked yet
+- 979555 (migrated, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- GOAT (migrated, deep checks failed) – not checked yet
+- EMZMEQ (final stretch, deep checks failed) – not checked yet
+- HIJABIES (final stretch, deep checks failed) – not checked yet
+- KEEGAN (migrated, deep checks failed) – not checked yet
+- CLAVICULAR (final stretch, deep checks ok) – not checked yet
+- pepeinu (final stretch, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- Sloperator (final stretch, deep checks failed) – not checked yet
+- CLAVICULAR (migrated, deep checks failed) – not checked yet
+- QDAY (migrated, deep checks failed) – not checked yet
+- EMZMEQ (migrated, deep checks failed) – not checked yet
+- CLAVICULAR (migrated, deep checks failed) – not checked yet
+- KAIDEN (final stretch, deep checks failed) – not checked yet
+- RIPP (final stretch, deep checks failed) – not checked yet
+- lpfarm (final stretch, deep checks failed) – not checked yet

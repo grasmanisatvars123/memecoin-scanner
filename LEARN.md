@@ -1,36 +1,36 @@
 # Scanner learning: which checks predict a rug?
 
-Updated 2026-12-12 01:33 UTC · coins with a 1-hour result: **2502** · rug = market cap 1 h later < 30% of the check MC · up = > +20% after 1 h
+Updated 2026-12-12 02:01 UTC · coins with a 1-hour result: **2503** · rug = market cap 1 h later < 30% of the check MC · up = > +20% after 1 h
 
-Overall: **996/2502 rugged (40%)**, 290 went up > 20%.
+Overall: **1005/2503 rugged (40%)**, 292 went up > 20%.
 Coins that passed **every** check: 19, rugged 4, up > 20%: 2.
 
 | Failed check | Coins | Rugged | Up > 20% |
 |---|---|---|---|
-| dev wallet has N+ transactions (serial launcher) | 963 | 243 (25%) | 83 |
-| a holder has N% | 833 | 415 (50%) | 149 |
-| only N holders | 818 | 259 (32%) | 98 |
-| N wallets bought in the launch block (bundle) | 560 | 206 (37%) | 55 |
-| top N hold N% | 557 | 329 (59%) | 108 |
-| dev holds N% | 432 | 238 (55%) | 73 |
-| RugCheck danger: Single holder ownership | 335 | 186 (56%) | 55 |
-| already dumped N% from its high in the last N min | 303 | 27 (9%) | 13 |
-| RugCheck danger: Top N holders high ownership | 256 | 148 (58%) | 39 |
-| first buyers took N% of supply (snipe/bundle) | 253 | 108 (43%) | 30 |
-| N insider-network wallets | 220 | 126 (57%) | 28 |
-| ticker already ran Nx before (not OG) | 191 | 46 (24%) | 22 |
-| RugCheck danger: Creator history of rugged tokens | 177 | 99 (56%) | 25 |
-| fell N% while being checked | 155 | 11 (7%) | 8 |
-| N top wallets first used in the same N min (wallet farm) | 134 | 57 (43%) | 16 |
-| bonded in N min (one-candle bundle launch) | 124 | 80 (65%) | 9 |
-| RugCheck danger: High ownership | 107 | 43 (40%) | 5 |
-| DEX paid early / at a low market cap | 68 | 25 (37%) | 7 |
-| serial dev (N coins) | 61 | 33 (54%) | 6 |
+| dev wallet has N+ transactions (serial launcher) | 961 | 245 (25%) | 85 |
+| a holder has N% | 834 | 419 (50%) | 149 |
+| only N holders | 815 | 262 (32%) | 99 |
+| N wallets bought in the launch block (bundle) | 564 | 208 (37%) | 57 |
+| top N hold N% | 558 | 331 (59%) | 108 |
+| dev holds N% | 433 | 241 (56%) | 74 |
+| RugCheck danger: Single holder ownership | 335 | 189 (56%) | 55 |
+| already dumped N% from its high in the last N min | 305 | 28 (9%) | 13 |
+| RugCheck danger: Top N holders high ownership | 257 | 151 (59%) | 40 |
+| first buyers took N% of supply (snipe/bundle) | 254 | 109 (43%) | 30 |
+| N insider-network wallets | 219 | 125 (57%) | 28 |
+| ticker already ran Nx before (not OG) | 193 | 47 (24%) | 22 |
+| RugCheck danger: Creator history of rugged tokens | 177 | 100 (56%) | 25 |
+| fell N% while being checked | 151 | 11 (7%) | 8 |
+| N top wallets first used in the same N min (wallet farm) | 134 | 58 (43%) | 16 |
+| bonded in N min (one-candle bundle launch) | 127 | 83 (65%) | 9 |
+| RugCheck danger: High ownership | 108 | 46 (43%) | 5 |
+| DEX paid early / at a low market cap | 67 | 25 (37%) | 7 |
+| serial dev (N coins) | 63 | 35 (56%) | 6 |
 | N of top N wallets are < Nh old | 55 | 25 (45%) | 8 |
-| RugCheck danger: Low Liquidity | 50 | 26 (52%) | 3 |
-| bundle/first-buyer wallets still hold N% (Terminal 'Bundles %') | 32 | 6 (19%) | 10 |
+| RugCheck danger: Low Liquidity | 49 | 26 (53%) | 3 |
+| bundle/first-buyer wallets still hold N% (Terminal 'Bundles %') | 31 | 6 (19%) | 10 |
 | N top holders hold exactly the same % | 21 | 11 (52%) | 3 |
-| N top holders have the same SOL balance | 12 | 4 (33%) | 3 |
+| N top holders have the same SOL balance | 11 | 4 (36%) | 3 |
 | bundle check could not run (Solana RPC busy): retry later | 10 | 0 (0%) | 0 |
 | bundle not checked (too many trades) | 6 | 4 (67%) | 1 |
 | N top holders funded by the same wallet (cluster) | 4 | 1 (25%) | 0 |
