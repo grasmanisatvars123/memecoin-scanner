@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 04:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 05:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Pedo (migrated, deep checks failed) – not checked yet
-- Kimchi (final stretch, deep checks failed) – not checked yet
-- Pedo (final stretch, deep checks ok) – not checked yet
-- BRUCE (migrated, deep checks failed) – not checked yet
-- Genome (final stretch, deep checks failed) – not checked yet
-- Gomer (final stretch, deep checks failed) – not checked yet
-- MYRON (final stretch, deep checks failed) – not checked yet
-- MoonPepe (migrated, deep checks failed) – not checked yet
-- JEWDOLPH (final stretch, deep checks failed) – not checked yet
-- Cityport (final stretch, deep checks failed) – not checked yet
-- COK (final stretch, deep checks failed) – not checked yet
-- TRUMPMAS (migrated, deep checks failed) – not checked yet
-- InuPnutDeng (final stretch, deep checks failed) – not checked yet
-- RIZZMAS (final stretch, deep checks failed) – not checked yet
-- bob (migrated, deep checks failed) – not checked yet
-- AOF (migrated, deep checks failed) – not checked yet
 - PUNCH (final stretch, deep checks failed) – not checked yet
 - HORSE (migrated, deep checks failed) – not checked yet
 - Fog (final stretch, deep checks failed) – not checked yet
@@ -367,3 +351,22 @@ Lessons: none yet
 - Google (final stretch, deep checks failed) – not checked yet
 - SAM (final stretch, deep checks failed) – not checked yet
 - BrainLLM (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- NINO (migrated, deep checks failed) – not checked yet
+- JPEG (final stretch, deep checks failed) – not checked yet
+- frog64 (final stretch, deep checks ok) – not checked yet
+- BCAT (final stretch, deep checks failed) – not checked yet
+- Cyber (final stretch, deep checks failed) – not checked yet
+- WIN (final stretch, deep checks failed) – not checked yet
+- BRUCE (migrated, deep checks failed) – not checked yet
+- MOMMALIEN (final stretch, deep checks failed) – not checked yet
+- $PURR (final stretch, deep checks failed) – not checked yet
+- Cyber (final stretch, deep checks failed) – not checked yet
+- Cyber (final stretch, deep checks failed) – not checked yet
+- USFF (migrated, deep checks failed) – not checked yet
+- JEWDOLPH (final stretch, deep checks failed) – not checked yet
+- Disney (final stretch, deep checks failed) – not checked yet
+- SB (final stretch, deep checks failed) – not checked yet
+- BEAT (migrated, deep checks failed) – not checked yet
+- BRUNO (final stretch, deep checks failed) – not checked yet
+- Quorlean (final stretch, deep checks failed) – not checked yet
