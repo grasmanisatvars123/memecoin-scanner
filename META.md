@@ -1,12 +1,12 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-12 21:29 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-12 21:58 UTC · from 27 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **american** | SOAR |
 | **soar** | SOAR |
 | **reserve** | SOAR |
+| **american** | SOAR |
 | **strategic** | SOAR |
 | **beat** | BEAT |
 | **calypso** | CALYPSO |
@@ -20,18 +20,18 @@ Updated 2026-12-12 21:29 UTC · from 31 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CLAUDIA | CLAUDIA | $12.20M |
-| SOAR | Strategic Oil American Reserve | $4.54M |
-| mihao | mihao | $3.31M |
-| Punch | Punch | $2.22M |
-| TripleT | TripleT | $1.98M |
-| JOB | JOB | $1.93M |
-| CALYPSO | CALYPSO | $1.47M |
+| CLAUDIA | CLAUDIA | $11.60M |
+| SOAR | Strategic Oil American Reserve | $4.53M |
+| mihao | mihao | $3.27M |
+| Punch | Punch | $2.10M |
+| TripleT | TripleT | $2.01M |
+| JOB | JOB | $1.89M |
+| CALYPSO | CALYPSO | $1.71M |
 | AgenC | AgenC | $1.43M |
-| BEAT | BEAT | $1.37M |
-| TWO | TWO | $1.22M |
-| PENGUIN | PENGUIN | $769.6k |
-| LAURA | LAURA | $593.5k |
-| hacked | hacked | $404.0k |
-| TA | TA | $340.9k |
-| ADAM | ADAM | $181.9k |
+| TWO | TWO | $1.30M |
+| BEAT | BEAT | $1.26M |
+| PENGUIN | PENGUIN | $778.5k |
+| LAURA | LAURA | $604.1k |
+| hacked | hacked | $439.1k |
+| TA | TA | $342.6k |
+| QEPE | QEPE | $182.7k |

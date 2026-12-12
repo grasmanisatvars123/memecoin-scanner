@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 21:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-12 21:58 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,26 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CYBERHAMSTER (migrated, deep checks failed) – not checked yet
-- CYBERHAMSTER (final stretch, deep checks failed) – not checked yet
-- CALLOOOR (final stretch, deep checks failed) – not checked yet
-- DFM (final stretch, deep checks ok) – not checked yet
-- HP (final stretch, deep checks ok) – not checked yet
-- JARVIS (migrated, deep checks failed) – not checked yet
-- SOAR (migrated, deep checks failed) – not checked yet
-- tek (final stretch, deep checks failed) – not checked yet
-- AI (migrated, deep checks failed) – not checked yet
-- AMC (migrated, deep checks failed) – not checked yet
-- Sulley (final stretch, deep checks failed) – not checked yet
-- DOUBLE (final stretch, deep checks failed) – not checked yet
-- BEATCAT (migrated, deep checks failed) – not checked yet
-- Python (final stretch, deep checks failed) – not checked yet
-- PLAY (final stretch, deep checks failed) – not checked yet
-- MONTY (migrated, deep checks failed) – not checked yet
-- MONTY (migrated, deep checks failed) – not checked yet
-- PULSE (final stretch, deep checks failed) – not checked yet
-- TRIP (final stretch, deep checks failed) – not checked yet
-- Simoleon (final stretch, deep checks failed) – not checked yet
 - Ghostbot (final stretch, deep checks failed) – not checked yet
 - ⏸️ (migrated, deep checks failed) – not checked yet
 - BAGS (migrated, deep checks failed) – not checked yet
@@ -368,3 +348,26 @@ Lessons: none yet
 - CYBERCAT (migrated, deep checks failed) – not checked yet
 - unfazed (final stretch, deep checks failed) – not checked yet
 - wifmas (final stretch, deep checks failed) – not checked yet
+- GAS (final stretch, deep checks failed) – not checked yet
+- SHARTCOIN (migrated, deep checks failed) – not checked yet
+- DEED (final stretch, deep checks failed) – not checked yet
+- BURN (migrated, deep checks failed) – not checked yet
+- eee (migrated, deep checks failed) – not checked yet
+- 1K8S (final stretch, deep checks failed) – not checked yet
+- 2027 (migrated, deep checks failed) – not checked yet
+- Ultimate (final stretch, deep checks failed) – not checked yet
+- CONCENTRIC (migrated, deep checks failed) – not checked yet
+- AGENTMODE (final stretch, deep checks failed) – not checked yet
+- QTN (final stretch, deep checks failed) – not checked yet
+- AGENTMODE (final stretch, deep checks failed) – not checked yet
+- FATCAT (final stretch, deep checks failed) – not checked yet
+- 航思 (final stretch, deep checks ok) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- CONCENTRIC (final stretch, deep checks ok) – not checked yet
+- Rines (final stretch, deep checks failed) – not checked yet
+- GOLD (migrated, deep checks failed) – not checked yet
+- SPARK (migrated, deep checks failed) – not checked yet
+- DevilGates (final stretch, deep checks failed) – not checked yet
+- APEX (final stretch, deep checks failed) – not checked yet
+- SHOVEL (final stretch, deep checks failed) – not checked yet
+- LIQUIDITTY (final stretch, deep checks failed) – not checked yet
