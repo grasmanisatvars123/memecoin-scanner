@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 06:59 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 07:27 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ZKCOIN (final stretch, deep checks failed) – not checked yet
-- ZKCOIN (final stretch, deep checks failed) – not checked yet
-- Grok (migrated, deep checks failed) – not checked yet
-- KABOSU (final stretch, deep checks failed) – not checked yet
-- POSTFUN (final stretch, deep checks ok) – not checked yet
-- GAIA (migrated, deep checks failed) – not checked yet
-- CALYPSO (final stretch, deep checks failed) – not checked yet
-- Anxiety (final stretch, deep checks failed) – not checked yet
-- VOLUMIZER (final stretch, deep checks failed) – not checked yet
-- HOLD (final stretch, deep checks ok) – not checked yet
-- Hank (final stretch, deep checks failed) – not checked yet
-- HORSE (final stretch, deep checks failed) – not checked yet
-- PANIC (final stretch, deep checks failed) – not checked yet
-- MetaMask (migrated, deep checks failed) – not checked yet
-- UP (final stretch, deep checks failed) – not checked yet
-- MetaMask (final stretch, deep checks failed) – not checked yet
-- TYC58083281 (final stretch, deep checks failed) – not checked yet
 - MEAT (final stretch, deep checks failed) – not checked yet
 - ZK256 (final stretch, deep checks failed) – not checked yet
 - DEGEN (final stretch, deep checks failed) – not checked yet
@@ -354,3 +337,21 @@ Lessons: none yet
 - BTC (final stretch, deep checks failed) – not checked yet
 - Jared (final stretch, deep checks failed) – not checked yet
 - zk256 (migrated, deep checks failed) – not checked yet
+- -‿- (final stretch, deep checks failed) – not checked yet
+- ABSORB (final stretch, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- ZKOIN (final stretch, deep checks failed) – not checked yet
+- Meatball (migrated, deep checks failed) – not checked yet
+- Adapt (migrated, deep checks failed) – not checked yet
+- ZKCOIN (final stretch, deep checks failed) – not checked yet
+- Ondo (final stretch, deep checks failed) – not checked yet
+- TOTEM (final stretch, deep checks failed) – not checked yet
+- Adapt (migrated, deep checks failed) – not checked yet
+- ZKOIN (migrated, deep checks failed) – not checked yet
+- zkcoin (final stretch, deep checks ok) – not checked yet
+- TOPBACK (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- ZK256 (final stretch, deep checks failed) – not checked yet
+- Gro (final stretch, deep checks failed) – not checked yet
+- INURARI (final stretch, deep checks failed) – not checked yet
+- TYPEPIC (migrated, deep checks failed) – not checked yet
