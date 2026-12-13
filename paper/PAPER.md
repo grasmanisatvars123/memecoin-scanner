@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 00:49 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 01:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- NIKE (migrated, deep checks failed) – not checked yet
-- BOOM (migrated, deep checks failed) – not checked yet
-- ELON (final stretch, deep checks failed) – not checked yet
-- Buddies (migrated, deep checks failed) – not checked yet
-- ballpit (migrated, deep checks failed) – not checked yet
-- TWINE (final stretch, deep checks failed) – not checked yet
-- PQS (migrated, deep checks failed) – not checked yet
-- AMM (migrated, deep checks failed) – not checked yet
-- Jack (migrated, deep checks failed) – not checked yet
-- BLASTER (final stretch, deep checks failed) – not checked yet
-- HAVANA (migrated, deep checks failed) – not checked yet
-- BOOM (migrated, deep checks failed) – not checked yet
-- ballpit (final stretch, deep checks failed) – not checked yet
-- HEARTBALL (final stretch, deep checks failed) – not checked yet
-- Meatball (final stretch, deep checks failed) – not checked yet
-- Perpchy (final stretch, deep checks failed) – not checked yet
-- BURNBALL (migrated, deep checks failed) – not checked yet
 - 2026 (final stretch, deep checks failed) – not checked yet
 - AGI (final stretch, deep checks failed) – not checked yet
 - RETURN (final stretch, deep checks failed) – not checked yet
@@ -367,3 +350,16 @@ Lessons: none yet
 - ConConAI (migrated, deep checks failed) – not checked yet
 - RETURN (final stretch, deep checks ok) – not checked yet
 - Pickles (migrated, deep checks failed) – not checked yet
+- Exponential (final stretch, deep checks failed) – not checked yet
+- BURNT (final stretch, deep checks failed) – not checked yet
+- AU79🔥 (migrated, deep checks failed) – not checked yet
+- Kittens (final stretch, deep checks failed) – not checked yet
+- crack (final stretch, deep checks ok) – not checked yet
+- koinu (migrated, deep checks failed) – not checked yet
+- USD (final stretch, deep checks failed) – not checked yet
+- Obby (final stretch, deep checks failed) – not checked yet
+- QMM (final stretch, deep checks failed) – not checked yet
+- Catemas (final stretch, deep checks failed) – not checked yet
+- TEMPO (final stretch, deep checks failed) – not checked yet
+- DevilGates (final stretch, deep checks failed) – not checked yet
+- RAGEPROMPT (migrated, deep checks failed) – not checked yet

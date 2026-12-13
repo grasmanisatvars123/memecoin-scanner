@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-13 00:49 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-13 01:18 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -8,6 +8,12 @@ Updated 2026-12-13 00:49 UTC · from 31 coins running at $30k+ in the last 2 hou
 | **heart** | BEATCAT, BEATMAS, BOOM |
 | **take** | CTO, Ł |
 | **heartbeat** | BEATCAT, BEATMAS |
+| **fund** | GTFS, refund |
+| **conconai** | ConConAI |
+| **gtfs** | GTFS |
+| **trust** | GTFS |
+| **system** | GTFS |
+| **global** | GTFS |
 | **calypso** | CALYPSO |
 | **punch** | Punch |
 | **mihao** | mihao |
@@ -19,18 +25,18 @@ Updated 2026-12-13 00:49 UTC · from 31 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CLAUDIA | CLAUDIA | $12.21M |
-| mihao | mihao | $3.44M |
-| Punch | Punch | $2.44M |
-| TripleT | TripleT | $2.04M |
-| JOB | JOB | $1.95M |
-| AgenC | AgenC | $1.46M |
-| CALYPSO | CALYPSO | $1.34M |
-| BEAT | BEAT | $1.34M |
-| TWO | TWO | $1.21M |
-| Ł | Take the Ł | $848.5k |
-| PENGUIN | PENGUIN | $810.5k |
-| LAURA | LAURA | $666.3k |
-| BEPE | Beat Pepe | $631.1k |
-| BEATCAT | Heartbeat Cat | $606.8k |
-| hacked | hacked | $464.3k |
+| GTFS | Global Trust Fund System | $26.16M |
+| CLAUDIA | CLAUDIA | $11.97M |
+| ConConAI | ConConAI | $7.01M |
+| mihao | mihao | $3.46M |
+| Punch | Punch | $2.43M |
+| TripleT | TripleT | $2.03M |
+| JOB | JOB | $1.92M |
+| AgenC | AgenC | $1.61M |
+| CALYPSO | CALYPSO | $1.39M |
+| BEAT | BEAT | $1.33M |
+| TWO | TWO | $1.12M |
+| PENGUIN | PENGUIN | $909.7k |
+| Ł | Take the Ł | $851.4k |
+| BEPE | Beat Pepe | $694.0k |
+| LAURA | LAURA | $652.3k |
