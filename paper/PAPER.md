@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 16:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 16:54 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,26 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SH (final stretch, deep checks failed) – not checked yet
-- Kaiden (final stretch, deep checks failed) – not checked yet
-- MemeCode (final stretch, deep checks ok) – not checked yet
-- Punch (final stretch, deep checks failed) – not checked yet
-- Tariffless (migrated, deep checks failed) – not checked yet
-- UNPLUGGED (migrated, deep checks failed) – not checked yet
-- XPAY (migrated, deep checks failed) – not checked yet
-- Rockstar (final stretch, deep checks failed) – not checked yet
-- OSOR (migrated, deep checks failed) – not checked yet
-- Magnus (migrated, deep checks failed) – not checked yet
-- BROOKS (migrated, deep checks failed) – not checked yet
-- MM (final stretch, deep checks failed) – not checked yet
-- MI (migrated, deep checks failed) – not checked yet
-- SMFWORKS (final stretch, deep checks failed) – not checked yet
-- Punch (final stretch, deep checks failed) – not checked yet
-- MetaMask (final stretch, deep checks failed) – not checked yet
-- MetaMask (final stretch, deep checks failed) – not checked yet
-- Radio (final stretch, deep checks failed) – not checked yet
-- Globe (final stretch, deep checks failed) – not checked yet
-- AI (final stretch, deep checks ok) – not checked yet
 - momentum (final stretch, deep checks failed) – not checked yet
 - SHOWERDUMP (migrated, deep checks failed) – not checked yet
 - Doomsday (migrated, deep checks failed) – not checked yet
@@ -379,3 +359,22 @@ Lessons: none yet
 - PuPPy (final stretch, deep checks failed) – not checked yet
 - Honse (migrated, deep checks failed) – not checked yet
 - degen (final stretch, deep checks failed) – not checked yet
+- horses (final stretch, deep checks failed) – not checked yet
+- DAREKATO (final stretch, deep checks failed) – not checked yet
+- win (final stretch, deep checks failed) – not checked yet
+- BOATS (final stretch, deep checks failed) – not checked yet
+- Humans (migrated, deep checks failed) – not checked yet
+- CONCENTRIC (migrated, deep checks failed) – not checked yet
+- SINGE (final stretch, deep checks failed) – not checked yet
+- Club (final stretch, deep checks failed) – not checked yet
+- HUMANS (migrated, deep checks failed) – not checked yet
+- Solchy (final stretch, deep checks failed) – not checked yet
+- Stable (final stretch, deep checks failed) – not checked yet
+- uTHIN (final stretch, deep checks failed) – not checked yet
+- HUMANS (migrated, deep checks failed) – not checked yet
+- BCX (migrated, deep checks failed) – not checked yet
+- EQ (final stretch, deep checks failed) – not checked yet
+- CHUNKY (final stretch, deep checks failed) – not checked yet
+- BEATCAT (final stretch, deep checks failed) – not checked yet
+- METANOIA (final stretch, deep checks failed) – not checked yet
+- BBC (migrated, deep checks failed) – not checked yet
