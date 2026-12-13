@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 06:30 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 06:59 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- craw (final stretch, deep checks ok) – not checked yet
-- OOF (final stretch, deep checks failed) – not checked yet
-- Grok (migrated, deep checks failed) – not checked yet
-- frogfather (final stretch, deep checks failed) – not checked yet
-- SNOWFALL (migrated, deep checks failed) – not checked yet
-- ZK256 (final stretch, deep checks failed) – not checked yet
-- Scroll (final stretch, deep checks failed) – not checked yet
-- SPIKE (final stretch, deep checks failed) – not checked yet
-- runner (final stretch, deep checks failed) – not checked yet
-- PULSE (final stretch, deep checks failed) – not checked yet
-- Puzzle (final stretch, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
-- -‿- (final stretch, deep checks failed) – not checked yet
-- SC (migrated, deep checks failed) – not checked yet
-- Grok (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- SpaceCat (final stretch, deep checks failed) – not checked yet
 - ZKCOIN (final stretch, deep checks failed) – not checked yet
 - ZKCOIN (final stretch, deep checks failed) – not checked yet
 - Grok (migrated, deep checks failed) – not checked yet
@@ -354,3 +337,20 @@ Lessons: none yet
 - VITALS (final stretch, deep checks failed) – not checked yet
 - FMP (final stretch, deep checks failed) – not checked yet
 - Calypsius (migrated, deep checks failed) – not checked yet
+- juan (final stretch, deep checks failed) – not checked yet
+- MM (final stretch, deep checks failed) – not checked yet
+- juan (final stretch, deep checks failed) – not checked yet
+- Trenchmas (final stretch, deep checks failed) – not checked yet
+- Ondo (final stretch, deep checks failed) – not checked yet
+- Nana (final stretch, deep checks failed) – not checked yet
+- CALYPSO (final stretch, deep checks failed) – not checked yet
+- Core (final stretch, deep checks failed) – not checked yet
+- PumpFork (final stretch, deep checks failed) – not checked yet
+- VAULT (final stretch, deep checks failed) – not checked yet
+- SQUAD (final stretch, deep checks ok) – not checked yet
+- BEAT (migrated, deep checks failed) – not checked yet
+- Meatball (final stretch, deep checks failed) – not checked yet
+- zk256 (final stretch, deep checks failed) – not checked yet
+- BTC (final stretch, deep checks failed) – not checked yet
+- Jared (final stretch, deep checks failed) – not checked yet
+- zk256 (migrated, deep checks failed) – not checked yet

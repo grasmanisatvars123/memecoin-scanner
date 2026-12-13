@@ -1,10 +1,17 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-13 06:30 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-13 06:59 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **gtfs** | GTFS |
+| **fund** | GTFS |
+| **trust** | GTFS |
+| **global** | GTFS |
+| **system** | GTFS |
+| **reserve** | UGR |
+| **united** | UGR |
+| **gold** | UGR |
 | **beat** | BEAT |
 | **calypso** | CALYPSO |
 | **punch** | Punch |
@@ -17,18 +24,18 @@ Updated 2026-12-13 06:30 UTC · from 28 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| NBR | NBR | $477.97M |
+| NBR | NBR | $481.31M |
+| UGR | UNITED GOLD RESERVE | $210.82M |
 | GTFS | GTFS | $83.54M |
-| CLAUDIA | CLAUDIA | $11.45M |
-| mihao | mihao | $3.18M |
-| TripleT | TripleT | $2.22M |
-| Punch | Punch | $1.98M |
-| JOB | JOB | $1.85M |
-| CALYPSO | CALYPSO | $1.60M |
-| AgenC | AgenC | $1.56M |
-| BEAT | BEAT | $1.44M |
-| TWO | TWO | $1.22M |
-| PENGUIN | PENGUIN | $777.9k |
-| LAURA | LAURA | $748.7k |
-| TA | TA | $249.5k |
-| ZK256 | Oldest AI Agent | $209.0k |
+| GTFS | Global Trust Fund System | $32.12M |
+| CLAUDIA | CLAUDIA | $11.15M |
+| mihao | mihao | $3.15M |
+| TripleT | TripleT | $2.17M |
+| Punch | Punch | $2.00M |
+| JOB | JOB | $1.82M |
+| AgenC | AgenC | $1.55M |
+| BEAT | BEAT | $1.53M |
+| CALYPSO | CALYPSO | $1.40M |
+| TWO | TWO | $1.27M |
+| PENGUIN | PENGUIN | $811.8k |
+| LAURA | LAURA | $723.9k |
