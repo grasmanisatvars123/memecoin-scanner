@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 10:17 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 10:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- 가나디 (final stretch, deep checks failed) – not checked yet
-- Linda (final stretch, deep checks failed) – not checked yet
-- Linda (migrated, deep checks failed) – not checked yet
-- AGENT (final stretch, deep checks failed) – not checked yet
-- QCAT (final stretch, deep checks failed) – not checked yet
-- Hyeomgyu (final stretch, deep checks failed) – not checked yet
-- re:machines (final stretch, deep checks failed) – not checked yet
-- 사쿠야 (final stretch, deep checks failed) – not checked yet
-- TYPEPIC (migrated, deep checks failed) – not checked yet
-- OpenLock (final stretch, deep checks failed) – not checked yet
-- Uni (final stretch, deep checks failed) – not checked yet
-- 엉숭이 (final stretch, deep checks failed) – not checked yet
-- DragonBall (migrated, deep checks failed) – not checked yet
-- CATO (final stretch, deep checks failed) – not checked yet
-- Linda (final stretch, deep checks failed) – not checked yet
-- ClownFlare (final stretch, deep checks failed) – not checked yet
-- Craig (final stretch, deep checks failed) – not checked yet
 - QUEUE (final stretch, deep checks failed) – not checked yet
 - FAUCET (final stretch, deep checks failed) – not checked yet
 - BITPE (migrated, deep checks failed) – not checked yet
@@ -354,3 +337,17 @@ Lessons: none yet
 - hors (final stretch, deep checks failed) – not checked yet
 - PRINTER (final stretch, deep checks failed) – not checked yet
 - AMC (final stretch, deep checks failed) – not checked yet
+- Bison (final stretch, deep checks ok) – not checked yet
+- dog (migrated, deep checks failed) – not checked yet
+- -‿- (migrated, deep checks failed) – not checked yet
+- Steve (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- QCAT (migrated, deep checks failed) – not checked yet
+- Mathocalypse (final stretch, deep checks failed) – not checked yet
+- ReverseCramer (final stretch, deep checks failed) – not checked yet
+- DAEMON (final stretch, deep checks failed) – not checked yet
+- SOAR (migrated, deep checks failed) – not checked yet
+- BOUNCER (migrated, deep checks failed) – not checked yet
+- Pumpball (final stretch, deep checks failed) – not checked yet
+- TWO (final stretch, deep checks failed) – not checked yet
+- Duo (final stretch, deep checks failed) – not checked yet
