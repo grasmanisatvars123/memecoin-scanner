@@ -1,15 +1,14 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-13 05:05 UTC · from 35 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-13 05:33 UTC · from 33 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **penguin** | BITPENGU, PENGUIN |
 | **quantum** | QOGE, USQR |
 | **united** | USOV, USQR |
 | **states** | USOV, USQR |
-| **usov** | USOV |
 | **ventures** | USOV |
+| **usov** | USOV |
 | **usqr** | USQR |
 | **reserve** | USQR |
 | **beat** | BEAT |
@@ -24,18 +23,18 @@ Updated 2026-12-13 05:05 UTC · from 35 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
+| NBR | NBR | $480.61M |
 | USOV | United States Oil Ventures | $54.23M |
-| CLAUDIA | CLAUDIA | $11.44M |
-| mihao | mihao | $3.41M |
+| CLAUDIA | CLAUDIA | $11.61M |
+| mihao | mihao | $3.38M |
 | USQR | United States Quantum Reserve | $2.52M |
-| TripleT | TripleT | $2.15M |
-| Punch | Punch | $1.99M |
-| JOB | JOB | $1.89M |
+| TripleT | TripleT | $2.16M |
+| Punch | Punch | $1.92M |
+| JOB | JOB | $1.88M |
 | AgenC | AgenC | $1.58M |
-| BEAT | BEAT | $1.40M |
-| CALYPSO | CALYPSO | $1.35M |
-| TWO | TWO | $1.18M |
-| LAURA | LAURA | $801.2k |
-| PENGUIN | PENGUIN | $796.1k |
-| BITPENGU | Bitcoin Penguin | $658.2k |
-| TA | TA | $255.9k |
+| CALYPSO | CALYPSO | $1.53M |
+| BEAT | BEAT | $1.38M |
+| TWO | TWO | $1.23M |
+| PENGUIN | PENGUIN | $820.0k |
+| LAURA | LAURA | $776.3k |
+| TA | TA | $247.6k |
