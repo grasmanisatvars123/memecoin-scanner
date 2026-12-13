@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 21:11 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 21:40 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,30 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CR7 (final stretch, deep checks failed) – not checked yet
-- Network (final stretch, deep checks failed) – not checked yet
-- R.I.P LEE (final stretch, deep checks failed) – not checked yet
-- cutecat (migrated, deep checks failed) – not checked yet
-- WIN (final stretch, deep checks failed) – not checked yet
-- Meme (migrated, deep checks failed) – not checked yet
-- TOM (final stretch, deep checks failed) – not checked yet
-- TRANSGENDEER (final stretch, deep checks failed) – not checked yet
-- Quantleak (migrated, deep checks failed) – not checked yet
-- ORDILINK (migrated, deep checks failed) – not checked yet
-- RabbiCat (final stretch, deep checks failed) – not checked yet
-- NETHACK (final stretch, deep checks failed) – not checked yet
-- mayhem (final stretch, deep checks failed) – not checked yet
-- TOM (final stretch, deep checks failed) – not checked yet
-- Astrid (final stretch, deep checks failed) – not checked yet
-- AMPHI (final stretch, deep checks failed) – not checked yet
-- BOB (final stretch, deep checks failed) – not checked yet
-- AUGHHH (final stretch, deep checks ok) – not checked yet
-- DERP (migrated, deep checks failed) – not checked yet
-- ASSet (migrated, deep checks failed) – not checked yet
-- JARED (final stretch, deep checks failed) – not checked yet
-- ERUC (migrated, deep checks failed) – not checked yet
-- ERUC (migrated, deep checks failed) – not checked yet
-- CUM (final stretch, deep checks failed) – not checked yet
 - cutecat (migrated, deep checks failed) – not checked yet
 - ASTRA (final stretch, deep checks failed) – not checked yet
 - XQCTOONS (final stretch, deep checks failed) – not checked yet
@@ -367,3 +343,22 @@ Lessons: none yet
 - SCHLONGS (final stretch, deep checks failed) – not checked yet
 - WOMAN (final stretch, deep checks failed) – not checked yet
 - SCHLONGS (final stretch, deep checks ok) – not checked yet
+- leap (final stretch, deep checks failed) – not checked yet
+- Kittens (migrated, deep checks failed) – not checked yet
+- if (migrated, deep checks failed) – not checked yet
+- CHESHIRE (final stretch, deep checks failed) – not checked yet
+- AI (migrated, deep checks failed) – not checked yet
+- AI (migrated, deep checks failed) – not checked yet
+- snowball (final stretch, deep checks failed) – not checked yet
+- TOM3 (final stretch, deep checks failed) – not checked yet
+- Susanito (final stretch, deep checks failed) – not checked yet
+- CATOSHI (final stretch, deep checks failed) – not checked yet
+- MINER (migrated, deep checks failed) – not checked yet
+- ORDINANCE (final stretch, deep checks ok) – not checked yet
+- snowball (migrated, deep checks failed) – not checked yet
+- SCHLONGS (final stretch, deep checks failed) – not checked yet
+- HONSE (migrated, deep checks failed) – not checked yet
+- Claude AI (final stretch, deep checks failed) – not checked yet
+- PERPSCOPE (final stretch, deep checks failed) – not checked yet
+- shitball (final stretch, deep checks failed) – not checked yet
+- Discipline (final stretch, deep checks failed) – not checked yet
