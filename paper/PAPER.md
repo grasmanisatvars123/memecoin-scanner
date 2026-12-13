@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 22:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 23:05 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SCHLONGS (final stretch, deep checks ok) – not checked yet
-- leap (final stretch, deep checks failed) – not checked yet
-- Kittens (migrated, deep checks failed) – not checked yet
-- if (migrated, deep checks failed) – not checked yet
-- CHESHIRE (final stretch, deep checks failed) – not checked yet
-- AI (migrated, deep checks failed) – not checked yet
-- AI (migrated, deep checks failed) – not checked yet
-- snowball (final stretch, deep checks failed) – not checked yet
-- TOM3 (final stretch, deep checks failed) – not checked yet
-- Susanito (final stretch, deep checks failed) – not checked yet
-- CATOSHI (final stretch, deep checks failed) – not checked yet
-- MINER (migrated, deep checks failed) – not checked yet
-- ORDINANCE (final stretch, deep checks ok) – not checked yet
-- snowball (migrated, deep checks failed) – not checked yet
-- SCHLONGS (final stretch, deep checks failed) – not checked yet
-- HONSE (migrated, deep checks failed) – not checked yet
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- PERPSCOPE (final stretch, deep checks failed) – not checked yet
 - shitball (final stretch, deep checks failed) – not checked yet
 - Discipline (final stretch, deep checks failed) – not checked yet
 - BURNBALL (final stretch, deep checks failed) – not checked yet
@@ -366,3 +348,20 @@ Lessons: none yet
 - FONE (migrated, deep checks failed) – not checked yet
 - IPPO (migrated, deep checks failed) – not checked yet
 - Luddites (final stretch, deep checks failed) – not checked yet
+- son (final stretch, deep checks failed) – not checked yet
+- NFL (migrated, deep checks failed) – not checked yet
+- hypha (final stretch, deep checks failed) – not checked yet
+- optimism (migrated, deep checks failed) – not checked yet
+- Bloxplace (final stretch, deep checks failed) – not checked yet
+- QSATOSHI (migrated, deep checks failed) – not checked yet
+- ハルト (migrated, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- MC (final stretch, deep checks failed) – not checked yet
+- QSATOSHI (migrated, deep checks failed) – not checked yet
+- Jiggle (final stretch, deep checks ok) – not checked yet
+- ハルト (migrated, deep checks failed) – not checked yet
+- WIBWOB (final stretch, deep checks failed) – not checked yet
+- PULSE (final stretch, deep checks failed) – not checked yet
+- SIRIUS (final stretch, deep checks failed) – not checked yet
+- PERPLAB (final stretch, deep checks failed) – not checked yet
+- BUDDY (final stretch, deep checks failed) – not checked yet

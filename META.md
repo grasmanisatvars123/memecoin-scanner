@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-13 22:36 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-13 23:05 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -13,18 +13,18 @@ Updated 2026-12-13 22:36 UTC · from 30 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| mihao | mihao | $2.84M |
-| Punch | Punch | $2.45M |
-| AgenC | AgenC | $2.19M |
-| TWO | TWO | $2.07M |
-| JOB | JOB | $1.71M |
-| PENGUIN | PENGUIN | $1.62M |
-| CALYPSO | CALYPSO | $763.6k |
-| LAURA | LAURA | $737.1k |
-| snowball | snowball | $594.0k |
-| BEAT | BEAT | $354.1k |
-| Punch | Punch | $327.4k |
-| ADAM | ADAM | $171.8k |
+| mihao | mihao | $2.94M |
+| Punch | Punch | $2.46M |
+| AgenC | AgenC | $2.18M |
+| TWO | TWO | $2.11M |
+| JOB | JOB | $1.73M |
+| PENGUIN | PENGUIN | $1.63M |
+| CALYPSO | CALYPSO | $848.9k |
+| LAURA | LAURA | $725.3k |
+| snowball | snowball | $566.9k |
+| BEAT | BEAT | $339.0k |
+| ORDILINK | ORDILINK | $334.9k |
+| Punch | Punch | $316.4k |
+| ADAM | ADAM | $164.5k |
 | hacked | hacked | $124.7k |
-| DREAMOOR | The Dreamoor | $120.0k |
 | LONG CAT | LONG CAT | $109.5k |
