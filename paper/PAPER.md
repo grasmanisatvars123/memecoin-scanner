@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 20:14 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 20:43 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,20 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Pughsday (final stretch, deep checks ok) – not checked yet
-- lucky (final stretch, deep checks failed) – not checked yet
-- Canon (final stretch, deep checks failed) – not checked yet
-- IPPO (final stretch, deep checks failed) – not checked yet
-- FUCK (final stretch, deep checks failed) – not checked yet
-- PUNCH (final stretch, deep checks failed) – not checked yet
-- $AURA (final stretch, deep checks failed) – not checked yet
-- CYLO (final stretch, deep checks failed) – not checked yet
-- LOOP (final stretch, deep checks failed) – not checked yet
-- GTFS (migrated, deep checks failed) – not checked yet
-- R.I.P LEE (final stretch, deep checks failed) – not checked yet
-- ZERGING (final stretch, deep checks ok) – not checked yet
-- Heartball (final stretch, deep checks failed) – not checked yet
-- ORDILINK (migrated, deep checks failed) – not checked yet
 - FOREVER (final stretch, deep checks failed) – not checked yet
 - R.I.P LEE (final stretch, deep checks failed) – not checked yet
 - TOWNS (final stretch, deep checks failed) – not checked yet
@@ -361,3 +347,21 @@ Lessons: none yet
 - cutecat (migrated, deep checks failed) – not checked yet
 - ASTRA (final stretch, deep checks failed) – not checked yet
 - XQCTOONS (final stretch, deep checks failed) – not checked yet
+- Promptoor (final stretch, deep checks failed) – not checked yet
+- Solvia (final stretch, deep checks failed) – not checked yet
+- Chunky (final stretch, deep checks failed) – not checked yet
+- VITALIK (migrated, deep checks failed) – not checked yet
+- AISANTA (final stretch, deep checks failed) – not checked yet
+- SNORP (final stretch, deep checks failed) – not checked yet
+- SIB (migrated, deep checks failed) – not checked yet
+- Astrid (final stretch, deep checks failed) – not checked yet
+- SHIPIT (final stretch, deep checks failed) – not checked yet
+- Jackie (final stretch, deep checks failed) – not checked yet
+- S&P500 (final stretch, deep checks failed) – not checked yet
+- RACHEL2028 (migrated, deep checks failed) – not checked yet
+- TIDE (final stretch, deep checks failed) – not checked yet
+- Teko (migrated, deep checks failed) – not checked yet
+- eepy (final stretch, deep checks ok) – not checked yet
+- tokens (final stretch, deep checks ok) – not checked yet
+- PSANTA (final stretch, deep checks failed) – not checked yet
+- HashSmashers (final stretch, deep checks ok) – not checked yet
