@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-12 23:52 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 00:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PUMPBEAT (migrated, deep checks failed) – not checked yet
-- VYTH (final stretch, deep checks failed) – not checked yet
-- BITCOIN (final stretch, deep checks failed) – not checked yet
-- Crypto (final stretch, deep checks failed) – not checked yet
-- BITCOIN (final stretch, deep checks failed) – not checked yet
-- EvilGPT (final stretch, deep checks failed) – not checked yet
-- GPT-5.6 (migrated, deep checks failed) – not checked yet
-- TikTok US (final stretch, deep checks failed) – not checked yet
-- MAKERS (final stretch, deep checks failed) – not checked yet
-- APEXPEAK (final stretch, deep checks failed) – not checked yet
-- CONCENTRIC (final stretch, deep checks failed) – not checked yet
-- BOOM (migrated, deep checks failed) – not checked yet
-- Town (final stretch, deep checks failed) – not checked yet
-- Swarm (final stretch, deep checks failed) – not checked yet
-- Unplug (migrated, deep checks failed) – not checked yet
-- RIFT (migrated, deep checks failed) – not checked yet
-- Boring (final stretch, deep checks failed) – not checked yet
 - throwing (final stretch, deep checks failed) – not checked yet
 - CFC (final stretch, deep checks failed) – not checked yet
 - PUMPMAS (migrated, deep checks failed) – not checked yet
@@ -367,3 +350,26 @@ Lessons: none yet
 - AGI (final stretch, deep checks failed) – not checked yet
 - RETURN (final stretch, deep checks failed) – not checked yet
 - ket (migrated, deep checks failed) – not checked yet
+- RIP PUNCH (final stretch, deep checks failed) – not checked yet
+- GROW (final stretch, deep checks failed) – not checked yet
+- QPANIC (final stretch, deep checks failed) – not checked yet
+- BEATMAS (migrated, deep checks failed) – not checked yet
+- CORTEX (final stretch, deep checks failed) – not checked yet
+- Hashim (final stretch, deep checks failed) – not checked yet
+- drinkcat (final stretch, deep checks failed) – not checked yet
+- DRIP (final stretch, deep checks failed) – not checked yet
+- DevilGates (migrated, deep checks failed) – not checked yet
+- ket (final stretch, deep checks failed) – not checked yet
+- SOVRA (final stretch, deep checks failed) – not checked yet
+- FALQ (migrated, deep checks failed) – not checked yet
+- ASS (final stretch, deep checks failed) – not checked yet
+- GTA6 Coin (migrated, deep checks failed) – not checked yet
+- CLAYPET (migrated, deep checks failed) – not checked yet
+- DevilGates (final stretch, deep checks failed) – not checked yet
+- CTO (migrated, deep checks failed) – not checked yet
+- BEPE (migrated, deep checks failed) – not checked yet
+- Beaver (final stretch, deep checks failed) – not checked yet
+- BODEN (migrated, deep checks failed) – not checked yet
+- Avalanche (final stretch, deep checks failed) – not checked yet
+- xQc (migrated, deep checks failed) – not checked yet
+- BIDEN2028 (migrated, deep checks failed) – not checked yet
