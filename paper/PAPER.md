@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 18:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 19:17 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,28 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Housecoin (migrated, deep checks failed) – not checked yet
-- SPD (final stretch, deep checks failed) – not checked yet
-- ACAB (final stretch, deep checks failed) – not checked yet
-- PIP (final stretch, deep checks failed) – not checked yet
-- CATE (migrated, deep checks failed) – not checked yet
-- ENVOY (final stretch, deep checks failed) – not checked yet
-- Housecoin (migrated, deep checks failed) – not checked yet
-- MM (migrated, deep checks failed) – not checked yet
-- WOMAN (migrated, deep checks failed) – not checked yet
-- TSI (migrated, deep checks failed) – not checked yet
-- MARO (final stretch, deep checks failed) – not checked yet
-- ICY (final stretch, deep checks failed) – not checked yet
-- SAT (final stretch, deep checks failed) – not checked yet
-- Crocothy (migrated, deep checks failed) – not checked yet
-- Bob (migrated, deep checks failed) – not checked yet
-- UNLOCK (final stretch, deep checks failed) – not checked yet
-- GIFT (migrated, deep checks failed) – not checked yet
-- PRESENT (final stretch, deep checks failed) – not checked yet
-- Open AI (final stretch, deep checks failed) – not checked yet
-- R.I.P LEE (migrated, deep checks failed) – not checked yet
-- Uncensored (final stretch, deep checks failed) – not checked yet
-- SOL (migrated, deep checks failed) – not checked yet
 - Cloppy (final stretch, deep checks failed) – not checked yet
 - SERBS (migrated, deep checks failed) – not checked yet
 - Y dog (final stretch, deep checks failed) – not checked yet
@@ -366,3 +344,18 @@ Lessons: none yet
 - ◈ (final stretch, deep checks failed) – not checked yet
 - TESLA XMAS (final stretch, deep checks failed) – not checked yet
 - Pughsday (final stretch, deep checks ok) – not checked yet
+- lucky (final stretch, deep checks failed) – not checked yet
+- Canon (final stretch, deep checks failed) – not checked yet
+- IPPO (final stretch, deep checks failed) – not checked yet
+- FUCK (final stretch, deep checks failed) – not checked yet
+- PUNCH (final stretch, deep checks failed) – not checked yet
+- $AURA (final stretch, deep checks failed) – not checked yet
+- CYLO (final stretch, deep checks failed) – not checked yet
+- LOOP (final stretch, deep checks failed) – not checked yet
+- GTFS (migrated, deep checks failed) – not checked yet
+- R.I.P LEE (final stretch, deep checks failed) – not checked yet
+- ZERGING (final stretch, deep checks ok) – not checked yet
+- Heartball (final stretch, deep checks failed) – not checked yet
+- ORDILINK (migrated, deep checks failed) – not checked yet
+- FOREVER (final stretch, deep checks failed) – not checked yet
+- R.I.P LEE (final stretch, deep checks failed) – not checked yet
