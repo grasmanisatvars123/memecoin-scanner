@@ -1,35 +1,31 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-13 17:51 UTC · from 33 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-13 18:20 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **beat** | BEAT, BEATCAT |
-| **mooncat** | MOONCAT |
-| **marvel** | MCU |
-| **entertainment** | MCU |
 | **punch** | Punch |
 | **penguin** | PENGUIN |
 | **agenc** | AgenC |
 | **mihao** | mihao |
-| **claudia** | CLAUDIA |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| MOONCAT | MOONCAT | $82.04M |
-| MCU | MARVEL ENTERTAINMENT | $17.12M |
-| CLAUDIA | CLAUDIA | $11.35M |
-| mihao | mihao | $2.87M |
-| Punch | Punch | $1.98M |
-| JOB | JOB | $1.68M |
-| AgenC | AgenC | $1.63M |
-| PENGUIN | PENGUIN | $1.61M |
-| TWO | TWO | $1.08M |
-| CALYPSO | CALYPSO | $859.4k |
-| BEAT | BEAT | $780.9k |
-| LAURA | LAURA | $775.2k |
-| Punch | Punch | $578.8k |
-| ADAM | ADAM | $155.1k |
-| hacked | hacked | $134.7k |
+| Punch | Punch | $3.45M |
+| mihao | mihao | $3.08M |
+| PENGUIN | PENGUIN | $1.70M |
+| AgenC | AgenC | $1.59M |
+| JOB | JOB | $1.59M |
+| TWO | TWO | $963.5k |
+| XMAS | XMAS | $878.5k |
+| LAURA | LAURA | $765.0k |
+| CALYPSO | CALYPSO | $652.6k |
+| BEAT | BEAT | $597.0k |
+| Punch | Punch | $293.6k |
+| ADAM | ADAM | $148.1k |
+| hacked | hacked | $140.3k |
+| PMAS | PumpMas | $119.9k |
+| SOL | Solana | $87.2k |

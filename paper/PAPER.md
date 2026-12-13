@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 17:51 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 18:20 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,30 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ETDONUT (migrated, deep checks failed) – not checked yet
-- P&T (final stretch, deep checks failed) – not checked yet
-- Python (final stretch, deep checks ok) – not checked yet
-- tigur (final stretch, deep checks failed) – not checked yet
-- PuPPy (final stretch, deep checks failed) – not checked yet
-- Honse (migrated, deep checks failed) – not checked yet
-- degen (final stretch, deep checks failed) – not checked yet
-- horses (final stretch, deep checks failed) – not checked yet
-- DAREKATO (final stretch, deep checks failed) – not checked yet
-- win (final stretch, deep checks failed) – not checked yet
-- BOATS (final stretch, deep checks failed) – not checked yet
-- Humans (migrated, deep checks failed) – not checked yet
-- CONCENTRIC (migrated, deep checks failed) – not checked yet
-- SINGE (final stretch, deep checks failed) – not checked yet
-- Club (final stretch, deep checks failed) – not checked yet
-- HUMANS (migrated, deep checks failed) – not checked yet
-- Solchy (final stretch, deep checks failed) – not checked yet
-- Stable (final stretch, deep checks failed) – not checked yet
-- uTHIN (final stretch, deep checks failed) – not checked yet
-- HUMANS (migrated, deep checks failed) – not checked yet
-- BCX (migrated, deep checks failed) – not checked yet
-- EQ (final stretch, deep checks failed) – not checked yet
-- CHUNKY (final stretch, deep checks failed) – not checked yet
-- BEATCAT (final stretch, deep checks failed) – not checked yet
 - METANOIA (final stretch, deep checks failed) – not checked yet
 - BBC (migrated, deep checks failed) – not checked yet
 - GRINCHGUY (final stretch, deep checks failed) – not checked yet
@@ -372,3 +348,26 @@ Lessons: none yet
 - Uncensored (final stretch, deep checks failed) – not checked yet
 - SOL (migrated, deep checks failed) – not checked yet
 - Cloppy (final stretch, deep checks failed) – not checked yet
+- SERBS (migrated, deep checks failed) – not checked yet
+- Y dog (final stretch, deep checks failed) – not checked yet
+- FALCON9 (migrated, deep checks failed) – not checked yet
+- WANGCAI (migrated, deep checks failed) – not checked yet
+- KTYPRN (migrated, deep checks failed) – not checked yet
+- Daxter (final stretch, deep checks failed) – not checked yet
+- GREENE (final stretch, deep checks failed) – not checked yet
+- DTC (final stretch, deep checks failed) – not checked yet
+- ELON (final stretch, deep checks failed) – not checked yet
+- SEALED (final stretch, deep checks failed) – not checked yet
+- UEI (final stretch, deep checks ok) – not checked yet
+- MISO (final stretch, deep checks failed) – not checked yet
+- CR7 (final stretch, deep checks failed) – not checked yet
+- fable (final stretch, deep checks failed) – not checked yet
+- SWARMBTC (migrated, deep checks failed) – not checked yet
+- Turtle (final stretch, deep checks failed) – not checked yet
+- Punchmas (final stretch, deep checks failed) – not checked yet
+- Calypshit (final stretch, deep checks failed) – not checked yet
+- ARTEX (final stretch, deep checks failed) – not checked yet
+- Yaranaika (final stretch, deep checks failed) – not checked yet
+- CHARTMAS (migrated, deep checks failed) – not checked yet
+- Garage (final stretch, deep checks ok) – not checked yet
+- kot (final stretch, deep checks failed) – not checked yet
