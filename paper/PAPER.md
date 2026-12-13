@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 21:40 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 22:08 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- cutecat (migrated, deep checks failed) – not checked yet
-- ASTRA (final stretch, deep checks failed) – not checked yet
-- XQCTOONS (final stretch, deep checks failed) – not checked yet
-- Promptoor (final stretch, deep checks failed) – not checked yet
-- Solvia (final stretch, deep checks failed) – not checked yet
-- Chunky (final stretch, deep checks failed) – not checked yet
-- VITALIK (migrated, deep checks failed) – not checked yet
-- AISANTA (final stretch, deep checks failed) – not checked yet
-- SNORP (final stretch, deep checks failed) – not checked yet
-- SIB (migrated, deep checks failed) – not checked yet
-- Astrid (final stretch, deep checks failed) – not checked yet
-- SHIPIT (final stretch, deep checks failed) – not checked yet
-- Jackie (final stretch, deep checks failed) – not checked yet
-- S&P500 (final stretch, deep checks failed) – not checked yet
-- RACHEL2028 (migrated, deep checks failed) – not checked yet
-- TIDE (final stretch, deep checks failed) – not checked yet
 - Teko (migrated, deep checks failed) – not checked yet
 - eepy (final stretch, deep checks ok) – not checked yet
 - tokens (final stretch, deep checks ok) – not checked yet
@@ -362,3 +346,22 @@ Lessons: none yet
 - PERPSCOPE (final stretch, deep checks failed) – not checked yet
 - shitball (final stretch, deep checks failed) – not checked yet
 - Discipline (final stretch, deep checks failed) – not checked yet
+- BURNBALL (final stretch, deep checks failed) – not checked yet
+- CALLDROP (final stretch, deep checks failed) – not checked yet
+- Megafone (final stretch, deep checks failed) – not checked yet
+- Zero (final stretch, deep checks failed) – not checked yet
+- buy (final stretch, deep checks ok) – not checked yet
+- Only.meme (final stretch, deep checks failed) – not checked yet
+- PLAYERPAD (final stretch, deep checks failed) – not checked yet
+- Build (final stretch, deep checks failed) – not checked yet
+- PAIRCHY (final stretch, deep checks failed) – not checked yet
+- Musk-rat (migrated, deep checks failed) – not checked yet
+- COLLAPSE (final stretch, deep checks ok) – not checked yet
+- Musk-rat (migrated, deep checks failed) – not checked yet
+- DREAMOOR (migrated, deep checks failed) – not checked yet
+- Snorb (final stretch, deep checks failed) – not checked yet
+- Forge (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- ATHENA (final stretch, deep checks failed) – not checked yet
+- WKC (final stretch, deep checks failed) – not checked yet
+- SEXCOIN (migrated, deep checks failed) – not checked yet
