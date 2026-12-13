@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 03:40 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 04:09 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,28 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Deskchy (final stretch, deep checks ok) – not checked yet
-- GOTF (migrated, deep checks failed) – not checked yet
-- crack (migrated, deep checks failed) – not checked yet
-- BITPE (migrated, deep checks failed) – not checked yet
-- Cryptillion (migrated, deep checks failed) – not checked yet
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- Flake (final stretch, deep checks failed) – not checked yet
-- CAT (final stretch, deep checks failed) – not checked yet
-- Adapt (migrated, deep checks failed) – not checked yet
-- Cue (final stretch, deep checks failed) – not checked yet
-- BEAT (migrated, deep checks failed) – not checked yet
-- yume (final stretch, deep checks failed) – not checked yet
-- CHEWNALD (final stretch, deep checks failed) – not checked yet
-- Printer (final stretch, deep checks failed) – not checked yet
-- CrayZ  (migrated, deep checks failed) – not checked yet
-- CONCENTRIC (final stretch, deep checks failed) – not checked yet
-- EROSION (final stretch, deep checks failed) – not checked yet
-- PUSHN (final stretch, deep checks failed) – not checked yet
-- BITPENGU (migrated, deep checks failed) – not checked yet
-- Floor (migrated, deep checks failed) – not checked yet
-- Anticipate (migrated, deep checks failed) – not checked yet
-- QORE (final stretch, deep checks failed) – not checked yet
 - FCAT (final stretch, deep checks failed) – not checked yet
 - Fatcoin (final stretch, deep checks failed) – not checked yet
 - CHEWNALD (migrated, deep checks failed) – not checked yet
@@ -367,3 +345,26 @@ Lessons: none yet
 - SantaHat (final stretch, deep checks failed) – not checked yet
 - MrBeast (final stretch, deep checks failed) – not checked yet
 - QOGE (migrated, deep checks failed) – not checked yet
+- BEAT (migrated, deep checks failed) – not checked yet
+- HATCH (final stretch, deep checks failed) – not checked yet
+- Coin (final stretch, deep checks failed) – not checked yet
+- KIT (final stretch, deep checks failed) – not checked yet
+- GPT6.3 (final stretch, deep checks failed) – not checked yet
+- dorse (final stretch, deep checks failed) – not checked yet
+- dorse (final stretch, deep checks ok) – not checked yet
+- FALCON9 (final stretch, deep checks failed) – not checked yet
+- dorse (final stretch, deep checks failed) – not checked yet
+- MetaMask (final stretch, deep checks failed) – not checked yet
+- WSOP (migrated, deep checks failed) – not checked yet
+- USOV (migrated, deep checks failed) – not checked yet
+- $KNKR (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- BLOX (final stretch, deep checks failed) – not checked yet
+- GAIA (migrated, deep checks failed) – not checked yet
+- Bombers2 (migrated, deep checks failed) – not checked yet
+- GAIA (migrated, deep checks failed) – not checked yet
+- Stream (final stretch, deep checks failed) – not checked yet
+- USQR (migrated, deep checks failed) – not checked yet
+- Anxiety (final stretch, deep checks failed) – not checked yet
+- tit  (final stretch, deep checks failed) – not checked yet
+- GAIA (migrated, deep checks failed) – not checked yet
