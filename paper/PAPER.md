@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 06:02 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 06:30 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- GAIA (final stretch, deep checks failed) – not checked yet
-- SANTAHAT (final stretch, deep checks failed) – not checked yet
-- RIZZMAS3 (final stretch, deep checks failed) – not checked yet
-- SACK (final stretch, deep checks failed) – not checked yet
-- AUTOZONE (final stretch, deep checks failed) – not checked yet
-- MMM (final stretch, deep checks failed) – not checked yet
-- AS (final stretch, deep checks failed) – not checked yet
-- MMM (migrated, deep checks failed) – not checked yet
-- João (migrated, deep checks failed) – not checked yet
-- MERD (final stretch, deep checks failed) – not checked yet
-- WSOP (final stretch, deep checks failed) – not checked yet
-- ZKCOIN (final stretch, deep checks ok) – not checked yet
-- Gemini (final stretch, deep checks failed) – not checked yet
-- xQc (final stretch, deep checks failed) – not checked yet
-- ZK256 (migrated, deep checks failed) – not checked yet
-- XI (final stretch, deep checks failed) – not checked yet
-- DEGENT (final stretch, deep checks failed) – not checked yet
-- CALLMAS (final stretch, deep checks failed) – not checked yet
-- Starknet (migrated, deep checks failed) – not checked yet
 - craw (final stretch, deep checks ok) – not checked yet
 - OOF (final stretch, deep checks failed) – not checked yet
 - Grok (migrated, deep checks failed) – not checked yet
@@ -357,3 +338,19 @@ Lessons: none yet
 - MetaMask (final stretch, deep checks failed) – not checked yet
 - TYC58083281 (final stretch, deep checks failed) – not checked yet
 - MEAT (final stretch, deep checks failed) – not checked yet
+- ZK256 (final stretch, deep checks failed) – not checked yet
+- DEGEN (final stretch, deep checks failed) – not checked yet
+- CHİCKEN (final stretch, deep checks failed) – not checked yet
+- Pumpchy (final stretch, deep checks failed) – not checked yet
+- RDJ (final stretch, deep checks failed) – not checked yet
+- fablemakers (migrated, deep checks failed) – not checked yet
+- fablemakers (migrated, deep checks failed) – not checked yet
+- ZK256 (migrated, deep checks failed) – not checked yet
+- GTFS (migrated, deep checks failed) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
+- ZKOIN (final stretch, deep checks failed) – not checked yet
+- CALYPSO (migrated, deep checks failed) – not checked yet
+- wCOIN (final stretch, deep checks failed) – not checked yet
+- VITALS (final stretch, deep checks failed) – not checked yet
+- FMP (final stretch, deep checks failed) – not checked yet
+- Calypsius (migrated, deep checks failed) – not checked yet
