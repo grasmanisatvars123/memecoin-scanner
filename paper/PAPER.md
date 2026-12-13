@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 15:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 15:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,19 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BIRD (final stretch, deep checks failed) – not checked yet
-- QTC (migrated, deep checks failed) – not checked yet
-- WAHA (migrated, deep checks failed) – not checked yet
-- CONCENTRIC (migrated, deep checks failed) – not checked yet
-- MICKEY (final stretch, deep checks failed) – not checked yet
-- 1K8S (final stretch, deep checks failed) – not checked yet
-- CHRISTMAS (migrated, deep checks failed) – not checked yet
-- AUGHHH (final stretch, deep checks failed) – not checked yet
-- BEAT (final stretch, deep checks failed) – not checked yet
-- MetaMask (final stretch, deep checks failed) – not checked yet
-- GRINCHLET (migrated, deep checks failed) – not checked yet
-- Chirin (final stretch, deep checks failed) – not checked yet
-- Mymo (final stretch, deep checks failed) – not checked yet
 - Open AI (final stretch, deep checks failed) – not checked yet
 - SwarmControl (final stretch, deep checks failed) – not checked yet
 - Punch (final stretch, deep checks failed) – not checked yet
@@ -356,3 +343,27 @@ Lessons: none yet
 - Anthropic (migrated, deep checks failed) – not checked yet
 - python (final stretch, deep checks failed) – not checked yet
 - AI (migrated, deep checks failed) – not checked yet
+- BUNKER (final stretch, deep checks failed) – not checked yet
+- oof (migrated, deep checks failed) – not checked yet
+- BIRD (migrated, deep checks failed) – not checked yet
+- BUNKER (final stretch, deep checks failed) – not checked yet
+- GPT6.3 (migrated, deep checks failed) – not checked yet
+- RBLX (migrated, deep checks failed) – not checked yet
+- MiaoMiao (final stretch, deep checks failed) – not checked yet
+- NoV (final stretch, deep checks failed) – not checked yet
+- MOONCAT (migrated, deep checks failed) – not checked yet
+- JEMO (migrated, deep checks ok) – not checked yet
+- Ginnan (final stretch, deep checks failed) – not checked yet
+- NoV (final stretch, deep checks failed) – not checked yet
+- TAOTAO (final stretch, deep checks failed) – not checked yet
+- Norovirus (final stretch, deep checks failed) – not checked yet
+- ring (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- MCU (migrated, deep checks failed) – not checked yet
+- penisguy (final stretch, deep checks failed) – not checked yet
+- GATES (migrated, deep checks failed) – not checked yet
+- Punch (final stretch, deep checks failed) – not checked yet
+- HERTZ (final stretch, deep checks failed) – not checked yet
+- MetaMask (final stretch, deep checks failed) – not checked yet
+- Starknet (migrated, deep checks failed) – not checked yet
+- MC (final stretch, deep checks failed) – not checked yet
