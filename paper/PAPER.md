@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 16:54 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 17:22 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,34 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- momentum (final stretch, deep checks failed) – not checked yet
-- SHOWERDUMP (migrated, deep checks failed) – not checked yet
-- Doomsday (migrated, deep checks failed) – not checked yet
-- TwoVids (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- python (final stretch, deep checks failed) – not checked yet
-- AI (migrated, deep checks failed) – not checked yet
-- BUNKER (final stretch, deep checks failed) – not checked yet
-- oof (migrated, deep checks failed) – not checked yet
-- BIRD (migrated, deep checks failed) – not checked yet
-- BUNKER (final stretch, deep checks failed) – not checked yet
-- GPT6.3 (migrated, deep checks failed) – not checked yet
-- RBLX (migrated, deep checks failed) – not checked yet
-- MiaoMiao (final stretch, deep checks failed) – not checked yet
-- NoV (final stretch, deep checks failed) – not checked yet
-- MOONCAT (migrated, deep checks failed) – not checked yet
-- JEMO (migrated, deep checks ok) – not checked yet
-- Ginnan (final stretch, deep checks failed) – not checked yet
-- NoV (final stretch, deep checks failed) – not checked yet
-- TAOTAO (final stretch, deep checks failed) – not checked yet
-- Norovirus (final stretch, deep checks failed) – not checked yet
-- ring (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- MCU (migrated, deep checks failed) – not checked yet
-- penisguy (final stretch, deep checks failed) – not checked yet
-- GATES (migrated, deep checks failed) – not checked yet
-- Punch (final stretch, deep checks failed) – not checked yet
-- HERTZ (final stretch, deep checks failed) – not checked yet
 - MetaMask (final stretch, deep checks failed) – not checked yet
 - Starknet (migrated, deep checks failed) – not checked yet
 - MC (final stretch, deep checks failed) – not checked yet
@@ -378,3 +350,23 @@ Lessons: none yet
 - BEATCAT (final stretch, deep checks failed) – not checked yet
 - METANOIA (final stretch, deep checks failed) – not checked yet
 - BBC (migrated, deep checks failed) – not checked yet
+- GRINCHGUY (final stretch, deep checks failed) – not checked yet
+- ZENPAW (migrated, deep checks failed) – not checked yet
+- juan (final stretch, deep checks failed) – not checked yet
+- SATCAT (final stretch, deep checks failed) – not checked yet
+- SPACEHOUSE (migrated, deep checks failed) – not checked yet
+- juan (migrated, deep checks failed) – not checked yet
+- MUTATE (final stretch, deep checks failed) – not checked yet
+- SpaceStation (final stretch, deep checks ok) – not checked yet
+- Y dog (final stretch, deep checks failed) – not checked yet
+- ECHO (final stretch, deep checks failed) – not checked yet
+- SPACEHOUSE (final stretch, deep checks ok) – not checked yet
+- MAGNUS (final stretch, deep checks failed) – not checked yet
+- XMASINU (final stretch, deep checks failed) – not checked yet
+- UNKNOWN (migrated, deep checks failed) – not checked yet
+- Trap (migrated, deep checks failed) – not checked yet
+- CATLAND (final stretch, deep checks failed) – not checked yet
+- manifest (final stretch, deep checks failed) – not checked yet
+- MEME (final stretch, deep checks failed) – not checked yet
+- BUSINESS (final stretch, deep checks failed) – not checked yet
+- Stable (final stretch, deep checks failed) – not checked yet
