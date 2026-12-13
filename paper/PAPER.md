@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 14:32 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 15:00 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,17 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Punch (final stretch, deep checks failed) – not checked yet
-- honse (final stretch, deep checks ok) – not checked yet
-- QOGE (migrated, deep checks failed) – not checked yet
-- zk256 (final stretch, deep checks failed) – not checked yet
-- FOUR (final stretch, deep checks failed) – not checked yet
-- CAMEL (final stretch, deep checks ok) – not checked yet
-- PUMEGLE (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- good (final stretch, deep checks failed) – not checked yet
-- XPAY (migrated, deep checks failed) – not checked yet
-- OFFERS (final stretch, deep checks failed) – not checked yet
 - Kaiden (migrated, deep checks failed) – not checked yet
 - SLOPMAS (final stretch, deep checks ok) – not checked yet
 - Neura (final stretch, deep checks failed) – not checked yet
@@ -342,3 +331,17 @@ Lessons: none yet
 - Mymo (final stretch, deep checks failed) – not checked yet
 - Open AI (final stretch, deep checks failed) – not checked yet
 - SwarmControl (final stretch, deep checks failed) – not checked yet
+- Punch (final stretch, deep checks failed) – not checked yet
+- WINTER (final stretch, deep checks ok) – not checked yet
+- AUGHHH (final stretch, deep checks failed) – not checked yet
+- Borders (final stretch, deep checks failed) – not checked yet
+- Rockstar (final stretch, deep checks failed) – not checked yet
+- Cashew (final stretch, deep checks failed) – not checked yet
+- Swarmchy (final stretch, deep checks failed) – not checked yet
+- Envision (final stretch, deep checks failed) – not checked yet
+- Vibed (final stretch, deep checks ok) – not checked yet
+- Win (final stretch, deep checks failed) – not checked yet
+- CLOPPY (final stretch, deep checks failed) – not checked yet
+- SH (final stretch, deep checks failed) – not checked yet
+- Kaiden (final stretch, deep checks failed) – not checked yet
+- MemeCode (final stretch, deep checks ok) – not checked yet
