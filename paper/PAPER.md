@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 19:17 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 19:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Cloppy (final stretch, deep checks failed) – not checked yet
-- SERBS (migrated, deep checks failed) – not checked yet
-- Y dog (final stretch, deep checks failed) – not checked yet
-- FALCON9 (migrated, deep checks failed) – not checked yet
-- WANGCAI (migrated, deep checks failed) – not checked yet
-- KTYPRN (migrated, deep checks failed) – not checked yet
-- Daxter (final stretch, deep checks failed) – not checked yet
-- GREENE (final stretch, deep checks failed) – not checked yet
-- DTC (final stretch, deep checks failed) – not checked yet
-- ELON (final stretch, deep checks failed) – not checked yet
-- SEALED (final stretch, deep checks failed) – not checked yet
-- UEI (final stretch, deep checks ok) – not checked yet
-- MISO (final stretch, deep checks failed) – not checked yet
-- CR7 (final stretch, deep checks failed) – not checked yet
-- fable (final stretch, deep checks failed) – not checked yet
-- SWARMBTC (migrated, deep checks failed) – not checked yet
-- Turtle (final stretch, deep checks failed) – not checked yet
 - Punchmas (final stretch, deep checks failed) – not checked yet
 - Calypshit (final stretch, deep checks failed) – not checked yet
 - ARTEX (final stretch, deep checks failed) – not checked yet
@@ -359,3 +342,20 @@ Lessons: none yet
 - ORDILINK (migrated, deep checks failed) – not checked yet
 - FOREVER (final stretch, deep checks failed) – not checked yet
 - R.I.P LEE (final stretch, deep checks failed) – not checked yet
+- TOWNS (final stretch, deep checks failed) – not checked yet
+- XQC (final stretch, deep checks failed) – not checked yet
+- Codoor (final stretch, deep checks failed) – not checked yet
+- Charizard (final stretch, deep checks failed) – not checked yet
+- ZERO (migrated, deep checks failed) – not checked yet
+- EVERLAST (final stretch, deep checks failed) – not checked yet
+- Pubkey (final stretch, deep checks failed) – not checked yet
+- ASTRO (migrated, deep checks failed) – not checked yet
+- PINKFROG (final stretch, deep checks failed) – not checked yet
+- TYPEPIC (migrated, deep checks failed) – not checked yet
+- Topblast (migrated, deep checks failed) – not checked yet
+- long (final stretch, deep checks failed) – not checked yet
+- xQc (final stretch, deep checks failed) – not checked yet
+- Teko (final stretch, deep checks failed) – not checked yet
+- MUTATE (migrated, deep checks failed) – not checked yet
+- CR7 (final stretch, deep checks failed) – not checked yet
+- Network (final stretch, deep checks failed) – not checked yet
