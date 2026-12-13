@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 08:52 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 09:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ZK256 (final stretch, deep checks failed) – not checked yet
-- Gro (final stretch, deep checks failed) – not checked yet
-- INURARI (final stretch, deep checks failed) – not checked yet
-- TYPEPIC (migrated, deep checks failed) – not checked yet
-- OPENHORSE (final stretch, deep checks ok) – not checked yet
-- Ondo (final stretch, deep checks failed) – not checked yet
-- DragonBall (final stretch, deep checks failed) – not checked yet
-- douglas (final stretch, deep checks failed) – not checked yet
-- PULSE (final stretch, deep checks failed) – not checked yet
-- RECKTORS (final stretch, deep checks failed) – not checked yet
-- MEMES (final stretch, deep checks ok) – not checked yet
-- Calypsius (migrated, deep checks failed) – not checked yet
-- Gro (final stretch, deep checks ok) – not checked yet
-- House (final stretch, deep checks failed) – not checked yet
-- Penguinu (final stretch, deep checks failed) – not checked yet
-- RDJ (final stretch, deep checks failed) – not checked yet
-- Haaland (final stretch, deep checks failed) – not checked yet
-- S-2030 (final stretch, deep checks failed) – not checked yet
-- ONE (final stretch, deep checks failed) – not checked yet
 - VOID (final stretch, deep checks failed) – not checked yet
 - Ondo (final stretch, deep checks failed) – not checked yet
 - Anticipate (final stretch, deep checks failed) – not checked yet
@@ -367,3 +348,21 @@ Lessons: none yet
 - 가나디 (final stretch, deep checks failed) – not checked yet
 - Linda (final stretch, deep checks failed) – not checked yet
 - Linda (migrated, deep checks failed) – not checked yet
+- AGENT (final stretch, deep checks failed) – not checked yet
+- QCAT (final stretch, deep checks failed) – not checked yet
+- Hyeomgyu (final stretch, deep checks failed) – not checked yet
+- re:machines (final stretch, deep checks failed) – not checked yet
+- 사쿠야 (final stretch, deep checks failed) – not checked yet
+- TYPEPIC (migrated, deep checks failed) – not checked yet
+- OpenLock (final stretch, deep checks failed) – not checked yet
+- Uni (final stretch, deep checks failed) – not checked yet
+- 엉숭이 (final stretch, deep checks failed) – not checked yet
+- DragonBall (migrated, deep checks failed) – not checked yet
+- CATO (final stretch, deep checks failed) – not checked yet
+- Linda (final stretch, deep checks failed) – not checked yet
+- ClownFlare (final stretch, deep checks failed) – not checked yet
+- Craig (final stretch, deep checks failed) – not checked yet
+- QUEUE (final stretch, deep checks failed) – not checked yet
+- FAUCET (final stretch, deep checks failed) – not checked yet
+- BITPE (migrated, deep checks failed) – not checked yet
+- リュウ (final stretch, deep checks ok) – not checked yet
