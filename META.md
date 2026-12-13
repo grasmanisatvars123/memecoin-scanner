@@ -1,34 +1,34 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-13 14:04 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-13 14:32 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **panic** | PANIC, QPANIC |
 | **beat** | BEAT |
 | **punch** | Punch |
 | **calypso** | CALYPSO |
 | **penguin** | PENGUIN |
-| **triplet** | TripleT |
 | **mihao** | mihao |
 | **agenc** | AgenC |
+| **triplet** | TripleT |
+| **claudia** | CLAUDIA |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| mihao | mihao | $3.02M |
-| TripleT | TripleT | $2.02M |
-| JOB | JOB | $1.72M |
-| AgenC | AgenC | $1.66M |
-| Punch | Punch | $1.59M |
-| PENGUIN | PENGUIN | $1.43M |
-| CALYPSO | CALYPSO | $1.24M |
-| TWO | TWO | $1.18M |
-| BEAT | BEAT | $1.15M |
-| LAURA | LAURA | $740.4k |
-| ADAM | ADAM | $205.2k |
-| hacked | hacked | $142.0k |
-| CONCENTRIC | CONCENTRIC | $131.3k |
-| FUCKOFF | fuckoff hq | $76.9k |
-| BRUME | BRUME | $70.4k |
+| CLAUDIA | CLAUDIA | $11.21M |
+| mihao | mihao | $3.04M |
+| TripleT | TripleT | $2.03M |
+| AgenC | AgenC | $1.73M |
+| JOB | JOB | $1.71M |
+| Punch | Punch | $1.65M |
+| PENGUIN | PENGUIN | $1.28M |
+| TWO | TWO | $1.14M |
+| BEAT | BEAT | $1.12M |
+| CALYPSO | CALYPSO | $1.07M |
+| LAURA | LAURA | $801.5k |
+| ADAM | ADAM | $209.6k |
+| hacked | hacked | $147.9k |
+| BRUME | BRUME | $135.0k |
+| CONCENTRIC | CONCENTRIC | $119.0k |
