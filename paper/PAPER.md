@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 11:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 12:11 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,20 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- hors (final stretch, deep checks failed) – not checked yet
-- PRINTER (final stretch, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- Bison (final stretch, deep checks ok) – not checked yet
-- dog (migrated, deep checks failed) – not checked yet
-- -‿- (migrated, deep checks failed) – not checked yet
-- Steve (final stretch, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- QCAT (migrated, deep checks failed) – not checked yet
-- Mathocalypse (final stretch, deep checks failed) – not checked yet
-- ReverseCramer (final stretch, deep checks failed) – not checked yet
-- DAEMON (final stretch, deep checks failed) – not checked yet
-- SOAR (migrated, deep checks failed) – not checked yet
-- BOUNCER (migrated, deep checks failed) – not checked yet
 - Pumpball (final stretch, deep checks failed) – not checked yet
 - TWO (final stretch, deep checks failed) – not checked yet
 - Duo (final stretch, deep checks failed) – not checked yet
@@ -354,3 +340,20 @@ Lessons: none yet
 - AMC (final stretch, deep checks failed) – not checked yet
 - PUPPY (final stretch, deep checks failed) – not checked yet
 - Class (final stretch, deep checks failed) – not checked yet
+- SPEEDRUN (migrated, deep checks failed) – not checked yet
+- YOMI (final stretch, deep checks ok) – not checked yet
+- 100M (migrated, deep checks failed) – not checked yet
+- SERBS (final stretch, deep checks failed) – not checked yet
+- TX (final stretch, deep checks failed) – not checked yet
+- PRINTER (migrated, deep checks failed) – not checked yet
+- Hello (final stretch, deep checks failed) – not checked yet
+- ACCOUNT (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- 卷卷 (final stretch, deep checks failed) – not checked yet
+- BTW (final stretch, deep checks failed) – not checked yet
+- PRINTER (final stretch, deep checks failed) – not checked yet
+- QPANIC (final stretch, deep checks failed) – not checked yet
+- Brain (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- PMPX (migrated, deep checks failed) – not checked yet
+- WhiteScarf (final stretch, deep checks failed) – not checked yet
