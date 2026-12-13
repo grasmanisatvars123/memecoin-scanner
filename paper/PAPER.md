@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 19:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 20:14 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,29 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Punchmas (final stretch, deep checks failed) – not checked yet
-- Calypshit (final stretch, deep checks failed) – not checked yet
-- ARTEX (final stretch, deep checks failed) – not checked yet
-- Yaranaika (final stretch, deep checks failed) – not checked yet
-- CHARTMAS (migrated, deep checks failed) – not checked yet
-- Garage (final stretch, deep checks ok) – not checked yet
-- kot (final stretch, deep checks failed) – not checked yet
-- FBI (migrated, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- HODLFI (migrated, deep checks failed) – not checked yet
-- JESUS (final stretch, deep checks failed) – not checked yet
-- VENDING (final stretch, deep checks failed) – not checked yet
-- WASB (migrated, deep checks failed) – not checked yet
-- poni (final stretch, deep checks ok) – not checked yet
-- Banter (final stretch, deep checks failed) – not checked yet
-- TOKEN (migrated, deep checks failed) – not checked yet
-- POLYREGULAR (final stretch, deep checks failed) – not checked yet
-- BASKET (final stretch, deep checks failed) – not checked yet
-- Open AI (final stretch, deep checks failed) – not checked yet
-- SPX6900 (migrated, deep checks failed) – not checked yet
-- ENDGAME (migrated, deep checks failed) – not checked yet
-- ◈ (final stretch, deep checks failed) – not checked yet
-- TESLA XMAS (final stretch, deep checks failed) – not checked yet
 - Pughsday (final stretch, deep checks ok) – not checked yet
 - lucky (final stretch, deep checks failed) – not checked yet
 - Canon (final stretch, deep checks failed) – not checked yet
@@ -359,3 +336,28 @@ Lessons: none yet
 - MUTATE (migrated, deep checks failed) – not checked yet
 - CR7 (final stretch, deep checks failed) – not checked yet
 - Network (final stretch, deep checks failed) – not checked yet
+- R.I.P LEE (final stretch, deep checks failed) – not checked yet
+- cutecat (migrated, deep checks failed) – not checked yet
+- WIN (final stretch, deep checks failed) – not checked yet
+- Meme (migrated, deep checks failed) – not checked yet
+- TOM (final stretch, deep checks failed) – not checked yet
+- TRANSGENDEER (final stretch, deep checks failed) – not checked yet
+- Quantleak (migrated, deep checks failed) – not checked yet
+- ORDILINK (migrated, deep checks failed) – not checked yet
+- RabbiCat (final stretch, deep checks failed) – not checked yet
+- NETHACK (final stretch, deep checks failed) – not checked yet
+- mayhem (final stretch, deep checks failed) – not checked yet
+- TOM (final stretch, deep checks failed) – not checked yet
+- Astrid (final stretch, deep checks failed) – not checked yet
+- AMPHI (final stretch, deep checks failed) – not checked yet
+- BOB (final stretch, deep checks failed) – not checked yet
+- AUGHHH (final stretch, deep checks ok) – not checked yet
+- DERP (migrated, deep checks failed) – not checked yet
+- ASSet (migrated, deep checks failed) – not checked yet
+- JARED (final stretch, deep checks failed) – not checked yet
+- ERUC (migrated, deep checks failed) – not checked yet
+- ERUC (migrated, deep checks failed) – not checked yet
+- CUM (final stretch, deep checks failed) – not checked yet
+- cutecat (migrated, deep checks failed) – not checked yet
+- ASTRA (final stretch, deep checks failed) – not checked yet
+- XQCTOONS (final stretch, deep checks failed) – not checked yet
