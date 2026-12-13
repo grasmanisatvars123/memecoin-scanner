@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 03:12 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 03:40 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,27 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- varn (final stretch, deep checks failed) – not checked yet
-- WASH (final stretch, deep checks failed) – not checked yet
-- ASTRA (final stretch, deep checks failed) – not checked yet
-- wifmas (final stretch, deep checks failed) – not checked yet
-- JEWDOLPH (migrated, deep checks failed) – not checked yet
-- Oxytocin (final stretch, deep checks failed) – not checked yet
-- ETCHPERP (final stretch, deep checks failed) – not checked yet
-- USFF (migrated, deep checks failed) – not checked yet
-- POOP (final stretch, deep checks failed) – not checked yet
-- PLOT (final stretch, deep checks failed) – not checked yet
-- BITBAG (final stretch, deep checks failed) – not checked yet
-- PANIC (final stretch, deep checks failed) – not checked yet
-- UPVOTE (final stretch, deep checks failed) – not checked yet
-- Frosty (final stretch, deep checks failed) – not checked yet
-- anon (final stretch, deep checks failed) – not checked yet
-- ORD (final stretch, deep checks failed) – not checked yet
-- Rudolph (final stretch, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
-- IRA (migrated, deep checks failed) – not checked yet
-- GOTF (migrated, deep checks failed) – not checked yet
 - Deskchy (final stretch, deep checks ok) – not checked yet
 - GOTF (migrated, deep checks failed) – not checked yet
 - crack (migrated, deep checks failed) – not checked yet
@@ -368,3 +347,23 @@ Lessons: none yet
 - SNIFF (final stretch, deep checks ok) – not checked yet
 - WSOP (final stretch, deep checks failed) – not checked yet
 - Rizzdeer (final stretch, deep checks failed) – not checked yet
+- João (migrated, deep checks failed) – not checked yet
+- BITPE (migrated, deep checks failed) – not checked yet
+- AMM (migrated, deep checks failed) – not checked yet
+- KNIFE (final stretch, deep checks failed) – not checked yet
+- João (final stretch, deep checks failed) – not checked yet
+- STEEL (final stretch, deep checks failed) – not checked yet
+- Burnr (final stretch, deep checks ok) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- TYPEPICNIC (migrated, deep checks failed) – not checked yet
+- runner (final stretch, deep checks failed) – not checked yet
+- DELUSIONAL (final stretch, deep checks failed) – not checked yet
+- WSOP (final stretch, deep checks failed) – not checked yet
+- QEEP (final stretch, deep checks failed) – not checked yet
+- Starknet (migrated, deep checks failed) – not checked yet
+- TB (final stretch, deep checks failed) – not checked yet
+- GPT6.3 (final stretch, deep checks failed) – not checked yet
+- WCR (final stretch, deep checks failed) – not checked yet
+- SantaHat (final stretch, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- QOGE (migrated, deep checks failed) – not checked yet
