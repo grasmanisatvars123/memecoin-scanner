@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 13:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 14:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- AMC (final stretch, deep checks failed) – not checked yet
-- PMPX (migrated, deep checks failed) – not checked yet
-- WhiteScarf (final stretch, deep checks failed) – not checked yet
-- STAY (final stretch, deep checks failed) – not checked yet
-- CONCENTRIC (final stretch, deep checks failed) – not checked yet
-- ヒヨリ (final stretch, deep checks failed) – not checked yet
-- ヒヨリ (migrated, deep checks failed) – not checked yet
-- Tools (final stretch, deep checks failed) – not checked yet
-- ZK256 (migrated, deep checks failed) – not checked yet
-- DAEMON (final stretch, deep checks failed) – not checked yet
-- CHEESE (final stretch, deep checks failed) – not checked yet
-- OFFERS (final stretch, deep checks failed) – not checked yet
-- BiB (migrated, deep checks failed) – not checked yet
-- $STRANGER (final stretch, deep checks failed) – not checked yet
-- Tools (final stretch, deep checks failed) – not checked yet
 - Pochi (final stretch, deep checks failed) – not checked yet
 - VAGUEPOST (final stretch, deep checks failed) – not checked yet
 - Punch (final stretch, deep checks failed) – not checked yet
@@ -351,3 +336,15 @@ Lessons: none yet
 - Neura (final stretch, deep checks failed) – not checked yet
 - PANIC (migrated, deep checks failed) – not checked yet
 - TENEO (migrated, deep checks failed) – not checked yet
+- Punch (final stretch, deep checks failed) – not checked yet
+- WST (final stretch, deep checks failed) – not checked yet
+- 🟠 (final stretch, deep checks ok) – not checked yet
+- DURIF (final stretch, deep checks ok) – not checked yet
+- DECENGLE (final stretch, deep checks failed) – not checked yet
+- BURN (final stretch, deep checks failed) – not checked yet
+- Sylvain (migrated, deep checks failed) – not checked yet
+- 4chan (final stretch, deep checks failed) – not checked yet
+- BIRD (final stretch, deep checks failed) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
+- WAHA (migrated, deep checks failed) – not checked yet
+- CONCENTRIC (migrated, deep checks failed) – not checked yet
