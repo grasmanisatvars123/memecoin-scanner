@@ -1,10 +1,9 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-13 18:20 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-13 18:48 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **beat** | BEAT, BEATCAT |
 | **punch** | Punch |
 | **penguin** | PENGUIN |
 | **agenc** | AgenC |
@@ -14,18 +13,18 @@ Updated 2026-12-13 18:20 UTC · from 30 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| Punch | Punch | $3.45M |
-| mihao | mihao | $3.08M |
-| PENGUIN | PENGUIN | $1.70M |
-| AgenC | AgenC | $1.59M |
-| JOB | JOB | $1.59M |
-| TWO | TWO | $963.5k |
-| XMAS | XMAS | $878.5k |
-| LAURA | LAURA | $765.0k |
-| CALYPSO | CALYPSO | $652.6k |
-| BEAT | BEAT | $597.0k |
-| Punch | Punch | $293.6k |
-| ADAM | ADAM | $148.1k |
-| hacked | hacked | $140.3k |
-| PMAS | PumpMas | $119.9k |
-| SOL | Solana | $87.2k |
+| Punch | Punch | $3.17M |
+| mihao | mihao | $3.05M |
+| AgenC | AgenC | $1.69M |
+| JOB | JOB | $1.61M |
+| PENGUIN | PENGUIN | $1.57M |
+| TWO | TWO | $1.02M |
+| XMAS | XMAS | $827.3k |
+| CALYPSO | CALYPSO | $770.5k |
+| LAURA | LAURA | $717.5k |
+| BEAT | BEAT | $518.0k |
+| Punch | Punch | $340.8k |
+| hacked | hacked | $139.3k |
+| ADAM | ADAM | $139.3k |
+| OTTER | OTTERPRENEUR | $100.3k |
+| SOL | Solana | $67.4k |
