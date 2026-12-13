@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 05:33 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 06:02 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,27 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- USQR (migrated, deep checks failed) – not checked yet
-- Anxiety (final stretch, deep checks failed) – not checked yet
-- tit  (final stretch, deep checks failed) – not checked yet
-- GAIA (migrated, deep checks failed) – not checked yet
-- WSOP (migrated, deep checks failed) – not checked yet
-- VERIZON (migrated, deep checks failed) – not checked yet
-- MetaMask (final stretch, deep checks failed) – not checked yet
-- Floor (migrated, deep checks failed) – not checked yet
-- Solanum (final stretch, deep checks failed) – not checked yet
-- BUFFETT (migrated, deep checks failed) – not checked yet
-- Trenchmas (final stretch, deep checks failed) – not checked yet
-- Fatcoin (final stretch, deep checks failed) – not checked yet
-- penisguy (final stretch, deep checks failed) – not checked yet
-- mmm (final stretch, deep checks failed) – not checked yet
-- ATH (final stretch, deep checks failed) – not checked yet
-- ZK256 (final stretch, deep checks failed) – not checked yet
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- MMM (final stretch, deep checks failed) – not checked yet
-- ZK256 (final stretch, deep checks ok) – not checked yet
-- CTO (migrated, deep checks failed) – not checked yet
-- ZK256 (final stretch, deep checks failed) – not checked yet
 - GAIA (final stretch, deep checks failed) – not checked yet
 - SANTAHAT (final stretch, deep checks failed) – not checked yet
 - RIZZMAS3 (final stretch, deep checks failed) – not checked yet
@@ -361,3 +340,20 @@ Lessons: none yet
 - Anthropic (migrated, deep checks failed) – not checked yet
 - SpaceCat (final stretch, deep checks failed) – not checked yet
 - ZKCOIN (final stretch, deep checks failed) – not checked yet
+- ZKCOIN (final stretch, deep checks failed) – not checked yet
+- Grok (migrated, deep checks failed) – not checked yet
+- KABOSU (final stretch, deep checks failed) – not checked yet
+- POSTFUN (final stretch, deep checks ok) – not checked yet
+- GAIA (migrated, deep checks failed) – not checked yet
+- CALYPSO (final stretch, deep checks failed) – not checked yet
+- Anxiety (final stretch, deep checks failed) – not checked yet
+- VOLUMIZER (final stretch, deep checks failed) – not checked yet
+- HOLD (final stretch, deep checks ok) – not checked yet
+- Hank (final stretch, deep checks failed) – not checked yet
+- HORSE (final stretch, deep checks failed) – not checked yet
+- PANIC (final stretch, deep checks failed) – not checked yet
+- MetaMask (migrated, deep checks failed) – not checked yet
+- UP (final stretch, deep checks failed) – not checked yet
+- MetaMask (final stretch, deep checks failed) – not checked yet
+- TYC58083281 (final stretch, deep checks failed) – not checked yet
+- MEAT (final stretch, deep checks failed) – not checked yet

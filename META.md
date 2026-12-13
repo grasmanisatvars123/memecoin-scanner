@@ -1,16 +1,17 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-13 05:33 UTC · from 33 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-13 06:02 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **quantum** | QOGE, USQR |
-| **united** | USOV, USQR |
 | **states** | USOV, USQR |
-| **ventures** | USOV |
+| **united** | USOV, USQR |
+| **team** | Anthropic, Grok |
 | **usov** | USOV |
-| **usqr** | USQR |
+| **ventures** | USOV |
 | **reserve** | USQR |
+| **usqr** | USQR |
 | **beat** | BEAT |
 | **calypso** | CALYPSO |
 | **punch** | Punch |
@@ -23,18 +24,18 @@ Updated 2026-12-13 05:33 UTC · from 33 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| NBR | NBR | $480.61M |
+| NBR | NBR | $478.39M |
 | USOV | United States Oil Ventures | $54.23M |
-| CLAUDIA | CLAUDIA | $11.61M |
-| mihao | mihao | $3.38M |
+| CLAUDIA | CLAUDIA | $11.37M |
+| mihao | mihao | $3.24M |
 | USQR | United States Quantum Reserve | $2.52M |
-| TripleT | TripleT | $2.16M |
-| Punch | Punch | $1.92M |
-| JOB | JOB | $1.88M |
-| AgenC | AgenC | $1.58M |
-| CALYPSO | CALYPSO | $1.53M |
-| BEAT | BEAT | $1.38M |
-| TWO | TWO | $1.23M |
-| PENGUIN | PENGUIN | $820.0k |
-| LAURA | LAURA | $776.3k |
-| TA | TA | $247.6k |
+| TripleT | TripleT | $2.18M |
+| Punch | Punch | $1.89M |
+| JOB | JOB | $1.87M |
+| CALYPSO | CALYPSO | $1.57M |
+| AgenC | AgenC | $1.54M |
+| BEAT | BEAT | $1.49M |
+| TWO | TWO | $1.20M |
+| PENGUIN | PENGUIN | $798.4k |
+| LAURA | LAURA | $756.6k |
+| ZK256 | Oldest AI Agent | $273.9k |
