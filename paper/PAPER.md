@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 02:44 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 03:12 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TEMPO (final stretch, deep checks failed) – not checked yet
-- DevilGates (final stretch, deep checks failed) – not checked yet
-- RAGEPROMPT (migrated, deep checks failed) – not checked yet
-- BITPE (migrated, deep checks failed) – not checked yet
-- Bitbeat (final stretch, deep checks failed) – not checked yet
-- Anticipate (migrated, deep checks failed) – not checked yet
-- TRUMPMAS (migrated, deep checks failed) – not checked yet
-- RAGEPROMPT (migrated, deep checks failed) – not checked yet
-- SWARM (final stretch, deep checks failed) – not checked yet
-- PCAT (final stretch, deep checks failed) – not checked yet
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- ASS (final stretch, deep checks failed) – not checked yet
-- Obby (final stretch, deep checks failed) – not checked yet
-- CI (migrated, deep checks failed) – not checked yet
-- GTFS (migrated, deep checks failed) – not checked yet
-- FLOOR (final stretch, deep checks failed) – not checked yet
-- xQc (migrated, deep checks failed) – not checked yet
-- varn (final stretch, deep checks failed) – not checked yet
-- BlueDraft (final stretch, deep checks failed) – not checked yet
 - Claude AI (final stretch, deep checks failed) – not checked yet
 - varn (final stretch, deep checks failed) – not checked yet
 - WASH (final stretch, deep checks failed) – not checked yet
@@ -369,3 +350,21 @@ Lessons: none yet
 - Fatcoin (final stretch, deep checks failed) – not checked yet
 - CHEWNALD (migrated, deep checks failed) – not checked yet
 - PARCEL (final stretch, deep checks failed) – not checked yet
+- GPT6.3 (migrated, deep checks failed) – not checked yet
+- DC (final stretch, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- BITPENGU (migrated, deep checks failed) – not checked yet
+- Ł (final stretch, deep checks failed) – not checked yet
+- Floor (final stretch, deep checks failed) – not checked yet
+- kestrin (migrated, deep checks failed) – not checked yet
+- entropy (final stretch, deep checks ok) – not checked yet
+- QREATE (final stretch, deep checks failed) – not checked yet
+- stoker (final stretch, deep checks failed) – not checked yet
+- CTO (migrated, deep checks failed) – not checked yet
+- ASS (final stretch, deep checks failed) – not checked yet
+- RAGEPROMPT (migrated, deep checks failed) – not checked yet
+- HEARTBURN (final stretch, deep checks failed) – not checked yet
+- AU79 (final stretch, deep checks failed) – not checked yet
+- SNIFF (final stretch, deep checks ok) – not checked yet
+- WSOP (final stretch, deep checks failed) – not checked yet
+- Rizzdeer (final stretch, deep checks failed) – not checked yet
