@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 15:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 16:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,19 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Open AI (final stretch, deep checks failed) – not checked yet
-- SwarmControl (final stretch, deep checks failed) – not checked yet
-- Punch (final stretch, deep checks failed) – not checked yet
-- WINTER (final stretch, deep checks ok) – not checked yet
-- AUGHHH (final stretch, deep checks failed) – not checked yet
-- Borders (final stretch, deep checks failed) – not checked yet
-- Rockstar (final stretch, deep checks failed) – not checked yet
-- Cashew (final stretch, deep checks failed) – not checked yet
-- Swarmchy (final stretch, deep checks failed) – not checked yet
-- Envision (final stretch, deep checks failed) – not checked yet
-- Vibed (final stretch, deep checks ok) – not checked yet
-- Win (final stretch, deep checks failed) – not checked yet
-- CLOPPY (final stretch, deep checks failed) – not checked yet
 - SH (final stretch, deep checks failed) – not checked yet
 - Kaiden (final stretch, deep checks failed) – not checked yet
 - MemeCode (final stretch, deep checks ok) – not checked yet
@@ -367,3 +354,28 @@ Lessons: none yet
 - MetaMask (final stretch, deep checks failed) – not checked yet
 - Starknet (migrated, deep checks failed) – not checked yet
 - MC (final stretch, deep checks failed) – not checked yet
+- WOJB (final stretch, deep checks failed) – not checked yet
+- Pecker (final stretch, deep checks failed) – not checked yet
+- jobless (final stretch, deep checks failed) – not checked yet
+- CHUNKY (final stretch, deep checks failed) – not checked yet
+- Pecker (final stretch, deep checks failed) – not checked yet
+- IPT (migrated, deep checks failed) – not checked yet
+- DOOMTAP (final stretch, deep checks failed) – not checked yet
+- $Popen (final stretch, deep checks failed) – not checked yet
+- Gomi (final stretch, deep checks failed) – not checked yet
+- VELOR (final stretch, deep checks failed) – not checked yet
+- MC (final stretch, deep checks ok) – not checked yet
+- R.I.P LEE (final stretch, deep checks failed) – not checked yet
+- AUGHHH (final stretch, deep checks failed) – not checked yet
+- SwarmControl (final stretch, deep checks failed) – not checked yet
+- Chirin (final stretch, deep checks failed) – not checked yet
+- IPT (final stretch, deep checks failed) – not checked yet
+- QUANTSAFE (final stretch, deep checks failed) – not checked yet
+- Olive (final stretch, deep checks failed) – not checked yet
+- ETDONUT (migrated, deep checks failed) – not checked yet
+- P&T (final stretch, deep checks failed) – not checked yet
+- Python (final stretch, deep checks ok) – not checked yet
+- tigur (final stretch, deep checks failed) – not checked yet
+- PuPPy (final stretch, deep checks failed) – not checked yet
+- Honse (migrated, deep checks failed) – not checked yet
+- degen (final stretch, deep checks failed) – not checked yet
