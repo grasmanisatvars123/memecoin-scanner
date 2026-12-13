@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 17:22 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 17:51 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,27 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- MetaMask (final stretch, deep checks failed) – not checked yet
-- Starknet (migrated, deep checks failed) – not checked yet
-- MC (final stretch, deep checks failed) – not checked yet
-- WOJB (final stretch, deep checks failed) – not checked yet
-- Pecker (final stretch, deep checks failed) – not checked yet
-- jobless (final stretch, deep checks failed) – not checked yet
-- CHUNKY (final stretch, deep checks failed) – not checked yet
-- Pecker (final stretch, deep checks failed) – not checked yet
-- IPT (migrated, deep checks failed) – not checked yet
-- DOOMTAP (final stretch, deep checks failed) – not checked yet
-- $Popen (final stretch, deep checks failed) – not checked yet
-- Gomi (final stretch, deep checks failed) – not checked yet
-- VELOR (final stretch, deep checks failed) – not checked yet
-- MC (final stretch, deep checks ok) – not checked yet
-- R.I.P LEE (final stretch, deep checks failed) – not checked yet
-- AUGHHH (final stretch, deep checks failed) – not checked yet
-- SwarmControl (final stretch, deep checks failed) – not checked yet
-- Chirin (final stretch, deep checks failed) – not checked yet
-- IPT (final stretch, deep checks failed) – not checked yet
-- QUANTSAFE (final stretch, deep checks failed) – not checked yet
-- Olive (final stretch, deep checks failed) – not checked yet
 - ETDONUT (migrated, deep checks failed) – not checked yet
 - P&T (final stretch, deep checks failed) – not checked yet
 - Python (final stretch, deep checks ok) – not checked yet
@@ -370,3 +349,26 @@ Lessons: none yet
 - MEME (final stretch, deep checks failed) – not checked yet
 - BUSINESS (final stretch, deep checks failed) – not checked yet
 - Stable (final stretch, deep checks failed) – not checked yet
+- Housecoin (migrated, deep checks failed) – not checked yet
+- SPD (final stretch, deep checks failed) – not checked yet
+- ACAB (final stretch, deep checks failed) – not checked yet
+- PIP (final stretch, deep checks failed) – not checked yet
+- CATE (migrated, deep checks failed) – not checked yet
+- ENVOY (final stretch, deep checks failed) – not checked yet
+- Housecoin (migrated, deep checks failed) – not checked yet
+- MM (migrated, deep checks failed) – not checked yet
+- WOMAN (migrated, deep checks failed) – not checked yet
+- TSI (migrated, deep checks failed) – not checked yet
+- MARO (final stretch, deep checks failed) – not checked yet
+- ICY (final stretch, deep checks failed) – not checked yet
+- SAT (final stretch, deep checks failed) – not checked yet
+- Crocothy (migrated, deep checks failed) – not checked yet
+- Bob (migrated, deep checks failed) – not checked yet
+- UNLOCK (final stretch, deep checks failed) – not checked yet
+- GIFT (migrated, deep checks failed) – not checked yet
+- PRESENT (final stretch, deep checks failed) – not checked yet
+- Open AI (final stretch, deep checks failed) – not checked yet
+- R.I.P LEE (migrated, deep checks failed) – not checked yet
+- Uncensored (final stretch, deep checks failed) – not checked yet
+- SOL (migrated, deep checks failed) – not checked yet
+- Cloppy (final stretch, deep checks failed) – not checked yet
