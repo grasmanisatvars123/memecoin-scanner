@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 01:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 01:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,30 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- 2026 (final stretch, deep checks failed) – not checked yet
-- AGI (final stretch, deep checks failed) – not checked yet
-- RETURN (final stretch, deep checks failed) – not checked yet
-- ket (migrated, deep checks failed) – not checked yet
-- RIP PUNCH (final stretch, deep checks failed) – not checked yet
-- GROW (final stretch, deep checks failed) – not checked yet
-- QPANIC (final stretch, deep checks failed) – not checked yet
-- BEATMAS (migrated, deep checks failed) – not checked yet
-- CORTEX (final stretch, deep checks failed) – not checked yet
-- Hashim (final stretch, deep checks failed) – not checked yet
-- drinkcat (final stretch, deep checks failed) – not checked yet
-- DRIP (final stretch, deep checks failed) – not checked yet
-- DevilGates (migrated, deep checks failed) – not checked yet
-- ket (final stretch, deep checks failed) – not checked yet
-- SOVRA (final stretch, deep checks failed) – not checked yet
-- FALQ (migrated, deep checks failed) – not checked yet
-- ASS (final stretch, deep checks failed) – not checked yet
-- GTA6 Coin (migrated, deep checks failed) – not checked yet
-- CLAYPET (migrated, deep checks failed) – not checked yet
-- DevilGates (final stretch, deep checks failed) – not checked yet
-- CTO (migrated, deep checks failed) – not checked yet
-- BEPE (migrated, deep checks failed) – not checked yet
-- Beaver (final stretch, deep checks failed) – not checked yet
-- BODEN (migrated, deep checks failed) – not checked yet
 - Avalanche (final stretch, deep checks failed) – not checked yet
 - xQc (migrated, deep checks failed) – not checked yet
 - BIDEN2028 (migrated, deep checks failed) – not checked yet
@@ -363,3 +339,22 @@ Lessons: none yet
 - TEMPO (final stretch, deep checks failed) – not checked yet
 - DevilGates (final stretch, deep checks failed) – not checked yet
 - RAGEPROMPT (migrated, deep checks failed) – not checked yet
+- BITPE (migrated, deep checks failed) – not checked yet
+- Bitbeat (final stretch, deep checks failed) – not checked yet
+- Anticipate (migrated, deep checks failed) – not checked yet
+- TRUMPMAS (migrated, deep checks failed) – not checked yet
+- RAGEPROMPT (migrated, deep checks failed) – not checked yet
+- SWARM (final stretch, deep checks failed) – not checked yet
+- PCAT (final stretch, deep checks failed) – not checked yet
+- Claude AI (final stretch, deep checks failed) – not checked yet
+- ASS (final stretch, deep checks failed) – not checked yet
+- Obby (final stretch, deep checks failed) – not checked yet
+- CI (migrated, deep checks failed) – not checked yet
+- GTFS (migrated, deep checks failed) – not checked yet
+- FLOOR (final stretch, deep checks failed) – not checked yet
+- xQc (migrated, deep checks failed) – not checked yet
+- varn (final stretch, deep checks failed) – not checked yet
+- BlueDraft (final stretch, deep checks failed) – not checked yet
+- Claude AI (final stretch, deep checks failed) – not checked yet
+- varn (final stretch, deep checks failed) – not checked yet
+- WASH (final stretch, deep checks failed) – not checked yet
