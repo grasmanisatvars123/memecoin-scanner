@@ -1,16 +1,18 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-13 02:15 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-13 02:44 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **beat** | BEAT, BEATMAS, BEPE |
 | **fund** | GTFS, refund |
 | **conconai** | ConConAI |
 | **trust** | GTFS |
+| **gtfs** | GTFS |
 | **system** | GTFS |
 | **global** | GTFS |
-| **gtfs** | GTFS |
+| **usff** | USFF |
+| **gotf** | GOTF |
+| **beat** | BEAT |
 | **calypso** | CALYPSO |
 | **punch** | Punch |
 | **penguin** | PENGUIN |
@@ -23,18 +25,18 @@ Updated 2026-12-13 02:15 UTC · from 29 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
+| GOTF | GOTF | $184.31M |
+| GOTF | GOTF | $105.27M |
+| USFF | USFF | $89.24M |
 | GTFS | Global Trust Fund System | $86.27M |
-| GTFS | Global Trust Fund System | $26.40M |
+| GTFS | Global Trust Fund System | $26.59M |
 | AU79🔥 | AU79 | $12.49M |
-| CLAUDIA | CLAUDIA | $11.20M |
+| CLAUDIA | CLAUDIA | $11.76M |
 | ConConAI | ConConAI | $7.06M |
-| mihao | mihao | $3.18M |
-| Punch | Punch | $2.27M |
+| mihao | mihao | $3.25M |
+| Punch | Punch | $2.37M |
 | TripleT | TripleT | $2.04M |
-| JOB | JOB | $1.85M |
-| AgenC | AgenC | $1.57M |
-| CALYPSO | CALYPSO | $1.37M |
-| BEAT | BEAT | $1.36M |
-| TWO | TWO | $1.20M |
-| PENGUIN | PENGUIN | $1.12M |
-| LAURA | LAURA | $689.8k |
+| JOB | JOB | $1.88M |
+| CALYPSO | CALYPSO | $1.54M |
+| AgenC | AgenC | $1.52M |
+| BEAT | BEAT | $1.38M |

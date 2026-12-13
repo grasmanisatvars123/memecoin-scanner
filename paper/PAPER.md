@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 02:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 02:44 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,17 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Pickles (migrated, deep checks failed) – not checked yet
-- Exponential (final stretch, deep checks failed) – not checked yet
-- BURNT (final stretch, deep checks failed) – not checked yet
-- AU79🔥 (migrated, deep checks failed) – not checked yet
-- Kittens (final stretch, deep checks failed) – not checked yet
-- crack (final stretch, deep checks ok) – not checked yet
-- koinu (migrated, deep checks failed) – not checked yet
-- USD (final stretch, deep checks failed) – not checked yet
-- Obby (final stretch, deep checks failed) – not checked yet
-- QMM (final stretch, deep checks failed) – not checked yet
-- Catemas (final stretch, deep checks failed) – not checked yet
 - TEMPO (final stretch, deep checks failed) – not checked yet
 - DevilGates (final stretch, deep checks failed) – not checked yet
 - RAGEPROMPT (migrated, deep checks failed) – not checked yet
@@ -357,3 +346,26 @@ Lessons: none yet
 - Deskchy (final stretch, deep checks ok) – not checked yet
 - GOTF (migrated, deep checks failed) – not checked yet
 - crack (migrated, deep checks failed) – not checked yet
+- BITPE (migrated, deep checks failed) – not checked yet
+- Cryptillion (migrated, deep checks failed) – not checked yet
+- Claude AI (final stretch, deep checks failed) – not checked yet
+- Flake (final stretch, deep checks failed) – not checked yet
+- CAT (final stretch, deep checks failed) – not checked yet
+- Adapt (migrated, deep checks failed) – not checked yet
+- Cue (final stretch, deep checks failed) – not checked yet
+- BEAT (migrated, deep checks failed) – not checked yet
+- yume (final stretch, deep checks failed) – not checked yet
+- CHEWNALD (final stretch, deep checks failed) – not checked yet
+- Printer (final stretch, deep checks failed) – not checked yet
+- CrayZ  (migrated, deep checks failed) – not checked yet
+- CONCENTRIC (final stretch, deep checks failed) – not checked yet
+- EROSION (final stretch, deep checks failed) – not checked yet
+- PUSHN (final stretch, deep checks failed) – not checked yet
+- BITPENGU (migrated, deep checks failed) – not checked yet
+- Floor (migrated, deep checks failed) – not checked yet
+- Anticipate (migrated, deep checks failed) – not checked yet
+- QORE (final stretch, deep checks failed) – not checked yet
+- FCAT (final stretch, deep checks failed) – not checked yet
+- Fatcoin (final stretch, deep checks failed) – not checked yet
+- CHEWNALD (migrated, deep checks failed) – not checked yet
+- PARCEL (final stretch, deep checks failed) – not checked yet
