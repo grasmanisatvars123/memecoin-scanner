@@ -1,38 +1,34 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-13 13:07 UTC · from 23 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-13 13:35 UTC · from 23 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **quantum** | QOGE, QPANIC |
-| **bitcoin** | NBR |
-| **reserve** | NBR |
-| **national** | NBR |
 | **beat** | BEAT |
-| **calypso** | CALYPSO |
 | **punch** | Punch |
+| **calypso** | CALYPSO |
 | **penguin** | PENGUIN |
 | **triplet** | TripleT |
 | **mihao** | mihao |
 | **agenc** | AgenC |
-| **claudia** | CLAUDIA |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| NBR | National Bitcoin Reserve | $85.58M |
-| CLAUDIA | CLAUDIA | $11.65M |
-| mihao | mihao | $3.10M |
-| TripleT | TripleT | $2.04M |
-| JOB | JOB | $1.90M |
-| AgenC | AgenC | $1.74M |
-| Punch | Punch | $1.65M |
-| CALYPSO | CALYPSO | $1.38M |
-| TWO | TWO | $1.17M |
-| PENGUIN | PENGUIN | $1.14M |
-| BEAT | BEAT | $1.00M |
-| LAURA | LAURA | $720.4k |
-| TA | TA | $238.9k |
-| ADAM | ADAM | $183.2k |
-| hacked | hacked | $159.6k |
+| mihao | mihao | $3.03M |
+| TripleT | TripleT | $2.01M |
+| JOB | JOB | $1.78M |
+| AgenC | AgenC | $1.69M |
+| Punch | Punch | $1.57M |
+| PENGUIN | PENGUIN | $1.37M |
+| CALYPSO | CALYPSO | $1.34M |
+| TWO | TWO | $1.22M |
+| BEAT | BEAT | $1.09M |
+| LAURA | LAURA | $727.9k |
+| ADAM | ADAM | $196.5k |
+| hacked | hacked | $144.6k |
+| CONCENTRIC | CONCENTRIC | $140.5k |
+| FUCKOFF | fuckoff hq | $81.3k |
+| TA | Trump Accounts | $79.4k |
