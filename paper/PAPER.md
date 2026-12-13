@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 01:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 02:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,28 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Avalanche (final stretch, deep checks failed) – not checked yet
-- xQc (migrated, deep checks failed) – not checked yet
-- BIDEN2028 (migrated, deep checks failed) – not checked yet
-- PANIC (migrated, deep checks failed) – not checked yet
-- LCATS (final stretch, deep checks failed) – not checked yet
-- BTC (final stretch, deep checks failed) – not checked yet
-- NERVOUS (final stretch, deep checks failed) – not checked yet
-- TRIBUTES (final stretch, deep checks failed) – not checked yet
-- STUART (migrated, deep checks failed) – not checked yet
-- Bankpocalypse (migrated, deep checks failed) – not checked yet
-- NERVOUS (final stretch, deep checks failed) – not checked yet
-- refund (final stretch, deep checks failed) – not checked yet
-- Stuart (final stretch, deep checks failed) – not checked yet
-- BIDEN2028 (migrated, deep checks failed) – not checked yet
-- SHRINCS (final stretch, deep checks failed) – not checked yet
-- crack (migrated, deep checks failed) – not checked yet
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- crack (final stretch, deep checks failed) – not checked yet
-- DEFI (final stretch, deep checks failed) – not checked yet
-- hac (migrated, deep checks failed) – not checked yet
-- ConConAI (migrated, deep checks failed) – not checked yet
-- RETURN (final stretch, deep checks ok) – not checked yet
 - Pickles (migrated, deep checks failed) – not checked yet
 - Exponential (final stretch, deep checks failed) – not checked yet
 - BURNT (final stretch, deep checks failed) – not checked yet
@@ -358,3 +336,24 @@ Lessons: none yet
 - Claude AI (final stretch, deep checks failed) – not checked yet
 - varn (final stretch, deep checks failed) – not checked yet
 - WASH (final stretch, deep checks failed) – not checked yet
+- ASTRA (final stretch, deep checks failed) – not checked yet
+- wifmas (final stretch, deep checks failed) – not checked yet
+- JEWDOLPH (migrated, deep checks failed) – not checked yet
+- Oxytocin (final stretch, deep checks failed) – not checked yet
+- ETCHPERP (final stretch, deep checks failed) – not checked yet
+- USFF (migrated, deep checks failed) – not checked yet
+- POOP (final stretch, deep checks failed) – not checked yet
+- PLOT (final stretch, deep checks failed) – not checked yet
+- BITBAG (final stretch, deep checks failed) – not checked yet
+- PANIC (final stretch, deep checks failed) – not checked yet
+- UPVOTE (final stretch, deep checks failed) – not checked yet
+- Frosty (final stretch, deep checks failed) – not checked yet
+- anon (final stretch, deep checks failed) – not checked yet
+- ORD (final stretch, deep checks failed) – not checked yet
+- Rudolph (final stretch, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- IRA (migrated, deep checks failed) – not checked yet
+- GOTF (migrated, deep checks failed) – not checked yet
+- Deskchy (final stretch, deep checks ok) – not checked yet
+- GOTF (migrated, deep checks failed) – not checked yet
+- crack (migrated, deep checks failed) – not checked yet
