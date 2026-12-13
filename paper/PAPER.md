@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 08:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 08:52 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- zk256 (final stretch, deep checks failed) – not checked yet
-- BTC (final stretch, deep checks failed) – not checked yet
-- Jared (final stretch, deep checks failed) – not checked yet
-- zk256 (migrated, deep checks failed) – not checked yet
-- -‿- (final stretch, deep checks failed) – not checked yet
-- ABSORB (final stretch, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- ZKOIN (final stretch, deep checks failed) – not checked yet
-- Meatball (migrated, deep checks failed) – not checked yet
-- Adapt (migrated, deep checks failed) – not checked yet
-- ZKCOIN (final stretch, deep checks failed) – not checked yet
-- Ondo (final stretch, deep checks failed) – not checked yet
-- TOTEM (final stretch, deep checks failed) – not checked yet
-- Adapt (migrated, deep checks failed) – not checked yet
-- ZKOIN (migrated, deep checks failed) – not checked yet
-- zkcoin (final stretch, deep checks ok) – not checked yet
-- TOPBACK (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
 - ZK256 (final stretch, deep checks failed) – not checked yet
 - Gro (final stretch, deep checks failed) – not checked yet
 - INURARI (final stretch, deep checks failed) – not checked yet
@@ -364,3 +346,24 @@ Lessons: none yet
 - YARANAIKA (final stretch, deep checks failed) – not checked yet
 - PULSE (final stretch, deep checks failed) – not checked yet
 - 안트 (final stretch, deep checks failed) – not checked yet
+- zk256 (final stretch, deep checks failed) – not checked yet
+- s/block (final stretch, deep checks failed) – not checked yet
+- zk256 (migrated, deep checks failed) – not checked yet
+- SAT (final stretch, deep checks failed) – not checked yet
+- QDAY (final stretch, deep checks failed) – not checked yet
+- CALYPSO (migrated, deep checks failed) – not checked yet
+- MEM (final stretch, deep checks failed) – not checked yet
+- Tuzki (migrated, deep checks failed) – not checked yet
+- BUNK (final stretch, deep checks failed) – not checked yet
+- MEM (final stretch, deep checks failed) – not checked yet
+- MEM (final stretch, deep checks failed) – not checked yet
+- MEM (final stretch, deep checks failed) – not checked yet
+- BQROOM (final stretch, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- ヒヨリ (final stretch, deep checks failed) – not checked yet
+- BEAT (migrated, deep checks failed) – not checked yet
+- 낔녕 (final stretch, deep checks failed) – not checked yet
+- 누뎅 (final stretch, deep checks failed) – not checked yet
+- 가나디 (final stretch, deep checks failed) – not checked yet
+- Linda (final stretch, deep checks failed) – not checked yet
+- Linda (migrated, deep checks failed) – not checked yet
