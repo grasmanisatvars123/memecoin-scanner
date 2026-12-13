@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 23:05 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 23:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- shitball (final stretch, deep checks failed) – not checked yet
-- Discipline (final stretch, deep checks failed) – not checked yet
-- BURNBALL (final stretch, deep checks failed) – not checked yet
-- CALLDROP (final stretch, deep checks failed) – not checked yet
-- Megafone (final stretch, deep checks failed) – not checked yet
-- Zero (final stretch, deep checks failed) – not checked yet
-- buy (final stretch, deep checks ok) – not checked yet
-- Only.meme (final stretch, deep checks failed) – not checked yet
-- PLAYERPAD (final stretch, deep checks failed) – not checked yet
-- Build (final stretch, deep checks failed) – not checked yet
-- PAIRCHY (final stretch, deep checks failed) – not checked yet
-- Musk-rat (migrated, deep checks failed) – not checked yet
-- COLLAPSE (final stretch, deep checks ok) – not checked yet
-- Musk-rat (migrated, deep checks failed) – not checked yet
-- DREAMOOR (migrated, deep checks failed) – not checked yet
-- Snorb (final stretch, deep checks failed) – not checked yet
-- Forge (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
 - ATHENA (final stretch, deep checks failed) – not checked yet
 - WKC (final stretch, deep checks failed) – not checked yet
 - SEXCOIN (migrated, deep checks failed) – not checked yet
@@ -365,3 +347,23 @@ Lessons: none yet
 - SIRIUS (final stretch, deep checks failed) – not checked yet
 - PERPLAB (final stretch, deep checks failed) – not checked yet
 - BUDDY (final stretch, deep checks failed) – not checked yet
+- 1%coin (migrated, deep checks failed) – not checked yet
+- BUDDY (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- MUTATE (final stretch, deep checks ok) – not checked yet
+- SOLAMAI (final stretch, deep checks failed) – not checked yet
+- Crypto (final stretch, deep checks failed) – not checked yet
+- MI (migrated, deep checks failed) – not checked yet
+- Missy (final stretch, deep checks failed) – not checked yet
+- LOLCAT (final stretch, deep checks ok) – not checked yet
+- ASSet (migrated, deep checks failed) – not checked yet
+- LIVING (migrated, deep checks failed) – not checked yet
+- GIN (final stretch, deep checks failed) – not checked yet
+- GPTmas (final stretch, deep checks failed) – not checked yet
+- MOKE (final stretch, deep checks failed) – not checked yet
+- VIBECODE (final stretch, deep checks failed) – not checked yet
+- DEER (migrated, deep checks failed) – not checked yet
+- HIGH (migrated, deep checks failed) – not checked yet
+- BTD (migrated, deep checks failed) – not checked yet
+- Bitdogecoin (migrated, deep checks failed) – not checked yet
+- BTD (final stretch, deep checks failed) – not checked yet
