@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 10:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 11:14 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- QUEUE (final stretch, deep checks failed) – not checked yet
-- FAUCET (final stretch, deep checks failed) – not checked yet
-- BITPE (migrated, deep checks failed) – not checked yet
-- リュウ (final stretch, deep checks ok) – not checked yet
-- MEME (final stretch, deep checks failed) – not checked yet
-- VOID (migrated, deep checks failed) – not checked yet
-- DAEBONGI (final stretch, deep checks failed) – not checked yet
-- Pencil (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- WAHA (final stretch, deep checks failed) – not checked yet
-- Crocothy (final stretch, deep checks failed) – not checked yet
-- Quantchy (final stretch, deep checks failed) – not checked yet
-- Allothy (final stretch, deep checks failed) – not checked yet
-- WIN (final stretch, deep checks failed) – not checked yet
-- TWO (final stretch, deep checks failed) – not checked yet
-- UOX (migrated, deep checks failed) – not checked yet
-- Tertip (final stretch, deep checks failed) – not checked yet
 - DOUG (final stretch, deep checks failed) – not checked yet
 - DUG (final stretch, deep checks failed) – not checked yet
 - Beaver (migrated, deep checks failed) – not checked yet
@@ -351,3 +334,20 @@ Lessons: none yet
 - Pumpball (final stretch, deep checks failed) – not checked yet
 - TWO (final stretch, deep checks failed) – not checked yet
 - Duo (final stretch, deep checks failed) – not checked yet
+- SUSIY (final stretch, deep checks failed) – not checked yet
+- SOLBISCUIT (final stretch, deep checks ok) – not checked yet
+- Elon (final stretch, deep checks failed) – not checked yet
+- Elon (final stretch, deep checks failed) – not checked yet
+- Puzzle (final stretch, deep checks failed) – not checked yet
+- DAEBONGI (final stretch, deep checks failed) – not checked yet
+- ELONHOUSE (final stretch, deep checks failed) – not checked yet
+- B&A (final stretch, deep checks failed) – not checked yet
+- BRUME (migrated, deep checks failed) – not checked yet
+- WAHA (final stretch, deep checks failed) – not checked yet
+- PANIC (final stretch, deep checks failed) – not checked yet
+- BLINDDATE (final stretch, deep checks ok) – not checked yet
+- Elonmas (final stretch, deep checks failed) – not checked yet
+- QPANIC (final stretch, deep checks failed) – not checked yet
+- SOLucky (final stretch, deep checks failed) – not checked yet
+- SD1 (final stretch, deep checks failed) – not checked yet
+- Boom (final stretch, deep checks failed) – not checked yet
