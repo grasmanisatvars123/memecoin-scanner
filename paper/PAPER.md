@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 20:43 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 21:11 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FOREVER (final stretch, deep checks failed) – not checked yet
-- R.I.P LEE (final stretch, deep checks failed) – not checked yet
-- TOWNS (final stretch, deep checks failed) – not checked yet
-- XQC (final stretch, deep checks failed) – not checked yet
-- Codoor (final stretch, deep checks failed) – not checked yet
-- Charizard (final stretch, deep checks failed) – not checked yet
-- ZERO (migrated, deep checks failed) – not checked yet
-- EVERLAST (final stretch, deep checks failed) – not checked yet
-- Pubkey (final stretch, deep checks failed) – not checked yet
-- ASTRO (migrated, deep checks failed) – not checked yet
-- PINKFROG (final stretch, deep checks failed) – not checked yet
-- TYPEPIC (migrated, deep checks failed) – not checked yet
-- Topblast (migrated, deep checks failed) – not checked yet
-- long (final stretch, deep checks failed) – not checked yet
-- xQc (final stretch, deep checks failed) – not checked yet
-- Teko (final stretch, deep checks failed) – not checked yet
-- MUTATE (migrated, deep checks failed) – not checked yet
 - CR7 (final stretch, deep checks failed) – not checked yet
 - Network (final stretch, deep checks failed) – not checked yet
 - R.I.P LEE (final stretch, deep checks failed) – not checked yet
@@ -365,3 +348,22 @@ Lessons: none yet
 - tokens (final stretch, deep checks ok) – not checked yet
 - PSANTA (final stretch, deep checks failed) – not checked yet
 - HashSmashers (final stretch, deep checks ok) – not checked yet
+- SOLVEX (final stretch, deep checks failed) – not checked yet
+- HashSmashers (migrated, deep checks failed) – not checked yet
+- QUEEFCOIN (final stretch, deep checks failed) – not checked yet
+- SOLCHY (final stretch, deep checks failed) – not checked yet
+- HashSmashers (final stretch, deep checks failed) – not checked yet
+- PROMPTER (final stretch, deep checks failed) – not checked yet
+- Pengi (final stretch, deep checks failed) – not checked yet
+- BROK (final stretch, deep checks failed) – not checked yet
+- SLOP (migrated, deep checks failed) – not checked yet
+- ULA (migrated, deep checks failed) – not checked yet
+- SLOP (migrated, deep checks failed) – not checked yet
+- MITCH (final stretch, deep checks failed) – not checked yet
+- FOMOCAT (migrated, deep checks failed) – not checked yet
+- BUTTCOIN (final stretch, deep checks failed) – not checked yet
+- Pumpchy (final stretch, deep checks failed) – not checked yet
+- TSI (migrated, deep checks failed) – not checked yet
+- SCHLONGS (final stretch, deep checks failed) – not checked yet
+- WOMAN (final stretch, deep checks failed) – not checked yet
+- SCHLONGS (final stretch, deep checks ok) – not checked yet

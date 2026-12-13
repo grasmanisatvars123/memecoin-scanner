@@ -1,15 +1,14 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-13 20:43 UTC · from 37 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-13 21:11 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **xmas** | TESLA XMAS, XMAS |
-| **system** | GTFS |
+| **fund** | GTFS |
 | **global** | GTFS |
 | **gtfs** | GTFS |
 | **trust** | GTFS |
-| **fund** | GTFS |
+| **system** | GTFS |
 | **punch** | Punch |
 | **penguin** | PENGUIN |
 | **agenc** | AgenC |
@@ -20,17 +19,17 @@ Updated 2026-12-13 20:43 UTC · from 37 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | GTFS | Global Trust Fund System | $211.90M |
-| mihao | mihao | $3.02M |
-| Punch | Punch | $2.52M |
-| AgenC | AgenC | $2.01M |
-| TWO | TWO | $1.92M |
+| mihao | mihao | $2.97M |
+| Punch | Punch | $2.45M |
+| AgenC | AgenC | $2.09M |
+| TWO | TWO | $2.00M |
 | JOB | JOB | $1.71M |
-| PENGUIN | PENGUIN | $1.54M |
-| XMAS | XMAS | $839.2k |
-| LAURA | LAURA | $678.5k |
-| CALYPSO | CALYPSO | $629.9k |
-| BEAT | BEAT | $370.7k |
-| Punch | Punch | $297.9k |
-| ADAM | ADAM | $233.2k |
-| hacked | hacked | $127.1k |
-| xQc | xQc the Prompter | $121.6k |
+| PENGUIN | PENGUIN | $1.40M |
+| XMAS | XMAS | $832.5k |
+| CALYPSO | CALYPSO | $717.4k |
+| LAURA | LAURA | $641.2k |
+| ORDILINK | ORDILINK | $338.9k |
+| BEAT | BEAT | $261.5k |
+| Punch | Punch | $240.1k |
+| ADAM | ADAM | $201.8k |
+| R.I.P LEE | Forever Lee Majors | $144.9k |
