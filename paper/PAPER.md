@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 09:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 09:49 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- VOID (final stretch, deep checks failed) – not checked yet
-- Ondo (final stretch, deep checks failed) – not checked yet
-- Anticipate (final stretch, deep checks failed) – not checked yet
-- ape (final stretch, deep checks failed) – not checked yet
-- FART (final stretch, deep checks failed) – not checked yet
-- Pferdnando (final stretch, deep checks failed) – not checked yet
-- BUNKER (final stretch, deep checks failed) – not checked yet
-- Ondo (final stretch, deep checks failed) – not checked yet
-- UGR (migrated, deep checks failed) – not checked yet
-- Anticipate (migrated, deep checks failed) – not checked yet
-- VLAD (final stretch, deep checks failed) – not checked yet
-- SPRM (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- Pulse (final stretch, deep checks failed) – not checked yet
-- Ondo (final stretch, deep checks failed) – not checked yet
-- bunk (final stretch, deep checks failed) – not checked yet
-- Heyo (final stretch, deep checks failed) – not checked yet
-- FOYER (final stretch, deep checks failed) – not checked yet
 - QDAY (final stretch, deep checks failed) – not checked yet
 - Ondo (final stretch, deep checks failed) – not checked yet
 - zk256 (final stretch, deep checks failed) – not checked yet
@@ -366,3 +348,17 @@ Lessons: none yet
 - FAUCET (final stretch, deep checks failed) – not checked yet
 - BITPE (migrated, deep checks failed) – not checked yet
 - リュウ (final stretch, deep checks ok) – not checked yet
+- MEME (final stretch, deep checks failed) – not checked yet
+- VOID (migrated, deep checks failed) – not checked yet
+- DAEBONGI (final stretch, deep checks failed) – not checked yet
+- Pencil (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- WAHA (final stretch, deep checks failed) – not checked yet
+- Crocothy (final stretch, deep checks failed) – not checked yet
+- Quantchy (final stretch, deep checks failed) – not checked yet
+- Allothy (final stretch, deep checks failed) – not checked yet
+- WIN (final stretch, deep checks failed) – not checked yet
+- TWO (final stretch, deep checks failed) – not checked yet
+- UOX (migrated, deep checks failed) – not checked yet
+- Tertip (final stretch, deep checks failed) – not checked yet
+- DOUG (final stretch, deep checks failed) – not checked yet

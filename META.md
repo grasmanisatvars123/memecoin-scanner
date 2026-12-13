@@ -1,39 +1,42 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-13 09:20 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-13 09:48 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **united** | UGR, USFF |
+| **agent** | AGENT, zk256 |
 | **fund** | USFF |
-| **federal** | USFF |
-| **usff** | USFF |
 | **states** | USFF |
-| **reserve** | UGR |
+| **usff** | USFF |
+| **federal** | USFF |
 | **gold** | UGR |
+| **reserve** | UGR |
 | **beat** | BEAT |
+| **calypso** | CALYPSO |
 | **punch** | Punch |
+| **penguin** | PENGUIN |
 | **mihao** | mihao |
-| **agenc** | AgenC |
 | **triplet** | TripleT |
+| **agenc** | AgenC |
 | **claudia** | CLAUDIA |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| UGR | UNITED GOLD RESERVE | $650.65M |
+| UGR | UNITED GOLD RESERVE | $647.65M |
 | USFF | United States Federal Fund | $83.80M |
-| CLAUDIA | CLAUDIA | $11.46M |
-| mihao | mihao | $3.17M |
-| TripleT | TripleT | $2.04M |
-| JOB | JOB | $1.79M |
-| Punch | Punch | $1.72M |
-| AgenC | AgenC | $1.57M |
-| BEAT | BEAT | $1.34M |
-| TWO | TWO | $1.15M |
-| PENGUIN | PENGUIN | $985.7k |
-| CALYPSO | CALYPSO | $974.0k |
-| LAURA | LAURA | $672.0k |
-| PULSE | Heart Pulse | $288.1k |
-| TA | TA | $284.7k |
+| CLAUDIA | CLAUDIA | $11.31M |
+| mihao | mihao | $3.13M |
+| TripleT | TripleT | $2.07M |
+| JOB | JOB | $1.81M |
+| Punch | Punch | $1.80M |
+| AgenC | AgenC | $1.58M |
+| BEAT | BEAT | $1.25M |
+| CALYPSO | CALYPSO | $1.24M |
+| TWO | TWO | $1.13M |
+| PENGUIN | PENGUIN | $1.03M |
+| LAURA | LAURA | $691.8k |
+| TA | TA | $250.4k |
+| ADAM | ADAM | $218.1k |
