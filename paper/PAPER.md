@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 11:14 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-13 11:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,20 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- DOUG (final stretch, deep checks failed) – not checked yet
-- DUG (final stretch, deep checks failed) – not checked yet
-- Beaver (migrated, deep checks failed) – not checked yet
-- ceme (final stretch, deep checks failed) – not checked yet
-- きなこ (migrated, deep checks failed) – not checked yet
-- GOAT (final stretch, deep checks failed) – not checked yet
-- Snowball (final stretch, deep checks failed) – not checked yet
-- TWO (final stretch, deep checks failed) – not checked yet
-- BeastMr (final stretch, deep checks failed) – not checked yet
-- Yonezu (final stretch, deep checks failed) – not checked yet
-- SAT (final stretch, deep checks failed) – not checked yet
-- zk256 (migrated, deep checks failed) – not checked yet
-- horses (final stretch, deep checks failed) – not checked yet
-- JAIL (final stretch, deep checks failed) – not checked yet
 - hors (final stretch, deep checks failed) – not checked yet
 - PRINTER (final stretch, deep checks failed) – not checked yet
 - AMC (final stretch, deep checks failed) – not checked yet
@@ -351,3 +337,20 @@ Lessons: none yet
 - SOLucky (final stretch, deep checks failed) – not checked yet
 - SD1 (final stretch, deep checks failed) – not checked yet
 - Boom (final stretch, deep checks failed) – not checked yet
+- TWO (final stretch, deep checks failed) – not checked yet
+- ONLYUP (migrated, deep checks failed) – not checked yet
+- DOUG (final stretch, deep checks failed) – not checked yet
+- TWO (final stretch, deep checks failed) – not checked yet
+- QOGE (migrated, deep checks failed) – not checked yet
+- TWO (final stretch, deep checks failed) – not checked yet
+- Class (final stretch, deep checks failed) – not checked yet
+- Ape (final stretch, deep checks failed) – not checked yet
+- STARSHIELD (final stretch, deep checks failed) – not checked yet
+- COGNITION (final stretch, deep checks failed) – not checked yet
+- PUPPY (final stretch, deep checks failed) – not checked yet
+- gambling (final stretch, deep checks failed) – not checked yet
+- ONLYUP (migrated, deep checks failed) – not checked yet
+- Ani (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- PUPPY (final stretch, deep checks failed) – not checked yet
+- Class (final stretch, deep checks failed) – not checked yet
