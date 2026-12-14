@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 09:33 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 10:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CHIRIN (migrated, deep checks ok) – not checked yet
-- Mochimaru (final stretch, deep checks failed) – not checked yet
-- HATE (migrated, deep checks failed) – not checked yet
-- GCAT (migrated, deep checks failed) – not checked yet
-- Mochimaru (final stretch, deep checks failed) – not checked yet
-- Bridge (final stretch, deep checks failed) – not checked yet
-- BLOCKADE (migrated, deep checks failed) – not checked yet
-- BCATWALK (migrated, deep checks failed) – not checked yet
-- DE (final stretch, deep checks failed) – not checked yet
-- ORDILINK (final stretch, deep checks failed) – not checked yet
-- DEARAI (final stretch, deep checks failed) – not checked yet
-- ape (final stretch, deep checks failed) – not checked yet
-- ORDINANCE (final stretch, deep checks failed) – not checked yet
-- DEARAI (final stretch, deep checks failed) – not checked yet
-- MONKEY (final stretch, deep checks failed) – not checked yet
-- ORDILINK (migrated, deep checks failed) – not checked yet
 - DEARAI (final stretch, deep checks failed) – not checked yet
 - Anthropic (migrated, deep checks failed) – not checked yet
 - QDOS (final stretch, deep checks failed) – not checked yet
@@ -350,3 +334,18 @@ Lessons: none yet
 - CABLE (final stretch, deep checks failed) – not checked yet
 - PIZZA (final stretch, deep checks failed) – not checked yet
 - ORDILINK (migrated, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- RICKROLL (final stretch, deep checks failed) – not checked yet
+- SIGILLA (final stretch, deep checks failed) – not checked yet
+- IOF (migrated, deep checks failed) – not checked yet
+- D00MNET (final stretch, deep checks failed) – not checked yet
+- 51 (final stretch, deep checks failed) – not checked yet
+- eSHRINCS (final stretch, deep checks failed) – not checked yet
+- MrBeast (migrated, deep checks failed) – not checked yet
+- INTACT (final stretch, deep checks failed) – not checked yet
+- NanoDisco (final stretch, deep checks failed) – not checked yet
+- XPAY (migrated, deep checks failed) – not checked yet
+- NBR (migrated, deep checks failed) – not checked yet
+- STUDSPAD (final stretch, deep checks failed) – not checked yet
+- BROK (migrated, deep checks failed) – not checked yet
