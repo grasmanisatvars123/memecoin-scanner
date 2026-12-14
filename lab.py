@@ -66,6 +66,9 @@ NEWBORN = {  # brand-new launches: bought at 60 s after birth, curve snapshots o
     "nb_15_85": ("launch with 15-85 SOL in the curve at 60 s (big early buys)", lambda s: 15 <= s < 85),
 }
 START_MC, MIG_MC = 27.959, 410.0
+# speed test (2026-12-14, owner: would a faster terminal like Axiom help?): the same coins and exits, entered
+# 2 / 5 / 10 / 15 / 30 s after the first recorded trade after our check instead of 15 s. Not a rule: a measurement.
+SPEEDS, SPEED_EXITS = (2, 5, 10, 15, 30), ("K", "s50t100", "hold")
 
 
 def _ts(iso):
@@ -156,6 +159,26 @@ def simulate(rows, i, p):
             x = _first_at(rows, ts + 10, j)
             return (rows[x][1] if x is not None else rows[-1][1]) / entry - 1 - COST
     return rows[-1][1] / entry - 1 - COST
+
+
+def speed_test(rows):
+    out = {}
+    for d in SPEEDS:
+        i = _first_at(rows, rows[0][0] + d)
+        if i is None or rows[i][0] > rows[0][0] + 180:
+            continue
+        if len(rows[i]) > 5 and rows[i][5] == "pumpswap" and rows[i][1] < 20:
+            continue
+        for eid in SPEED_EXITS:
+            out[f"{d}:{eid}"] = round(simulate(rows, i, EXITS[eid][1]), 4)
+    return out
+
+
+def speed_board(R):
+    """Only coins scored at every delay, so each row compares the same coins."""
+    cs = [c["sp"] for c in R["coins"].values() if c.get("sp") and all(f"{d}:K" in c["sp"] for d in SPEEDS)]
+    return {"coins": len(cs), "rows": [{"delay": d, **{e: stats([c[f"{d}:{e}"] for c in cs]) for e in SPEED_EXITS}}
+                                        for d in SPEEDS]}
 
 
 def early_buyers(rows):
@@ -253,9 +276,15 @@ def main(d, only=None):
         smart = sum(1 for u in eb if u in W and W[u][1] >= SMART_MIN and W[u][0] / W[u][1] >= SMART_RATE)
         sc = score_coin(rows, smart, CHK.get(m))
         R["coins"][m] = sc or {"t": t, "dead": 1, "r": {}}
+        R["coins"][m]["sp"] = speed_test(rows)
         if eb:
             R["pending_w"].append([t + 3600, eb, int(ran_2x(rows))])
         added += 1
+    for m, rows in ticks.items():  # speed test for coins scored before it existed (backfill fills history)
+        c = R["coins"].get(m)
+        if c is not None and "sp" not in c and newest - rows[0][0] >= COMPLETE_AFTER \
+                and not rows[0][0] < oldest_run_start + 600:
+            c["sp"] = speed_test(rows)
     R["pending_w"].sort()
     if len(W) > 50000:  # keeps the cache small: forget wallets seen early only once
         R["wallets"] = {u: w for u, w in W.items() if w[1] >= 2}
@@ -319,7 +348,8 @@ def leaderboard(R):
     return {"updated": R["updated"], "rules_added": RULES_ADDED, "coins": len(R["coins"]),
             "coins_traded": len(scored), "coins_forward": sum(c["t"] >= t_add for c in scored),
             "smart_wallets": sum(1 for w in R["wallets"].values() if w[1] >= SMART_MIN and w[0] / w[1] >= SMART_RATE),
-            "rules": rows, "newborn": nb, "launches": len(R["newborn"]), "reality": reality(R)}
+            "rules": rows, "newborn": nb, "launches": len(R["newborn"]), "reality": reality(R),
+            "speed": speed_board(R)}
 
 
 def reality(R):
@@ -422,6 +452,16 @@ def write_md(b, R):
         for fid, f in x["filters"].items():
             L.append(f"| {fid} | {f['n']} | {_p(f.get('mean'))} | {_p(f.get('median'))} | "
                      f"{'-' if not f['n'] else format(f['win'], '.0%')} |")
+    sp = b.get("speed") or {}
+    if sp.get("coins"):
+        L += ["", "## Speed test: does a faster click help?", "",
+              f"The same {sp['coins']} coins, entered N seconds after the first trade we recorded after the check "
+              "(the lab's rules use 15 s). Same 5% costs at every speed. Mean per trade (win rate).", "",
+              "| Entry delay | " + " | ".join(EXITS[e][0] for e in SPEED_EXITS) + " |",
+              "|---|" + "---|" * len(SPEED_EXITS)]
+        for r in sp["rows"]:
+            L.append(f"| {r['delay']} s | " + " | ".join(
+                f"{_p(r[e].get('mean'))} ({format(r[e]['win'], '.0%')})" for e in SPEED_EXITS) + " |")
     L += ["", "Made by lab.py (.github/workflows/lab.yml, every 2 hours)."]
     open(os.path.join(OUT, "LAB.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
 
