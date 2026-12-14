@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 05:17 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 05:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,27 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- QOGE (migrated, deep checks failed) – not checked yet
-- F7931A (final stretch, deep checks failed) – not checked yet
-- SMASH (final stretch, deep checks failed) – not checked yet
-- WEIGHTS (migrated, deep checks failed) – not checked yet
-- CODED (final stretch, deep checks failed) – not checked yet
-- Thingy-Bob (final stretch, deep checks failed) – not checked yet
-- win (final stretch, deep checks failed) – not checked yet
-- DEBT (final stretch, deep checks failed) – not checked yet
-- frog (final stretch, deep checks failed) – not checked yet
-- GOLD (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- OCTANE (final stretch, deep checks failed) – not checked yet
-- CHESHIRE (final stretch, deep checks failed) – not checked yet
-- Puzzle (final stretch, deep checks failed) – not checked yet
-- STREAMED (final stretch, deep checks failed) – not checked yet
-- HODL (final stretch, deep checks failed) – not checked yet
-- ◎ (final stretch, deep checks failed) – not checked yet
-- USOV (migrated, deep checks failed) – not checked yet
-- F7931A (final stretch, deep checks failed) – not checked yet
-- Coca-Cola (migrated, deep checks failed) – not checked yet
-- BOB (final stretch, deep checks failed) – not checked yet
 - RUNE (final stretch, deep checks failed) – not checked yet
 - Ondo (migrated, deep checks failed) – not checked yet
 - Punch (final stretch, deep checks failed) – not checked yet
@@ -357,3 +336,27 @@ Lessons: none yet
 - PAUSEANIMALS (final stretch, deep checks failed) – not checked yet
 - iDroid (final stretch, deep checks failed) – not checked yet
 - openweights (final stretch, deep checks failed) – not checked yet
+- QRL (final stretch, deep checks failed) – not checked yet
+- Punch (migrated, deep checks failed) – not checked yet
+- SATS (final stretch, deep checks failed) – not checked yet
+- QOGE (migrated, deep checks failed) – not checked yet
+- WEIGHTS (migrated, deep checks failed) – not checked yet
+- BCAT (migrated, deep checks failed) – not checked yet
+- XPAY (migrated, deep checks failed) – not checked yet
+- Thingy-Bob (migrated, deep checks failed) – not checked yet
+- DOJE (final stretch, deep checks failed) – not checked yet
+- TRUMP (migrated, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- XENQOR (final stretch, deep checks failed) – not checked yet
+- GAME (final stretch, deep checks failed) – not checked yet
+- NostrFace (final stretch, deep checks failed) – not checked yet
+- KIRK (final stretch, deep checks failed) – not checked yet
+- GRINCHING (migrated, deep checks failed) – not checked yet
+- COLONY (final stretch, deep checks failed) – not checked yet
+- Pench (migrated, deep checks failed) – not checked yet
+- ADA (final stretch, deep checks failed) – not checked yet
+- HASH (final stretch, deep checks failed) – not checked yet
+- Meta (final stretch, deep checks failed) – not checked yet
+- PERMABULL (final stretch, deep checks ok) – not checked yet
+- LOOK (migrated, deep checks failed) – not checked yet
+- FERSPE (migrated, deep checks failed) – not checked yet
