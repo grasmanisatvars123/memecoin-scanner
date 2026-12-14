@@ -87,6 +87,15 @@ ACCOUNTS = {
                               "confirm": False, "any_check": True, "all_coins": True, "no_learn": True, **EXITS,
                               "stop": 0.50, "tp1": None, "tp2": 1.00, "be_after": None, "time_stop_min": 55,
                               "flow_filter": {"net_sol_min": -1e9, "buyers_min": 0, "smart_min": 1}},
+    # T (2026-12-14, owner: "yes, test it" after studying Orangie's course: memecoins = attention). Buys a checked
+    # coin whose name matches something trending OUTSIDE crypto right now (Google Trends daily RSS US/GB/CA/AU or
+    # Wikipedia's most-read English articles, last 48 h; see trends.py), 15 s after its first live trade, like S.
+    # Frozen before any result: stop -50%, all out at 2x, 55 min. Expect few trades (~5-15 a day), so it needs weeks.
+    # The lab scores the same idea on every exit (filters "attn" and "attn1" = the first checked coin for a word).
+    "T Trending outside crypto": {"size_pct": 0.05, "max_open": 10, "mode": "live15", "strict": False,
+                                  "confirm": False, "any_check": True, "all_coins": True, "no_learn": True,
+                                  "need_attn": True, **EXITS, "stop": 0.50, "tp1": None, "tp2": 1.00,
+                                  "be_after": None, "time_stop_min": 55},
 }
 STOPPED_2026_12_03 = {  # moved to the archive by load()
     # M2 stopped 2026-12-06 ~19:40 UTC (owner: "focus only on S"): 372 trades, -5.9% per trade, ~EUR 28.
@@ -279,6 +288,10 @@ def allowed(R, deep_fails, hard_fails, c):
     if R.get("no_hard") and hard_fails:
         return False
     if R.get("need_meta") and not c.get("in_meta"):
+        return False
+    if R.get("need_attn") and not c.get("attn"):
+        return False
+    if R.get("need_attn_first") and not c.get("attn_first"):
         return False
     return True
 

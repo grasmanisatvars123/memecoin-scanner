@@ -40,8 +40,15 @@ FILTERS = {
     # real paper fills (+6% / +4% / +10%), but picked after seeing all three. Forward from here only.
     "m2": ("M2: 15+ buyers, net SOL in, price not down 10%+", lambda f: f["buyers"] >= 15 and f["net"] >= 0
            and f["trend"] >= 0.9),
+    # added 2026-12-14 17:30 UTC (Orangie's course: memecoins = attention). The coin's name matches a term trending
+    # OUTSIDE crypto (Google Trends daily RSS US/GB/CA/AU, Wikipedia most-read, last 48 h; trends.py), recorded by
+    # the scanner at the check. attn1 = and no other checked coin used that word in the last 48 h. Same as paper T.
+    "attn": ("name matches an outside trend (Google Trends / Wikipedia)", lambda f: f.get("attn", 0) >= 1),
+    "attn1": ("first checked coin named after an outside trend", lambda f: f.get("attn", 0) >= 1
+              and f.get("attn_first")),
 }
-FILTER_ADDED = {"smart": "2026-12-02T22:30:00Z", "m2": "2026-12-03T20:15:00Z"}
+FILTER_ADDED = {"smart": "2026-12-02T22:30:00Z", "m2": "2026-12-03T20:15:00Z", "attn": "2026-12-14T17:30:00Z",
+                "attn1": "2026-12-14T17:30:00Z"}
 SMART_MIN, SMART_RATE = 2, 0.66
 EXITS = {
     "hold": ("hold 55 min", {"kind": "hold"}),
@@ -161,11 +168,13 @@ def ran_2x(rows):
     return i is not None and max(r[1] for r in rows[i:]) >= 2 * rows[i][1]
 
 
-def score_coin(rows, smart=0):
+def score_coin(rows, smart=0, attn=None):
     i, f = entry_of(rows)
     if i is None:
         return None
     f["smart"] = smart
+    if attn and attn.get("attn"):
+        f["attn"], f["attn_first"] = len(attn["attn"]), bool(attn.get("attn_first"))
     res = {}
     for fid, (_, fn) in FILTERS.items():
         if fn(f):
@@ -220,6 +229,10 @@ def main(d, only=None):
         R = {"version": 5, "coins": {}, "newborn": R.get("newborn", {}), "wallets": {}, "pending_w": [],
              "pinged": R.get("pinged")}
     ticks, newest = load_ticks(d, only)
+    try:  # the scanner's check record of each coin (attention match); the repo checkout has the latest state
+        CHK = json.load(open(os.path.join(HERE, "state", "seen.json"), encoding="utf-8")).get("coins", {})
+    except (OSError, ValueError):
+        CHK = {}
     oldest_run_start = min((r[0][0] for r in ticks.values()), default=0)
     added = 0
     W = R["wallets"]  # wallet -> [early buys in coins that went 2x, early buys]
@@ -238,7 +251,7 @@ def main(d, only=None):
         rows = ticks[m]
         eb = early_buyers(rows)
         smart = sum(1 for u in eb if u in W and W[u][1] >= SMART_MIN and W[u][0] / W[u][1] >= SMART_RATE)
-        sc = score_coin(rows, smart)
+        sc = score_coin(rows, smart, CHK.get(m))
         R["coins"][m] = sc or {"t": t, "dead": 1, "r": {}}
         if eb:
             R["pending_w"].append([t + 3600, eb, int(ran_2x(rows))])

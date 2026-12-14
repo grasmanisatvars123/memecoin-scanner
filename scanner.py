@@ -22,6 +22,7 @@ from concurrent.futures import ThreadPoolExecutor, wait
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import paper  # noqa: E402
 import live  # noqa: E402  free Solana websocket feeds: launches, migrations, trades of held coins
+import trends  # noqa: E402  outside attention (Google Trends, Wikipedia) for the attention test
 import newborn  # noqa: E402  newborn study: every launch's curve over 60 min + a sample followed trade by trade
 from datetime import datetime, timezone
 
@@ -291,6 +292,10 @@ def candidates():
             nm = a["name"].split(" / ")[0]
             RUNNERS[p["relationships"]["base_token"]["data"]["id"].split("_", 1)[1]] = {"name": nm, "sym": nm, "mc": mc, "t": time.time()}
     update_meta()
+    try:
+        trends.save(trends.update(TRENDS))
+    except Exception as e:  # noqa: BLE001  attention feeds are optional
+        print(f"trends update failed: {e}", flush=True)
     print(f"{now():%H:%M:%S} watching {len(WATCH)} new coins, {len(out)} in range, meta: {', '.join(list(META)[:6]) or '-'}",
           flush=True)
     return list(out.values())
@@ -298,6 +303,7 @@ def candidates():
 
 RUNNERS = {}  # ca -> {"name", "sym", "mc", "t"}: coins that are running right now ($30k+), for the meta
 META = {}     # word -> list of runner names
+TRENDS = trends.load()  # outside attention terms + which coin claimed each word first
 STOP = {"the", "coin", "token", "sol", "solana", "pump", "fun", "inu", "official", "and", "for", "you", "this", "with",
         "new", "meme", "dog", "cat", "ai", "of", "on", "in", "my", "is", "it", "to", "a"}
 
@@ -1051,7 +1057,9 @@ def main():
         hard = r.get("hard", [x for x in fails if not is_soft(x)])
         soft = r.get("soft", [x for x in fails if is_soft(x)])
         c["in_meta"] = meta_words_for(c)
-        feats = {**feats, "in_meta": bool(c["in_meta"]), "soft_n": len(soft)}
+        c["attn"], c["attn_first"] = trends.match(TRENDS, c["ca"], c.get("name") or "", c.get("fullname") or "")
+        feats = {**feats, "in_meta": bool(c["in_meta"]), "soft_n": len(soft), "attn": c["attn"],
+                 "attn_first": c["attn_first"]}
         # "good enough" tier: no hard flag and at most 1 soft flag
         tier_fails = hard + (soft if len(soft) > 1 else [])
         # migrated coins go to the paper bot even when checks fail: accounts H/I test them (grid search 2026-12-01)
