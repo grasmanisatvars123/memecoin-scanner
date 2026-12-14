@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 14:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 14:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- MONO (final stretch, deep checks ok) – not checked yet
-- Ada (final stretch, deep checks failed) – not checked yet
-- FOLIO (migrated, deep checks failed) – not checked yet
-- SATCHEL (final stretch, deep checks failed) – not checked yet
-- CARD (migrated, deep checks failed) – not checked yet
-- FUTARI (final stretch, deep checks failed) – not checked yet
-- XTC (final stretch, deep checks failed) – not checked yet
-- PORSCHE (migrated, deep checks failed) – not checked yet
-- ASI (final stretch, deep checks failed) – not checked yet
-- USOV (migrated, deep checks failed) – not checked yet
-- EUROPE FIRE (final stretch, deep checks failed) – not checked yet
-- CHUD (final stretch, deep checks failed) – not checked yet
-- Pixel (final stretch, deep checks failed) – not checked yet
-- SLOPIOS  (final stretch, deep checks ok) – not checked yet
-- tek (final stretch, deep checks failed) – not checked yet
-- MoltBunker (final stretch, deep checks failed) – not checked yet
 - Claude AI (final stretch, deep checks failed) – not checked yet
 - MoltBunker (final stretch, deep checks failed) – not checked yet
 - SPECTRA (final stretch, deep checks failed) – not checked yet
@@ -352,3 +336,26 @@ Lessons: none yet
 - HUMANS (final stretch, deep checks failed) – not checked yet
 - SI (final stretch, deep checks failed) – not checked yet
 - BIZARD (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- Tesla Vision (final stretch, deep checks failed) – not checked yet
+- PEAK (final stretch, deep checks failed) – not checked yet
+- DCC (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- SANTA MODE (migrated, deep checks failed) – not checked yet
+- SOLANA (final stretch, deep checks failed) – not checked yet
+- OCAT (final stretch, deep checks failed) – not checked yet
+- Open AI (final stretch, deep checks failed) – not checked yet
+- BDOG (final stretch, deep checks failed) – not checked yet
+- NIXY (final stretch, deep checks failed) – not checked yet
+- PUG (final stretch, deep checks failed) – not checked yet
+- Arashi (final stretch, deep checks failed) – not checked yet
+- NIXY (final stretch, deep checks failed) – not checked yet
+- Pulse (final stretch, deep checks failed) – not checked yet
+- ORDILINK (migrated, deep checks failed) – not checked yet
+- CARD (migrated, deep checks failed) – not checked yet
+- GOHAN (final stretch, deep checks failed) – not checked yet
+- PUG (migrated, deep checks failed) – not checked yet
+- Chiikawa (migrated, deep checks failed) – not checked yet
+- PUGMAS (final stretch, deep checks failed) – not checked yet
+- WAGMI (final stretch, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
