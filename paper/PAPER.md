@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 20:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 21:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,27 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FALCON (migrated, deep checks failed) – not checked yet
-- SHOR (migrated, deep checks failed) – not checked yet
-- SI (migrated, deep checks failed) – not checked yet
-- PROP (final stretch, deep checks failed) – not checked yet
-- ALGA (final stretch, deep checks failed) – not checked yet
-- ERUC (final stretch, deep checks failed) – not checked yet
-- crack (migrated, deep checks failed) – not checked yet
-- JBILLY (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- Elves (migrated, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- Jackson (migrated, deep checks failed) – not checked yet
-- DNA (final stretch, deep checks failed) – not checked yet
-- LAST (final stretch, deep checks failed) – not checked yet
-- Ripoozi (final stretch, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- Fly (final stretch, deep checks failed) – not checked yet
-- max (migrated, deep checks failed) – not checked yet
-- Cooperinu (migrated, deep checks failed) – not checked yet
-- PILLMAS (final stretch, deep checks failed) – not checked yet
-- LIGHT (migrated, deep checks failed) – not checked yet
 - callslop (final stretch, deep checks failed) – not checked yet
 - offline (final stretch, deep checks failed) – not checked yet
 - Huochai (final stretch, deep checks failed) – not checked yet
@@ -386,3 +365,21 @@ Lessons: none yet
 - TAGGED (final stretch, deep checks failed) – not checked yet
 - LOOP (final stretch, deep checks failed) – not checked yet
 - Phantom (final stretch, deep checks ok) – not checked yet
+- GBP (final stretch, deep checks failed) – not checked yet
+- Bitcode (final stretch, deep checks failed) – not checked yet
+- Epep (final stretch, deep checks failed) – not checked yet
+- UOF (migrated, deep checks failed) – not checked yet
+- ZEC (final stretch, deep checks failed) – not checked yet
+- HOMC (final stretch, deep checks failed) – not checked yet
+- SOLDIVE (final stretch, deep checks failed) – not checked yet
+- Claude AI (final stretch, deep checks failed) – not checked yet
+- Bloxxing (migrated, deep checks failed) – not checked yet
+- Lattice (final stretch, deep checks failed) – not checked yet
+- Monke (final stretch, deep checks failed) – not checked yet
+- CNN (final stretch, deep checks failed) – not checked yet
+- QUANTIRE (final stretch, deep checks failed) – not checked yet
+- COGE (migrated, deep checks failed) – not checked yet
+- ALICE (migrated, deep checks failed) – not checked yet
+- RADAR (final stretch, deep checks failed) – not checked yet
+- Fly (final stretch, deep checks failed) – not checked yet
+- Ali (final stretch, deep checks failed) – not checked yet
