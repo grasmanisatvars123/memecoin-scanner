@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 20:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 20:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,25 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SATOSHI (final stretch, deep checks failed) – not checked yet
-- Coca-Cola (final stretch, deep checks failed) – not checked yet
-- VVV (final stretch, deep checks failed) – not checked yet
-- Homeless (final stretch, deep checks failed) – not checked yet
-- P=VE (final stretch, deep checks failed) – not checked yet
-- POPPY (migrated, deep checks failed) – not checked yet
-- XPAY (migrated, deep checks failed) – not checked yet
-- QOGE (migrated, deep checks failed) – not checked yet
-- TESLA SI (final stretch, deep checks failed) – not checked yet
-- FCTCB (final stretch, deep checks failed) – not checked yet
-- SANTA (final stretch, deep checks failed) – not checked yet
-- ETCHYX (final stretch, deep checks ok) – not checked yet
-- ENGRAM (final stretch, deep checks failed) – not checked yet
-- DEFIB (final stretch, deep checks failed) – not checked yet
-- PQC (migrated, deep checks failed) – not checked yet
-- PQC (migrated, deep checks failed) – not checked yet
-- ML-DSA-44 (final stretch, deep checks ok) – not checked yet
-- RUNESTONE (final stretch, deep checks failed) – not checked yet
-- HUMAN (migrated, deep checks failed) – not checked yet
 - FALCON (migrated, deep checks failed) – not checked yet
 - SHOR (migrated, deep checks failed) – not checked yet
 - SI (migrated, deep checks failed) – not checked yet
@@ -382,3 +363,26 @@ Lessons: none yet
 - ACTH (final stretch, deep checks failed) – not checked yet
 - GPT SKYDIVE (final stretch, deep checks failed) – not checked yet
 - SECRETS (final stretch, deep checks failed) – not checked yet
+- GPT SKYDIVE (final stretch, deep checks failed) – not checked yet
+- GEMINI (final stretch, deep checks failed) – not checked yet
+- PEP (final stretch, deep checks ok) – not checked yet
+- blindape (final stretch, deep checks failed) – not checked yet
+- Tama (migrated, deep checks failed) – not checked yet
+- Zaar (final stretch, deep checks failed) – not checked yet
+- views (final stretch, deep checks failed) – not checked yet
+- ZEC (final stretch, deep checks failed) – not checked yet
+- JOHN (final stretch, deep checks failed) – not checked yet
+- DCAT (final stretch, deep checks failed) – not checked yet
+- Zerocoin (final stretch, deep checks failed) – not checked yet
+- DCAT (migrated, deep checks failed) – not checked yet
+- MCAT (final stretch, deep checks failed) – not checked yet
+- DCAT (final stretch, deep checks failed) – not checked yet
+- CHIRIN (final stretch, deep checks failed) – not checked yet
+- gear (final stretch, deep checks failed) – not checked yet
+- DCAT (final stretch, deep checks failed) – not checked yet
+- Luke (final stretch, deep checks failed) – not checked yet
+- PACTX (migrated, deep checks failed) – not checked yet
+- FREN (final stretch, deep checks failed) – not checked yet
+- TAGGED (final stretch, deep checks failed) – not checked yet
+- LOOP (final stretch, deep checks failed) – not checked yet
+- Phantom (final stretch, deep checks ok) – not checked yet
