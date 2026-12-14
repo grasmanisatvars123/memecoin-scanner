@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 10:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 10:58 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,16 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Dax (final stretch, deep checks failed) – not checked yet
-- Sato (final stretch, deep checks failed) – not checked yet
-- SANTA (migrated, deep checks failed) – not checked yet
-- HEARTWOOF (final stretch, deep checks failed) – not checked yet
-- XXX (final stretch, deep checks failed) – not checked yet
-- SKYNET (final stretch, deep checks failed) – not checked yet
-- satoshipad (final stretch, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- PIZZA (final stretch, deep checks failed) – not checked yet
-- PUNES (final stretch, deep checks failed) – not checked yet
 - ICM (final stretch, deep checks failed) – not checked yet
 - HEXAD (final stretch, deep checks failed) – not checked yet
 - SRoyale (final stretch, deep checks failed) – not checked yet
@@ -352,3 +342,26 @@ Lessons: none yet
 - MERRYNITE (final stretch, deep checks failed) – not checked yet
 - FIGHT (migrated, deep checks failed) – not checked yet
 - HUMAN (final stretch, deep checks failed) – not checked yet
+- SANTA (migrated, deep checks failed) – not checked yet
+- JEPA (migrated, deep checks failed) – not checked yet
+- snowball (migrated, deep checks failed) – not checked yet
+- Solchy (final stretch, deep checks failed) – not checked yet
+- HEARTWOOF (final stretch, deep checks failed) – not checked yet
+- SCARFCAT (migrated, deep checks failed) – not checked yet
+- QEYS (migrated, deep checks failed) – not checked yet
+- Solchy (migrated, deep checks failed) – not checked yet
+- win (final stretch, deep checks failed) – not checked yet
+- LUDO (final stretch, deep checks failed) – not checked yet
+- Sentinel (final stretch, deep checks failed) – not checked yet
+- TYCOON (final stretch, deep checks failed) – not checked yet
+- BALL (final stretch, deep checks failed) – not checked yet
+- Blackout (final stretch, deep checks ok) – not checked yet
+- Black (final stretch, deep checks failed) – not checked yet
+- BOOM (final stretch, deep checks failed) – not checked yet
+- Solchy (migrated, deep checks failed) – not checked yet
+- NBR (migrated, deep checks failed) – not checked yet
+- VIBECODE (final stretch, deep checks failed) – not checked yet
+- satoshipad (migrated, deep checks failed) – not checked yet
+- PIZZA (final stretch, deep checks failed) – not checked yet
+- PRIME (final stretch, deep checks failed) – not checked yet
+- Offlinu (final stretch, deep checks failed) – not checked yet
