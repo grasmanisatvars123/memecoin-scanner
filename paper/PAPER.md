@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 14:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 15:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,17 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- MoltBunker (final stretch, deep checks failed) – not checked yet
-- SPECTRA (final stretch, deep checks failed) – not checked yet
-- MONKEY (final stretch, deep checks failed) – not checked yet
-- XTC (final stretch, deep checks failed) – not checked yet
-- XPAY (migrated, deep checks failed) – not checked yet
-- SHEEP (final stretch, deep checks failed) – not checked yet
-- Tetris (final stretch, deep checks failed) – not checked yet
-- MOLTBUNKER (migrated, deep checks failed) – not checked yet
-- DRIP (final stretch, deep checks failed) – not checked yet
-- Rosa (final stretch, deep checks failed) – not checked yet
 - ORDILINK (migrated, deep checks failed) – not checked yet
 - Inscribe (final stretch, deep checks failed) – not checked yet
 - CROC (final stretch, deep checks ok) – not checked yet
@@ -359,3 +348,10 @@ Lessons: none yet
 - PUGMAS (final stretch, deep checks failed) – not checked yet
 - WAGMI (final stretch, deep checks failed) – not checked yet
 - MrBeast (final stretch, deep checks failed) – not checked yet
+- Vague (final stretch, deep checks failed) – not checked yet
+- XTC (migrated, deep checks failed) – not checked yet
+- KETTLE (final stretch, deep checks failed) – not checked yet
+- NIXY (final stretch, deep checks failed) – not checked yet
+- Mochi (final stretch, deep checks failed) – not checked yet
+- SWARM (final stretch, deep checks failed) – not checked yet
+- ATOMS (final stretch, deep checks failed) – not checked yet
