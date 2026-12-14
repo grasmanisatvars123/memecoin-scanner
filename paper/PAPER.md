@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 10:58 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 11:26 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,27 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ICM (final stretch, deep checks failed) – not checked yet
-- HEXAD (final stretch, deep checks failed) – not checked yet
-- SRoyale (final stretch, deep checks failed) – not checked yet
-- DOF (migrated, deep checks failed) – not checked yet
-- USOV (migrated, deep checks failed) – not checked yet
-- WEIGHTS (final stretch, deep checks failed) – not checked yet
-- CABLE (final stretch, deep checks failed) – not checked yet
-- PIZZA (final stretch, deep checks failed) – not checked yet
-- ORDILINK (migrated, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- RICKROLL (final stretch, deep checks failed) – not checked yet
-- SIGILLA (final stretch, deep checks failed) – not checked yet
-- IOF (migrated, deep checks failed) – not checked yet
-- D00MNET (final stretch, deep checks failed) – not checked yet
-- 51 (final stretch, deep checks failed) – not checked yet
-- eSHRINCS (final stretch, deep checks failed) – not checked yet
-- MrBeast (migrated, deep checks failed) – not checked yet
-- INTACT (final stretch, deep checks failed) – not checked yet
-- NanoDisco (final stretch, deep checks failed) – not checked yet
-- XPAY (migrated, deep checks failed) – not checked yet
 - NBR (migrated, deep checks failed) – not checked yet
 - STUDSPAD (final stretch, deep checks failed) – not checked yet
 - BROK (migrated, deep checks failed) – not checked yet
@@ -365,3 +344,19 @@ Lessons: none yet
 - PIZZA (final stretch, deep checks failed) – not checked yet
 - PRIME (final stretch, deep checks failed) – not checked yet
 - Offlinu (final stretch, deep checks failed) – not checked yet
+- Skynet (final stretch, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- dimension9 (final stretch, deep checks failed) – not checked yet
+- RUNNER (final stretch, deep checks failed) – not checked yet
+- Hotd0g (final stretch, deep checks failed) – not checked yet
+- JENSEN (final stretch, deep checks failed) – not checked yet
+- Sealed (final stretch, deep checks failed) – not checked yet
+- Nova (final stretch, deep checks failed) – not checked yet
+- Daxter (final stretch, deep checks failed) – not checked yet
+- XPAY (migrated, deep checks failed) – not checked yet
+- Hotd0g (final stretch, deep checks failed) – not checked yet
+- TTA (final stretch, deep checks failed) – not checked yet
+- LIQBALL (final stretch, deep checks failed) – not checked yet
+- i will win (final stretch, deep checks failed) – not checked yet
+- GENESIS (final stretch, deep checks failed) – not checked yet
+- FEEL (final stretch, deep checks failed) – not checked yet
