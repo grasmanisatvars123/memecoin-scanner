@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 22:22 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 22:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,25 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TAGGED (final stretch, deep checks failed) – not checked yet
-- LOOP (final stretch, deep checks failed) – not checked yet
-- Phantom (final stretch, deep checks ok) – not checked yet
-- GBP (final stretch, deep checks failed) – not checked yet
-- Bitcode (final stretch, deep checks failed) – not checked yet
-- Epep (final stretch, deep checks failed) – not checked yet
-- UOF (migrated, deep checks failed) – not checked yet
-- ZEC (final stretch, deep checks failed) – not checked yet
-- HOMC (final stretch, deep checks failed) – not checked yet
-- SOLDIVE (final stretch, deep checks failed) – not checked yet
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- Bloxxing (migrated, deep checks failed) – not checked yet
-- Lattice (final stretch, deep checks failed) – not checked yet
-- Monke (final stretch, deep checks failed) – not checked yet
-- CNN (final stretch, deep checks failed) – not checked yet
-- QUANTIRE (final stretch, deep checks failed) – not checked yet
-- COGE (migrated, deep checks failed) – not checked yet
-- ALICE (migrated, deep checks failed) – not checked yet
-- RADAR (final stretch, deep checks failed) – not checked yet
 - Fly (final stretch, deep checks failed) – not checked yet
 - Ali (final stretch, deep checks failed) – not checked yet
 - DREAM (final stretch, deep checks failed) – not checked yet
@@ -371,3 +352,19 @@ Lessons: none yet
 - HamX (final stretch, deep checks failed) – not checked yet
 - SilkRoad (final stretch, deep checks ok) – not checked yet
 - fomo (final stretch, deep checks failed) – not checked yet
+- DJT (final stretch, deep checks failed) – not checked yet
+- CLAVICULAR (final stretch, deep checks failed) – not checked yet
+- CUPSEY (migrated, deep checks failed) – not checked yet
+- CNN (final stretch, deep checks failed) – not checked yet
+- CUPSEY (final stretch, deep checks failed) – not checked yet
+- FFC (final stretch, deep checks failed) – not checked yet
+- SCRAPS (final stretch, deep checks ok) – not checked yet
+- NANA (final stretch, deep checks failed) – not checked yet
+- Hamsey (migrated, deep checks failed) – not checked yet
+- op (final stretch, deep checks failed) – not checked yet
+- GPT SKYDIVE (migrated, deep checks failed) – not checked yet
+- HamX (migrated, deep checks failed) – not checked yet
+- BI (migrated, deep checks failed) – not checked yet
+- SPONGEBOB (final stretch, deep checks ok) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- Prop (final stretch, deep checks failed) – not checked yet
