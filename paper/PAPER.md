@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 02:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 02:54 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,27 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PSI (final stretch, deep checks failed) – not checked yet
-- BEL (final stretch, deep checks failed) – not checked yet
-- Snowloop (migrated, deep checks failed) – not checked yet
-- ASTRA (final stretch, deep checks failed) – not checked yet
-- GENESIS (final stretch, deep checks failed) – not checked yet
-- MI (final stretch, deep checks failed) – not checked yet
-- MILK (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- STELE (final stretch, deep checks failed) – not checked yet
-- LOOTCHY (final stretch, deep checks failed) – not checked yet
-- Q-Proof (final stretch, deep checks failed) – not checked yet
-- ASTRA (final stretch, deep checks failed) – not checked yet
-- ASTRA (final stretch, deep checks failed) – not checked yet
-- ocalebsolo (migrated, deep checks failed) – not checked yet
-- SHIP (final stretch, deep checks failed) – not checked yet
-- BCAT (final stretch, deep checks ok) – not checked yet
-- STEALTH (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- SOLAMAI (migrated, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- ALBINOMAS (final stretch, deep checks failed) – not checked yet
 - FIW (final stretch, deep checks failed) – not checked yet
 - BADGER (final stretch, deep checks ok) – not checked yet
 - CHAN (final stretch, deep checks failed) – not checked yet
@@ -369,3 +348,19 @@ Lessons: none yet
 - MCS (final stretch, deep checks failed) – not checked yet
 - DOOMSDAY (migrated, deep checks failed) – not checked yet
 - LILY (final stretch, deep checks failed) – not checked yet
+- HELPADAM (final stretch, deep checks failed) – not checked yet
+- tiresome (final stretch, deep checks failed) – not checked yet
+- p/runes (final stretch, deep checks failed) – not checked yet
+- BUDDY (final stretch, deep checks failed) – not checked yet
+- Samsung (final stretch, deep checks failed) – not checked yet
+- MOO (final stretch, deep checks ok) – not checked yet
+- btcvirus (final stretch, deep checks failed) – not checked yet
+- FLOAT (migrated, deep checks failed) – not checked yet
+- BCHAN (final stretch, deep checks failed) – not checked yet
+- M.M.P (final stretch, deep checks failed) – not checked yet
+- JAM  (final stretch, deep checks failed) – not checked yet
+- SEAL (final stretch, deep checks failed) – not checked yet
+- Win (migrated, deep checks failed) – not checked yet
+- Win (final stretch, deep checks failed) – not checked yet
+- SHARD (final stretch, deep checks failed) – not checked yet
+- DUG (final stretch, deep checks failed) – not checked yet
