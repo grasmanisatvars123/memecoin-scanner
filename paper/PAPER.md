@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 16:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 16:39 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,14 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Chiikawa (migrated, deep checks failed) – not checked yet
-- PUGMAS (final stretch, deep checks failed) – not checked yet
-- WAGMI (final stretch, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
-- Vague (final stretch, deep checks failed) – not checked yet
-- XTC (migrated, deep checks failed) – not checked yet
-- KETTLE (final stretch, deep checks failed) – not checked yet
-- NIXY (final stretch, deep checks failed) – not checked yet
 - Mochi (final stretch, deep checks failed) – not checked yet
 - SWARM (final stretch, deep checks failed) – not checked yet
 - ATOMS (final stretch, deep checks failed) – not checked yet
@@ -347,3 +339,25 @@ Lessons: none yet
 - GTA6 Coin (final stretch, deep checks failed) – not checked yet
 - Golditree (final stretch, deep checks failed) – not checked yet
 - AMC (final stretch, deep checks failed) – not checked yet
+- TREZUR (final stretch, deep checks failed) – not checked yet
+- STEVE (final stretch, deep checks failed) – not checked yet
+- TREZUR (final stretch, deep checks failed) – not checked yet
+- PICO (final stretch, deep checks failed) – not checked yet
+- course (migrated, deep checks failed) – not checked yet
+- SPORE (final stretch, deep checks failed) – not checked yet
+- BRIT (final stretch, deep checks failed) – not checked yet
+- ORDILINK (migrated, deep checks failed) – not checked yet
+- GOLDITREE (final stretch, deep checks failed) – not checked yet
+- RUNEXP (final stretch, deep checks failed) – not checked yet
+- BRITCOIN (migrated, deep checks failed) – not checked yet
+- Bobcoin (final stretch, deep checks failed) – not checked yet
+- 2FRENS (migrated, deep checks failed) – not checked yet
+- Paningning (final stretch, deep checks failed) – not checked yet
+- BC (final stretch, deep checks failed) – not checked yet
+- GOLDITREE (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- GOLDITREE (final stretch, deep checks failed) – not checked yet
+- AlphaLab (final stretch, deep checks failed) – not checked yet
+- Rockstar (final stretch, deep checks failed) – not checked yet
+- FRT (final stretch, deep checks ok) – not checked yet
+- Hetchy (final stretch, deep checks failed) – not checked yet
