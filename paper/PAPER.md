@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 12:51 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 13:19 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TTA (final stretch, deep checks failed) – not checked yet
-- LIQBALL (final stretch, deep checks failed) – not checked yet
-- i will win (final stretch, deep checks failed) – not checked yet
-- GENESIS (final stretch, deep checks failed) – not checked yet
-- FEEL (final stretch, deep checks failed) – not checked yet
-- Neko (final stretch, deep checks failed) – not checked yet
-- Rockstar (final stretch, deep checks failed) – not checked yet
-- N S (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- Mica (final stretch, deep checks failed) – not checked yet
-- LEVEL (final stretch, deep checks failed) – not checked yet
-- Timmy (migrated, deep checks failed) – not checked yet
-- Neo (migrated, deep checks failed) – not checked yet
-- BOWIE (final stretch, deep checks failed) – not checked yet
-- ACT:C (final stretch, deep checks failed) – not checked yet
-- HACKCOIN (final stretch, deep checks failed) – not checked yet
-- QLK (final stretch, deep checks failed) – not checked yet
-- XPAY (migrated, deep checks failed) – not checked yet
-- #FUCKAI (final stretch, deep checks failed) – not checked yet
 - BLAZAR (final stretch, deep checks failed) – not checked yet
 - ACT:C (final stretch, deep checks failed) – not checked yet
 - fomo (migrated, deep checks failed) – not checked yet
@@ -352,3 +333,18 @@ Lessons: none yet
 - FOLIO (final stretch, deep checks failed) – not checked yet
 - MONO (final stretch, deep checks ok) – not checked yet
 - Ada (final stretch, deep checks failed) – not checked yet
+- FOLIO (migrated, deep checks failed) – not checked yet
+- SATCHEL (final stretch, deep checks failed) – not checked yet
+- CARD (migrated, deep checks failed) – not checked yet
+- FUTARI (final stretch, deep checks failed) – not checked yet
+- XTC (final stretch, deep checks failed) – not checked yet
+- PORSCHE (migrated, deep checks failed) – not checked yet
+- ASI (final stretch, deep checks failed) – not checked yet
+- USOV (migrated, deep checks failed) – not checked yet
+- EUROPE FIRE (final stretch, deep checks failed) – not checked yet
+- CHUD (final stretch, deep checks failed) – not checked yet
+- Pixel (final stretch, deep checks failed) – not checked yet
+- SLOPIOS  (final stretch, deep checks ok) – not checked yet
+- tek (final stretch, deep checks failed) – not checked yet
+- MoltBunker (final stretch, deep checks failed) – not checked yet
+- Claude AI (final stretch, deep checks failed) – not checked yet
