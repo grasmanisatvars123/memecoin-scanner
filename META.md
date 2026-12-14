@@ -1,47 +1,46 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-14 03:23 UTC · from 38 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-14 03:51 UTC · from 36 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **fund** | DOF, GOTF |
 | **penguin** | ADELIE, PENGUIN |
-| **snowloop** | Snowloop |
+| **weight** | WEIGHT, WEIGHTS |
 | **digital** | DOF |
 | **usar** | USAR |
 | **reserve** | USAR |
-| **united** | USAR |
 | **asset** | USAR |
 | **states** | USAR |
+| **united** | USAR |
 | **trust** | GOTF |
-| **gotf** | GOTF |
 | **global** | GOTF |
-| **spaceace** | XACE |
+| **gotf** | GOTF |
 | **xace** | XACE |
-| **doomsday** | DOOMSDAY |
+| **spaceace** | XACE |
 | **avengers** | DOOMSDAY |
+| **doomsday** | DOOMSDAY |
 | **punch** | Punch |
 | **agenc** | AgenC |
 | **mihao** | mihao |
-| **brok** | BROK |
 | **gold** |  |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| UGR | UGR | $2046.87M |
-| UGR | UGR | $749.72M |
+| UGR | UGR | $2034.14M |
+| UGR | UGR | $744.20M |
 | DOF | Digital Oil Fund | $38.45M |
 | DOF | Digital Oil Fund | $34.64M |
-| DOOMSDAY | Avengers Doomsday | $15.03M |
-| USAR | United States Asset Reserve | $4.47M |
-| mihao | mihao | $2.79M |
-| AgenC | AgenC | $2.41M |
-| Punch | Punch | $2.16M |
-| JOB | JOB | $1.83M |
-| TWO | TWO | $1.78M |
-| PENGUIN | PENGUIN | $1.71M |
-| Snowloop | Snowloop | $1.27M |
+| DOOMSDAY | Avengers Doomsday | $15.00M |
+| USAR | United States Asset Reserve | $4.48M |
+| mihao | mihao | $2.82M |
+| AgenC | AgenC | $2.39M |
+| Punch | Punch | $2.14M |
+| JOB | JOB | $1.99M |
+| TWO | TWO | $1.89M |
+| PENGUIN | PENGUIN | $1.60M |
 | GOTF | Global Oil Trust Fund | $1.17M |
-| XACE | SpaceAce | $1.15M |
+| UBF | UBF | $1.14M |
+| XACE | SpaceAce | $1.13M |
