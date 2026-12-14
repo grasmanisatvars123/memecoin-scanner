@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-14 21:53 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-14 22:22 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -18,18 +18,18 @@ Updated 2026-12-14 21:53 UTC · from 31 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| UOF | United Oil Fund | $85.41M |
+| UOF | United Oil Fund | $85.49M |
 | UOF | United Oil Fund | $7.62M |
 | UOX | UOX | $6.06M |
 | PACTX | PactX | $6.05M |
-| TWO | TWO | $2.98M |
 | AOF | AOF | $2.97M |
-| mihao | mihao | $2.91M |
-| MANIFEST | MANIFEST | $2.47M |
-| AgenC | AgenC | $2.31M |
-| Punch | Punch | $1.85M |
-| PENGUIN | PENGUIN | $1.15M |
-| BROK | BROK | $797.5k |
-| snowball | snowball | $641.3k |
-| SI-01 | SI-01 | $356.8k |
-| WEIGHTS | WEIGHTS | $318.1k |
+| mihao | mihao | $2.94M |
+| TWO | TWO | $2.86M |
+| MANIFEST | MANIFEST | $2.46M |
+| AgenC | AgenC | $2.34M |
+| Punch | Punch | $1.77M |
+| PENGUIN | PENGUIN | $1.21M |
+| BROK | BROK | $829.9k |
+| snowball | snowball | $669.9k |
+| WEIGHTS | WEIGHTS | $334.7k |
+| Fox | Megan Fox | $105.1k |

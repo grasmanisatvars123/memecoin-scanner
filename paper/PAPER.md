@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 21:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 22:22 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,29 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ACTH (final stretch, deep checks failed) – not checked yet
-- GPT SKYDIVE (final stretch, deep checks failed) – not checked yet
-- SECRETS (final stretch, deep checks failed) – not checked yet
-- GPT SKYDIVE (final stretch, deep checks failed) – not checked yet
-- GEMINI (final stretch, deep checks failed) – not checked yet
-- PEP (final stretch, deep checks ok) – not checked yet
-- blindape (final stretch, deep checks failed) – not checked yet
-- Tama (migrated, deep checks failed) – not checked yet
-- Zaar (final stretch, deep checks failed) – not checked yet
-- views (final stretch, deep checks failed) – not checked yet
-- ZEC (final stretch, deep checks failed) – not checked yet
-- JOHN (final stretch, deep checks failed) – not checked yet
-- DCAT (final stretch, deep checks failed) – not checked yet
-- Zerocoin (final stretch, deep checks failed) – not checked yet
-- DCAT (migrated, deep checks failed) – not checked yet
-- MCAT (final stretch, deep checks failed) – not checked yet
-- DCAT (final stretch, deep checks failed) – not checked yet
-- CHIRIN (final stretch, deep checks failed) – not checked yet
-- gear (final stretch, deep checks failed) – not checked yet
-- DCAT (final stretch, deep checks failed) – not checked yet
-- Luke (final stretch, deep checks failed) – not checked yet
-- PACTX (migrated, deep checks failed) – not checked yet
-- FREN (final stretch, deep checks failed) – not checked yet
 - TAGGED (final stretch, deep checks failed) – not checked yet
 - LOOP (final stretch, deep checks failed) – not checked yet
 - Phantom (final stretch, deep checks ok) – not checked yet
@@ -372,3 +349,25 @@ Lessons: none yet
 - TARDIGRADE (final stretch, deep checks failed) – not checked yet
 - MOTUS (migrated, deep checks failed) – not checked yet
 - CLAVICULAR (migrated, deep checks failed) – not checked yet
+- TRUMPG20 (final stretch, deep checks failed) – not checked yet
+- CNN (final stretch, deep checks failed) – not checked yet
+- SLOP (final stretch, deep checks failed) – not checked yet
+- Peters (final stretch, deep checks failed) – not checked yet
+- SHRINE (final stretch, deep checks failed) – not checked yet
+- frank (final stretch, deep checks failed) – not checked yet
+- HAMX (final stretch, deep checks failed) – not checked yet
+- XQC (final stretch, deep checks failed) – not checked yet
+- TAGCAT (migrated, deep checks failed) – not checked yet
+- YOKE (final stretch, deep checks failed) – not checked yet
+- Royal (final stretch, deep checks failed) – not checked yet
+- COMPUTE WAR (migrated, deep checks failed) – not checked yet
+- SOLANA (migrated, deep checks failed) – not checked yet
+- MONOLITH (final stretch, deep checks failed) – not checked yet
+- Humanbear (final stretch, deep checks failed) – not checked yet
+- homo (migrated, deep checks failed) – not checked yet
+- SOL (final stretch, deep checks failed) – not checked yet
+- Dige (final stretch, deep checks failed) – not checked yet
+- HamX (final stretch, deep checks failed) – not checked yet
+- HamX (final stretch, deep checks failed) – not checked yet
+- SilkRoad (final stretch, deep checks ok) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
