@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-14 10:00 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-14 10:29 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -9,12 +9,12 @@ Updated 2026-12-14 10:00 UTC · from 30 coins running at $30k+ in the last 2 hou
 | **states** | USOV, USPR |
 | **digital** | DOF |
 | **power** | USPR |
-| **uspr** | USPR |
 | **reserve** | USPR |
+| **uspr** | USPR |
 | **ventures** | USOV |
 | **usov** | USOV |
-| **punch** | Punch |
 | **brok** | BROK |
+| **punch** | Punch |
 | **agenc** | AgenC |
 | **penguin** | PENGUIN |
 | **mihao** | mihao |
@@ -23,18 +23,18 @@ Updated 2026-12-14 10:00 UTC · from 30 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| UOX | UOX | $3.76M |
+| NBR | NBR | $8.90M |
+| UOX | UOX | $3.77M |
 | USOV | United States Oil Ventures | $3.75M |
 | DOF | Digital Oil Fund | $3.71M |
 | UOF | United Oil Fund | $3.08M |
-| mihao | mihao | $2.81M |
-| AgenC | AgenC | $2.64M |
-| Punch | Punch | $1.82M |
-| TWO | TWO | $1.81M |
+| mihao | mihao | $2.80M |
+| AgenC | AgenC | $2.58M |
+| TWO | TWO | $1.82M |
+| Punch | Punch | $1.65M |
 | JOB | JOB | $1.59M |
-| PENGUIN | PENGUIN | $1.46M |
+| PENGUIN | PENGUIN | $1.38M |
 | BROK | BROK | $1.27M |
+| IOF | IOF | $1.13M |
 | USPR | United States Power Reserve | $1.11M |
-| SI-01 | SI-01 | $838.0k |
-| UOF | UOF | $810.9k |
-| GTFS | GTFS | $756.8k |
+| UOF | UOF | $821.3k |

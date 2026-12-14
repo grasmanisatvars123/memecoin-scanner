@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 10:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 10:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,18 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- DEARAI (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- QDOS (final stretch, deep checks failed) – not checked yet
-- TikTok US (migrated, deep checks failed) – not checked yet
-- UOF (migrated, deep checks failed) – not checked yet
-- MARO (final stretch, deep checks failed) – not checked yet
-- PEABRAIN (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- LUDO (final stretch, deep checks failed) – not checked yet
-- snowball (final stretch, deep checks failed) – not checked yet
-- JEPA (final stretch, deep checks failed) – not checked yet
-- Dax (final stretch, deep checks failed) – not checked yet
 - Dax (final stretch, deep checks failed) – not checked yet
 - Sato (final stretch, deep checks failed) – not checked yet
 - SANTA (migrated, deep checks failed) – not checked yet
@@ -349,3 +337,18 @@ Lessons: none yet
 - NBR (migrated, deep checks failed) – not checked yet
 - STUDSPAD (final stretch, deep checks failed) – not checked yet
 - BROK (migrated, deep checks failed) – not checked yet
+- BOWIE (final stretch, deep checks failed) – not checked yet
+- CHROME (migrated, deep checks failed) – not checked yet
+- TWENIGHT (migrated, deep checks failed) – not checked yet
+- TikTok US (final stretch, deep checks failed) – not checked yet
+- Neo (final stretch, deep checks failed) – not checked yet
+- DE (final stretch, deep checks failed) – not checked yet
+- Sophie (final stretch, deep checks failed) – not checked yet
+- GTA 6 (final stretch, deep checks failed) – not checked yet
+- OMNIQBIT (final stretch, deep checks failed) – not checked yet
+- cookalong (final stretch, deep checks failed) – not checked yet
+- Agency (final stretch, deep checks ok) – not checked yet
+- Human (final stretch, deep checks failed) – not checked yet
+- MERRYNITE (final stretch, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- HUMAN (final stretch, deep checks failed) – not checked yet
