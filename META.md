@@ -1,14 +1,12 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-14 04:47 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-14 05:17 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **penguin** | ADELIE, PENGUIN |
 | **weight** | WEIGHT, WEIGHTS |
-| **bitcoin** | BCAT, BOB |
-| **avengers** | DOOMSDAY |
-| **doomsday** | DOOMSDAY |
+| **quantum** | QOGE, QPANIC |
 | **punch** | Punch |
 | **agenc** | AgenC |
 | **brok** | BROK |
@@ -19,17 +17,17 @@ Updated 2026-12-14 04:47 UTC · from 29 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | UGR | UGR | $2048.55M |
-| DOOMSDAY | Avengers Doomsday | $15.00M |
-| mihao | mihao | $2.86M |
-| AgenC | AgenC | $2.79M |
-| Punch | Punch | $2.35M |
-| TWO | TWO | $1.92M |
-| JOB | JOB | $1.91M |
-| PENGUIN | PENGUIN | $1.50M |
-| BROK | BROK | $1.19M |
-| CALYPSO | CALYPSO | $595.9k |
-| snowball | snowball | $436.6k |
-| Punch | Punch | $407.3k |
-| BEAT | BEAT | $354.9k |
-| WEIGHTS | weights.sol | $131.7k |
-| BCAT | Bitcoin Cat | $117.9k |
+| mihao | mihao | $2.88M |
+| AgenC | AgenC | $2.75M |
+| Punch | Punch | $2.32M |
+| TWO | TWO | $1.87M |
+| JOB | JOB | $1.80M |
+| PENGUIN | PENGUIN | $1.53M |
+| BROK | BROK | $1.15M |
+| CALYPSO | CALYPSO | $706.9k |
+| Punch | Punch | $417.7k |
+| snowball | snowball | $403.7k |
+| BEAT | BEAT | $384.7k |
+| ORDILINK | ORDILINK | $240.6k |
+| GLOOSH | GLOOSH | $199.5k |
+| ADELIE | Adélie Penguin | $121.4k |
