@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 02:54 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 03:23 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,28 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FIW (final stretch, deep checks failed) – not checked yet
-- BADGER (final stretch, deep checks ok) – not checked yet
-- CHAN (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- SANTAHAT (final stretch, deep checks failed) – not checked yet
-- SANTA (final stretch, deep checks failed) – not checked yet
-- SUPPORT (final stretch, deep checks failed) – not checked yet
-- CHAN (final stretch, deep checks failed) – not checked yet
-- PBADGER (final stretch, deep checks failed) – not checked yet
-- PLUMBER (final stretch, deep checks failed) – not checked yet
-- DOF (migrated, deep checks failed) – not checked yet
-- DOF (migrated, deep checks failed) – not checked yet
-- Calypshit (migrated, deep checks failed) – not checked yet
-- KINGLON (final stretch, deep checks failed) – not checked yet
-- VYN (migrated, deep checks failed) – not checked yet
-- Dogeball (migrated, deep checks failed) – not checked yet
-- BDOG (final stretch, deep checks failed) – not checked yet
-- SPECTR (final stretch, deep checks failed) – not checked yet
-- BTCCHAN (final stretch, deep checks failed) – not checked yet
-- CONCENTRIC (migrated, deep checks failed) – not checked yet
-- Quantpunch (final stretch, deep checks failed) – not checked yet
-- vVAULT (migrated, deep checks failed) – not checked yet
 - Anthropic (migrated, deep checks failed) – not checked yet
 - USAR (migrated, deep checks failed) – not checked yet
 - BANANA (final stretch, deep checks failed) – not checked yet
@@ -364,3 +342,22 @@ Lessons: none yet
 - Win (final stretch, deep checks failed) – not checked yet
 - SHARD (final stretch, deep checks failed) – not checked yet
 - DUG (final stretch, deep checks failed) – not checked yet
+- GARLIC (migrated, deep checks failed) – not checked yet
+- CHICKKY (migrated, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- BEENZ (final stretch, deep checks failed) – not checked yet
+- OUTREACHR (final stretch, deep checks ok) – not checked yet
+- WEIGHTS (migrated, deep checks failed) – not checked yet
+- QRL (final stretch, deep checks failed) – not checked yet
+- RAYLIUM (migrated, deep checks failed) – not checked yet
+- WEIGHTS (migrated, deep checks failed) – not checked yet
+- Win (migrated, deep checks failed) – not checked yet
+- WEIGHTS (final stretch, deep checks failed) – not checked yet
+- WEIGHTS (migrated, deep checks failed) – not checked yet
+- WEIGHTS (final stretch, deep checks failed) – not checked yet
+- Loopchy (final stretch, deep checks ok) – not checked yet
+- Samsung (final stretch, deep checks failed) – not checked yet
+- WEIGHTS (final stretch, deep checks failed) – not checked yet
+- SECRETWARS (final stretch, deep checks failed) – not checked yet
+- WEIGHTS (final stretch, deep checks failed) – not checked yet
+- MAGNET (final stretch, deep checks failed) – not checked yet
