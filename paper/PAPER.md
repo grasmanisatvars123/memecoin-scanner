@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 17:37 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 18:05 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,26 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Golditree (final stretch, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- TREZUR (final stretch, deep checks failed) – not checked yet
-- STEVE (final stretch, deep checks failed) – not checked yet
-- TREZUR (final stretch, deep checks failed) – not checked yet
-- PICO (final stretch, deep checks failed) – not checked yet
-- course (migrated, deep checks failed) – not checked yet
-- SPORE (final stretch, deep checks failed) – not checked yet
-- BRIT (final stretch, deep checks failed) – not checked yet
-- ORDILINK (migrated, deep checks failed) – not checked yet
-- GOLDITREE (final stretch, deep checks failed) – not checked yet
-- RUNEXP (final stretch, deep checks failed) – not checked yet
-- BRITCOIN (migrated, deep checks failed) – not checked yet
-- Bobcoin (final stretch, deep checks failed) – not checked yet
-- 2FRENS (migrated, deep checks failed) – not checked yet
-- Paningning (final stretch, deep checks failed) – not checked yet
-- BC (final stretch, deep checks failed) – not checked yet
-- GOLDITREE (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- GOLDITREE (final stretch, deep checks failed) – not checked yet
 - AlphaLab (final stretch, deep checks failed) – not checked yet
 - Rockstar (final stretch, deep checks failed) – not checked yet
 - FRT (final stretch, deep checks ok) – not checked yet
@@ -388,3 +368,29 @@ Lessons: none yet
 - IQE (final stretch, deep checks ok) – not checked yet
 - WEIGHTS (migrated, deep checks failed) – not checked yet
 - MONKE (final stretch, deep checks failed) – not checked yet
+- CHIP (migrated, deep checks failed) – not checked yet
+- MONKE (final stretch, deep checks failed) – not checked yet
+- BitBalls (migrated, deep checks failed) – not checked yet
+- qSOL (final stretch, deep checks ok) – not checked yet
+- FOBO (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- Orechy (final stretch, deep checks failed) – not checked yet
+- mog (final stretch, deep checks failed) – not checked yet
+- CALL (final stretch, deep checks failed) – not checked yet
+- PROPER (final stretch, deep checks failed) – not checked yet
+- ADDICTOOOR (final stretch, deep checks ok) – not checked yet
+- chat (final stretch, deep checks failed) – not checked yet
+- POE2 (migrated, deep checks failed) – not checked yet
+- yuBot (migrated, deep checks failed) – not checked yet
+- ADDICTOOOR (final stretch, deep checks failed) – not checked yet
+- もへうさ (migrated, deep checks failed) – not checked yet
+- LANE (migrated, deep checks failed) – not checked yet
+- ALIVE (final stretch, deep checks failed) – not checked yet
+- ABTC (final stretch, deep checks failed) – not checked yet
+- Peek (final stretch, deep checks failed) – not checked yet
+- calling (final stretch, deep checks failed) – not checked yet
+- CROWLEY (final stretch, deep checks failed) – not checked yet
+- FLIPR (final stretch, deep checks failed) – not checked yet
+- inu (migrated, deep checks failed) – not checked yet
+- WEIGHTS (migrated, deep checks failed) – not checked yet
+- yuBot (final stretch, deep checks failed) – not checked yet
