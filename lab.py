@@ -40,15 +40,15 @@ FILTERS = {
     # real paper fills (+6% / +4% / +10%), but picked after seeing all three. Forward from here only.
     "m2": ("M2: 15+ buyers, net SOL in, price not down 10%+", lambda f: f["buyers"] >= 15 and f["net"] >= 0
            and f["trend"] >= 0.9),
-    # added 2026-12-14 17:30 UTC (Orangie's course: memecoins = attention). The coin's name matches a term trending
+    # added 2026-12-14 16:40 UTC (Orangie's course: memecoins = attention). The coin's name matches a term trending
     # OUTSIDE crypto (Google Trends daily RSS US/GB/CA/AU, Wikipedia most-read, last 48 h; trends.py), recorded by
     # the scanner at the check. attn1 = and no other checked coin used that word in the last 48 h. Same as paper T.
     "attn": ("name matches an outside trend (Google Trends / Wikipedia)", lambda f: f.get("attn", 0) >= 1),
     "attn1": ("first checked coin named after an outside trend", lambda f: f.get("attn", 0) >= 1
               and f.get("attn_first")),
 }
-FILTER_ADDED = {"smart": "2026-12-02T22:30:00Z", "m2": "2026-12-03T20:15:00Z", "attn": "2026-12-14T17:30:00Z",
-                "attn1": "2026-12-14T17:30:00Z"}
+FILTER_ADDED = {"smart": "2026-12-02T22:30:00Z", "m2": "2026-12-03T20:15:00Z", "attn": "2026-12-14T16:40:00Z",
+                "attn1": "2026-12-14T16:40:00Z"}
 SMART_MIN, SMART_RATE = 2, 0.66
 EXITS = {
     "hold": ("hold 55 min", {"kind": "hold"}),
