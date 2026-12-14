@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-14 00:30 UTC · from 37 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-14 00:59 UTC · from 35 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -9,6 +9,7 @@ Updated 2026-12-14 00:30 UTC · from 37 coins running at $30k+ in the last 2 hou
 | **bitcoin** | ABR |
 | **uodf** | UODF |
 | **gtfs** | GTFS |
+| **rizzmas** | Rizzmas |
 | **punch** | Punch |
 | **penguin** | PENGUIN |
 | **agenc** | AgenC |
@@ -18,18 +19,18 @@ Updated 2026-12-14 00:30 UTC · from 37 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
+| UGR | UGR | $327.95M |
 | GTFS | GTFS | $326.58M |
+| Rizzmas | RIZZMAS | $13.50M |
 | ABR | American Bitcoin Reserve | $11.24M |
-| mihao | mihao | $2.80M |
-| Punch | Punch | $2.50M |
-| UODF | UODF | $2.02M |
-| TWO | TWO | $1.87M |
-| AgenC | AgenC | $1.83M |
-| JOB | JOB | $1.80M |
-| PENGUIN | PENGUIN | $1.55M |
-| CALYPSO | CALYPSO | $779.9k |
-| snowball | snowball | $615.2k |
-| BEAT | BEAT | $368.4k |
-| BitDog | BitDog | $325.2k |
-| Punch | Punch | $296.7k |
-| ORDILINK | ORDILINK | $288.6k |
+| mihao | mihao | $2.82M |
+| Punch | Punch | $2.35M |
+| TWO | TWO | $2.07M |
+| UODF | UODF | $1.99M |
+| AgenC | AgenC | $1.78M |
+| JOB | JOB | $1.74M |
+| PENGUIN | PENGUIN | $1.44M |
+| CALYPSO | CALYPSO | $838.0k |
+| snowball | snowball | $539.7k |
+| Punch | Punch | $367.3k |
+| BEAT | BEAT | $351.0k |
