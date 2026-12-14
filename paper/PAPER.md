@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 19:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 20:00 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,31 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CROWLEY (final stretch, deep checks failed) – not checked yet
-- FLIPR (final stretch, deep checks failed) – not checked yet
-- inu (migrated, deep checks failed) – not checked yet
-- WEIGHTS (migrated, deep checks failed) – not checked yet
-- yuBot (final stretch, deep checks failed) – not checked yet
-- Rolls³ (final stretch, deep checks failed) – not checked yet
-- GEM (final stretch, deep checks ok) – not checked yet
-- UPDUCK (migrated, deep checks failed) – not checked yet
-- clawtun (final stretch, deep checks failed) – not checked yet
-- Waah (final stretch, deep checks failed) – not checked yet
-- BITPACK (final stretch, deep checks failed) – not checked yet
-- Skydive (final stretch, deep checks failed) – not checked yet
-- Hamunigiri (migrated, deep checks failed) – not checked yet
-- cock (final stretch, deep checks failed) – not checked yet
-- DORAL G20 (final stretch, deep checks failed) – not checked yet
-- catastrophe (final stretch, deep checks failed) – not checked yet
-- DISNEY DREAM (migrated, deep checks failed) – not checked yet
-- cock (migrated, deep checks failed) – not checked yet
-- PUNCH (migrated, deep checks failed) – not checked yet
-- HODL (final stretch, deep checks failed) – not checked yet
-- Vault (final stretch, deep checks ok) – not checked yet
-- ZZZZ (final stretch, deep checks ok) – not checked yet
-- ADA (final stretch, deep checks failed) – not checked yet
-- PUNCH (migrated, deep checks failed) – not checked yet
-- Shitcoiners (migrated, deep checks failed) – not checked yet
 - BROK (final stretch, deep checks failed) – not checked yet
 - MR (final stretch, deep checks ok) – not checked yet
 - HELPADAM (final stretch, deep checks failed) – not checked yet
@@ -381,3 +356,22 @@ Lessons: none yet
 - SI (migrated, deep checks failed) – not checked yet
 - PROP (final stretch, deep checks failed) – not checked yet
 - ALGA (final stretch, deep checks failed) – not checked yet
+- ERUC (final stretch, deep checks failed) – not checked yet
+- crack (migrated, deep checks failed) – not checked yet
+- JBILLY (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- Elves (migrated, deep checks failed) – not checked yet
+- PQC (final stretch, deep checks failed) – not checked yet
+- Jackson (migrated, deep checks failed) – not checked yet
+- DNA (final stretch, deep checks failed) – not checked yet
+- LAST (final stretch, deep checks failed) – not checked yet
+- Ripoozi (final stretch, deep checks failed) – not checked yet
+- PQC (final stretch, deep checks failed) – not checked yet
+- Fly (final stretch, deep checks failed) – not checked yet
+- max (migrated, deep checks failed) – not checked yet
+- Cooperinu (migrated, deep checks failed) – not checked yet
+- PILLMAS (final stretch, deep checks failed) – not checked yet
+- LIGHT (migrated, deep checks failed) – not checked yet
+- callslop (final stretch, deep checks failed) – not checked yet
+- offline (final stretch, deep checks failed) – not checked yet
+- Huochai (final stretch, deep checks failed) – not checked yet
