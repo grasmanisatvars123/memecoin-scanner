@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 07:11 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 07:40 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,37 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Pench (migrated, deep checks failed) – not checked yet
-- ADA (final stretch, deep checks failed) – not checked yet
-- HASH (final stretch, deep checks failed) – not checked yet
-- Meta (final stretch, deep checks failed) – not checked yet
-- PERMABULL (final stretch, deep checks ok) – not checked yet
-- LOOK (migrated, deep checks failed) – not checked yet
-- FERSPE (migrated, deep checks failed) – not checked yet
-- TikTok US (final stretch, deep checks failed) – not checked yet
-- HORSEDAY (migrated, deep checks failed) – not checked yet
-- PERMABULL (final stretch, deep checks failed) – not checked yet
-- Qtree (final stretch, deep checks failed) – not checked yet
-- Ondo (final stretch, deep checks failed) – not checked yet
-- TEW (final stretch, deep checks failed) – not checked yet
-- Bitlana (final stretch, deep checks failed) – not checked yet
-- ELON (final stretch, deep checks failed) – not checked yet
-- wind (migrated, deep checks failed) – not checked yet
-- CREW13 (final stretch, deep checks failed) – not checked yet
-- Ondo (migrated, deep checks failed) – not checked yet
-- TRUTHCOIN (final stretch, deep checks ok) – not checked yet
-- Qtree (final stretch, deep checks failed) – not checked yet
-- zazu (final stretch, deep checks failed) – not checked yet
-- RUNE (final stretch, deep checks failed) – not checked yet
-- ◎ (final stretch, deep checks failed) – not checked yet
-- AERACSA (final stretch, deep checks failed) – not checked yet
-- PANIC (migrated, deep checks failed) – not checked yet
-- BROKCAT (migrated, deep checks failed) – not checked yet
-- EI (final stretch, deep checks failed) – not checked yet
-- WAVE (final stretch, deep checks failed) – not checked yet
-- WAVE (final stretch, deep checks failed) – not checked yet
-- INSCRIBE (migrated, deep checks failed) – not checked yet
-- UGR (migrated, deep checks failed) – not checked yet
 - TENEO (migrated, deep checks failed) – not checked yet
 - Bobcoin (final stretch, deep checks failed) – not checked yet
 - INSCRIBE (migrated, deep checks failed) – not checked yet
@@ -367,3 +336,13 @@ Lessons: none yet
 - Anthropic (migrated, deep checks failed) – not checked yet
 - PEABRAIN (final stretch, deep checks failed) – not checked yet
 - testicle (migrated, deep checks failed) – not checked yet
+- Rex (final stretch, deep checks failed) – not checked yet
+- BROK (migrated, deep checks failed) – not checked yet
+- ADAM (final stretch, deep checks failed) – not checked yet
+- HORSEDAY (migrated, deep checks failed) – not checked yet
+- WEIGHTS (migrated (trending), deep checks failed) – not checked yet
+- iLLM (final stretch, deep checks failed) – not checked yet
+- NostrFace (final stretch, deep checks failed) – not checked yet
+- NostrFace (migrated, deep checks failed) – not checked yet
+- PumpScribe (final stretch, deep checks failed) – not checked yet
+- CHIRIN (final stretch, deep checks failed) – not checked yet
