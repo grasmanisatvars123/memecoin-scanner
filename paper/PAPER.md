@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 22:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 23:19 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,21 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Fly (final stretch, deep checks failed) – not checked yet
-- Ali (final stretch, deep checks failed) – not checked yet
-- DREAM (final stretch, deep checks failed) – not checked yet
-- PQC (migrated, deep checks failed) – not checked yet
-- Po (final stretch, deep checks failed) – not checked yet
-- RLENS (final stretch, deep checks failed) – not checked yet
-- FOMO (final stretch, deep checks failed) – not checked yet
-- TRUMPG20 (final stretch, deep checks failed) – not checked yet
-- SF (migrated, deep checks failed) – not checked yet
-- ELLIE (final stretch, deep checks failed) – not checked yet
-- SANTASFACTORY (final stretch, deep checks ok) – not checked yet
-- Rise (final stretch, deep checks failed) – not checked yet
-- SILEX (final stretch, deep checks failed) – not checked yet
-- ETGE (final stretch, deep checks failed) – not checked yet
-- ket (final stretch, deep checks failed) – not checked yet
 - TARDIGRADE (final stretch, deep checks failed) – not checked yet
 - MOTUS (migrated, deep checks failed) – not checked yet
 - CLAVICULAR (migrated, deep checks failed) – not checked yet
@@ -368,3 +353,21 @@ Lessons: none yet
 - SPONGEBOB (final stretch, deep checks ok) – not checked yet
 - TWO (migrated, deep checks failed) – not checked yet
 - Prop (final stretch, deep checks failed) – not checked yet
+- HOMC (final stretch, deep checks failed) – not checked yet
+- AA (migrated, deep checks failed) – not checked yet
+- SILKROAD (final stretch, deep checks failed) – not checked yet
+- Hamsey (migrated, deep checks failed) – not checked yet
+- CLAV (final stretch, deep checks failed) – not checked yet
+- Anthrobot (final stretch, deep checks failed) – not checked yet
+- RING (migrated, deep checks failed) – not checked yet
+- Dex (final stretch, deep checks ok) – not checked yet
+- DOOROC (final stretch, deep checks failed) – not checked yet
+- Edward (final stretch, deep checks failed) – not checked yet
+- DUO (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- Anthrobot (final stretch, deep checks failed) – not checked yet
+- ENERGY (final stretch, deep checks failed) – not checked yet
+- VOICES (final stretch, deep checks failed) – not checked yet
+- MAMA (final stretch, deep checks failed) – not checked yet
+- RSI (migrated, deep checks failed) – not checked yet
+- SILKROAD (final stretch, deep checks ok) – not checked yet
