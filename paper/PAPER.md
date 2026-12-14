@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 07:40 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 08:08 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TENEO (migrated, deep checks failed) – not checked yet
-- Bobcoin (final stretch, deep checks failed) – not checked yet
-- INSCRIBE (migrated, deep checks failed) – not checked yet
-- WAVE (final stretch, deep checks ok) – not checked yet
-- INSCRIBE (final stretch, deep checks failed) – not checked yet
-- BCATWALK (migrated, deep checks failed) – not checked yet
-- GANGWARS (final stretch, deep checks failed) – not checked yet
-- CINU (final stretch, deep checks failed) – not checked yet
-- LOCKINU (final stretch, deep checks failed) – not checked yet
-- Jimmy (final stretch, deep checks failed) – not checked yet
-- ELON (migrated, deep checks failed) – not checked yet
-- METARUG (final stretch, deep checks failed) – not checked yet
-- 67COON (final stretch, deep checks failed) – not checked yet
-- SOLCAT (final stretch, deep checks failed) – not checked yet
-- WAVE (final stretch, deep checks failed) – not checked yet
-- ADHD (final stretch, deep checks failed) – not checked yet
 - AGENT (final stretch, deep checks failed) – not checked yet
 - titcoin (final stretch, deep checks failed) – not checked yet
 - TWENIGHT (final stretch, deep checks failed) – not checked yet
@@ -346,3 +330,23 @@ Lessons: none yet
 - NostrFace (migrated, deep checks failed) – not checked yet
 - PumpScribe (final stretch, deep checks failed) – not checked yet
 - CHIRIN (final stretch, deep checks failed) – not checked yet
+- GTA6 Coin (final stretch, deep checks failed) – not checked yet
+- nullp0int (final stretch, deep checks failed) – not checked yet
+- BROKCAT (migrated, deep checks failed) – not checked yet
+- Etchy (migrated, deep checks failed) – not checked yet
+- h/Lodger (final stretch, deep checks failed) – not checked yet
+- SAT (final stretch, deep checks failed) – not checked yet
+- XPAY (migrated, deep checks failed) – not checked yet
+- AVA (final stretch, deep checks failed) – not checked yet
+- NORMALFIT (migrated, deep checks failed) – not checked yet
+- GTFS (migrated, deep checks failed) – not checked yet
+- PACTX (final stretch, deep checks failed) – not checked yet
+- ITO (final stretch, deep checks ok) – not checked yet
+- LAUNCHED (final stretch, deep checks failed) – not checked yet
+- 51 (final stretch, deep checks failed) – not checked yet
+- CHIRIN (migrated, deep checks ok) – not checked yet
+- Mochimaru (final stretch, deep checks failed) – not checked yet
+- HATE (migrated, deep checks failed) – not checked yet
+- GCAT (migrated, deep checks failed) – not checked yet
+- Mochimaru (final stretch, deep checks failed) – not checked yet
+- Bridge (final stretch, deep checks failed) – not checked yet
