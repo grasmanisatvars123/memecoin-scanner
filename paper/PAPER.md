@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 00:02 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 00:30 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FONE (migrated, deep checks failed) – not checked yet
-- IPPO (migrated, deep checks failed) – not checked yet
-- Luddites (final stretch, deep checks failed) – not checked yet
-- son (final stretch, deep checks failed) – not checked yet
-- NFL (migrated, deep checks failed) – not checked yet
-- hypha (final stretch, deep checks failed) – not checked yet
-- optimism (migrated, deep checks failed) – not checked yet
-- Bloxplace (final stretch, deep checks failed) – not checked yet
-- QSATOSHI (migrated, deep checks failed) – not checked yet
-- ハルト (migrated, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- MC (final stretch, deep checks failed) – not checked yet
-- QSATOSHI (migrated, deep checks failed) – not checked yet
-- Jiggle (final stretch, deep checks ok) – not checked yet
-- ハルト (migrated, deep checks failed) – not checked yet
-- WIBWOB (final stretch, deep checks failed) – not checked yet
-- PULSE (final stretch, deep checks failed) – not checked yet
-- SIRIUS (final stretch, deep checks failed) – not checked yet
 - PERPLAB (final stretch, deep checks failed) – not checked yet
 - BUDDY (final stretch, deep checks failed) – not checked yet
 - 1%coin (migrated, deep checks failed) – not checked yet
@@ -362,3 +344,25 @@ Lessons: none yet
 - CHILLMAS (final stretch, deep checks failed) – not checked yet
 - softbank (final stretch, deep checks failed) – not checked yet
 - BitDog (migrated, deep checks failed) – not checked yet
+- Higher (final stretch, deep checks failed) – not checked yet
+- tap (final stretch, deep checks failed) – not checked yet
+- SHITCOINERS (migrated, deep checks failed) – not checked yet
+- Ballast (final stretch, deep checks failed) – not checked yet
+- SHITCOINERS (final stretch, deep checks failed) – not checked yet
+- DTC (final stretch, deep checks failed) – not checked yet
+- ELON (final stretch, deep checks failed) – not checked yet
+- SHITCOINERS (final stretch, deep checks failed) – not checked yet
+- RUNEX (final stretch, deep checks failed) – not checked yet
+- TWITCH (final stretch, deep checks failed) – not checked yet
+- CHILLMAS (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- BLACKBOX (final stretch, deep checks failed) – not checked yet
+- wifmas (final stretch, deep checks failed) – not checked yet
+- pumpball (final stretch, deep checks failed) – not checked yet
+- Rizzmas (migrated, deep checks failed) – not checked yet
+- ATHENA (final stretch, deep checks failed) – not checked yet
+- LOLCOIN (final stretch, deep checks failed) – not checked yet
+- HORSEPAY (final stretch, deep checks ok) – not checked yet
+- LOLCOIN (final stretch, deep checks failed) – not checked yet
+- HODL (final stretch, deep checks failed) – not checked yet
+- CLICK (final stretch, deep checks failed) – not checked yet
