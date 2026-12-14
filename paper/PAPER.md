@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 13:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 14:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,19 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FOLIO (migrated, deep checks failed) – not checked yet
-- ZERGING (migrated, deep checks failed) – not checked yet
-- INU (final stretch, deep checks failed) – not checked yet
-- shrexmas (final stretch, deep checks failed) – not checked yet
-- ICAT (final stretch, deep checks failed) – not checked yet
-- SOLCAT (migrated, deep checks ok) – not checked yet
-- MOGDEV (final stretch, deep checks failed) – not checked yet
-- Inscribe (final stretch, deep checks failed) – not checked yet
-- Zoelana (final stretch, deep checks failed) – not checked yet
-- TRIM (final stretch, deep checks failed) – not checked yet
-- RUNNER (final stretch, deep checks failed) – not checked yet
-- Rex (final stretch, deep checks failed) – not checked yet
-- FOLIO (final stretch, deep checks failed) – not checked yet
 - MONO (final stretch, deep checks ok) – not checked yet
 - Ada (final stretch, deep checks failed) – not checked yet
 - FOLIO (migrated, deep checks failed) – not checked yet
@@ -349,3 +336,19 @@ Lessons: none yet
 - q-proof (final stretch, deep checks failed) – not checked yet
 - BCAT (migrated, deep checks failed) – not checked yet
 - GBOX (final stretch, deep checks failed) – not checked yet
+- MetaMask (final stretch, deep checks failed) – not checked yet
+- Inscribe (migrated, deep checks failed) – not checked yet
+- Blackball (final stretch, deep checks failed) – not checked yet
+- BABYPIXIE (final stretch, deep checks failed) – not checked yet
+- penis (migrated, deep checks failed) – not checked yet
+- BDOG (final stretch, deep checks ok) – not checked yet
+- MAXI (final stretch, deep checks failed) – not checked yet
+- COLANA (migrated, deep checks failed) – not checked yet
+- MRSCLAUDE (final stretch, deep checks failed) – not checked yet
+- Nyunyut (final stretch, deep checks failed) – not checked yet
+- HUMANS (migrated, deep checks failed) – not checked yet
+- TWO (final stretch, deep checks failed) – not checked yet
+- BATCAT (final stretch, deep checks failed) – not checked yet
+- HUMANS (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- BIZARD (final stretch, deep checks failed) – not checked yet
