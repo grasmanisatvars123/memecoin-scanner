@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 08:08 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 08:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,20 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- AGENT (final stretch, deep checks failed) – not checked yet
-- titcoin (final stretch, deep checks failed) – not checked yet
-- TWENIGHT (final stretch, deep checks failed) – not checked yet
-- Callout (final stretch, deep checks ok) – not checked yet
-- GTA6 Coin (final stretch, deep checks failed) – not checked yet
-- SPCX6900 (final stretch, deep checks failed) – not checked yet
-- Punch (migrated, deep checks failed) – not checked yet
-- TikTok US (final stretch, deep checks failed) – not checked yet
-- Monggeuli (final stretch, deep checks failed) – not checked yet
-- himster (final stretch, deep checks failed) – not checked yet
-- BITPE (migrated, deep checks failed) – not checked yet
-- 0xTraction (final stretch, deep checks failed) – not checked yet
-- ATH (final stretch, deep checks failed) – not checked yet
-- METADEAD (final stretch, deep checks failed) – not checked yet
 - Anthropic (migrated, deep checks failed) – not checked yet
 - PEABRAIN (final stretch, deep checks failed) – not checked yet
 - testicle (migrated, deep checks failed) – not checked yet
@@ -350,3 +336,14 @@ Lessons: none yet
 - GCAT (migrated, deep checks failed) – not checked yet
 - Mochimaru (final stretch, deep checks failed) – not checked yet
 - Bridge (final stretch, deep checks failed) – not checked yet
+- BLOCKADE (migrated, deep checks failed) – not checked yet
+- BCATWALK (migrated, deep checks failed) – not checked yet
+- DE (final stretch, deep checks failed) – not checked yet
+- ORDILINK (final stretch, deep checks failed) – not checked yet
+- DEARAI (final stretch, deep checks failed) – not checked yet
+- ape (final stretch, deep checks failed) – not checked yet
+- ORDINANCE (final stretch, deep checks failed) – not checked yet
+- DEARAI (final stretch, deep checks failed) – not checked yet
+- MONKEY (final stretch, deep checks failed) – not checked yet
+- ORDILINK (migrated, deep checks failed) – not checked yet
+- DEARAI (final stretch, deep checks failed) – not checked yet
