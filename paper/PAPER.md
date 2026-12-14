@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 03:51 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 04:20 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- UOF (migrated, deep checks failed) – not checked yet
-- MCS (final stretch, deep checks failed) – not checked yet
-- DOOMSDAY (migrated, deep checks failed) – not checked yet
-- LILY (final stretch, deep checks failed) – not checked yet
-- HELPADAM (final stretch, deep checks failed) – not checked yet
-- tiresome (final stretch, deep checks failed) – not checked yet
-- p/runes (final stretch, deep checks failed) – not checked yet
-- BUDDY (final stretch, deep checks failed) – not checked yet
-- Samsung (final stretch, deep checks failed) – not checked yet
-- MOO (final stretch, deep checks ok) – not checked yet
-- btcvirus (final stretch, deep checks failed) – not checked yet
-- FLOAT (migrated, deep checks failed) – not checked yet
-- BCHAN (final stretch, deep checks failed) – not checked yet
-- M.M.P (final stretch, deep checks failed) – not checked yet
-- JAM  (final stretch, deep checks failed) – not checked yet
-- SEAL (final stretch, deep checks failed) – not checked yet
-- Win (migrated, deep checks failed) – not checked yet
-- Win (final stretch, deep checks failed) – not checked yet
-- SHARD (final stretch, deep checks failed) – not checked yet
 - DUG (final stretch, deep checks failed) – not checked yet
 - GARLIC (migrated, deep checks failed) – not checked yet
 - CHICKKY (migrated, deep checks failed) – not checked yet
@@ -366,3 +347,20 @@ Lessons: none yet
 - WEIGHTS (migrated, deep checks failed) – not checked yet
 - CODED (final stretch, deep checks failed) – not checked yet
 - Thingy-Bob (final stretch, deep checks failed) – not checked yet
+- win (final stretch, deep checks failed) – not checked yet
+- DEBT (final stretch, deep checks failed) – not checked yet
+- frog (final stretch, deep checks failed) – not checked yet
+- GOLD (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- OCTANE (final stretch, deep checks failed) – not checked yet
+- CHESHIRE (final stretch, deep checks failed) – not checked yet
+- Puzzle (final stretch, deep checks failed) – not checked yet
+- STREAMED (final stretch, deep checks failed) – not checked yet
+- HODL (final stretch, deep checks failed) – not checked yet
+- ◎ (final stretch, deep checks failed) – not checked yet
+- USOV (migrated, deep checks failed) – not checked yet
+- F7931A (final stretch, deep checks failed) – not checked yet
+- Coca-Cola (migrated, deep checks failed) – not checked yet
+- BOB (final stretch, deep checks failed) – not checked yet
+- RUNE (final stretch, deep checks failed) – not checked yet
+- Ondo (migrated, deep checks failed) – not checked yet
