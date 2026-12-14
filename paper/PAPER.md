@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 15:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 16:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,29 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BATCAT (final stretch, deep checks failed) – not checked yet
-- HUMANS (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- BIZARD (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- Tesla Vision (final stretch, deep checks failed) – not checked yet
-- PEAK (final stretch, deep checks failed) – not checked yet
-- DCC (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- SANTA MODE (migrated, deep checks failed) – not checked yet
-- SOLANA (final stretch, deep checks failed) – not checked yet
-- OCAT (final stretch, deep checks failed) – not checked yet
-- Open AI (final stretch, deep checks failed) – not checked yet
-- BDOG (final stretch, deep checks failed) – not checked yet
-- NIXY (final stretch, deep checks failed) – not checked yet
-- PUG (final stretch, deep checks failed) – not checked yet
-- Arashi (final stretch, deep checks failed) – not checked yet
-- NIXY (final stretch, deep checks failed) – not checked yet
-- Pulse (final stretch, deep checks failed) – not checked yet
-- ORDILINK (migrated, deep checks failed) – not checked yet
-- CARD (migrated, deep checks failed) – not checked yet
-- GOHAN (final stretch, deep checks failed) – not checked yet
-- PUG (migrated, deep checks failed) – not checked yet
 - Chiikawa (migrated, deep checks failed) – not checked yet
 - PUGMAS (final stretch, deep checks failed) – not checked yet
 - WAGMI (final stretch, deep checks failed) – not checked yet
@@ -353,3 +330,20 @@ Lessons: none yet
 - Steve (migrated, deep checks failed) – not checked yet
 - Anthropic (migrated, deep checks failed) – not checked yet
 - QUALITY (migrated, deep checks failed) – not checked yet
+- CALYPSO (final stretch, deep checks failed) – not checked yet
+- STEAMPAD (final stretch, deep checks failed) – not checked yet
+- SHARE (final stretch, deep checks failed) – not checked yet
+- Duck (final stretch, deep checks failed) – not checked yet
+- TikTok US (final stretch, deep checks failed) – not checked yet
+- BUNKER (final stretch, deep checks failed) – not checked yet
+- HUH (final stretch, deep checks ok) – not checked yet
+- 모두의 AI (final stretch, deep checks ok) – not checked yet
+- Oracle (final stretch, deep checks failed) – not checked yet
+- Skrunk (migrated, deep checks failed) – not checked yet
+- F5 (final stretch, deep checks failed) – not checked yet
+- HUE (final stretch, deep checks failed) – not checked yet
+- Rosa (migrated, deep checks failed) – not checked yet
+- DUCKLING (migrated, deep checks failed) – not checked yet
+- GTA6 Coin (final stretch, deep checks failed) – not checked yet
+- Golditree (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
