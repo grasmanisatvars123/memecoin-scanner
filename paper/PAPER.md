@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 08:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 09:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,17 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Anthropic (migrated, deep checks failed) – not checked yet
-- PEABRAIN (final stretch, deep checks failed) – not checked yet
-- testicle (migrated, deep checks failed) – not checked yet
-- Rex (final stretch, deep checks failed) – not checked yet
-- BROK (migrated, deep checks failed) – not checked yet
-- ADAM (final stretch, deep checks failed) – not checked yet
-- HORSEDAY (migrated, deep checks failed) – not checked yet
-- WEIGHTS (migrated (trending), deep checks failed) – not checked yet
-- iLLM (final stretch, deep checks failed) – not checked yet
-- NostrFace (final stretch, deep checks failed) – not checked yet
-- NostrFace (migrated, deep checks failed) – not checked yet
 - PumpScribe (final stretch, deep checks failed) – not checked yet
 - CHIRIN (final stretch, deep checks failed) – not checked yet
 - GTA6 Coin (final stretch, deep checks failed) – not checked yet
@@ -347,3 +336,18 @@ Lessons: none yet
 - MONKEY (final stretch, deep checks failed) – not checked yet
 - ORDILINK (migrated, deep checks failed) – not checked yet
 - DEARAI (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- QDOS (final stretch, deep checks failed) – not checked yet
+- TikTok US (migrated, deep checks failed) – not checked yet
+- UOF (migrated, deep checks failed) – not checked yet
+- MARO (final stretch, deep checks failed) – not checked yet
+- PEABRAIN (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- LUDO (final stretch, deep checks failed) – not checked yet
+- snowball (final stretch, deep checks failed) – not checked yet
+- JEPA (final stretch, deep checks failed) – not checked yet
+- Dax (final stretch, deep checks failed) – not checked yet
+- Dax (final stretch, deep checks failed) – not checked yet
+- Sato (final stretch, deep checks failed) – not checked yet
+- SANTA (migrated, deep checks failed) – not checked yet
+- HEARTWOOF (final stretch, deep checks failed) – not checked yet
