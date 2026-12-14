@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 00:59 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 01:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BTD (final stretch, deep checks failed) – not checked yet
-- R.I.P LEE (migrated, deep checks failed) – not checked yet
-- CURIOSITY (final stretch, deep checks failed) – not checked yet
-- Beans (final stretch, deep checks failed) – not checked yet
-- WOT (migrated, deep checks failed) – not checked yet
-- UODF (migrated, deep checks failed) – not checked yet
-- RUNEX (final stretch, deep checks failed) – not checked yet
-- BTC (final stretch, deep checks failed) – not checked yet
-- PJN (final stretch, deep checks failed) – not checked yet
-- XMAS (migrated, deep checks failed) – not checked yet
-- cat (final stretch, deep checks failed) – not checked yet
-- DOGEMAS (migrated, deep checks failed) – not checked yet
-- Zetch (final stretch, deep checks failed) – not checked yet
-- topsekrit (final stretch, deep checks failed) – not checked yet
-- DEPLORABLE (final stretch, deep checks failed) – not checked yet
-- ZERGING (migrated, deep checks failed) – not checked yet
-- ai/acc (final stretch, deep checks failed) – not checked yet
-- CHILLMAS (final stretch, deep checks failed) – not checked yet
-- softbank (final stretch, deep checks failed) – not checked yet
 - BitDog (migrated, deep checks failed) – not checked yet
 - Higher (final stretch, deep checks failed) – not checked yet
 - tap (final stretch, deep checks failed) – not checked yet
@@ -370,3 +351,24 @@ Lessons: none yet
 - PSI (final stretch, deep checks failed) – not checked yet
 - BEL (final stretch, deep checks failed) – not checked yet
 - Snowloop (migrated, deep checks failed) – not checked yet
+- ASTRA (final stretch, deep checks failed) – not checked yet
+- GENESIS (final stretch, deep checks failed) – not checked yet
+- MI (final stretch, deep checks failed) – not checked yet
+- MILK (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- STELE (final stretch, deep checks failed) – not checked yet
+- LOOTCHY (final stretch, deep checks failed) – not checked yet
+- Q-Proof (final stretch, deep checks failed) – not checked yet
+- ASTRA (final stretch, deep checks failed) – not checked yet
+- ASTRA (final stretch, deep checks failed) – not checked yet
+- ocalebsolo (migrated, deep checks failed) – not checked yet
+- SHIP (final stretch, deep checks failed) – not checked yet
+- BCAT (final stretch, deep checks ok) – not checked yet
+- STEALTH (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- SOLAMAI (migrated, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- ALBINOMAS (final stretch, deep checks failed) – not checked yet
+- FIW (final stretch, deep checks failed) – not checked yet
+- BADGER (final stretch, deep checks ok) – not checked yet
+- CHAN (final stretch, deep checks failed) – not checked yet
