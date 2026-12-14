@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 06:14 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 06:43 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,24 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Todge (final stretch, deep checks failed) – not checked yet
-- GOOPER (migrated, deep checks failed) – not checked yet
-- SOLCAT (final stretch, deep checks failed) – not checked yet
-- PUNE (final stretch, deep checks failed) – not checked yet
-- RAUMVEX (final stretch, deep checks failed) – not checked yet
-- ELON (migrated, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- QPANIC (migrated, deep checks failed) – not checked yet
-- RIZZMAS (migrated, deep checks failed) – not checked yet
-- BTCSEAL (final stretch, deep checks ok) – not checked yet
-- Higher (final stretch, deep checks failed) – not checked yet
-- ECHO (final stretch, deep checks failed) – not checked yet
-- HANGCAT (migrated, deep checks failed) – not checked yet
-- Gemini (migrated, deep checks failed) – not checked yet
-- WICK (final stretch, deep checks failed) – not checked yet
-- kitchen (final stretch, deep checks failed) – not checked yet
-- PAUSEANIMALS (final stretch, deep checks failed) – not checked yet
-- iDroid (final stretch, deep checks failed) – not checked yet
 - openweights (final stretch, deep checks failed) – not checked yet
 - QRL (final stretch, deep checks failed) – not checked yet
 - Punch (migrated, deep checks failed) – not checked yet
@@ -376,3 +358,16 @@ Lessons: none yet
 - WAVE (final stretch, deep checks ok) – not checked yet
 - INSCRIBE (final stretch, deep checks failed) – not checked yet
 - BCATWALK (migrated, deep checks failed) – not checked yet
+- GANGWARS (final stretch, deep checks failed) – not checked yet
+- CINU (final stretch, deep checks failed) – not checked yet
+- LOCKINU (final stretch, deep checks failed) – not checked yet
+- Jimmy (final stretch, deep checks failed) – not checked yet
+- ELON (migrated, deep checks failed) – not checked yet
+- METARUG (final stretch, deep checks failed) – not checked yet
+- 67COON (final stretch, deep checks failed) – not checked yet
+- SOLCAT (final stretch, deep checks failed) – not checked yet
+- WAVE (final stretch, deep checks failed) – not checked yet
+- ADHD (final stretch, deep checks failed) – not checked yet
+- AGENT (final stretch, deep checks failed) – not checked yet
+- titcoin (final stretch, deep checks failed) – not checked yet
+- TWENIGHT (final stretch, deep checks failed) – not checked yet
