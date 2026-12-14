@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 12:23 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 12:51 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,20 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PIZZA (final stretch, deep checks failed) – not checked yet
-- PRIME (final stretch, deep checks failed) – not checked yet
-- Offlinu (final stretch, deep checks failed) – not checked yet
-- Skynet (final stretch, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- dimension9 (final stretch, deep checks failed) – not checked yet
-- RUNNER (final stretch, deep checks failed) – not checked yet
-- Hotd0g (final stretch, deep checks failed) – not checked yet
-- JENSEN (final stretch, deep checks failed) – not checked yet
-- Sealed (final stretch, deep checks failed) – not checked yet
-- Nova (final stretch, deep checks failed) – not checked yet
-- Daxter (final stretch, deep checks failed) – not checked yet
-- XPAY (migrated, deep checks failed) – not checked yet
-- Hotd0g (final stretch, deep checks failed) – not checked yet
 - TTA (final stretch, deep checks failed) – not checked yet
 - LIQBALL (final stretch, deep checks failed) – not checked yet
 - i will win (final stretch, deep checks failed) – not checked yet
@@ -353,3 +339,16 @@ Lessons: none yet
 - LAMPORT (final stretch, deep checks failed) – not checked yet
 - FOLIO (migrated, deep checks failed) – not checked yet
 - ZERGING (migrated, deep checks failed) – not checked yet
+- INU (final stretch, deep checks failed) – not checked yet
+- shrexmas (final stretch, deep checks failed) – not checked yet
+- ICAT (final stretch, deep checks failed) – not checked yet
+- SOLCAT (migrated, deep checks ok) – not checked yet
+- MOGDEV (final stretch, deep checks failed) – not checked yet
+- Inscribe (final stretch, deep checks failed) – not checked yet
+- Zoelana (final stretch, deep checks failed) – not checked yet
+- TRIM (final stretch, deep checks failed) – not checked yet
+- RUNNER (final stretch, deep checks failed) – not checked yet
+- Rex (final stretch, deep checks failed) – not checked yet
+- FOLIO (final stretch, deep checks failed) – not checked yet
+- MONO (final stretch, deep checks ok) – not checked yet
+- Ada (final stretch, deep checks failed) – not checked yet
