@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 04:20 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 04:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,23 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- DUG (final stretch, deep checks failed) – not checked yet
-- GARLIC (migrated, deep checks failed) – not checked yet
-- CHICKKY (migrated, deep checks failed) – not checked yet
-- QTC (final stretch, deep checks failed) – not checked yet
-- BEENZ (final stretch, deep checks failed) – not checked yet
-- OUTREACHR (final stretch, deep checks ok) – not checked yet
-- WEIGHTS (migrated, deep checks failed) – not checked yet
-- QRL (final stretch, deep checks failed) – not checked yet
-- RAYLIUM (migrated, deep checks failed) – not checked yet
-- WEIGHTS (migrated, deep checks failed) – not checked yet
-- Win (migrated, deep checks failed) – not checked yet
-- WEIGHTS (final stretch, deep checks failed) – not checked yet
-- WEIGHTS (migrated, deep checks failed) – not checked yet
-- WEIGHTS (final stretch, deep checks failed) – not checked yet
-- Loopchy (final stretch, deep checks ok) – not checked yet
-- Samsung (final stretch, deep checks failed) – not checked yet
-- WEIGHTS (final stretch, deep checks failed) – not checked yet
 - SECRETWARS (final stretch, deep checks failed) – not checked yet
 - WEIGHTS (final stretch, deep checks failed) – not checked yet
 - MAGNET (final stretch, deep checks failed) – not checked yet
@@ -364,3 +347,21 @@ Lessons: none yet
 - BOB (final stretch, deep checks failed) – not checked yet
 - RUNE (final stretch, deep checks failed) – not checked yet
 - Ondo (migrated, deep checks failed) – not checked yet
+- Punch (final stretch, deep checks failed) – not checked yet
+- margin (final stretch, deep checks failed) – not checked yet
+- INSCRIBE (final stretch, deep checks failed) – not checked yet
+- PATHS (final stretch, deep checks failed) – not checked yet
+- Claude AI (final stretch, deep checks failed) – not checked yet
+- GLOOSH (migrated, deep checks failed) – not checked yet
+- glacier (final stretch, deep checks failed) – not checked yet
+- Bobcoin (final stretch, deep checks failed) – not checked yet
+- TENEO (migrated, deep checks failed) – not checked yet
+- JELLYCAT (final stretch, deep checks failed) – not checked yet
+- RIZZMAS (final stretch, deep checks failed) – not checked yet
+- BirdBrain (final stretch, deep checks failed) – not checked yet
+- Todge (final stretch, deep checks failed) – not checked yet
+- GOOPER (migrated, deep checks failed) – not checked yet
+- SOLCAT (final stretch, deep checks failed) – not checked yet
+- PUNE (final stretch, deep checks failed) – not checked yet
+- RAUMVEX (final stretch, deep checks failed) – not checked yet
+- ELON (migrated, deep checks failed) – not checked yet
