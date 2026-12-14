@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 18:05 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 18:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,26 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- AlphaLab (final stretch, deep checks failed) – not checked yet
-- Rockstar (final stretch, deep checks failed) – not checked yet
-- FRT (final stretch, deep checks ok) – not checked yet
-- Hetchy (final stretch, deep checks failed) – not checked yet
-- Colossus (final stretch, deep checks failed) – not checked yet
-- INCOME (final stretch, deep checks ok) – not checked yet
-- weball (final stretch, deep checks failed) – not checked yet
-- ORDINAL (migrated, deep checks failed) – not checked yet
-- BLUEJAY (migrated, deep checks failed) – not checked yet
-- GREEN (final stretch, deep checks failed) – not checked yet
-- STEVE (final stretch, deep checks failed) – not checked yet
-- G20 (final stretch, deep checks failed) – not checked yet
-- FOLIO (migrated, deep checks failed) – not checked yet
-- CONDUIT (final stretch, deep checks failed) – not checked yet
-- BEIGHTS (migrated, deep checks failed) – not checked yet
-- MI (final stretch, deep checks failed) – not checked yet
-- Baim (final stretch, deep checks failed) – not checked yet
-- unmet (final stretch, deep checks failed) – not checked yet
-- Neko (migrated, deep checks failed) – not checked yet
-- Jesus (migrated, deep checks failed) – not checked yet
 - SINGULARITY (migrated, deep checks failed) – not checked yet
 - Solchy (migrated, deep checks failed) – not checked yet
 - SANTA (migrated, deep checks failed) – not checked yet
@@ -394,3 +374,25 @@ Lessons: none yet
 - inu (migrated, deep checks failed) – not checked yet
 - WEIGHTS (migrated, deep checks failed) – not checked yet
 - yuBot (final stretch, deep checks failed) – not checked yet
+- Rolls³ (final stretch, deep checks failed) – not checked yet
+- GEM (final stretch, deep checks ok) – not checked yet
+- UPDUCK (migrated, deep checks failed) – not checked yet
+- clawtun (final stretch, deep checks failed) – not checked yet
+- Waah (final stretch, deep checks failed) – not checked yet
+- BITPACK (final stretch, deep checks failed) – not checked yet
+- Skydive (final stretch, deep checks failed) – not checked yet
+- Hamunigiri (migrated, deep checks failed) – not checked yet
+- cock (final stretch, deep checks failed) – not checked yet
+- DORAL G20 (final stretch, deep checks failed) – not checked yet
+- catastrophe (final stretch, deep checks failed) – not checked yet
+- DISNEY DREAM (migrated, deep checks failed) – not checked yet
+- cock (migrated, deep checks failed) – not checked yet
+- PUNCH (migrated, deep checks failed) – not checked yet
+- HODL (final stretch, deep checks failed) – not checked yet
+- Vault (final stretch, deep checks ok) – not checked yet
+- ZZZZ (final stretch, deep checks ok) – not checked yet
+- ADA (final stretch, deep checks failed) – not checked yet
+- PUNCH (migrated, deep checks failed) – not checked yet
+- Shitcoiners (migrated, deep checks failed) – not checked yet
+- BROK (final stretch, deep checks failed) – not checked yet
+- MR (final stretch, deep checks ok) – not checked yet

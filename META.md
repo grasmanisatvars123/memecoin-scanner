@@ -1,12 +1,14 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-14 18:05 UTC · from 26 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-14 18:34 UTC · from 27 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **weights** | BEIGHTS, WEIGHTS |
+| **your** | LANE, YOUR |
+| **punch** | PUNCH, Punch |
+| **call** | CALL, CALLING |
 | **agenc** | AgenC |
-| **punch** | Punch |
 | **penguin** | PENGUIN |
 | **mihao** | mihao |
 
@@ -15,17 +17,17 @@ Updated 2026-12-14 18:05 UTC · from 26 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | mihao | mihao | $2.93M |
-| TWO | TWO | $2.46M |
-| AgenC | AgenC | $2.25M |
-| Punch | Punch | $1.78M |
-| PENGUIN | PENGUIN | $1.22M |
-| BROK | BROK | $834.9k |
-| CALYPSO | CALYPSO | $732.2k |
-| SI-01 | SI-01 | $671.1k |
-| snowball | snowball | $656.3k |
-| USOV | USOV | $419.3k |
-| WEIGHTS | WEIGHTS | $370.6k |
-| BEIGHTS | weights.btc | $302.3k |
-| BEAT | BEAT | $296.9k |
-| Solchy | Solchy | $149.6k |
-| ORDILINK | ORDILINK | $132.8k |
+| TWO | TWO | $2.58M |
+| AgenC | AgenC | $2.28M |
+| Punch | Punch | $1.73M |
+| PENGUIN | PENGUIN | $1.19M |
+| snowball | snowball | $767.3k |
+| BROK | BROK | $754.2k |
+| CALYPSO | CALYPSO | $709.8k |
+| SI-01 | SI-01 | $693.2k |
+| USOV | USOV | $425.5k |
+| WEIGHTS | WEIGHTS | $350.7k |
+| BEIGHTS | weights.btc | $301.6k |
+| BEAT | BEAT | $299.3k |
+| inu | i nuke u | $224.9k |
+| ORDILINK | ORDILINK | $138.5k |
