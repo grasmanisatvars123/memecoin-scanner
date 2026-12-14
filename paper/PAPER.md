@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 17:08 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 17:37 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Anthropic (migrated, deep checks failed) – not checked yet
-- QUALITY (migrated, deep checks failed) – not checked yet
-- CALYPSO (final stretch, deep checks failed) – not checked yet
-- STEAMPAD (final stretch, deep checks failed) – not checked yet
-- SHARE (final stretch, deep checks failed) – not checked yet
-- Duck (final stretch, deep checks failed) – not checked yet
-- TikTok US (final stretch, deep checks failed) – not checked yet
-- BUNKER (final stretch, deep checks failed) – not checked yet
-- HUH (final stretch, deep checks ok) – not checked yet
-- 모두의 AI (final stretch, deep checks ok) – not checked yet
-- Oracle (final stretch, deep checks failed) – not checked yet
-- Skrunk (migrated, deep checks failed) – not checked yet
-- F5 (final stretch, deep checks failed) – not checked yet
-- HUE (final stretch, deep checks failed) – not checked yet
-- Rosa (migrated, deep checks failed) – not checked yet
-- DUCKLING (migrated, deep checks failed) – not checked yet
-- GTA6 Coin (final stretch, deep checks failed) – not checked yet
 - Golditree (final stretch, deep checks failed) – not checked yet
 - AMC (final stretch, deep checks failed) – not checked yet
 - TREZUR (final stretch, deep checks failed) – not checked yet
@@ -374,3 +357,34 @@ Lessons: none yet
 - SANTA (migrated, deep checks failed) – not checked yet
 - HIGHER (migrated, deep checks failed) – not checked yet
 - WIF (final stretch, deep checks failed) – not checked yet
+- UP (final stretch, deep checks failed) – not checked yet
+- SANTA (final stretch, deep checks failed) – not checked yet
+- QSWOPE (final stretch, deep checks failed) – not checked yet
+- ORDILINK (migrated, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- CALLING (migrated, deep checks failed) – not checked yet
+- GARLIC (migrated, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- Solchy (migrated, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- QTC (final stretch, deep checks failed) – not checked yet
+- GCAT (final stretch, deep checks failed) – not checked yet
+- STORM (final stretch, deep checks failed) – not checked yet
+- CLAV (final stretch, deep checks failed) – not checked yet
+- gent (final stretch, deep checks failed) – not checked yet
+- MULTIPAIL (final stretch, deep checks failed) – not checked yet
+- HOTD0G (migrated, deep checks failed) – not checked yet
+- USOV (migrated, deep checks failed) – not checked yet
+- BROKCAT (migrated, deep checks failed) – not checked yet
+- AURA (migrated, deep checks failed) – not checked yet
+- 복심이 (final stretch, deep checks failed) – not checked yet
+- MALMI (final stretch, deep checks failed) – not checked yet
+- LEECH (migrated, deep checks failed) – not checked yet
+- JR (final stretch, deep checks failed) – not checked yet
+- BC (final stretch, deep checks failed) – not checked yet
+- UNCENSORED (final stretch, deep checks ok) – not checked yet
+- MI (migrated, deep checks failed) – not checked yet
+- TradeCat (final stretch, deep checks failed) – not checked yet
+- IQE (final stretch, deep checks ok) – not checked yet
+- WEIGHTS (migrated, deep checks failed) – not checked yet
+- MONKE (final stretch, deep checks failed) – not checked yet
