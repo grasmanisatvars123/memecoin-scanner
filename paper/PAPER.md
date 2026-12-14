@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-13 23:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 00:02 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,30 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ATHENA (final stretch, deep checks failed) – not checked yet
-- WKC (final stretch, deep checks failed) – not checked yet
-- SEXCOIN (migrated, deep checks failed) – not checked yet
-- PAIRBALL (final stretch, deep checks failed) – not checked yet
-- Clavicuilar (migrated, deep checks failed) – not checked yet
-- MAKER (migrated, deep checks failed) – not checked yet
-- Snowloop (migrated, deep checks failed) – not checked yet
-- CUM (migrated, deep checks failed) – not checked yet
-- wuf (final stretch, deep checks failed) – not checked yet
-- Sigil (final stretch, deep checks failed) – not checked yet
-- Susanito (final stretch, deep checks failed) – not checked yet
-- ram (final stretch, deep checks failed) – not checked yet
-- Vamper (final stretch, deep checks failed) – not checked yet
-- DOOMERS (migrated, deep checks failed) – not checked yet
-- DI (migrated, deep checks failed) – not checked yet
-- SI (migrated, deep checks failed) – not checked yet
-- NOCAP (final stretch, deep checks failed) – not checked yet
-- DOMAINCOIN (final stretch, deep checks failed) – not checked yet
-- OPIR (final stretch, deep checks failed) – not checked yet
-- vampurr (final stretch, deep checks failed) – not checked yet
-- TikTok US (final stretch, deep checks failed) – not checked yet
-- MEOWE (final stretch, deep checks failed) – not checked yet
-- QTAP (final stretch, deep checks failed) – not checked yet
-- inu (final stretch, deep checks failed) – not checked yet
 - FONE (migrated, deep checks failed) – not checked yet
 - IPPO (migrated, deep checks failed) – not checked yet
 - Luddites (final stretch, deep checks failed) – not checked yet
@@ -367,3 +343,22 @@ Lessons: none yet
 - BTD (migrated, deep checks failed) – not checked yet
 - Bitdogecoin (migrated, deep checks failed) – not checked yet
 - BTD (final stretch, deep checks failed) – not checked yet
+- R.I.P LEE (migrated, deep checks failed) – not checked yet
+- CURIOSITY (final stretch, deep checks failed) – not checked yet
+- Beans (final stretch, deep checks failed) – not checked yet
+- WOT (migrated, deep checks failed) – not checked yet
+- UODF (migrated, deep checks failed) – not checked yet
+- RUNEX (final stretch, deep checks failed) – not checked yet
+- BTC (final stretch, deep checks failed) – not checked yet
+- PJN (final stretch, deep checks failed) – not checked yet
+- XMAS (migrated, deep checks failed) – not checked yet
+- cat (final stretch, deep checks failed) – not checked yet
+- DOGEMAS (migrated, deep checks failed) – not checked yet
+- Zetch (final stretch, deep checks failed) – not checked yet
+- topsekrit (final stretch, deep checks failed) – not checked yet
+- DEPLORABLE (final stretch, deep checks failed) – not checked yet
+- ZERGING (migrated, deep checks failed) – not checked yet
+- ai/acc (final stretch, deep checks failed) – not checked yet
+- CHILLMAS (final stretch, deep checks failed) – not checked yet
+- softbank (final stretch, deep checks failed) – not checked yet
+- BitDog (migrated, deep checks failed) – not checked yet

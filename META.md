@@ -1,9 +1,13 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-13 23:33 UTC · from 33 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-14 00:02 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
+| **bitdog** | BTD, Bitdogecoin |
+| **american** | ABR |
+| **reserve** | ABR |
+| **bitcoin** | ABR |
 | **punch** | Punch |
 | **agenc** | AgenC |
 | **penguin** | PENGUIN |
@@ -13,18 +17,18 @@ Updated 2026-12-13 23:33 UTC · from 33 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| mihao | mihao | $2.82M |
-| Punch | Punch | $2.43M |
-| AgenC | AgenC | $1.96M |
-| TWO | TWO | $1.83M |
-| JOB | JOB | $1.76M |
-| PENGUIN | PENGUIN | $1.47M |
-| CALYPSO | CALYPSO | $816.9k |
-| snowball | snowball | $613.9k |
-| BEAT | BEAT | $435.1k |
-| ORDILINK | ORDILINK | $309.9k |
-| Punch | Punch | $301.3k |
-| ADAM | ADAM | $174.0k |
-| SI | Santa Inu | $157.3k |
-| QSATOSHI | Quantum Satoshi | $125.4k |
-| hacked | hacked | $111.1k |
+| ABR | American Bitcoin Reserve | $11.23M |
+| mihao | mihao | $2.80M |
+| Punch | Punch | $2.47M |
+| AgenC | AgenC | $1.88M |
+| TWO | TWO | $1.82M |
+| JOB | JOB | $1.80M |
+| PENGUIN | PENGUIN | $1.52M |
+| CALYPSO | CALYPSO | $798.0k |
+| snowball | snowball | $664.1k |
+| BEAT | BEAT | $414.1k |
+| ORDILINK | ORDILINK | $295.6k |
+| Punch | Punch | $287.1k |
+| ADAM | ADAM | $189.4k |
+| DEER | The Nietzschean Deer | $136.9k |
+| hacked | hacked | $107.8k |

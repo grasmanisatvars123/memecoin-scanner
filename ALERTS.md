@@ -1,18 +1,18 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-12-13 23:34 UTC
+updated: 2026-12-14 00:02 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-12-13 23:34 UTC** · checked so far: 22595 coins · passed: 811
+Last scan: **2026-12-14 00:02 UTC** · checked so far: 22630 coins · passed: 811
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 12-13 23:15 | LOLCAT | final stretch | $6.6k | 103 | 0.0% | 2.6% | 19% | 0% | 2 wallets in launch block, first buyers took 12% and still hold 1.5%, dev holds 0.1%, dev wallet 1000+ txs | cluster 2, fresh 1/7 | -12% / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/Ap4SBybBkkGmFsSJef2CLyq9CGbCQHiHRQTXXoT4ETCH) |
 | 12-13 23:11 | MUTATE | final stretch | $9.2k | 329 | 1.4% | 2.3% | 15% | 0% | 3 wallets in launch block, first buyers took 13% and still hold 0.9%, dev holds 0.0%, dev wallet 1000+ txs | cluster 2, fresh 2/13 | -82% / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/3BsHViHn2qkqnDvSjouEagmvk639gZ2HDTmbVfHeZinA) |
-| 12-13 22:54 | Jiggle | final stretch | $5.4k | 222 | 0.0% | 3.4% | 25% | 0% | 3 wallets in launch block, first buyers took 10% and still hold 0.0%, dev holds 0.0%, dev wallet 644 txs | cluster 1, fresh 0/3 | -14% / … / … / … | [Terminal](https://trade.padre.gg/trade/solana/8JmSRhgmVqkf33YXEt2HQxgz9tYSE1yR6fZwAZaTpump) |
+| 12-13 22:54 | Jiggle | final stretch | $5.4k | 222 | 0.0% | 3.4% | 25% | 0% | 3 wallets in launch block, first buyers took 10% and still hold 0.0%, dev holds 0.0%, dev wallet 644 txs | cluster 1, fresh 0/3 | -14% / -33% / … / … | [Terminal](https://trade.padre.gg/trade/solana/8JmSRhgmVqkf33YXEt2HQxgz9tYSE1yR6fZwAZaTpump) |
 | 12-13 21:59 | COLLAPSE | final stretch | $10.3k | 360 | 0.0% | 2.2% | 17% | 0% | 3 wallets in launch block, first buyers took 5% and still hold 0.5%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 0/5 | -83% / -83% / … / … | [Terminal](https://trade.padre.gg/trade/solana/6oT8Jcg796v41LSc1ye3G28MXdFM6VgfCYbzghXz1EeF) |
 | 12-13 21:49 | buy | final stretch | $20.1k | 613 | 0.0% | 3.0% | 23% | 0% | not checked (too many trades) | cluster 2, fresh 1/9 | -89% / -91% / … / … | [Terminal](https://trade.padre.gg/trade/solana/44nV1SzYyWmjYDUYUJEpEkbQywpmqsm78VFs3NSMQ44a) |
 | 12-13 21:27 | ORDINANCE | final stretch | $7.4k | 149 | 0.0% | 2.9% | 18% | 0% | 3 wallets in launch block, first buyers took 15% and still hold 1.2%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 0/6 | -57% / -58% / … / … | [Terminal](https://trade.padre.gg/trade/solana/GKC3XxPFWHiKnyp5GHEC298Ap7DFLwLfLRxdbHqNETCH) |
@@ -76,7 +76,7 @@ Last scan: **2026-12-13 23:34 UTC** · checked so far: 22595 coins · passed: 81
 | 12-13 01:02 | crack | final stretch | $21.9k | 237 | 0.0% | 3.9% | 21% | 0% | 2 wallets in launch block, first buyers took 1% and still hold 0.0%, dev holds 0.0%, dev wallet 11 txs | cluster 1, fresh 1/12 | -94% / -94% / -94% / … | [Terminal](https://trade.padre.gg/trade/solana/DRkTFQZFcbdVKT9ynbKhKymT2QAE75KUYf1YiPTzpump) |
 | 12-13 00:47 | Stuart | final stretch | $4.7k | 177 | 0.0% | 3.3% | 26% | 0% | 3 wallets in launch block, first buyers took 0% and still hold 0.0%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 0/1 | +83% / +258% / +78% / … | [Terminal](https://trade.padre.gg/trade/solana/9fHs9QZnRF18q8TGXnmserbGso3zUh6YPcJqErmHv8S2) |
 | 12-13 00:43 | RETURN | final stretch | $4.6k | 100 | 0.9% | 3.7% | 24% | 0% | 3 wallets in launch block, first buyers took 1% and still hold 0.0%, dev holds 0.9%, dev wallet 8 txs | cluster 1, fresh 1/3 | +17% / -53% / -54% / … | [Terminal](https://trade.padre.gg/trade/solana/ES4DZdgDKibi7RKNrDpqvzkyfJUf8q1LaKAK2aPfqRPp) |
-| 12-12 23:41 | CIRG | final stretch | $4.3k | 329 | 0.0% | 3.6% | 30% | 0% | 1 wallets in launch block, first buyers took 1% and still hold 0.0%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 0/3 | -27% / -27% / -38% / … | [Terminal](https://trade.padre.gg/trade/solana/DSG2HHZbFgNXPX7UdTbmU3yEjTYxH6SDhePxw8R9eh3W) |
+| 12-12 23:41 | CIRG | final stretch | $4.3k | 329 | 0.0% | 3.6% | 30% | 0% | 1 wallets in launch block, first buyers took 1% and still hold 0.0%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 0/3 | -27% / -27% / -38% / -62% | [Terminal](https://trade.padre.gg/trade/solana/DSG2HHZbFgNXPX7UdTbmU3yEjTYxH6SDhePxw8R9eh3W) |
 | 12-12 23:16 | replaced | final stretch | $7.2k | 229 | 0.0% | 3.2% | 27% | 0% | 2 wallets in launch block, first buyers took 7% and still hold 0.0%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 2/5 | -63% / -67% / -70% / -77% | [Terminal](https://trade.padre.gg/trade/solana/8Y1z5GJMcJX4PKA1JsKuw1BCXVdWYmzD24KigxpTpump) |
 | 12-12 23:14 | PS6SX2 | final stretch | $7.2k | 114 | 0.0% | 3.7% | 28% | 0% | 3 wallets in launch block, first buyers took 18% and still hold 0.0%, dev holds 0.0%, dev wallet 1000+ txs | cluster 1, fresh 3/10 | +25% / +22% / -75% / -68% | [Terminal](https://trade.padre.gg/trade/solana/H3Rh66Dfnu3w2TfsjMcRrH1yLpo8797H7dwqVtQ5pump) |
 | 12-12 22:59 | chaneque | final stretch | $5.0k | 104 | 0.0% | 3.5% | 26% | 0% | 3 wallets in launch block, first buyers took 9% and still hold 0.0%, dev holds 0.0%, dev wallet 1000+ txs | cluster 2, fresh 2/8 | -65% / -67% / -67% / -67% | [Terminal](https://trade.padre.gg/trade/solana/Fv3z4V9jVctJizXGEDovG9jtmsmQQjBZPdu7VppFpump) |
@@ -826,20 +826,20 @@ Last scan: **2026-12-13 23:34 UTC** · checked so far: 22595 coins · passed: 81
 
 | Reason | Coins |
 |---|---|
-| a holder has N% | 8014 |
-| dev wallet has N+ transactions (serial launcher) | 6422 |
-| top N hold N% | 5675 |
-| only N holders | 4476 |
-| N wallets bought in the launch block (bundle) | 4379 |
-| N insider-network wallets | 3207 |
-| dev holds N% | 3156 |
-| bonded in N min (one-candle bundle launch) | 3037 |
-| already dumped N% from its high in the last N min | 2200 |
-| first buyers took N% of supply (snipe/bundle) | 2104 |
-| RugCheck danger: Single holder ownership | 2083 |
-| ticker already ran Nx before (not OG) | 1290 |
-| RugCheck danger: Creator history of rugged tokens | 1285 |
-| RugCheck danger: Top N holders high ownership | 1179 |
+| a holder has N% | 8030 |
+| dev wallet has N+ transactions (serial launcher) | 6431 |
+| top N hold N% | 5683 |
+| only N holders | 4483 |
+| N wallets bought in the launch block (bundle) | 4386 |
+| N insider-network wallets | 3210 |
+| dev holds N% | 3164 |
+| bonded in N min (one-candle bundle launch) | 3045 |
+| already dumped N% from its high in the last N min | 2202 |
+| first buyers took N% of supply (snipe/bundle) | 2108 |
+| RugCheck danger: Single holder ownership | 2088 |
+| ticker already ran Nx before (not OG) | 1292 |
+| RugCheck danger: Creator history of rugged tokens | 1288 |
+| RugCheck danger: Top N holders high ownership | 1183 |
 | DEX paid early / at a low market cap | 1079 |
 
 Passed coins are also followed in [[Coin Tracker]]. Script: `05 Bot/memecoin_bt/scanner.py`.
