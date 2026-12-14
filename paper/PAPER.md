@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 01:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 02:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,32 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- HORSEPAY (final stretch, deep checks ok) – not checked yet
-- LOLCOIN (final stretch, deep checks failed) – not checked yet
-- HODL (final stretch, deep checks failed) – not checked yet
-- CLICK (final stretch, deep checks failed) – not checked yet
-- LION (final stretch, deep checks failed) – not checked yet
-- SRI (final stretch, deep checks failed) – not checked yet
-- STOCHASTIC (final stretch, deep checks failed) – not checked yet
-- blink (final stretch, deep checks failed) – not checked yet
-- WIF (migrated, deep checks failed) – not checked yet
-- Ondo (migrated, deep checks failed) – not checked yet
-- ハルト (final stretch, deep checks failed) – not checked yet
-- CLICK (final stretch, deep checks failed) – not checked yet
-- WNT (final stretch, deep checks failed) – not checked yet
-- NFL (migrated, deep checks failed) – not checked yet
-- FORTHNITE (migrated, deep checks failed) – not checked yet
-- FORTHNITE (migrated, deep checks failed) – not checked yet
-- Grok (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- DOF (migrated, deep checks failed) – not checked yet
-- GIGAPUNCH (final stretch, deep checks failed) – not checked yet
-- HI (migrated, deep checks failed) – not checked yet
-- TORCH (final stretch, deep checks failed) – not checked yet
-- ASTRA (migrated, deep checks failed) – not checked yet
-- UGR (migrated, deep checks failed) – not checked yet
-- Lootchy (final stretch, deep checks ok) – not checked yet
-- AI (final stretch, deep checks failed) – not checked yet
 - PSI (final stretch, deep checks failed) – not checked yet
 - BEL (final stretch, deep checks failed) – not checked yet
 - Snowloop (migrated, deep checks failed) – not checked yet
@@ -377,3 +351,21 @@ Lessons: none yet
 - BANANA (final stretch, deep checks failed) – not checked yet
 - vVAULT (migrated, deep checks failed) – not checked yet
 - FAWKES (final stretch, deep checks failed) – not checked yet
+- vVAULT (migrated, deep checks failed) – not checked yet
+- Dogeball (migrated, deep checks failed) – not checked yet
+- BITGOLD (final stretch, deep checks ok) – not checked yet
+- DUGA (final stretch, deep checks failed) – not checked yet
+- Marshmallow (final stretch, deep checks failed) – not checked yet
+- HEROIN (final stretch, deep checks failed) – not checked yet
+- Marshmellow (final stretch, deep checks ok) – not checked yet
+- Lootchy (final stretch, deep checks failed) – not checked yet
+- SOLRUNES (migrated, deep checks failed) – not checked yet
+- CODED (final stretch, deep checks failed) – not checked yet
+- UBF (migrated, deep checks failed) – not checked yet
+- XACE (migrated, deep checks failed) – not checked yet
+- OCTANE (final stretch, deep checks failed) – not checked yet
+- LULYN (final stretch, deep checks failed) – not checked yet
+- UOF (migrated, deep checks failed) – not checked yet
+- MCS (final stretch, deep checks failed) – not checked yet
+- DOOMSDAY (migrated, deep checks failed) – not checked yet
+- LILY (final stretch, deep checks failed) – not checked yet
