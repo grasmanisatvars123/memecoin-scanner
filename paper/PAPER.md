@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 09:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 09:33 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,22 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PumpScribe (final stretch, deep checks failed) – not checked yet
-- CHIRIN (final stretch, deep checks failed) – not checked yet
-- GTA6 Coin (final stretch, deep checks failed) – not checked yet
-- nullp0int (final stretch, deep checks failed) – not checked yet
-- BROKCAT (migrated, deep checks failed) – not checked yet
-- Etchy (migrated, deep checks failed) – not checked yet
-- h/Lodger (final stretch, deep checks failed) – not checked yet
-- SAT (final stretch, deep checks failed) – not checked yet
-- XPAY (migrated, deep checks failed) – not checked yet
-- AVA (final stretch, deep checks failed) – not checked yet
-- NORMALFIT (migrated, deep checks failed) – not checked yet
-- GTFS (migrated, deep checks failed) – not checked yet
-- PACTX (final stretch, deep checks failed) – not checked yet
-- ITO (final stretch, deep checks ok) – not checked yet
-- LAUNCHED (final stretch, deep checks failed) – not checked yet
-- 51 (final stretch, deep checks failed) – not checked yet
 - CHIRIN (migrated, deep checks ok) – not checked yet
 - Mochimaru (final stretch, deep checks failed) – not checked yet
 - HATE (migrated, deep checks failed) – not checked yet
@@ -351,3 +335,18 @@ Lessons: none yet
 - Sato (final stretch, deep checks failed) – not checked yet
 - SANTA (migrated, deep checks failed) – not checked yet
 - HEARTWOOF (final stretch, deep checks failed) – not checked yet
+- XXX (final stretch, deep checks failed) – not checked yet
+- SKYNET (final stretch, deep checks failed) – not checked yet
+- satoshipad (final stretch, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- PIZZA (final stretch, deep checks failed) – not checked yet
+- PUNES (final stretch, deep checks failed) – not checked yet
+- ICM (final stretch, deep checks failed) – not checked yet
+- HEXAD (final stretch, deep checks failed) – not checked yet
+- SRoyale (final stretch, deep checks failed) – not checked yet
+- DOF (migrated, deep checks failed) – not checked yet
+- USOV (migrated, deep checks failed) – not checked yet
+- WEIGHTS (final stretch, deep checks failed) – not checked yet
+- CABLE (final stretch, deep checks failed) – not checked yet
+- PIZZA (final stretch, deep checks failed) – not checked yet
+- ORDILINK (migrated, deep checks failed) – not checked yet
