@@ -2,11 +2,12 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 16:39 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 17:08 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
 | **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 5.95** (0.092 SOL) | 265 | 71/265 = 27% | 0 |
+| **T Trending outside crypto** | 5% per trade, , basic checks only | **EUR 100.00** (1.541 SOL) | 0 | – | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -282,6 +283,14 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 Lessons: none yet
 
+## T Trending outside crypto
+
+| Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
+|---|---|---|---|---|---|---|
+| – | no trades yet | | | | | |
+
+Lessons: none yet
+
 - Earlier test **A Baseline**: 2 trades, 1 wins, balance 1.541 SOL
 - Earlier test **B Quick scalp**: 2 trades, 1 wins, balance 1.541 SOL
 - Earlier test **D Setuh size (0.5 SOL)**: 2 trades, 0 wins, balance 1.131 SOL
@@ -303,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Mochi (final stretch, deep checks failed) – not checked yet
-- SWARM (final stretch, deep checks failed) – not checked yet
-- ATOMS (final stretch, deep checks failed) – not checked yet
-- Tesla Vision (migrated, deep checks failed) – not checked yet
-- ET (final stretch, deep checks failed) – not checked yet
-- TWO (final stretch, deep checks failed) – not checked yet
-- Fork (migrated, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- BDOG (final stretch, deep checks failed) – not checked yet
-- TOMMY (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
-- UNPLUGAI (final stretch, deep checks failed) – not checked yet
-- GOT (final stretch, deep checks failed) – not checked yet
-- GOTALIGHT (final stretch, deep checks failed) – not checked yet
-- STEVE (final stretch, deep checks failed) – not checked yet
-- Steve (migrated, deep checks failed) – not checked yet
 - Anthropic (migrated, deep checks failed) – not checked yet
 - QUALITY (migrated, deep checks failed) – not checked yet
 - CALYPSO (final stretch, deep checks failed) – not checked yet
@@ -361,3 +353,24 @@ Lessons: none yet
 - Rockstar (final stretch, deep checks failed) – not checked yet
 - FRT (final stretch, deep checks ok) – not checked yet
 - Hetchy (final stretch, deep checks failed) – not checked yet
+- Colossus (final stretch, deep checks failed) – not checked yet
+- INCOME (final stretch, deep checks ok) – not checked yet
+- weball (final stretch, deep checks failed) – not checked yet
+- ORDINAL (migrated, deep checks failed) – not checked yet
+- BLUEJAY (migrated, deep checks failed) – not checked yet
+- GREEN (final stretch, deep checks failed) – not checked yet
+- STEVE (final stretch, deep checks failed) – not checked yet
+- G20 (final stretch, deep checks failed) – not checked yet
+- FOLIO (migrated, deep checks failed) – not checked yet
+- CONDUIT (final stretch, deep checks failed) – not checked yet
+- BEIGHTS (migrated, deep checks failed) – not checked yet
+- MI (final stretch, deep checks failed) – not checked yet
+- Baim (final stretch, deep checks failed) – not checked yet
+- unmet (final stretch, deep checks failed) – not checked yet
+- Neko (migrated, deep checks failed) – not checked yet
+- Jesus (migrated, deep checks failed) – not checked yet
+- SINGULARITY (migrated, deep checks failed) – not checked yet
+- Solchy (migrated, deep checks failed) – not checked yet
+- SANTA (migrated, deep checks failed) – not checked yet
+- HIGHER (migrated, deep checks failed) – not checked yet
+- WIF (final stretch, deep checks failed) – not checked yet

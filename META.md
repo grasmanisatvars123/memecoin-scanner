@@ -1,10 +1,11 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-14 16:39 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-14 17:07 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **team** | Anthropic, TikTok US |
+| **britcoin** | BRIT, BRITCOIN |
+| **brit** | BRIT, BRITCOIN |
 | **brok** | BROK |
 | **agenc** | AgenC |
 | **penguin** | PENGUIN |
@@ -15,18 +16,18 @@ Updated 2026-12-14 16:39 UTC · from 25 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| TWO | TWO | $2.78M |
-| mihao | mihao | $2.67M |
-| AgenC | AgenC | $2.13M |
-| Punch | Punch | $1.89M |
-| PENGUIN | PENGUIN | $1.58M |
-| JOB | JOB | $1.48M |
-| BROK | BROK | $1.15M |
-| CALYPSO | CALYPSO | $883.7k |
-| snowball | snowball | $641.7k |
-| SI-01 | SI-01 | $632.6k |
-| WEIGHTS | WEIGHTS | $316.9k |
-| BEAT | BEAT | $288.8k |
-| Chiikawa | Chiikawa | $252.2k |
-| BCAT | BCAT | $235.5k |
-| ORDILINK | ORDILINK | $135.4k |
+| mihao | mihao | $2.65M |
+| TWO | TWO | $2.62M |
+| AgenC | AgenC | $2.11M |
+| Punch | Punch | $1.82M |
+| PENGUIN | PENGUIN | $1.49M |
+| JOB | JOB | $1.47M |
+| BROK | BROK | $1.06M |
+| CALYPSO | CALYPSO | $805.5k |
+| SI-01 | SI-01 | $694.2k |
+| snowball | snowball | $602.6k |
+| WEIGHTS | WEIGHTS | $339.8k |
+| BEAT | BEAT | $333.6k |
+| BCAT | BCAT | $178.7k |
+| ORDILINK | ORDILINK | $165.3k |
+| 2FRENS | Two Frens | $163.3k |
