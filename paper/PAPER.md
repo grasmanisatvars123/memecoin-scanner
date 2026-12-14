@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 13:19 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 13:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,21 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BLAZAR (final stretch, deep checks failed) – not checked yet
-- ACT:C (final stretch, deep checks failed) – not checked yet
-- fomo (migrated, deep checks failed) – not checked yet
-- Sophie (migrated, deep checks failed) – not checked yet
-- ACT:C (migrated, deep checks failed) – not checked yet
-- q-proof (final stretch, deep checks failed) – not checked yet
-- q-proof (final stretch, deep checks failed) – not checked yet
-- BUTTERBALL (migrated, deep checks failed) – not checked yet
-- q-proof (final stretch, deep checks failed) – not checked yet
-- WIAP (final stretch, deep checks failed) – not checked yet
-- TENEO (migrated, deep checks failed) – not checked yet
-- QPROOF (final stretch, deep checks failed) – not checked yet
-- NEXT (migrated, deep checks failed) – not checked yet
-- Inscribe (final stretch, deep checks failed) – not checked yet
-- LAMPORT (final stretch, deep checks failed) – not checked yet
 - FOLIO (migrated, deep checks failed) – not checked yet
 - ZERGING (migrated, deep checks failed) – not checked yet
 - INU (final stretch, deep checks failed) – not checked yet
@@ -348,3 +333,19 @@ Lessons: none yet
 - tek (final stretch, deep checks failed) – not checked yet
 - MoltBunker (final stretch, deep checks failed) – not checked yet
 - Claude AI (final stretch, deep checks failed) – not checked yet
+- MoltBunker (final stretch, deep checks failed) – not checked yet
+- SPECTRA (final stretch, deep checks failed) – not checked yet
+- MONKEY (final stretch, deep checks failed) – not checked yet
+- XTC (final stretch, deep checks failed) – not checked yet
+- XPAY (migrated, deep checks failed) – not checked yet
+- SHEEP (final stretch, deep checks failed) – not checked yet
+- Tetris (final stretch, deep checks failed) – not checked yet
+- MOLTBUNKER (migrated, deep checks failed) – not checked yet
+- DRIP (final stretch, deep checks failed) – not checked yet
+- Rosa (final stretch, deep checks failed) – not checked yet
+- ORDILINK (migrated, deep checks failed) – not checked yet
+- Inscribe (final stretch, deep checks failed) – not checked yet
+- CROC (final stretch, deep checks ok) – not checked yet
+- q-proof (final stretch, deep checks failed) – not checked yet
+- BCAT (migrated, deep checks failed) – not checked yet
+- GBOX (final stretch, deep checks failed) – not checked yet
