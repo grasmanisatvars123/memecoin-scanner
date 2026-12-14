@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 01:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 01:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,25 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BitDog (migrated, deep checks failed) – not checked yet
-- Higher (final stretch, deep checks failed) – not checked yet
-- tap (final stretch, deep checks failed) – not checked yet
-- SHITCOINERS (migrated, deep checks failed) – not checked yet
-- Ballast (final stretch, deep checks failed) – not checked yet
-- SHITCOINERS (final stretch, deep checks failed) – not checked yet
-- DTC (final stretch, deep checks failed) – not checked yet
-- ELON (final stretch, deep checks failed) – not checked yet
-- SHITCOINERS (final stretch, deep checks failed) – not checked yet
-- RUNEX (final stretch, deep checks failed) – not checked yet
-- TWITCH (final stretch, deep checks failed) – not checked yet
-- CHILLMAS (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- BLACKBOX (final stretch, deep checks failed) – not checked yet
-- wifmas (final stretch, deep checks failed) – not checked yet
-- pumpball (final stretch, deep checks failed) – not checked yet
-- Rizzmas (migrated, deep checks failed) – not checked yet
-- ATHENA (final stretch, deep checks failed) – not checked yet
-- LOLCOIN (final stretch, deep checks failed) – not checked yet
 - HORSEPAY (final stretch, deep checks ok) – not checked yet
 - LOLCOIN (final stretch, deep checks failed) – not checked yet
 - HODL (final stretch, deep checks failed) – not checked yet
@@ -372,3 +353,27 @@ Lessons: none yet
 - FIW (final stretch, deep checks failed) – not checked yet
 - BADGER (final stretch, deep checks ok) – not checked yet
 - CHAN (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- SANTAHAT (final stretch, deep checks failed) – not checked yet
+- SANTA (final stretch, deep checks failed) – not checked yet
+- SUPPORT (final stretch, deep checks failed) – not checked yet
+- CHAN (final stretch, deep checks failed) – not checked yet
+- PBADGER (final stretch, deep checks failed) – not checked yet
+- PLUMBER (final stretch, deep checks failed) – not checked yet
+- DOF (migrated, deep checks failed) – not checked yet
+- DOF (migrated, deep checks failed) – not checked yet
+- Calypshit (migrated, deep checks failed) – not checked yet
+- KINGLON (final stretch, deep checks failed) – not checked yet
+- VYN (migrated, deep checks failed) – not checked yet
+- Dogeball (migrated, deep checks failed) – not checked yet
+- BDOG (final stretch, deep checks failed) – not checked yet
+- SPECTR (final stretch, deep checks failed) – not checked yet
+- BTCCHAN (final stretch, deep checks failed) – not checked yet
+- CONCENTRIC (migrated, deep checks failed) – not checked yet
+- Quantpunch (final stretch, deep checks failed) – not checked yet
+- vVAULT (migrated, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- USAR (migrated, deep checks failed) – not checked yet
+- BANANA (final stretch, deep checks failed) – not checked yet
+- vVAULT (migrated, deep checks failed) – not checked yet
+- FAWKES (final stretch, deep checks failed) – not checked yet

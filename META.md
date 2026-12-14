@@ -1,19 +1,17 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-14 01:28 UTC · from 42 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-14 01:57 UTC · from 36 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **reserve** | ABR, UGR |
-| **american** | ABR |
-| **bitcoin** | ABR |
 | **uodf** | UODF |
 | **gtfs** | GTFS |
 | **rizzmas** | Rizzmas |
 | **fund** | DOF |
 | **digital** | DOF |
-| **united** | UGR |
+| **reserve** | UGR |
 | **gold** | UGR |
+| **united** | UGR |
 | **punch** | Punch |
 | **penguin** | PENGUIN |
 | **agenc** | AgenC |
@@ -23,18 +21,18 @@ Updated 2026-12-14 01:28 UTC · from 42 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| UGR | UNITED GOLD RESERVE | $957.44M |
+| UGR | UNITED GOLD RESERVE | $976.35M |
 | GTFS | GTFS | $328.41M |
-| UGR | UGR | $328.31M |
+| UGR | UGR | $325.09M |
 | DOF | Digital Oil Fund | $25.25M |
 | Rizzmas | RIZZMAS | $13.50M |
-| ABR | American Bitcoin Reserve | $11.30M |
-| mihao | mihao | $2.78M |
-| Punch | Punch | $2.27M |
-| UODF | UODF | $1.99M |
-| TWO | TWO | $1.96M |
-| AgenC | AgenC | $1.70M |
-| JOB | JOB | $1.64M |
-| PENGUIN | PENGUIN | $1.39M |
-| CALYPSO | CALYPSO | $872.9k |
-| snowball | snowball | $449.4k |
+| mihao | mihao | $2.77M |
+| AgenC | AgenC | $2.35M |
+| Punch | Punch | $2.18M |
+| UODF | UODF | $2.01M |
+| TWO | TWO | $1.87M |
+| JOB | JOB | $1.66M |
+| PENGUIN | PENGUIN | $1.36M |
+| CALYPSO | CALYPSO | $744.8k |
+| snowball | snowball | $468.0k |
+| Snowloop | Snowloop | $458.8k |
