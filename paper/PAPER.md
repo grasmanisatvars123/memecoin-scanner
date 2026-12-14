@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 21:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 21:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,33 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- callslop (final stretch, deep checks failed) – not checked yet
-- offline (final stretch, deep checks failed) – not checked yet
-- Huochai (final stretch, deep checks failed) – not checked yet
-- ADELIE (migrated, deep checks failed) – not checked yet
-- ORDILINK (migrated, deep checks failed) – not checked yet
-- SANTA MODE (final stretch, deep checks failed) – not checked yet
-- PUNCH (final stretch, deep checks failed) – not checked yet
-- EUROPE FIRE (final stretch, deep checks failed) – not checked yet
-- Joker (final stretch, deep checks failed) – not checked yet
-- LLMASM (final stretch, deep checks failed) – not checked yet
-- AOF (migrated, deep checks failed) – not checked yet
-- Tama (final stretch, deep checks failed) – not checked yet
-- FISSION (migrated, deep checks ok) – not checked yet
-- TWO (final stretch, deep checks failed) – not checked yet
-- UOX (migrated, deep checks failed) – not checked yet
-- lossy (final stretch, deep checks failed) – not checked yet
-- Tama (migrated, deep checks failed) – not checked yet
-- DRKT (final stretch, deep checks failed) – not checked yet
-- clapcheek (final stretch, deep checks failed) – not checked yet
-- Future (final stretch, deep checks ok) – not checked yet
-- SI (migrated, deep checks failed) – not checked yet
-- GLION (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- SI (migrated, deep checks failed) – not checked yet
-- UOF (migrated, deep checks failed) – not checked yet
-- GLITCH (final stretch, deep checks failed) – not checked yet
-- RIVIAN (final stretch, deep checks failed) – not checked yet
 - ACTH (final stretch, deep checks failed) – not checked yet
 - GPT SKYDIVE (final stretch, deep checks failed) – not checked yet
 - SECRETS (final stretch, deep checks failed) – not checked yet
@@ -383,3 +356,19 @@ Lessons: none yet
 - RADAR (final stretch, deep checks failed) – not checked yet
 - Fly (final stretch, deep checks failed) – not checked yet
 - Ali (final stretch, deep checks failed) – not checked yet
+- DREAM (final stretch, deep checks failed) – not checked yet
+- PQC (migrated, deep checks failed) – not checked yet
+- Po (final stretch, deep checks failed) – not checked yet
+- RLENS (final stretch, deep checks failed) – not checked yet
+- FOMO (final stretch, deep checks failed) – not checked yet
+- TRUMPG20 (final stretch, deep checks failed) – not checked yet
+- SF (migrated, deep checks failed) – not checked yet
+- ELLIE (final stretch, deep checks failed) – not checked yet
+- SANTASFACTORY (final stretch, deep checks ok) – not checked yet
+- Rise (final stretch, deep checks failed) – not checked yet
+- SILEX (final stretch, deep checks failed) – not checked yet
+- ETGE (final stretch, deep checks failed) – not checked yet
+- ket (final stretch, deep checks failed) – not checked yet
+- TARDIGRADE (final stretch, deep checks failed) – not checked yet
+- MOTUS (migrated, deep checks failed) – not checked yet
+- CLAVICULAR (migrated, deep checks failed) – not checked yet
