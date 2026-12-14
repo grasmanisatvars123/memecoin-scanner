@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 11:54 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-14 12:23 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -303,30 +303,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Human (final stretch, deep checks failed) – not checked yet
-- MERRYNITE (final stretch, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- HUMAN (final stretch, deep checks failed) – not checked yet
-- SANTA (migrated, deep checks failed) – not checked yet
-- JEPA (migrated, deep checks failed) – not checked yet
-- snowball (migrated, deep checks failed) – not checked yet
-- Solchy (final stretch, deep checks failed) – not checked yet
-- HEARTWOOF (final stretch, deep checks failed) – not checked yet
-- SCARFCAT (migrated, deep checks failed) – not checked yet
-- QEYS (migrated, deep checks failed) – not checked yet
-- Solchy (migrated, deep checks failed) – not checked yet
-- win (final stretch, deep checks failed) – not checked yet
-- LUDO (final stretch, deep checks failed) – not checked yet
-- Sentinel (final stretch, deep checks failed) – not checked yet
-- TYCOON (final stretch, deep checks failed) – not checked yet
-- BALL (final stretch, deep checks failed) – not checked yet
-- Blackout (final stretch, deep checks ok) – not checked yet
-- Black (final stretch, deep checks failed) – not checked yet
-- BOOM (final stretch, deep checks failed) – not checked yet
-- Solchy (migrated, deep checks failed) – not checked yet
-- NBR (migrated, deep checks failed) – not checked yet
-- VIBECODE (final stretch, deep checks failed) – not checked yet
-- satoshipad (migrated, deep checks failed) – not checked yet
 - PIZZA (final stretch, deep checks failed) – not checked yet
 - PRIME (final stretch, deep checks failed) – not checked yet
 - Offlinu (final stretch, deep checks failed) – not checked yet
@@ -362,3 +338,18 @@ Lessons: none yet
 - #FUCKAI (final stretch, deep checks failed) – not checked yet
 - BLAZAR (final stretch, deep checks failed) – not checked yet
 - ACT:C (final stretch, deep checks failed) – not checked yet
+- fomo (migrated, deep checks failed) – not checked yet
+- Sophie (migrated, deep checks failed) – not checked yet
+- ACT:C (migrated, deep checks failed) – not checked yet
+- q-proof (final stretch, deep checks failed) – not checked yet
+- q-proof (final stretch, deep checks failed) – not checked yet
+- BUTTERBALL (migrated, deep checks failed) – not checked yet
+- q-proof (final stretch, deep checks failed) – not checked yet
+- WIAP (final stretch, deep checks failed) – not checked yet
+- TENEO (migrated, deep checks failed) – not checked yet
+- QPROOF (final stretch, deep checks failed) – not checked yet
+- NEXT (migrated, deep checks failed) – not checked yet
+- Inscribe (final stretch, deep checks failed) – not checked yet
+- LAMPORT (final stretch, deep checks failed) – not checked yet
+- FOLIO (migrated, deep checks failed) – not checked yet
+- ZERGING (migrated, deep checks failed) – not checked yet
