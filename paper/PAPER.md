@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 14:58 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 15:27 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Dogimus (final stretch, deep checks failed) – not checked yet
-- Dogimus (final stretch, deep checks ok) – not checked yet
-- Dogimus (final stretch, deep checks failed) – not checked yet
-- SANTA (final stretch, deep checks failed) – not checked yet
-- VAMPCAT (final stretch, deep checks failed) – not checked yet
-- SideWally (migrated, deep checks ok) – not checked yet
-- DARK (final stretch, deep checks failed) – not checked yet
-- WAHHHCAT (final stretch, deep checks failed) – not checked yet
-- F2F (migrated, deep checks failed) – not checked yet
-- SOULS (final stretch, deep checks failed) – not checked yet
-- Dogimus (final stretch, deep checks failed) – not checked yet
-- Jbilly (final stretch, deep checks failed) – not checked yet
-- FOOTYFKS (final stretch, deep checks ok) – not checked yet
-- BITCAT (final stretch, deep checks failed) – not checked yet
-- Bitcat (final stretch, deep checks failed) – not checked yet
-- BITCAT (final stretch, deep checks failed) – not checked yet
-- WEN (final stretch, deep checks failed) – not checked yet
 - ORIGAMI (final stretch, deep checks failed) – not checked yet
 - THR (migrated, deep checks failed) – not checked yet
 - StrangerUpon (final stretch, deep checks failed) – not checked yet
@@ -365,3 +348,24 @@ Lessons: none yet
 - COMMUNITY (final stretch, deep checks failed) – not checked yet
 - Anthropic (migrated, deep checks failed) – not checked yet
 - TIECAT (migrated, deep checks failed) – not checked yet
+- BC (migrated, deep checks failed) – not checked yet
+- ALIENCREW (migrated, deep checks failed) – not checked yet
+- Inu (migrated, deep checks failed) – not checked yet
+- seat (final stretch, deep checks failed) – not checked yet
+- COUCHBEAST (final stretch, deep checks failed) – not checked yet
+- SANTA (migrated, deep checks failed) – not checked yet
+- charlie (final stretch, deep checks failed) – not checked yet
+- Inu (final stretch, deep checks failed) – not checked yet
+- TOMMY (migrated, deep checks failed) – not checked yet
+- 2HEARTS (migrated, deep checks failed) – not checked yet
+- BiancaBot (final stretch, deep checks ok) – not checked yet
+- Looksmaxing (migrated, deep checks failed) – not checked yet
+- TWOAGENTS (final stretch, deep checks failed) – not checked yet
+- Coca-Cola (final stretch, deep checks failed) – not checked yet
+- PUMPC (migrated, deep checks failed) – not checked yet
+- SROK (migrated, deep checks failed) – not checked yet
+- LOOKSMAXIN (final stretch, deep checks failed) – not checked yet
+- Web4 (final stretch, deep checks failed) – not checked yet
+- CATCAB (migrated, deep checks failed) – not checked yet
+- Web4 (final stretch, deep checks ok) – not checked yet
+- PDAD (migrated, deep checks failed) – not checked yet
