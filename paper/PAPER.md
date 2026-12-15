@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-14 23:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 00:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,21 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SilkRoad (final stretch, deep checks ok) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- DJT (final stretch, deep checks failed) – not checked yet
-- CLAVICULAR (final stretch, deep checks failed) – not checked yet
-- CUPSEY (migrated, deep checks failed) – not checked yet
-- CNN (final stretch, deep checks failed) – not checked yet
-- CUPSEY (final stretch, deep checks failed) – not checked yet
-- FFC (final stretch, deep checks failed) – not checked yet
-- SCRAPS (final stretch, deep checks ok) – not checked yet
-- NANA (final stretch, deep checks failed) – not checked yet
-- Hamsey (migrated, deep checks failed) – not checked yet
-- op (final stretch, deep checks failed) – not checked yet
-- GPT SKYDIVE (migrated, deep checks failed) – not checked yet
-- HamX (migrated, deep checks failed) – not checked yet
-- BI (migrated, deep checks failed) – not checked yet
 - SPONGEBOB (final stretch, deep checks ok) – not checked yet
 - TWO (migrated, deep checks failed) – not checked yet
 - Prop (final stretch, deep checks failed) – not checked yet
@@ -374,3 +359,28 @@ Lessons: none yet
 - Earth (final stretch, deep checks failed) – not checked yet
 - HOUSE (migrated, deep checks failed) – not checked yet
 - DOOM (final stretch, deep checks failed) – not checked yet
+- SKYDIVE (final stretch, deep checks failed) – not checked yet
+- AVENGERSCOIN (migrated, deep checks failed) – not checked yet
+- SKYDIVE (final stretch, deep checks failed) – not checked yet
+- GOHAN (migrated, deep checks failed) – not checked yet
+- zkLean (final stretch, deep checks failed) – not checked yet
+- ANTHROBOT (final stretch, deep checks failed) – not checked yet
+- unmet (migrated, deep checks failed) – not checked yet
+- fomo (migrated, deep checks failed) – not checked yet
+- Prop (final stretch, deep checks failed) – not checked yet
+- rayray (final stretch, deep checks failed) – not checked yet
+- DOOM (final stretch, deep checks failed) – not checked yet
+- Mmx (migrated, deep checks failed) – not checked yet
+- Pulse (final stretch, deep checks failed) – not checked yet
+- INVIDYAW (migrated, deep checks failed) – not checked yet
+- MMGA (migrated, deep checks failed) – not checked yet
+- Anthrobot (final stretch, deep checks failed) – not checked yet
+- MMGA (final stretch, deep checks failed) – not checked yet
+- WRONG (final stretch, deep checks failed) – not checked yet
+- Pikku (migrated, deep checks failed) – not checked yet
+- DCFI (final stretch, deep checks failed) – not checked yet
+- PINO (migrated, deep checks failed) – not checked yet
+- USOV (migrated, deep checks failed) – not checked yet
+- Atel (final stretch, deep checks failed) – not checked yet
+- soluna (migrated, deep checks failed) – not checked yet
+- WRONGSEM (final stretch, deep checks failed) – not checked yet
