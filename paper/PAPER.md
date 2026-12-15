@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 02:38 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 03:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,30 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- YGGDRASIL (final stretch, deep checks failed) – not checked yet
-- GREG (final stretch, deep checks failed) – not checked yet
-- SwingVerse (migrated, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- Riley (final stretch, deep checks ok) – not checked yet
-- TRENCHES (final stretch, deep checks failed) – not checked yet
-- DOMINO (final stretch, deep checks failed) – not checked yet
-- FRENS (migrated, deep checks failed) – not checked yet
-- FATIGUE (migrated, deep checks failed) – not checked yet
-- BLOCKADE (final stretch, deep checks failed) – not checked yet
-- SPCX6900 (final stretch, deep checks failed) – not checked yet
-- V1 (final stretch, deep checks failed) – not checked yet
-- dimension9 (final stretch, deep checks failed) – not checked yet
-- SKYNET (final stretch, deep checks failed) – not checked yet
-- FOLIO (migrated, deep checks failed) – not checked yet
-- Mullet (final stretch, deep checks ok) – not checked yet
-- GREG (migrated, deep checks failed) – not checked yet
-- Riley (final stretch, deep checks failed) – not checked yet
-- bands (final stretch, deep checks failed) – not checked yet
-- EGGFOX (migrated, deep checks failed) – not checked yet
-- BUYOUT (final stretch, deep checks failed) – not checked yet
-- PumpMas (final stretch, deep checks failed) – not checked yet
-- gudtek (final stretch, deep checks failed) – not checked yet
-- FOLIO (migrated, deep checks failed) – not checked yet
 - BABYPINO (final stretch, deep checks failed) – not checked yet
 - cheddar (migrated, deep checks failed) – not checked yet
 - Hotel (final stretch, deep checks failed) – not checked yet
@@ -368,3 +344,22 @@ Lessons: none yet
 - TESLA SI (final stretch, deep checks failed) – not checked yet
 - PRESALE (final stretch, deep checks failed) – not checked yet
 - SPIKE (final stretch, deep checks failed) – not checked yet
+- PARASITE (final stretch, deep checks failed) – not checked yet
+- meem (final stretch, deep checks failed) – not checked yet
+- meehm (migrated, deep checks failed) – not checked yet
+- TWINBID (final stretch, deep checks failed) – not checked yet
+- DOMINO (migrated, deep checks failed) – not checked yet
+- MOMO (final stretch, deep checks failed) – not checked yet
+- Ben (final stretch, deep checks failed) – not checked yet
+- eenu (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- APE (final stretch, deep checks failed) – not checked yet
+- LOOP (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- MIND (final stretch, deep checks failed) – not checked yet
+- meemkoin (final stretch, deep checks failed) – not checked yet
+- 1A1zP1 (final stretch, deep checks failed) – not checked yet
+- RUNE (final stretch, deep checks failed) – not checked yet
+- USOV (migrated, deep checks failed) – not checked yet
+- ELDENFLY (final stretch, deep checks failed) – not checked yet
+- CAT (final stretch, deep checks failed) – not checked yet

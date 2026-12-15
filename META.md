@@ -1,19 +1,19 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-15 02:38 UTC · from 26 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-15 03:07 UTC · from 26 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **united** | USOV, USQR |
-| **states** | USOV, USQR |
-| **usov** | USOV |
-| **ventures** | USOV |
+| **reserve** | NBR, USQR |
 | **groktora** | GROKTORA |
 | **quantum** | USQR |
-| **reserve** | USQR |
 | **usqr** | USQR |
-| **entertainment** | MCU |
+| **united** | USQR |
+| **states** | USQR |
 | **marvel** | MCU |
+| **entertainment** | MCU |
+| **national** | NBR |
+| **bitcoin** | NBR |
 | **agenc** | AgenC |
 | **punch** | Punch |
 | **claudia** | CLAUDIA |
@@ -22,18 +22,18 @@ Updated 2026-12-15 02:38 UTC · from 26 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| USOV | United States Oil Ventures | $395.00M |
+| NBR | National Bitcoin Reserve | $154.84M |
 | MCU | MARVEL ENTERTAINMENT | $29.88M |
-| CLAUDIA | CLAUDIA | $10.74M |
+| CLAUDIA | CLAUDIA | $10.54M |
 | GROKTORA | Groktora | $7.03M |
-| MCU | MARVEL ENTERTAINMENT | $5.17M |
+| MCU | MARVEL ENTERTAINMENT | $5.26M |
 | USQR | United States Quantum Reserve | $4.41M |
-| TWO | TWO | $2.92M |
-| AgenC | AgenC | $2.37M |
-| Punch | Punch | $1.43M |
-| PENGUIN | PENGUIN | $958.6k |
-| BROK | BROK | $936.2k |
-| snowball | snowball | $616.3k |
-| Vibed | Vibed | $220.9k |
-| X | X Coin | $218.4k |
-| WEIGHTS | WEIGHTS | $158.8k |
+| TWO | TWO | $3.12M |
+| AgenC | AgenC | $2.51M |
+| Punch | Punch | $1.49M |
+| PENGUIN | PENGUIN | $963.8k |
+| BROK | BROK | $956.8k |
+| snowball | snowball | $547.1k |
+| Vibed | Vibed | $249.3k |
+| BDOG | BDOG | $142.9k |
+| WEIGHTS | WEIGHTS | $123.4k |
