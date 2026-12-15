@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 09:17 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 09:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,24 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- QOGE (migrated, deep checks failed) – not checked yet
-- Floofyu (migrated, deep checks failed) – not checked yet
-- 大阪 (final stretch, deep checks failed) – not checked yet
-- dummy (final stretch, deep checks failed) – not checked yet
-- ChatGPT (final stretch, deep checks failed) – not checked yet
-- 2HEARTS (migrated, deep checks failed) – not checked yet
-- Jinhua (final stretch, deep checks failed) – not checked yet
-- BITPACK (migrated, deep checks failed) – not checked yet
-- ALLOD (final stretch, deep checks failed) – not checked yet
-- Masi (final stretch, deep checks failed) – not checked yet
-- FIND (final stretch, deep checks failed) – not checked yet
-- claude (migrated, deep checks failed) – not checked yet
-- TENEO (migrated, deep checks failed) – not checked yet
-- JELLY (final stretch, deep checks failed) – not checked yet
-- ASTRA (final stretch, deep checks failed) – not checked yet
-- CLOAK (final stretch, deep checks failed) – not checked yet
-- llms (final stretch, deep checks failed) – not checked yet
-- Meowing (final stretch, deep checks failed) – not checked yet
 - Stash (final stretch, deep checks failed) – not checked yet
 - auto (final stretch, deep checks failed) – not checked yet
 - MASK (migrated, deep checks failed) – not checked yet
@@ -368,3 +350,22 @@ Lessons: none yet
 - santa (migrated, deep checks failed) – not checked yet
 - NANT (final stretch, deep checks failed) – not checked yet
 - Ballchy (final stretch, deep checks failed) – not checked yet
+- CHAT (final stretch, deep checks failed) – not checked yet
+- Beaver (final stretch, deep checks ok) – not checked yet
+- QOGE (migrated, deep checks failed) – not checked yet
+- BONDER (final stretch, deep checks failed) – not checked yet
+- MARTIN (final stretch, deep checks ok) – not checked yet
+- ORDILINK (final stretch, deep checks failed) – not checked yet
+- AD (final stretch, deep checks failed) – not checked yet
+- AA (final stretch, deep checks failed) – not checked yet
+- BONDER (final stretch, deep checks failed) – not checked yet
+- BITCAN (final stretch, deep checks failed) – not checked yet
+- edgekit (final stretch, deep checks failed) – not checked yet
+- CT (final stretch, deep checks failed) – not checked yet
+- DYOR (final stretch, deep checks failed) – not checked yet
+- RiversBirds (final stretch, deep checks failed) – not checked yet
+- 2HEARTS (migrated, deep checks failed) – not checked yet
+- EIDEN (final stretch, deep checks failed) – not checked yet
+- Masi (final stretch, deep checks failed) – not checked yet
+- SCRONTY (final stretch, deep checks failed) – not checked yet
+- BROKSHARDS (migrated, deep checks failed) – not checked yet
