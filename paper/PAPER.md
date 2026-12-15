@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 22:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 22:38 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,24 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Runescope (final stretch, deep checks failed) – not checked yet
-- Bouncer (final stretch, deep checks failed) – not checked yet
-- Elonhouse (migrated, deep checks failed) – not checked yet
-- DMR (migrated, deep checks failed) – not checked yet
-- Lucy (migrated, deep checks failed) – not checked yet
-- PUZZLE (final stretch, deep checks failed) – not checked yet
-- twompt (migrated, deep checks failed) – not checked yet
-- MM (migrated, deep checks failed) – not checked yet
-- JokeBear (migrated, deep checks failed) – not checked yet
-- POLL (migrated, deep checks failed) – not checked yet
-- FIGHT (final stretch, deep checks failed) – not checked yet
-- Santa (final stretch, deep checks failed) – not checked yet
-- FLOKIMAS (final stretch, deep checks failed) – not checked yet
-- DMR (migrated, deep checks failed) – not checked yet
-- GENESIS (final stretch, deep checks failed) – not checked yet
-- GameBase (final stretch, deep checks failed) – not checked yet
-- vibe (migrated, deep checks failed) – not checked yet
-- TESLA (migrated, deep checks failed) – not checked yet
 - PARTY (final stretch, deep checks failed) – not checked yet
 - G20 DINNER (migrated, deep checks failed) – not checked yet
 - TWOPAD (final stretch, deep checks failed) – not checked yet
@@ -367,3 +349,26 @@ Lessons: none yet
 - fade (final stretch, deep checks failed) – not checked yet
 - ALBERT (final stretch, deep checks failed) – not checked yet
 - NARNIA (final stretch, deep checks failed) – not checked yet
+- Beagly (final stretch, deep checks failed) – not checked yet
+- BitBalls (migrated, deep checks failed) – not checked yet
+- ROACH (migrated, deep checks failed) – not checked yet
+- fork (migrated, deep checks failed) – not checked yet
+- wifmas (migrated, deep checks failed) – not checked yet
+- Sigil (final stretch, deep checks failed) – not checked yet
+- Doggie (migrated, deep checks failed) – not checked yet
+- sixty (migrated, deep checks failed) – not checked yet
+- Pigger (final stretch, deep checks failed) – not checked yet
+- JARED (final stretch, deep checks failed) – not checked yet
+- Land (migrated, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- launchoor (migrated, deep checks failed) – not checked yet
+- Meeko (final stretch, deep checks failed) – not checked yet
+- Meeko (migrated, deep checks failed) – not checked yet
+- ∅ (final stretch, deep checks failed) – not checked yet
+- OKAY (final stretch, deep checks failed) – not checked yet
+- Adeline (migrated, deep checks failed) – not checked yet
+- SWANTA (final stretch, deep checks failed) – not checked yet
+- Fed Hike (migrated, deep checks failed) – not checked yet
+- Flipside (migrated, deep checks failed) – not checked yet
+- NBC (migrated, deep checks failed) – not checked yet
+- Adeline (final stretch, deep checks failed) – not checked yet

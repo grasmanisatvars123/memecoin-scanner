@@ -1,18 +1,16 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-15 22:10 UTC · from 27 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-15 22:38 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **reserve** | USPR |
-| **power** | USPR |
-| **uspr** | USPR |
-| **united** | USPR |
-| **states** | USPR |
 | **msanta** | MSANTA |
 | **mega** | MSANTA |
 | **santahat** | MSANTA |
 | **clank** | CLANK |
+| **neuralink** | DEADMANROLIN |
+| **deadmanrolin** | DEADMANROLIN |
+| **zach** | DEADMANROLIN |
 | **brok** | BROK |
 | **punch** | Punch |
 | **agenc** | AgenC |
@@ -23,18 +21,18 @@ Updated 2026-12-15 22:10 UTC · from 27 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| USPR | United States Power Reserve | $11.09M |
 | CLAUDIA | CLAUDIA | $10.07M |
+| TWO | TWO | $3.79M |
 | CLANK | CLANK INU | $3.76M |
-| TWO | TWO | $3.71M |
-| mihao | mihao | $3.36M |
+| mihao | mihao | $3.41M |
 | MSANTA | Mega SantaHat | $3.07M |
-| AgenC | AgenC | $2.71M |
-| BROK | BROK | $2.35M |
-| Punch | Punch | $1.25M |
-| PENGUIN | PENGUIN | $654.5k |
-| Pikku | Pikku | $489.2k |
-| NOVA | NOVA | $376.4k |
-| LAST | LAST | $305.0k |
-| PUMPGO | time to go | $163.4k |
-| HAMX | HAMX | $122.2k |
+| AgenC | AgenC | $2.72M |
+| BROK | BROK | $2.07M |
+| DMR | DMR | $1.57M |
+| Punch | Punch | $1.20M |
+| DEADMANROLIN | Zach's Neuralink Coin | $1.16M |
+| PENGUIN | PENGUIN | $658.8k |
+| Pikku | Pikku | $472.0k |
+| NOVA | NOVA | $358.4k |
+| LAST | LAST | $325.1k |
+| DMR | DeadManRolln | $197.0k |
