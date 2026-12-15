@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 16:52 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 17:22 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,22 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CATCAB (migrated, deep checks failed) – not checked yet
-- Web4 (final stretch, deep checks ok) – not checked yet
-- PDAD (migrated, deep checks failed) – not checked yet
-- HUMAN (final stretch, deep checks ok) – not checked yet
-- HUMAN (final stretch, deep checks failed) – not checked yet
-- TrenchWorld (final stretch, deep checks failed) – not checked yet
-- THR (migrated, deep checks failed) – not checked yet
-- Up (migrated, deep checks failed) – not checked yet
-- DECEPTICON (final stretch, deep checks failed) – not checked yet
-- ASLAN (final stretch, deep checks failed) – not checked yet
-- API (final stretch, deep checks failed) – not checked yet
-- SOYBEAN (migrated, deep checks failed) – not checked yet
-- AMAZON (migrated, deep checks failed) – not checked yet
-- OBVERSE (final stretch, deep checks failed) – not checked yet
-- maxing (final stretch, deep checks failed) – not checked yet
-- Miipʉvʉchi (final stretch, deep checks failed) – not checked yet
 - 2BEATS (migrated, deep checks failed) – not checked yet
 - Banana (final stretch, deep checks failed) – not checked yet
 - Coca-Cola (final stretch, deep checks failed) – not checked yet
@@ -366,3 +350,21 @@ Lessons: none yet
 - Looksmaxing (final stretch, deep checks failed) – not checked yet
 - FLIP (final stretch, deep checks ok) – not checked yet
 - G20 (final stretch, deep checks failed) – not checked yet
+- FROK (final stretch, deep checks failed) – not checked yet
+- Etched (final stretch, deep checks ok) – not checked yet
+- if (migrated, deep checks failed) – not checked yet
+- 2MOON (migrated, deep checks failed) – not checked yet
+- Looksmaxing (migrated, deep checks failed) – not checked yet
+- Thanos (migrated, deep checks failed) – not checked yet
+- SP500 (final stretch, deep checks failed) – not checked yet
+- GenZ (migrated, deep checks failed) – not checked yet
+- CTHULHU (final stretch, deep checks failed) – not checked yet
+- goonbot (final stretch, deep checks failed) – not checked yet
+- AQSolana (final stretch, deep checks failed) – not checked yet
+- HUMAN (final stretch, deep checks failed) – not checked yet
+- PUNT (final stretch, deep checks failed) – not checked yet
+- 2HEARTS (migrated, deep checks failed) – not checked yet
+- GenZ (final stretch, deep checks failed) – not checked yet
+- XSolana (final stretch, deep checks failed) – not checked yet
+- SMALLFRY (final stretch, deep checks failed) – not checked yet
+- pNOT (migrated, deep checks failed) – not checked yet

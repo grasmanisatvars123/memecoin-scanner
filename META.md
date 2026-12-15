@@ -1,13 +1,12 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-15 16:52 UTC · from 27 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-15 17:22 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **only** | Up, UpOnly |
 | **gtfs** | GTFS |
-| **punch** | Punch |
 | **brok** | BROK |
+| **punch** | Punch |
 | **agenc** | AgenC |
 | **claudia** | CLAUDIA |
 
@@ -15,18 +14,18 @@ Updated 2026-12-15 16:52 UTC · from 27 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| GTFS | GTFS | $91.05M |
-| CLAUDIA | CLAUDIA | $10.50M |
-| TWO | TWO | $4.86M |
-| AgenC | AgenC | $2.63M |
-| BROK | BROK | $2.33M |
-| Punch | Punch | $1.19M |
-| PENGUIN | PENGUIN | $779.5k |
-| Pikku | Pikku | $666.4k |
-| NOVA | NOVA | $527.8k |
-| PUMPC | Pump Classic | $409.0k |
-| LAST | LAST | $336.2k |
-| Looksmaxing | Looksmaxing | $251.6k |
-| Up | Only Up | $161.1k |
-| UpOnly | UpOnly | $138.7k |
-| SANTAHAT | SANTAHAT | $132.8k |
+| GTFS | GTFS | $91.64M |
+| CLAUDIA | CLAUDIA | $10.39M |
+| TWO | TWO | $5.13M |
+| AgenC | AgenC | $2.60M |
+| BROK | BROK | $2.19M |
+| Punch | Punch | $1.48M |
+| PENGUIN | PENGUIN | $789.6k |
+| Pikku | Pikku | $728.1k |
+| NOVA | NOVA | $477.2k |
+| LAST | LAST | $353.2k |
+| PUMPC | Pump Classic | $268.2k |
+| SANTAHAT | SANTAHAT | $140.6k |
+| HAMX | HAMX | $136.4k |
+| LUCI | LUCI | $135.5k |
+| SOLQUEEN | Solana Queen | $105.0k |
