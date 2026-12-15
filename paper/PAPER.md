@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 23:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 23:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,21 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- YOKAI (migrated, deep checks failed) – not checked yet
-- WISHLIST (final stretch, deep checks failed) – not checked yet
-- NEURALINK (migrated, deep checks failed) – not checked yet
-- unc (migrated, deep checks failed) – not checked yet
-- AI (migrated, deep checks failed) – not checked yet
-- HUGO (migrated, deep checks failed) – not checked yet
-- PIXEL (final stretch, deep checks failed) – not checked yet
-- CRAK (final stretch, deep checks failed) – not checked yet
-- YOKAI (migrated, deep checks failed) – not checked yet
-- NARNIA (migrated, deep checks failed) – not checked yet
-- DEADMANROLIN (migrated, deep checks failed) – not checked yet
-- Royal (final stretch, deep checks failed) – not checked yet
-- DEATH (migrated, deep checks failed) – not checked yet
-- ChatGPT (final stretch, deep checks failed) – not checked yet
-- ME (final stretch, deep checks failed) – not checked yet
 - $WITHYOU (final stretch, deep checks ok) – not checked yet
 - GULAG (migrated, deep checks failed) – not checked yet
 - settle (migrated, deep checks failed) – not checked yet
@@ -381,3 +366,20 @@ Lessons: none yet
 - Etch (final stretch, deep checks failed) – not checked yet
 - UEI (final stretch, deep checks failed) – not checked yet
 - Downald (final stretch, deep checks failed) – not checked yet
+- e/dec (final stretch, deep checks failed) – not checked yet
+- PARTY (migrated, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- PAIDPAL (final stretch, deep checks failed) – not checked yet
+- galaxy (final stretch, deep checks failed) – not checked yet
+- BLOXFI (final stretch, deep checks failed) – not checked yet
+- FRONKS (migrated, deep checks failed) – not checked yet
+- PAWS (final stretch, deep checks failed) – not checked yet
+- RIZZMAS3 (final stretch, deep checks failed) – not checked yet
+- COOPER (migrated, deep checks failed) – not checked yet
+- CAKE (migrated, deep checks failed) – not checked yet
+- 2DEGENS (migrated, deep checks failed) – not checked yet
+- COOPER (migrated, deep checks failed) – not checked yet
+- MIM (migrated, deep checks failed) – not checked yet
+- Seal (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- NEURANOVA9 (final stretch, deep checks failed) – not checked yet
