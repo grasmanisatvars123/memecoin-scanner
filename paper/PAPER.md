@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 00:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 01:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,34 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- VOICES (final stretch, deep checks failed) – not checked yet
-- MAMA (final stretch, deep checks failed) – not checked yet
-- RSI (migrated, deep checks failed) – not checked yet
-- SILKROAD (final stretch, deep checks ok) – not checked yet
-- SRUNE (final stretch, deep checks ok) – not checked yet
-- NVIDIA (migrated, deep checks failed) – not checked yet
-- ◎ (migrated, deep checks failed) – not checked yet
-- HAMX (migrated, deep checks failed) – not checked yet
-- BLC (final stretch, deep checks failed) – not checked yet
-- Sniff (final stretch, deep checks failed) – not checked yet
-- coin (final stretch, deep checks failed) – not checked yet
-- Samsung (migrated, deep checks failed) – not checked yet
-- rayray (final stretch, deep checks failed) – not checked yet
-- PANIC (final stretch, deep checks failed) – not checked yet
-- en-VID-ee-uh (final stretch, deep checks failed) – not checked yet
-- en-VID-ee-uh (final stretch, deep checks ok) – not checked yet
-- CARNOT (final stretch, deep checks failed) – not checked yet
-- GFT (final stretch, deep checks ok) – not checked yet
-- AI (migrated, deep checks failed) – not checked yet
-- BI (migrated, deep checks failed) – not checked yet
-- $ (final stretch, deep checks failed) – not checked yet
-- BIP (final stretch, deep checks failed) – not checked yet
-- Etchlana (final stretch, deep checks failed) – not checked yet
-- OTX (final stretch, deep checks failed) – not checked yet
-- 0Block (final stretch, deep checks failed) – not checked yet
-- PUBLIC (migrated, deep checks failed) – not checked yet
-- PILL (final stretch, deep checks failed) – not checked yet
-- Earth (final stretch, deep checks failed) – not checked yet
 - HOUSE (migrated, deep checks failed) – not checked yet
 - DOOM (final stretch, deep checks failed) – not checked yet
 - SKYDIVE (final stretch, deep checks failed) – not checked yet
@@ -389,3 +361,23 @@ Lessons: none yet
 - Fairgate (final stretch, deep checks failed) – not checked yet
 - shitcoin (final stretch, deep checks failed) – not checked yet
 - RUNECAT (final stretch, deep checks failed) – not checked yet
+- GROKTORA (migrated, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- Anthropad (final stretch, deep checks failed) – not checked yet
+- BITMAS (final stretch, deep checks failed) – not checked yet
+- UPHOUSE (final stretch, deep checks failed) – not checked yet
+- BC (final stretch, deep checks failed) – not checked yet
+- SKYNET (migrated, deep checks failed) – not checked yet
+- USQR (migrated, deep checks failed) – not checked yet
+- MrBeast (final stretch, deep checks failed) – not checked yet
+- pppps (final stretch, deep checks failed) – not checked yet
+- Rein (final stretch, deep checks failed) – not checked yet
+- $NFL (migrated, deep checks failed) – not checked yet
+- FRANK (final stretch, deep checks failed) – not checked yet
+- wifmas (final stretch, deep checks failed) – not checked yet
+- Pubkey (final stretch, deep checks failed) – not checked yet
+- FATIGUE (migrated, deep checks failed) – not checked yet
+- HAMX (final stretch, deep checks failed) – not checked yet
+- YGGDRASIL (final stretch, deep checks failed) – not checked yet
+- GREG (final stretch, deep checks failed) – not checked yet
+- SwingVerse (migrated, deep checks failed) – not checked yet
