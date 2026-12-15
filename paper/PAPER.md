@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 20:44 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 21:12 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,28 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- 2HEARTS (migrated, deep checks failed) – not checked yet
-- OMI (migrated, deep checks failed) – not checked yet
-- FLOKIMAS (final stretch, deep checks failed) – not checked yet
-- ORISIK (final stretch, deep checks failed) – not checked yet
-- pedolon (migrated, deep checks failed) – not checked yet
-- TAIL (final stretch, deep checks failed) – not checked yet
-- NBC (migrated, deep checks failed) – not checked yet
-- DOOMSDIH (final stretch, deep checks failed) – not checked yet
-- CLAUS (migrated, deep checks failed) – not checked yet
-- Okha (final stretch, deep checks failed) – not checked yet
-- ERB (final stretch, deep checks failed) – not checked yet
-- KEA (migrated, deep checks failed) – not checked yet
-- KEA (migrated, deep checks failed) – not checked yet
-- CTRL (final stretch, deep checks failed) – not checked yet
-- potato (migrated, deep checks failed) – not checked yet
-- ROSEPAY (final stretch, deep checks failed) – not checked yet
-- ORDYNALS (migrated, deep checks failed) – not checked yet
-- HORSEMEN (migrated, deep checks failed) – not checked yet
-- EVER (final stretch, deep checks failed) – not checked yet
-- JOB (migrated, deep checks failed) – not checked yet
-- Bobby (final stretch, deep checks ok) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
 - twompt (migrated, deep checks failed) – not checked yet
 - Clanker (final stretch, deep checks failed) – not checked yet
 - RuneStack (final stretch, deep checks failed) – not checked yet
@@ -375,3 +353,18 @@ Lessons: none yet
 - DMR (migrated, deep checks failed) – not checked yet
 - Lucy (migrated, deep checks failed) – not checked yet
 - PUZZLE (final stretch, deep checks failed) – not checked yet
+- twompt (migrated, deep checks failed) – not checked yet
+- MM (migrated, deep checks failed) – not checked yet
+- JokeBear (migrated, deep checks failed) – not checked yet
+- POLL (migrated, deep checks failed) – not checked yet
+- FIGHT (final stretch, deep checks failed) – not checked yet
+- Santa (final stretch, deep checks failed) – not checked yet
+- FLOKIMAS (final stretch, deep checks failed) – not checked yet
+- DMR (migrated, deep checks failed) – not checked yet
+- GENESIS (final stretch, deep checks failed) – not checked yet
+- GameBase (final stretch, deep checks failed) – not checked yet
+- vibe (migrated, deep checks failed) – not checked yet
+- TESLA (migrated, deep checks failed) – not checked yet
+- PARTY (final stretch, deep checks failed) – not checked yet
+- G20 DINNER (migrated, deep checks failed) – not checked yet
+- TWOPAD (final stretch, deep checks failed) – not checked yet
