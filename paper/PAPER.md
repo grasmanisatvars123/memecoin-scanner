@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 15:55 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 16:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,22 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Miipʉvʉchi (final stretch, deep checks failed) – not checked yet
-- X人 (migrated, deep checks failed) – not checked yet
-- Decepticon (final stretch, deep checks failed) – not checked yet
-- Feerin (final stretch, deep checks failed) – not checked yet
-- TIECAT (final stretch, deep checks failed) – not checked yet
-- QGUI (migrated, deep checks failed) – not checked yet
-- Tommie (final stretch, deep checks failed) – not checked yet
-- DOPAMINE (final stretch, deep checks failed) – not checked yet
-- TENCOINS (final stretch, deep checks failed) – not checked yet
-- QTC (migrated, deep checks failed) – not checked yet
-- Miipʉvʉchi (final stretch, deep checks failed) – not checked yet
-- GEN (migrated, deep checks failed) – not checked yet
-- BC (migrated, deep checks failed) – not checked yet
-- ELIE (final stretch, deep checks ok) – not checked yet
-- Lucy (final stretch, deep checks failed) – not checked yet
-- stable (migrated, deep checks failed) – not checked yet
 - SOULS (final stretch, deep checks failed) – not checked yet
 - GHOSTDAO (final stretch, deep checks failed) – not checked yet
 - COMMUNITY (final stretch, deep checks failed) – not checked yet
@@ -370,3 +354,19 @@ Lessons: none yet
 - 2BEATS (migrated, deep checks failed) – not checked yet
 - Banana (final stretch, deep checks failed) – not checked yet
 - Coca-Cola (final stretch, deep checks failed) – not checked yet
+- ORDILINK (migrated, deep checks failed) – not checked yet
+- ath (final stretch, deep checks failed) – not checked yet
+- MEMESTOCKS (migrated, deep checks failed) – not checked yet
+- Translan (migrated, deep checks failed) – not checked yet
+- HYPERFRAMES (final stretch, deep checks failed) – not checked yet
+- UCAT (final stretch, deep checks failed) – not checked yet
+- NEURON (final stretch, deep checks failed) – not checked yet
+- GTFS (migrated, deep checks failed) – not checked yet
+- カンジ (migrated, deep checks failed) – not checked yet
+- SOLAR (migrated, deep checks failed) – not checked yet
+- POLEX (final stretch, deep checks failed) – not checked yet
+- HODL (migrated, deep checks failed) – not checked yet
+- UpOnly (migrated, deep checks failed) – not checked yet
+- FLB (final stretch, deep checks failed) – not checked yet
+- XCAT (migrated, deep checks failed) – not checked yet
+- Tink (final stretch, deep checks failed) – not checked yet
