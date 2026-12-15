@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 22:38 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 23:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,22 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PARTY (final stretch, deep checks failed) – not checked yet
-- G20 DINNER (migrated, deep checks failed) – not checked yet
-- TWOPAD (final stretch, deep checks failed) – not checked yet
-- VIBESCHOOL (migrated, deep checks failed) – not checked yet
-- 10x (migrated, deep checks failed) – not checked yet
-- MM (migrated, deep checks failed) – not checked yet
-- Olivia (final stretch, deep checks failed) – not checked yet
-- Pablito (final stretch, deep checks failed) – not checked yet
-- JOBLESS (migrated, deep checks failed) – not checked yet
-- VADER (final stretch, deep checks failed) – not checked yet
-- ∅ (final stretch, deep checks failed) – not checked yet
-- CATEMAS (final stretch, deep checks failed) – not checked yet
-- ODALL (final stretch, deep checks failed) – not checked yet
-- calling (final stretch, deep checks ok) – not checked yet
-- chonk (final stretch, deep checks failed) – not checked yet
-- assface (migrated, deep checks failed) – not checked yet
 - YOKAI (migrated, deep checks failed) – not checked yet
 - WISHLIST (final stretch, deep checks failed) – not checked yet
 - NEURALINK (migrated, deep checks failed) – not checked yet
@@ -372,3 +356,28 @@ Lessons: none yet
 - Flipside (migrated, deep checks failed) – not checked yet
 - NBC (migrated, deep checks failed) – not checked yet
 - Adeline (final stretch, deep checks failed) – not checked yet
+- ft (migrated, deep checks failed) – not checked yet
+- Lift (final stretch, deep checks failed) – not checked yet
+- AgencOS (final stretch, deep checks failed) – not checked yet
+- RADICALLY (final stretch, deep checks failed) – not checked yet
+- Rent (final stretch, deep checks failed) – not checked yet
+- Pnut (final stretch, deep checks failed) – not checked yet
+- PIXELMINT (final stretch, deep checks failed) – not checked yet
+- Dige (final stretch, deep checks failed) – not checked yet
+- GLYPH (final stretch, deep checks failed) – not checked yet
+- MSTR (final stretch, deep checks failed) – not checked yet
+- まめっち (migrated, deep checks failed) – not checked yet
+- ADELINE (final stretch, deep checks failed) – not checked yet
+- pill (final stretch, deep checks failed) – not checked yet
+- GOD (final stretch, deep checks failed) – not checked yet
+- EVIL (migrated, deep checks failed) – not checked yet
+- P7 (final stretch, deep checks failed) – not checked yet
+- BAGWORK (final stretch, deep checks failed) – not checked yet
+- HALON (final stretch, deep checks failed) – not checked yet
+- ATTN  (final stretch, deep checks failed) – not checked yet
+- SpaceDrop (migrated, deep checks failed) – not checked yet
+- M69Q (final stretch, deep checks failed) – not checked yet
+- CIA (migrated, deep checks failed) – not checked yet
+- Etch (final stretch, deep checks failed) – not checked yet
+- UEI (final stretch, deep checks failed) – not checked yet
+- Downald (final stretch, deep checks failed) – not checked yet

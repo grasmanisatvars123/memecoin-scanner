@@ -1,16 +1,13 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-15 22:38 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-15 23:07 UTC · from 38 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **msanta** | MSANTA |
-| **mega** | MSANTA |
-| **santahat** | MSANTA |
 | **clank** | CLANK |
-| **neuralink** | DEADMANROLIN |
-| **deadmanrolin** | DEADMANROLIN |
-| **zach** | DEADMANROLIN |
+| **banking** | NBC |
+| **currency** | NBC |
+| **national** | NBC |
 | **brok** | BROK |
 | **punch** | Punch |
 | **agenc** | AgenC |
@@ -21,18 +18,18 @@ Updated 2026-12-15 22:38 UTC · from 34 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CLAUDIA | CLAUDIA | $10.07M |
-| TWO | TWO | $3.79M |
+| NBC | NBC | $121.06M |
+| NBC | National Banking Currency | $115.17M |
+| CLAUDIA | CLAUDIA | $10.23M |
+| TWO | TWO | $3.99M |
+| JOB | JOB | $3.82M |
 | CLANK | CLANK INU | $3.76M |
-| mihao | mihao | $3.41M |
-| MSANTA | Mega SantaHat | $3.07M |
-| AgenC | AgenC | $2.72M |
-| BROK | BROK | $2.07M |
-| DMR | DMR | $1.57M |
+| mihao | mihao | $3.36M |
+| AgenC | AgenC | $2.68M |
+| BROK | BROK | $2.34M |
+| DMR | DMR | $1.32M |
 | Punch | Punch | $1.20M |
-| DEADMANROLIN | Zach's Neuralink Coin | $1.16M |
-| PENGUIN | PENGUIN | $658.8k |
-| Pikku | Pikku | $472.0k |
-| NOVA | NOVA | $358.4k |
-| LAST | LAST | $325.1k |
-| DMR | DeadManRolln | $197.0k |
+| PENGUIN | PENGUIN | $646.8k |
+| Pikku | Pikku | $477.3k |
+| DEADMANROLIN | Zach's Neuralink Coin | $461.7k |
+| LAST | LAST | $404.4k |
