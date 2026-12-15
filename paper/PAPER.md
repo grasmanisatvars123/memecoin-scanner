@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 13:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 13:33 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,15 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- WAiNK (final stretch, deep checks failed) – not checked yet
-- WAiNK (final stretch, deep checks failed) – not checked yet
-- GEN (migrated, deep checks failed) – not checked yet
-- QOGE (migrated, deep checks failed) – not checked yet
-- Zetch (final stretch, deep checks failed) – not checked yet
-- Tucked (migrated, deep checks failed) – not checked yet
-- GREY (final stretch, deep checks failed) – not checked yet
-- PARK (final stretch, deep checks failed) – not checked yet
-- FOUR (migrated, deep checks failed) – not checked yet
 - SHSTR (final stretch, deep checks failed) – not checked yet
 - VCAP (final stretch, deep checks failed) – not checked yet
 - overthinker (final stretch, deep checks failed) – not checked yet
@@ -357,3 +348,15 @@ Lessons: none yet
 - Chill (final stretch, deep checks failed) – not checked yet
 - Royal (final stretch, deep checks failed) – not checked yet
 - LP (final stretch, deep checks failed) – not checked yet
+- Mani (final stretch, deep checks failed) – not checked yet
+- Harold (final stretch, deep checks failed) – not checked yet
+- Lattice (final stretch, deep checks failed) – not checked yet
+- EVERYTHING (final stretch, deep checks failed) – not checked yet
+- SANTAHAT (migrated, deep checks failed) – not checked yet
+- TEN (final stretch, deep checks failed) – not checked yet
+- Estela (final stretch, deep checks failed) – not checked yet
+- SEND (final stretch, deep checks failed) – not checked yet
+- Mani (final stretch, deep checks failed) – not checked yet
+- Dogimus (final stretch, deep checks failed) – not checked yet
+- Dogimus (final stretch, deep checks ok) – not checked yet
+- Dogimus (final stretch, deep checks failed) – not checked yet
