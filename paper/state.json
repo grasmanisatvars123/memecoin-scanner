@@ -2,241 +2,6 @@
  "sol_eur": 64.9,
  "start_sol": 1.5408320493066254,
  "watch": {
-  "4Wr37sfXNs3yAsMyUWTDPnosFMrDkZYv5AJRtSQ2WwMi": {
-   "name": "NANT",
-   "stage": "final stretch",
-   "since": 1797325995.0957544,
-   "mc0": 6107.19,
-   "deep_ok": false,
-   "deep_fails": [
-    "4 top wallets first used in the same 10 min (wallet farm)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "AqGFuV3piztdWQ6e4vN2wpLGLDzqT6pmpzj7Gc9upump": {
-   "name": "Ballchy",
-   "stage": "final stretch",
-   "since": 1797326090.7738059,
-   "mc0": 9101.4,
-   "deep_ok": false,
-   "deep_fails": [
-    "9 wallets bought in the launch block (bundle)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "FTP6BjudLGwWhNdxrk2MxWkqmQDcmSzxNMLt4b1Wpump": {
-   "name": "CHAT",
-   "stage": "final stretch",
-   "since": 1797326393.5939863,
-   "mc0": 7045.4,
-   "deep_ok": false,
-   "deep_fails": [
-    "6 wallets bought in the launch block (bundle)",
-    "ticker already ran 5x before (not OG)",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "8ELiPc3zQEMBRaqKmaeGPYwXBcWPc928zXYwEg4hHdKo": {
-   "name": "Beaver",
-   "stage": "final stretch",
-   "since": 1797326589.2924685,
-   "mc0": 5200.81,
-   "deep_ok": true,
-   "deep_fails": [],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "39NhaQsyJQ2yY6r65J5UE5TA1nt82mtCXJoLYm5Xpump": {
-   "name": "QOGE",
-   "stage": "migrated",
-   "since": 1797326651.23246,
-   "mc0": 33515.0,
-   "deep_ok": false,
-   "deep_fails": [
-    "8 insider-network wallets"
-   ],
-   "pool": "GMjJVb4i5tbaq8J25jSbcU9A7FEvLtV3aypSuXJEiKcx",
-   "rug_ok": false,
-   "dex": "pumpswap",
-   "pool_t": 1797326651.2324665
-  },
-  "J8zoqkr5Rd8dM1N9dabk9Gz13EP8zUFuYAp3ZGVDpump": {
-   "name": "BONDER",
-   "stage": "final stretch",
-   "since": 1797326744.9329336,
-   "mc0": 1566.68,
-   "deep_ok": false,
-   "deep_fails": [
-    "already dumped 92% from its high in the last 15 min"
-   ],
-   "pool": null,
-   "rug_ok": false,
-   "dex": "pump-fun"
-  },
-  "Dk8bkEaGguayGfroWNYeTmH7gd5oDDefpTMeCsjwpgWa": {
-   "name": "MARTIN",
-   "stage": "final stretch",
-   "since": 1797326825.8490798,
-   "mc0": 4568.87,
-   "deep_ok": true,
-   "deep_fails": [],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "FCtygNNbj3vnBKm4ZJrM93na6WRvrMg4uwkuCrBzpump": {
-   "name": "ORDILINK",
-   "stage": "final stretch",
-   "since": 1797326858.2486603,
-   "mc0": 4025.5,
-   "deep_ok": false,
-   "deep_fails": [
-    "dev holds 10.0%",
-    "only 28 holders"
-   ],
-   "pool": null,
-   "rug_ok": false,
-   "dex": "pump-fun"
-  },
-  "8JEXPGhkb3y9MVhZDCzYJZZgkNm8NE6vCSi5QyaDpump": {
-   "name": "AD",
-   "stage": "final stretch",
-   "since": 1797326980.5273445,
-   "mc0": 2363.2,
-   "deep_ok": false,
-   "deep_fails": [
-    "already dumped 60% from its high in the last 15 min",
-    "5 wallets bought in the launch block (bundle)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "AdyojZSeH5277xtDwXPV79N1JiGVKjF43ZwTMsG2pump": {
-   "name": "AA",
-   "stage": "final stretch",
-   "since": 1797327136.8638825,
-   "mc0": 1661.59,
-   "deep_ok": false,
-   "deep_fails": [
-    "10 wallets bought in the launch block (bundle)",
-    "first buyers took 27% of supply (snipe/bundle)",
-    "5 top holders have the same SOL balance",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "4FVBrg5GNv6jiiwfx2kkKYy7iSuxQEqV9cGxXrmDpump": {
-   "name": "BONDER",
-   "stage": "final stretch",
-   "since": 1797327163.0418432,
-   "mc0": 1885.62,
-   "deep_ok": false,
-   "deep_fails": [
-    "already dumped 58% from its high in the last 15 min",
-    "10 wallets bought in the launch block (bundle)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "7o1Wrgwk4fo8F1CybwJVv5E43hDCKuk8JGKuav2QETCH": {
-   "name": "BITCAN",
-   "stage": "final stretch",
-   "since": 1797327256.9384425,
-   "mc0": 3475.47,
-   "deep_ok": false,
-   "deep_fails": [
-    "fell 35% while being checked",
-    "only 79 holders",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "3Q6cD5BbY1Ysrk34McM6RBAcXWYPV8XDDUixqa39pump": {
-   "name": "edgekit",
-   "stage": "final stretch",
-   "since": 1797327319.4428327,
-   "mc0": 7188.61,
-   "deep_ok": false,
-   "deep_fails": [
-    "8 top wallets first used in the same 10 min (wallet farm)",
-    "12 of top 15 wallets are < 24h old"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "DN72LgtmfFDnDVP9mQboVEooNdNUxJ8GFY7f3SUjJ1m": {
-   "name": "CT",
-   "stage": "final stretch",
-   "since": 1797327380.5235631,
-   "mc0": 6890.11,
-   "deep_ok": false,
-   "deep_fails": [
-    "4 wallets bought in the launch block (bundle)",
-    "only 82 holders",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump": {
-   "name": "DYOR",
-   "stage": "final stretch",
-   "since": 1797327599.6517086,
-   "mc0": 10912.08,
-   "deep_ok": false,
-   "deep_fails": [
-    "5 wallets bought in the launch block (bundle)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "CADRAYRGTNYYKW5LhfevSrRd2fRuzVgnHLNtGVsQpump": {
-   "name": "RiversBirds",
-   "stage": "final stretch",
-   "since": 1797327637.7028406,
-   "mc0": 11263.96,
-   "deep_ok": false,
-   "deep_fails": [
-    "10 wallets bought in the launch block (bundle)",
-    "first buyers took 31% of supply (snipe/bundle)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "BqUrTdjvFeDBVvvqozqtiB8v3YLhr2FRpuJtAUGYpump": {
-   "name": "2HEARTS",
-   "stage": "migrated",
-   "since": 1797327659.749871,
-   "mc0": 27460.0,
-   "deep_ok": false,
-   "deep_fails": [
-    "a holder has 5.7%",
-    "top 10 hold 34%",
-    "335 insider-network wallets"
-   ],
-   "pool": "3vHYZ9vsoGq4VCYeuA8WFBLJh7iRS6F65rXerVJRoPY4",
-   "rug_ok": false,
-   "dex": "pumpswap",
-   "pool_t": 1797327659.749883
-  },
   "4CSUpGTTu5WtY2F7bhKe8NhYJEzDh9fMNQExRQR5pump": {
    "name": "EIDEN",
    "stage": "final stretch",
@@ -655,6 +420,271 @@
    "deep_fails": [
     "5 wallets bought in the launch block (bundle)"
    ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "9KFzHmexurC66AbB5Xupz9kgfpeRmgkTdM7LMoWpump": {
+   "name": "HODLCURVE",
+   "stage": "final stretch",
+   "since": 1797331623.0496664,
+   "mc0": 6445.9,
+   "deep_ok": false,
+   "deep_fails": [
+    "bundle/first-buyer wallets still hold 5% (Terminal 'Bundles %')",
+    "13 wallets bought in the launch block (bundle)",
+    "first buyers took 25% of supply (snipe/bundle)",
+    "DEX paid early / at a low market cap",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "6bFseRc82bMsWmhv3pACKWh97fiwQdYmbZckFFY7HA1M": {
+   "name": "Billy",
+   "stage": "final stretch",
+   "since": 1797331690.3101368,
+   "mc0": 9447.51,
+   "deep_ok": false,
+   "deep_fails": [
+    "4 wallets bought in the launch block (bundle)",
+    "ticker already ran 11x before (not OG)",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "4b7u8xeXX8fUnV5o6Fce7aiwqLDacw6oD6NQ4u1jpump": {
+   "name": "world",
+   "stage": "final stretch",
+   "since": 1797331732.7310584,
+   "mc0": 4195.69,
+   "deep_ok": false,
+   "deep_fails": [
+    "RugCheck danger: Creator history of rugged tokens",
+    "serial dev (32 coins)",
+    "ticker already ran 3x before (not OG)",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "63Y1khPxWFSZFUsDsTAMhgB896hFZqmGuf1seR5zpump": {
+   "name": "TWO",
+   "stage": "migrated",
+   "since": 1797331778.5675094,
+   "mc0": 20604.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "5 wallets bought in the launch block (bundle)",
+    "first buyers took 65% of supply (snipe/bundle)",
+    "ticker already ran 11x before (not OG)",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": "AvUf7tEGXqiAz8orwtxVzGJaDmzgXjKxZvVKpQbPJ24t",
+   "rug_ok": true,
+   "dex": "pumpswap",
+   "pool_t": 1797331778.5675185
+  },
+  "B7toEJUTyNxCymusXsgtApXmQYtJKuHgLmvTz8x2pump": {
+   "name": "Billy",
+   "stage": "final stretch",
+   "since": 1797331905.28874,
+   "mc0": 5009.37,
+   "deep_ok": false,
+   "deep_fails": [
+    "a holder has 5.0%",
+    "ticker already ran 11x before (not OG)",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "8DUC3xZyRaTa7yw19HWrRouYqCc8hCPzQ152q7gVpump": {
+   "name": "AGENT",
+   "stage": "final stretch",
+   "since": 1797331981.382454,
+   "mc0": 15151.54,
+   "deep_ok": false,
+   "deep_fails": [
+    "6 wallets bought in the launch block (bundle)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "6rry5xWEdqpgTDgjGehp2u3qbEdxdNz1wu5GVn3wpump": {
+   "name": "Rockstar",
+   "stage": "migrated",
+   "since": 1797332107.947645,
+   "mc0": 16000.68,
+   "deep_ok": false,
+   "deep_fails": [
+    "RugCheck danger: Top 10 holders high ownership",
+    "RugCheck danger: Single holder ownership",
+    "a holder has 68.2%",
+    "top 10 hold 74%"
+   ],
+   "pool": "8JYrMLaZPQ7rikEkYmrGmtMAFKSU4xb17BbamYyAk3go",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797332107.9476547
+  },
+  "AARj6x7GALgFkSVvavdKhjNeRKN7ngtSxWHxmupQpump": {
+   "name": "Billy",
+   "stage": "final stretch",
+   "since": 1797332163.0739915,
+   "mc0": 5874.05,
+   "deep_ok": false,
+   "deep_fails": [
+    "RugCheck danger: Creator history of rugged tokens",
+    "RugCheck danger: Single holder ownership",
+    "dev holds 56.4%",
+    "only 33 holders"
+   ],
+   "pool": null,
+   "rug_ok": false,
+   "dex": "pump-fun"
+  },
+  "4firqw1RDQpUY5ct1PP9C6SkGC7VRs8vSaYgPmZCpump": {
+   "name": "Powerball",
+   "stage": "final stretch",
+   "since": 1797332364.9944746,
+   "mc0": 2736.32,
+   "deep_ok": false,
+   "deep_fails": [
+    "4 wallets bought in the launch block (bundle)",
+    "first buyers took 25% of supply (snipe/bundle)",
+    "RugCheck danger: Creator history of rugged tokens",
+    "a holder has 4.9%",
+    "serial dev (47 coins)",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "E5mouECGTB7d4tq4hypjC4GpjU1NJg6vEeHsMkW4pump": {
+   "name": "Trenchmas",
+   "stage": "final stretch",
+   "since": 1797332385.1086526,
+   "mc0": 6578.12,
+   "deep_ok": false,
+   "deep_fails": [
+    "12 wallets bought in the launch block (bundle)",
+    "first buyers took 23% of supply (snipe/bundle)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "CEoCWYdF2opEbusKZTSCmT1LsrmmGKfVPk46taXMpump": {
+   "name": "ORDILINK",
+   "stage": "migrated",
+   "since": 1797332724.2510824,
+   "mc0": 26758.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "a holder has 6.0%",
+    "top 10 hold 34%"
+   ],
+   "pool": "F5SDuxMXcDyfUjKprYPYDNc69auccReLW9njq79aCVc2",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797332724.251089
+  },
+  "2Sg6FQt2NmJ3zJhwRVtHQDgMXt7BkQT9PUBvcrVApump": {
+   "name": "GEN",
+   "stage": "migrated",
+   "since": 1797332724.4675796,
+   "mc0": 41194.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "a holder has 11.0%",
+    "top 10 hold 68%"
+   ],
+   "pool": "5GdoVm3GVULd37q1EZ92uahm8pEL7BP74LW1VNpXW5Jp",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797332724.467596
+  },
+  "5NMwqniwzF5bwPT2rMtGPEKSv8LQddtyi9eC8Dux8SjZ": {
+   "name": "ชั้ง",
+   "stage": "final stretch",
+   "since": 1797332831.1543252,
+   "mc0": 4500.42,
+   "deep_ok": true,
+   "deep_fails": [],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "9aWvmJjQW6bVLsWF2i78tqAzDUQto1hXRygoRQ5cpump": {
+   "name": "cash",
+   "stage": "final stretch",
+   "since": 1797332831.4474523,
+   "mc0": 13689.5,
+   "deep_ok": false,
+   "deep_fails": [
+    "9 wallets bought in the launch block (bundle)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "ASAiRLb3QsYnk7pohtqUwWtaPYjTxrp5kL4LzEyJpump": {
+   "name": "Anthropic",
+   "stage": "migrated",
+   "since": 1797332833.4783611,
+   "mc0": 3151.88,
+   "deep_ok": false,
+   "deep_fails": [
+    "RugCheck danger: Top 10 holders high ownership",
+    "dev holds 31.1%",
+    "a holder has 11.8%",
+    "top 10 hold 47%"
+   ],
+   "pool": "6vHatZbdsmUpwXb9hCddvj9sYxMA4BYWEVoLYPbrpF5d",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797332833.4783692
+  },
+  "2KYHL5kRyALBDmiBfCRLfUi2hoq8NGXMpCfTNR9Ypump": {
+   "name": "BRIEFED",
+   "stage": "final stretch",
+   "since": 1797332892.719012,
+   "mc0": 6120.44,
+   "deep_ok": true,
+   "deep_fails": [],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "Ap6rbs1rtGeLnanY5412u42JCjcvGQEH1zeugUMsLpdG": {
+   "name": "Obee",
+   "stage": "final stretch",
+   "since": 1797332940.7538602,
+   "mc0": 8499.21,
+   "deep_ok": false,
+   "deep_fails": [
+    "10 wallets bought in the launch block (bundle)",
+    "first buyers took 23% of supply (snipe/bundle)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "2WHGidhPHxccKBzNni3d5RjjbBkFLby1Fmn6Z8XKpump": {
+   "name": "PUMPMAS",
+   "stage": "final stretch",
+   "since": 1797333013.8371792,
+   "mc0": 6869.16,
+   "deep_ok": true,
+   "deep_fails": [],
    "pool": null,
    "rug_ok": true,
    "dex": "pump-fun"
@@ -11654,54 +11684,6 @@
    ],
    "equity_log": [
     [
-     "17:59",
-     0.0917
-    ],
-    [
-     "18:02",
-     0.0917
-    ],
-    [
-     "18:05",
-     0.0917
-    ],
-    [
-     "18:05",
-     0.0917
-    ],
-    [
-     "18:07",
-     0.0917
-    ],
-    [
-     "18:10",
-     0.0917
-    ],
-    [
-     "18:13",
-     0.0917
-    ],
-    [
-     "18:16",
-     0.0917
-    ],
-    [
-     "18:19",
-     0.0917
-    ],
-    [
-     "18:22",
-     0.0917
-    ],
-    [
-     "18:25",
-     0.0917
-    ],
-    [
-     "18:28",
-     0.0917
-    ],
-    [
      "18:30",
      0.0917
     ],
@@ -13251,6 +13233,54 @@
     ],
     [
      "10:42",
+     0.0917
+    ],
+    [
+     "10:44",
+     0.0917
+    ],
+    [
+     "10:47",
+     0.0917
+    ],
+    [
+     "10:49",
+     0.0917
+    ],
+    [
+     "10:53",
+     0.0917
+    ],
+    [
+     "10:55",
+     0.0917
+    ],
+    [
+     "10:58",
+     0.0917
+    ],
+    [
+     "11:00",
+     0.0917
+    ],
+    [
+     "11:03",
+     0.0917
+    ],
+    [
+     "11:05",
+     0.0917
+    ],
+    [
+     "11:08",
+     0.0917
+    ],
+    [
+     "11:11",
+     0.0917
+    ],
+    [
+     "11:11",
      0.0917
     ]
    ],
@@ -13268,54 +13298,6 @@
    "closed": [],
    "equity_log": [
     [
-     "17:59",
-     1.5408
-    ],
-    [
-     "18:02",
-     1.5408
-    ],
-    [
-     "18:05",
-     1.5408
-    ],
-    [
-     "18:05",
-     1.5408
-    ],
-    [
-     "18:07",
-     1.5408
-    ],
-    [
-     "18:10",
-     1.5408
-    ],
-    [
-     "18:13",
-     1.5408
-    ],
-    [
-     "18:16",
-     1.5408
-    ],
-    [
-     "18:19",
-     1.5408
-    ],
-    [
-     "18:22",
-     1.5408
-    ],
-    [
-     "18:25",
-     1.5408
-    ],
-    [
-     "18:28",
-     1.5408
-    ],
-    [
      "18:30",
      1.5408
     ],
@@ -14865,6 +14847,54 @@
     ],
     [
      "10:42",
+     1.5408
+    ],
+    [
+     "10:44",
+     1.5408
+    ],
+    [
+     "10:47",
+     1.5408
+    ],
+    [
+     "10:49",
+     1.5408
+    ],
+    [
+     "10:53",
+     1.5408
+    ],
+    [
+     "10:55",
+     1.5408
+    ],
+    [
+     "10:58",
+     1.5408
+    ],
+    [
+     "11:00",
+     1.5408
+    ],
+    [
+     "11:03",
+     1.5408
+    ],
+    [
+     "11:05",
+     1.5408
+    ],
+    [
+     "11:08",
+     1.5408
+    ],
+    [
+     "11:11",
+     1.5408
+    ],
+    [
+     "11:11",
      1.5408
     ]
    ],

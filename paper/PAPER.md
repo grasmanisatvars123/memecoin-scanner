@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 10:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 11:11 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- NANT (final stretch, deep checks failed) – not checked yet
-- Ballchy (final stretch, deep checks failed) – not checked yet
-- CHAT (final stretch, deep checks failed) – not checked yet
-- Beaver (final stretch, deep checks ok) – not checked yet
-- QOGE (migrated, deep checks failed) – not checked yet
-- BONDER (final stretch, deep checks failed) – not checked yet
-- MARTIN (final stretch, deep checks ok) – not checked yet
-- ORDILINK (final stretch, deep checks failed) – not checked yet
-- AD (final stretch, deep checks failed) – not checked yet
-- AA (final stretch, deep checks failed) – not checked yet
-- BONDER (final stretch, deep checks failed) – not checked yet
-- BITCAN (final stretch, deep checks failed) – not checked yet
-- edgekit (final stretch, deep checks failed) – not checked yet
-- CT (final stretch, deep checks failed) – not checked yet
-- DYOR (final stretch, deep checks failed) – not checked yet
-- RiversBirds (final stretch, deep checks failed) – not checked yet
-- 2HEARTS (migrated, deep checks failed) – not checked yet
 - EIDEN (final stretch, deep checks failed) – not checked yet
 - Masi (final stretch, deep checks failed) – not checked yet
 - SCRONTY (final stretch, deep checks failed) – not checked yet
@@ -359,3 +342,21 @@ Lessons: none yet
 - wAxiom (final stretch, deep checks failed) – not checked yet
 - ETCHYBALL (final stretch, deep checks failed) – not checked yet
 - TSS (final stretch, deep checks failed) – not checked yet
+- HODLCURVE (final stretch, deep checks failed) – not checked yet
+- Billy (final stretch, deep checks failed) – not checked yet
+- world (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- Billy (final stretch, deep checks failed) – not checked yet
+- AGENT (final stretch, deep checks failed) – not checked yet
+- Rockstar (migrated, deep checks failed) – not checked yet
+- Billy (final stretch, deep checks failed) – not checked yet
+- Powerball (final stretch, deep checks failed) – not checked yet
+- Trenchmas (final stretch, deep checks failed) – not checked yet
+- ORDILINK (migrated, deep checks failed) – not checked yet
+- GEN (migrated, deep checks failed) – not checked yet
+- ชั้ง (final stretch, deep checks ok) – not checked yet
+- cash (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- BRIEFED (final stretch, deep checks ok) – not checked yet
+- Obee (final stretch, deep checks failed) – not checked yet
+- PUMPMAS (final stretch, deep checks ok) – not checked yet
