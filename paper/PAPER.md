@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 05:58 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 06:26 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Dating (final stretch, deep checks failed) – not checked yet
-- STRATA (final stretch, deep checks failed) – not checked yet
-- TOPBLAST (final stretch, deep checks failed) – not checked yet
-- STC (final stretch, deep checks failed) – not checked yet
-- McDonald's (final stretch, deep checks failed) – not checked yet
-- keepalive (final stretch, deep checks failed) – not checked yet
-- UOX (migrated, deep checks failed) – not checked yet
-- gambul (final stretch, deep checks ok) – not checked yet
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- GOAT (final stretch, deep checks failed) – not checked yet
-- BC (final stretch, deep checks failed) – not checked yet
-- gambul (final stretch, deep checks failed) – not checked yet
-- Credibly (migrated, deep checks failed) – not checked yet
-- assface (final stretch, deep checks failed) – not checked yet
-- スイ (final stretch, deep checks failed) – not checked yet
-- ORDYNALS (migrated, deep checks failed) – not checked yet
-- Luddite (final stretch, deep checks failed) – not checked yet
 - fomo (migrated, deep checks failed) – not checked yet
 - assface (final stretch, deep checks failed) – not checked yet
 - Bear (final stretch, deep checks failed) – not checked yet
@@ -355,3 +338,10 @@ Lessons: none yet
 - beel (final stretch, deep checks failed) – not checked yet
 - 3AN1 (final stretch, deep checks failed) – not checked yet
 - POKEX (final stretch, deep checks failed) – not checked yet
+- USOI (migrated, deep checks failed) – not checked yet
+- ORDILINK (migrated, deep checks failed) – not checked yet
+- Runeball (final stretch, deep checks failed) – not checked yet
+- STEVE (final stretch, deep checks failed) – not checked yet
+- スイ (final stretch, deep checks failed) – not checked yet
+- claude (migrated, deep checks failed) – not checked yet
+- STEVE (final stretch, deep checks failed) – not checked yet
