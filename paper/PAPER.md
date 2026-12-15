@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 21:12 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 21:41 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,20 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- twompt (migrated, deep checks failed) – not checked yet
-- Clanker (final stretch, deep checks failed) – not checked yet
-- RuneStack (final stretch, deep checks failed) – not checked yet
-- Human (final stretch, deep checks failed) – not checked yet
-- twompt (final stretch, deep checks failed) – not checked yet
-- BLIZZARD (final stretch, deep checks failed) – not checked yet
-- UNCLE (final stretch, deep checks failed) – not checked yet
-- TWOPLAYERS (final stretch, deep checks failed) – not checked yet
-- USPR (migrated, deep checks failed) – not checked yet
-- ZANTA (final stretch, deep checks failed) – not checked yet
-- 벨라 (final stretch, deep checks failed) – not checked yet
-- CANARY (final stretch, deep checks failed) – not checked yet
-- ZANTA (final stretch, deep checks failed) – not checked yet
-- Bread (final stretch, deep checks failed) – not checked yet
 - fine (final stretch, deep checks failed) – not checked yet
 - ODALL (migrated, deep checks failed) – not checked yet
 - MSANTA (migrated, deep checks failed) – not checked yet
@@ -368,3 +354,18 @@ Lessons: none yet
 - PARTY (final stretch, deep checks failed) – not checked yet
 - G20 DINNER (migrated, deep checks failed) – not checked yet
 - TWOPAD (final stretch, deep checks failed) – not checked yet
+- VIBESCHOOL (migrated, deep checks failed) – not checked yet
+- 10x (migrated, deep checks failed) – not checked yet
+- MM (migrated, deep checks failed) – not checked yet
+- Olivia (final stretch, deep checks failed) – not checked yet
+- Pablito (final stretch, deep checks failed) – not checked yet
+- JOBLESS (migrated, deep checks failed) – not checked yet
+- VADER (final stretch, deep checks failed) – not checked yet
+- ∅ (final stretch, deep checks failed) – not checked yet
+- CATEMAS (final stretch, deep checks failed) – not checked yet
+- ODALL (final stretch, deep checks failed) – not checked yet
+- calling (final stretch, deep checks ok) – not checked yet
+- chonk (final stretch, deep checks failed) – not checked yet
+- assface (migrated, deep checks failed) – not checked yet
+- YOKAI (migrated, deep checks failed) – not checked yet
+- WISHLIST (final stretch, deep checks failed) – not checked yet
