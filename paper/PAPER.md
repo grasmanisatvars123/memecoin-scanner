@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 08:20 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 08:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,25 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- shelvicular (final stretch, deep checks failed) – not checked yet
-- Jesus (migrated, deep checks failed) – not checked yet
-- STEVE (final stretch, deep checks failed) – not checked yet
-- TENEO (migrated, deep checks failed) – not checked yet
-- HOMELESS (final stretch, deep checks failed) – not checked yet
-- SPAY (final stretch, deep checks failed) – not checked yet
-- Claude AI (migrated, deep checks failed) – not checked yet
-- STEVE (final stretch, deep checks failed) – not checked yet
-- SWARM (migrated, deep checks failed) – not checked yet
-- ELON (final stretch, deep checks failed) – not checked yet
-- GOAT (migrated, deep checks failed) – not checked yet
-- EMC (final stretch, deep checks failed) – not checked yet
-- PACKMON (final stretch, deep checks failed) – not checked yet
-- 1SOL (final stretch, deep checks failed) – not checked yet
-- steve (final stretch, deep checks failed) – not checked yet
-- Grok (final stretch, deep checks failed) – not checked yet
-- SANTA (final stretch, deep checks failed) – not checked yet
-- froq (final stretch, deep checks failed) – not checked yet
-- DISNEY (final stretch, deep checks failed) – not checked yet
 - ASTRA (migrated, deep checks failed) – not checked yet
 - EMOJI (final stretch, deep checks failed) – not checked yet
 - Floofyu (final stretch, deep checks failed) – not checked yet
@@ -368,3 +349,21 @@ Lessons: none yet
 - Meowing (final stretch, deep checks failed) – not checked yet
 - Stash (final stretch, deep checks failed) – not checked yet
 - auto (final stretch, deep checks failed) – not checked yet
+- MASK (migrated, deep checks failed) – not checked yet
+- ART (final stretch, deep checks ok) – not checked yet
+- XPAY (migrated, deep checks failed) – not checked yet
+- WRC (final stretch, deep checks failed) – not checked yet
+- Bluvvy (final stretch, deep checks failed) – not checked yet
+- Pokémon (final stretch, deep checks failed) – not checked yet
+- Floofyu (final stretch, deep checks failed) – not checked yet
+- POCKET (final stretch, deep checks failed) – not checked yet
+- スイ (final stretch, deep checks failed) – not checked yet
+- pupu (final stretch, deep checks failed) – not checked yet
+- sleigh (final stretch, deep checks failed) – not checked yet
+- SPAY (final stretch, deep checks failed) – not checked yet
+- CTB (final stretch, deep checks failed) – not checked yet
+- WALK (final stretch, deep checks failed) – not checked yet
+- MAX (final stretch, deep checks failed) – not checked yet
+- EMC (final stretch, deep checks failed) – not checked yet
+- Baum (final stretch, deep checks failed) – not checked yet
+- BTC (final stretch, deep checks failed) – not checked yet
