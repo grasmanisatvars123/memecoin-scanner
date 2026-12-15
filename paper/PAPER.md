@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 12:08 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 12:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,21 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- wAxiom (final stretch, deep checks failed) – not checked yet
-- ETCHYBALL (final stretch, deep checks failed) – not checked yet
-- TSS (final stretch, deep checks failed) – not checked yet
-- HODLCURVE (final stretch, deep checks failed) – not checked yet
-- Billy (final stretch, deep checks failed) – not checked yet
-- world (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- Billy (final stretch, deep checks failed) – not checked yet
-- AGENT (final stretch, deep checks failed) – not checked yet
-- Rockstar (migrated, deep checks failed) – not checked yet
-- Billy (final stretch, deep checks failed) – not checked yet
-- Powerball (final stretch, deep checks failed) – not checked yet
-- Trenchmas (final stretch, deep checks failed) – not checked yet
-- ORDILINK (migrated, deep checks failed) – not checked yet
-- GEN (migrated, deep checks failed) – not checked yet
 - ชั้ง (final stretch, deep checks ok) – not checked yet
 - cash (final stretch, deep checks failed) – not checked yet
 - Anthropic (migrated, deep checks failed) – not checked yet
@@ -360,3 +345,21 @@ Lessons: none yet
 - SHSTR (final stretch, deep checks failed) – not checked yet
 - VCAP (final stretch, deep checks failed) – not checked yet
 - overthinker (final stretch, deep checks failed) – not checked yet
+- $HATCAT (final stretch, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- mayhem (final stretch, deep checks failed) – not checked yet
+- Rein (final stretch, deep checks failed) – not checked yet
+- MFC (final stretch, deep checks failed) – not checked yet
+- FOOTY (final stretch, deep checks failed) – not checked yet
+- RUDOLPH (final stretch, deep checks failed) – not checked yet
+- F2F (final stretch, deep checks failed) – not checked yet
+- WOULD (migrated, deep checks failed) – not checked yet
+- Christmas (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- GEMINI (final stretch, deep checks failed) – not checked yet
+- AYEBRAH (final stretch, deep checks failed) – not checked yet
+- CLASS (final stretch, deep checks failed) – not checked yet
+- POKECUP (final stretch, deep checks failed) – not checked yet
+- GTA6 Coin (final stretch, deep checks failed) – not checked yet
+- billy (final stretch, deep checks failed) – not checked yet
+- Sigil (final stretch, deep checks failed) – not checked yet
