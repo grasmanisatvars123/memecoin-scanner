@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 13:33 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 14:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,22 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SHSTR (final stretch, deep checks failed) – not checked yet
-- VCAP (final stretch, deep checks failed) – not checked yet
-- overthinker (final stretch, deep checks failed) – not checked yet
-- $HATCAT (final stretch, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- mayhem (final stretch, deep checks failed) – not checked yet
-- Rein (final stretch, deep checks failed) – not checked yet
-- MFC (final stretch, deep checks failed) – not checked yet
-- FOOTY (final stretch, deep checks failed) – not checked yet
-- RUDOLPH (final stretch, deep checks failed) – not checked yet
-- F2F (final stretch, deep checks failed) – not checked yet
-- WOULD (migrated, deep checks failed) – not checked yet
-- Christmas (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- GEMINI (final stretch, deep checks failed) – not checked yet
-- AYEBRAH (final stretch, deep checks failed) – not checked yet
 - CLASS (final stretch, deep checks failed) – not checked yet
 - POKECUP (final stretch, deep checks failed) – not checked yet
 - GTA6 Coin (final stretch, deep checks failed) – not checked yet
@@ -360,3 +344,19 @@ Lessons: none yet
 - Dogimus (final stretch, deep checks failed) – not checked yet
 - Dogimus (final stretch, deep checks ok) – not checked yet
 - Dogimus (final stretch, deep checks failed) – not checked yet
+- SANTA (final stretch, deep checks failed) – not checked yet
+- VAMPCAT (final stretch, deep checks failed) – not checked yet
+- SideWally (migrated, deep checks ok) – not checked yet
+- DARK (final stretch, deep checks failed) – not checked yet
+- WAHHHCAT (final stretch, deep checks failed) – not checked yet
+- F2F (migrated, deep checks failed) – not checked yet
+- SOULS (final stretch, deep checks failed) – not checked yet
+- Dogimus (final stretch, deep checks failed) – not checked yet
+- Jbilly (final stretch, deep checks failed) – not checked yet
+- FOOTYFKS (final stretch, deep checks ok) – not checked yet
+- BITCAT (final stretch, deep checks failed) – not checked yet
+- Bitcat (final stretch, deep checks failed) – not checked yet
+- BITCAT (final stretch, deep checks failed) – not checked yet
+- WEN (final stretch, deep checks failed) – not checked yet
+- ORIGAMI (final stretch, deep checks failed) – not checked yet
+- THR (migrated, deep checks failed) – not checked yet
