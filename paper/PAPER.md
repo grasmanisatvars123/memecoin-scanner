@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 09:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 10:14 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,24 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Stash (final stretch, deep checks failed) – not checked yet
-- auto (final stretch, deep checks failed) – not checked yet
-- MASK (migrated, deep checks failed) – not checked yet
-- ART (final stretch, deep checks ok) – not checked yet
-- XPAY (migrated, deep checks failed) – not checked yet
-- WRC (final stretch, deep checks failed) – not checked yet
-- Bluvvy (final stretch, deep checks failed) – not checked yet
-- Pokémon (final stretch, deep checks failed) – not checked yet
-- Floofyu (final stretch, deep checks failed) – not checked yet
-- POCKET (final stretch, deep checks failed) – not checked yet
-- スイ (final stretch, deep checks failed) – not checked yet
-- pupu (final stretch, deep checks failed) – not checked yet
-- sleigh (final stretch, deep checks failed) – not checked yet
-- SPAY (final stretch, deep checks failed) – not checked yet
-- CTB (final stretch, deep checks failed) – not checked yet
-- WALK (final stretch, deep checks failed) – not checked yet
-- MAX (final stretch, deep checks failed) – not checked yet
-- EMC (final stretch, deep checks failed) – not checked yet
 - Baum (final stretch, deep checks failed) – not checked yet
 - BTC (final stretch, deep checks failed) – not checked yet
 - ETCHPAID (final stretch, deep checks failed) – not checked yet
@@ -369,3 +351,18 @@ Lessons: none yet
 - Masi (final stretch, deep checks failed) – not checked yet
 - SCRONTY (final stretch, deep checks failed) – not checked yet
 - BROKSHARDS (migrated, deep checks failed) – not checked yet
+- TENEO (migrated, deep checks failed) – not checked yet
+- nothing (final stretch, deep checks failed) – not checked yet
+- XPAY (migrated, deep checks failed) – not checked yet
+- AXA (final stretch, deep checks ok) – not checked yet
+- ChatGPT (final stretch, deep checks failed) – not checked yet
+- something (final stretch, deep checks failed) – not checked yet
+- max (final stretch, deep checks failed) – not checked yet
+- real (migrated, deep checks failed) – not checked yet
+- DRIPR (final stretch, deep checks failed) – not checked yet
+- RIPS (final stretch, deep checks failed) – not checked yet
+- QOGE (migrated, deep checks failed) – not checked yet
+- WHEEL (final stretch, deep checks failed) – not checked yet
+- Bluvvy (migrated, deep checks failed) – not checked yet
+- ACT (migrated, deep checks failed) – not checked yet
+- Benchpad (final stretch, deep checks ok) – not checked yet
