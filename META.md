@@ -1,11 +1,11 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-15 03:36 UTC · from 24 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-15 04:04 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **entertainment** | MCU |
 | **marvel** | MCU |
+| **entertainment** | MCU |
 | **bitcoin** | NBR |
 | **national** | NBR |
 | **reserve** | NBR |
@@ -18,18 +18,18 @@ Updated 2026-12-15 03:36 UTC · from 24 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| NBR | National Bitcoin Reserve | $154.36M |
-| USOV | USOV | $80.37M |
-| MCU | MARVEL ENTERTAINMENT | $29.88M |
-| CLAUDIA | CLAUDIA | $10.27M |
-| MCU | MARVEL ENTERTAINMENT | $5.26M |
-| TWO | TWO | $3.29M |
-| AgenC | AgenC | $2.84M |
-| Punch | Punch | $1.55M |
-| PENGUIN | PENGUIN | $974.9k |
-| BROK | BROK | $838.4k |
-| snowball | snowball | $575.5k |
-| Vibed | Vibed | $273.0k |
-| WEIGHTS | WEIGHTS | $159.8k |
-| BDOG | BDOG | $124.7k |
-| ORDILINK | ORDILINK | $103.5k |
+| NBR | National Bitcoin Reserve | $154.15M |
+| USOV | USOV | $79.72M |
+| CLAUDIA | CLAUDIA | $10.45M |
+| MCU | MARVEL ENTERTAINMENT | $5.21M |
+| TWO | TWO | $3.18M |
+| AgenC | AgenC | $2.76M |
+| Punch | Punch | $1.49M |
+| PENGUIN | PENGUIN | $976.3k |
+| BROK | BROK | $810.8k |
+| snowball | snowball | $573.9k |
+| Vibed | Vibed | $256.5k |
+| WEIGHTS | WEIGHTS | $121.6k |
+| BDOG | BDOG | $117.6k |
+| ORDILINK | ORDILINK | $90.1k |
+| BCAT | BCAT | $80.8k |

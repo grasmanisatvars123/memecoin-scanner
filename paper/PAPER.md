@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 03:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 04:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,16 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- tundra (final stretch, deep checks failed) – not checked yet
-- MCU (migrated, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- USEFUL (final stretch, deep checks ok) – not checked yet
-- HIVE (final stretch, deep checks failed) – not checked yet
-- PEG (final stretch, deep checks failed) – not checked yet
-- BEAR (final stretch, deep checks failed) – not checked yet
-- NBR (migrated, deep checks failed) – not checked yet
-- TESLA SI (final stretch, deep checks failed) – not checked yet
-- PRESALE (final stretch, deep checks failed) – not checked yet
 - SPIKE (final stretch, deep checks failed) – not checked yet
 - PARASITE (final stretch, deep checks failed) – not checked yet
 - meem (final stretch, deep checks failed) – not checked yet
@@ -356,3 +346,16 @@ Lessons: none yet
 - DOLLAR (migrated, deep checks failed) – not checked yet
 - TikTok US (final stretch, deep checks failed) – not checked yet
 - LOL (final stretch, deep checks failed) – not checked yet
+- GOAL (final stretch, deep checks failed) – not checked yet
+- BASILISK (migrated, deep checks failed) – not checked yet
+- UGR (migrated, deep checks failed) – not checked yet
+- Emergent (final stretch, deep checks failed) – not checked yet
+- HOLOCAT (final stretch, deep checks failed) – not checked yet
+- Coca-Cola (final stretch, deep checks failed) – not checked yet
+- GTFS (migrated, deep checks failed) – not checked yet
+- DOF (migrated, deep checks failed) – not checked yet
+- Estela (final stretch, deep checks failed) – not checked yet
+- Grok AI (migrated, deep checks failed) – not checked yet
+- Estela (migrated, deep checks failed) – not checked yet
+- GIVAURA (final stretch, deep checks failed) – not checked yet
+- Snowchain (final stretch, deep checks failed) – not checked yet
