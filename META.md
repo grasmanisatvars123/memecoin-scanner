@@ -1,11 +1,11 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-15 07:23 UTC · from 19 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-15 07:51 UTC · from 19 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **agenc** | AgenC |
 | **brok** | BROK |
+| **agenc** | AgenC |
 | **punch** | Punch |
 | **beights** | BEIGHTS |
 | **claudia** | CLAUDIA |
@@ -14,18 +14,18 @@ Updated 2026-12-15 07:23 UTC · from 19 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CLAUDIA | CLAUDIA | $10.12M |
-| TWO | TWO | $3.81M |
-| AgenC | AgenC | $2.49M |
-| BEIGHTS | BEIGHTS | $1.38M |
-| Punch | Punch | $1.19M |
-| BROK | BROK | $1.10M |
-| PENGUIN | PENGUIN | $865.7k |
-| USOI | United States Oil Index | $772.6k |
-| snowball | snowball | $454.4k |
-| Vibed | Vibed | $271.8k |
-| BCAT | BCAT | $114.9k |
-| WEIGHTS | WEIGHTS | $113.4k |
-| BDOG | BDOG | $100.7k |
-| ORDILINK | ORDILINK | $89.7k |
+| CLAUDIA | CLAUDIA | $10.38M |
+| TWO | TWO | $4.43M |
+| AgenC | AgenC | $2.55M |
+| BEIGHTS | BEIGHTS | $1.47M |
+| BROK | BROK | $1.29M |
+| Punch | Punch | $1.24M |
+| PENGUIN | PENGUIN | $880.4k |
+| USOI | United States Oil Index | $777.3k |
+| snowball | snowball | $471.5k |
+| Vibed | Vibed | $244.4k |
+| WEIGHTS | WEIGHTS | $146.8k |
+| BDOG | BDOG | $117.2k |
 | Higher | Fuck You Higher | $89.6k |
+| ORDILINK | ORDILINK | $83.0k |
+| CATWIF | Cat wif wand & Hat | $74.9k |
