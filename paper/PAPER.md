@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 11:11 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 11:39 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,19 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- EIDEN (final stretch, deep checks failed) – not checked yet
-- Masi (final stretch, deep checks failed) – not checked yet
-- SCRONTY (final stretch, deep checks failed) – not checked yet
-- BROKSHARDS (migrated, deep checks failed) – not checked yet
-- TENEO (migrated, deep checks failed) – not checked yet
-- nothing (final stretch, deep checks failed) – not checked yet
-- XPAY (migrated, deep checks failed) – not checked yet
-- AXA (final stretch, deep checks ok) – not checked yet
-- ChatGPT (final stretch, deep checks failed) – not checked yet
-- something (final stretch, deep checks failed) – not checked yet
-- max (final stretch, deep checks failed) – not checked yet
-- real (migrated, deep checks failed) – not checked yet
-- DRIPR (final stretch, deep checks failed) – not checked yet
 - RIPS (final stretch, deep checks failed) – not checked yet
 - QOGE (migrated, deep checks failed) – not checked yet
 - WHEEL (final stretch, deep checks failed) – not checked yet
@@ -360,3 +347,21 @@ Lessons: none yet
 - BRIEFED (final stretch, deep checks ok) – not checked yet
 - Obee (final stretch, deep checks failed) – not checked yet
 - PUMPMAS (final stretch, deep checks ok) – not checked yet
+- Loudr (final stretch, deep checks failed) – not checked yet
+- BAGUETTE (final stretch, deep checks failed) – not checked yet
+- Tucked (final stretch, deep checks failed) – not checked yet
+- MSANTA (final stretch, deep checks failed) – not checked yet
+- Samsung (final stretch, deep checks failed) – not checked yet
+- Son (final stretch, deep checks failed) – not checked yet
+- DYOR (migrated, deep checks failed) – not checked yet
+- ORDILINK (migrated, deep checks failed) – not checked yet
+- HOMC (final stretch, deep checks failed) – not checked yet
+- JEPA (final stretch, deep checks failed) – not checked yet
+- edgekit (migrated, deep checks failed) – not checked yet
+- CRIME (final stretch, deep checks failed) – not checked yet
+- Believe (final stretch, deep checks failed) – not checked yet
+- Class (final stretch, deep checks failed) – not checked yet
+- REPLY (final stretch, deep checks failed) – not checked yet
+- WAiNK (final stretch, deep checks failed) – not checked yet
+- WAiNK (final stretch, deep checks failed) – not checked yet
+- GEN (migrated, deep checks failed) – not checked yet
