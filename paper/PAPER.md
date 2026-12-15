@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 01:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 01:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,29 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- HOUSE (migrated, deep checks failed) – not checked yet
-- DOOM (final stretch, deep checks failed) – not checked yet
-- SKYDIVE (final stretch, deep checks failed) – not checked yet
-- AVENGERSCOIN (migrated, deep checks failed) – not checked yet
-- SKYDIVE (final stretch, deep checks failed) – not checked yet
-- GOHAN (migrated, deep checks failed) – not checked yet
-- zkLean (final stretch, deep checks failed) – not checked yet
-- ANTHROBOT (final stretch, deep checks failed) – not checked yet
-- unmet (migrated, deep checks failed) – not checked yet
-- fomo (migrated, deep checks failed) – not checked yet
-- Prop (final stretch, deep checks failed) – not checked yet
-- rayray (final stretch, deep checks failed) – not checked yet
-- DOOM (final stretch, deep checks failed) – not checked yet
-- Mmx (migrated, deep checks failed) – not checked yet
-- Pulse (final stretch, deep checks failed) – not checked yet
-- INVIDYAW (migrated, deep checks failed) – not checked yet
-- MMGA (migrated, deep checks failed) – not checked yet
-- Anthrobot (final stretch, deep checks failed) – not checked yet
-- MMGA (final stretch, deep checks failed) – not checked yet
-- WRONG (final stretch, deep checks failed) – not checked yet
-- Pikku (migrated, deep checks failed) – not checked yet
-- DCFI (final stretch, deep checks failed) – not checked yet
-- PINO (migrated, deep checks failed) – not checked yet
 - USOV (migrated, deep checks failed) – not checked yet
 - Atel (final stretch, deep checks failed) – not checked yet
 - soluna (migrated, deep checks failed) – not checked yet
@@ -381,3 +358,31 @@ Lessons: none yet
 - YGGDRASIL (final stretch, deep checks failed) – not checked yet
 - GREG (final stretch, deep checks failed) – not checked yet
 - SwingVerse (migrated, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- Riley (final stretch, deep checks ok) – not checked yet
+- TRENCHES (final stretch, deep checks failed) – not checked yet
+- DOMINO (final stretch, deep checks failed) – not checked yet
+- FRENS (migrated, deep checks failed) – not checked yet
+- FATIGUE (migrated, deep checks failed) – not checked yet
+- BLOCKADE (final stretch, deep checks failed) – not checked yet
+- SPCX6900 (final stretch, deep checks failed) – not checked yet
+- V1 (final stretch, deep checks failed) – not checked yet
+- dimension9 (final stretch, deep checks failed) – not checked yet
+- SKYNET (final stretch, deep checks failed) – not checked yet
+- FOLIO (migrated, deep checks failed) – not checked yet
+- Mullet (final stretch, deep checks ok) – not checked yet
+- GREG (migrated, deep checks failed) – not checked yet
+- Riley (final stretch, deep checks failed) – not checked yet
+- bands (final stretch, deep checks failed) – not checked yet
+- EGGFOX (migrated, deep checks failed) – not checked yet
+- BUYOUT (final stretch, deep checks failed) – not checked yet
+- PumpMas (final stretch, deep checks failed) – not checked yet
+- gudtek (final stretch, deep checks failed) – not checked yet
+- FOLIO (migrated, deep checks failed) – not checked yet
+- BABYPINO (final stretch, deep checks failed) – not checked yet
+- cheddar (migrated, deep checks failed) – not checked yet
+- Hotel (final stretch, deep checks failed) – not checked yet
+- Devin (final stretch, deep checks failed) – not checked yet
+- STRESS (final stretch, deep checks failed) – not checked yet
+- Luci (migrated, deep checks failed) – not checked yet
+- PULSE (final stretch, deep checks failed) – not checked yet
