@@ -1,39 +1,40 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-15 01:41 UTC · from 35 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-15 02:10 UTC · from 37 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **united** | USOV, USQR |
 | **states** | USOV, USQR |
-| **hamx** | HAMX |
-| **usov** | USOV |
+| **united** | USOV, USQR |
 | **ventures** | USOV |
+| **usov** | USOV |
 | **groktora** | GROKTORA |
 | **usqr** | USQR |
 | **quantum** | USQR |
 | **reserve** | USQR |
-| **brok** | BROK |
+| **entertainment** | MCU |
+| **marvel** | MCU |
 | **agenc** | AgenC |
 | **punch** | Punch |
+| **penguin** | PENGUIN |
 | **claudia** | CLAUDIA |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| USOV | United States Oil Ventures | $393.34M |
-| USOV | United States Oil Ventures | $256.11M |
-| HAMX | HAMX | $13.75M |
-| CLAUDIA | CLAUDIA | $10.26M |
-| GROKTORA | Groktora | $6.95M |
-| USQR | United States Quantum Reserve | $4.35M |
+| USOV | United States Oil Ventures | $395.00M |
+| USOV | United States Oil Ventures | $256.05M |
+| MCU | MARVEL ENTERTAINMENT | $29.88M |
+| CLAUDIA | CLAUDIA | $10.62M |
+| GROKTORA | Groktora | $7.03M |
+| USQR | United States Quantum Reserve | $4.41M |
 | TWO | TWO | $2.86M |
-| AgenC | AgenC | $2.60M |
-| Punch | Punch | $1.50M |
-| BROK | BROK | $1.08M |
-| PENGUIN | PENGUIN | $989.4k |
-| snowball | snowball | $687.5k |
-| HAMX | Cupsey Hunter | $259.4k |
-| Vibed | Vibed | $174.0k |
-| BDOG | BDOG | $148.8k |
+| AgenC | AgenC | $2.55M |
+| Punch | Punch | $1.51M |
+| PENGUIN | PENGUIN | $1.01M |
+| BROK | BROK | $983.5k |
+| snowball | snowball | $672.7k |
+| X | X Coin | $324.8k |
+| Vibed | Vibed | $198.2k |
+| BDOG | BDOG | $144.5k |

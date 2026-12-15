@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 01:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 02:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,27 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- USOV (migrated, deep checks failed) – not checked yet
-- Atel (final stretch, deep checks failed) – not checked yet
-- soluna (migrated, deep checks failed) – not checked yet
-- WRONGSEM (final stretch, deep checks failed) – not checked yet
-- Lattice (final stretch, deep checks failed) – not checked yet
-- settle (final stretch, deep checks failed) – not checked yet
-- HINDSIGHT (final stretch, deep checks failed) – not checked yet
-- Daxter (migrated, deep checks failed) – not checked yet
-- WIN (migrated, deep checks failed) – not checked yet
-- Crypto (migrated, deep checks failed) – not checked yet
-- AI (final stretch, deep checks failed) – not checked yet
-- SKYDIVE (final stretch, deep checks failed) – not checked yet
-- COMET (final stretch, deep checks ok) – not checked yet
-- HINDSIGHT (final stretch, deep checks failed) – not checked yet
-- Carved (final stretch, deep checks failed) – not checked yet
-- Impacc (final stretch, deep checks failed) – not checked yet
-- $SANTA (final stretch, deep checks failed) – not checked yet
-- fit96 (final stretch, deep checks failed) – not checked yet
-- Microsoft (migrated, deep checks failed) – not checked yet
-- wen (migrated, deep checks failed) – not checked yet
-- USOV (migrated, deep checks failed) – not checked yet
 - yuBot (final stretch, deep checks failed) – not checked yet
 - MAXIMUS (final stretch, deep checks failed) – not checked yet
 - Fairgate (final stretch, deep checks failed) – not checked yet
@@ -386,3 +365,19 @@ Lessons: none yet
 - STRESS (final stretch, deep checks failed) – not checked yet
 - Luci (migrated, deep checks failed) – not checked yet
 - PULSE (final stretch, deep checks failed) – not checked yet
+- X (final stretch, deep checks failed) – not checked yet
+- Cybercity (final stretch, deep checks failed) – not checked yet
+- X (migrated, deep checks failed) – not checked yet
+- TIKTOK (final stretch, deep checks failed) – not checked yet
+- MOONROCK (migrated, deep checks failed) – not checked yet
+- X (final stretch, deep checks ok) – not checked yet
+- FRENS (migrated, deep checks failed) – not checked yet
+- XDOGE (migrated, deep checks failed) – not checked yet
+- MetaMask (migrated, deep checks failed) – not checked yet
+- settle (final stretch, deep checks failed) – not checked yet
+- MetaMask (migrated, deep checks failed) – not checked yet
+- ORROW (final stretch, deep checks failed) – not checked yet
+- LUCI (final stretch, deep checks failed) – not checked yet
+- crickets (migrated, deep checks failed) – not checked yet
+- tundra (final stretch, deep checks failed) – not checked yet
+- MCU (migrated, deep checks failed) – not checked yet
