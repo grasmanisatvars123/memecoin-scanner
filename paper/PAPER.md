@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 14:30 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 14:58 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,18 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Chill (final stretch, deep checks failed) – not checked yet
-- Royal (final stretch, deep checks failed) – not checked yet
-- LP (final stretch, deep checks failed) – not checked yet
-- Mani (final stretch, deep checks failed) – not checked yet
-- Harold (final stretch, deep checks failed) – not checked yet
-- Lattice (final stretch, deep checks failed) – not checked yet
-- EVERYTHING (final stretch, deep checks failed) – not checked yet
-- SANTAHAT (migrated, deep checks failed) – not checked yet
-- TEN (final stretch, deep checks failed) – not checked yet
-- Estela (final stretch, deep checks failed) – not checked yet
-- SEND (final stretch, deep checks failed) – not checked yet
-- Mani (final stretch, deep checks failed) – not checked yet
 - Dogimus (final stretch, deep checks failed) – not checked yet
 - Dogimus (final stretch, deep checks ok) – not checked yet
 - Dogimus (final stretch, deep checks failed) – not checked yet
@@ -360,3 +348,20 @@ Lessons: none yet
 - X人 (migrated, deep checks failed) – not checked yet
 - Decepticon (final stretch, deep checks failed) – not checked yet
 - Feerin (final stretch, deep checks failed) – not checked yet
+- TIECAT (final stretch, deep checks failed) – not checked yet
+- QGUI (migrated, deep checks failed) – not checked yet
+- Tommie (final stretch, deep checks failed) – not checked yet
+- DOPAMINE (final stretch, deep checks failed) – not checked yet
+- TENCOINS (final stretch, deep checks failed) – not checked yet
+- QTC (migrated, deep checks failed) – not checked yet
+- Miipʉvʉchi (final stretch, deep checks failed) – not checked yet
+- GEN (migrated, deep checks failed) – not checked yet
+- BC (migrated, deep checks failed) – not checked yet
+- ELIE (final stretch, deep checks ok) – not checked yet
+- Lucy (final stretch, deep checks failed) – not checked yet
+- stable (migrated, deep checks failed) – not checked yet
+- SOULS (final stretch, deep checks failed) – not checked yet
+- GHOSTDAO (final stretch, deep checks failed) – not checked yet
+- COMMUNITY (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- TIECAT (migrated, deep checks failed) – not checked yet
