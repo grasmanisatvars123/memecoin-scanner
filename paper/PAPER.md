@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 20:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 20:44 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,25 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Sat (final stretch, deep checks failed) – not checked yet
-- ORDYNALS (migrated, deep checks failed) – not checked yet
-- Jimmy (final stretch, deep checks failed) – not checked yet
-- TwoHolders (final stretch, deep checks failed) – not checked yet
-- HYPE (migrated, deep checks failed) – not checked yet
-- BITCAT (final stretch, deep checks failed) – not checked yet
-- SpaceX (final stretch, deep checks failed) – not checked yet
-- ONERUNE (final stretch, deep checks failed) – not checked yet
-- CHIPTO (final stretch, deep checks failed) – not checked yet
-- QHACK (final stretch, deep checks failed) – not checked yet
-- CHIPTO (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- CAPX (final stretch, deep checks failed) – not checked yet
-- TWITCHPAD (final stretch, deep checks failed) – not checked yet
-- Up (final stretch, deep checks failed) – not checked yet
-- ORISIK (final stretch, deep checks failed) – not checked yet
-- 1A1zP1 (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- AMC (migrated, deep checks failed) – not checked yet
 - 2HEARTS (migrated, deep checks failed) – not checked yet
 - OMI (migrated, deep checks failed) – not checked yet
 - FLOKIMAS (final stretch, deep checks failed) – not checked yet
@@ -368,3 +349,29 @@ Lessons: none yet
 - ZANTA (final stretch, deep checks failed) – not checked yet
 - Bread (final stretch, deep checks failed) – not checked yet
 - fine (final stretch, deep checks failed) – not checked yet
+- ODALL (migrated, deep checks failed) – not checked yet
+- MSANTA (migrated, deep checks failed) – not checked yet
+- Etchnomus (final stretch, deep checks failed) – not checked yet
+- qoge (final stretch, deep checks failed) – not checked yet
+- GIVEMAS (migrated, deep checks failed) – not checked yet
+- PUMPGO (migrated, deep checks failed) – not checked yet
+- PUMPGO (migrated, deep checks failed) – not checked yet
+- Rubbit (final stretch, deep checks failed) – not checked yet
+- сαт (final stretch, deep checks ok) – not checked yet
+- TOMMIE (final stretch, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- AVENGERS (migrated, deep checks failed) – not checked yet
+- DMR (migrated, deep checks failed) – not checked yet
+- ETCHYINU (final stretch, deep checks failed) – not checked yet
+- PUMPGO (migrated, deep checks failed) – not checked yet
+- DMR (migrated, deep checks failed) – not checked yet
+- 2DEGENS (final stretch, deep checks failed) – not checked yet
+- DOOMSDAY (migrated, deep checks failed) – not checked yet
+- ORDBRANCH (final stretch, deep checks failed) – not checked yet
+- MSTR2100 (final stretch, deep checks failed) – not checked yet
+- Runescope (final stretch, deep checks failed) – not checked yet
+- Bouncer (final stretch, deep checks failed) – not checked yet
+- Elonhouse (migrated, deep checks failed) – not checked yet
+- DMR (migrated, deep checks failed) – not checked yet
+- Lucy (migrated, deep checks failed) – not checked yet
+- PUZZLE (final stretch, deep checks failed) – not checked yet
