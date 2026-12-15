@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 03:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 03:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,27 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BABYPINO (final stretch, deep checks failed) – not checked yet
-- cheddar (migrated, deep checks failed) – not checked yet
-- Hotel (final stretch, deep checks failed) – not checked yet
-- Devin (final stretch, deep checks failed) – not checked yet
-- STRESS (final stretch, deep checks failed) – not checked yet
-- Luci (migrated, deep checks failed) – not checked yet
-- PULSE (final stretch, deep checks failed) – not checked yet
-- X (final stretch, deep checks failed) – not checked yet
-- Cybercity (final stretch, deep checks failed) – not checked yet
-- X (migrated, deep checks failed) – not checked yet
-- TIKTOK (final stretch, deep checks failed) – not checked yet
-- MOONROCK (migrated, deep checks failed) – not checked yet
-- X (final stretch, deep checks ok) – not checked yet
-- FRENS (migrated, deep checks failed) – not checked yet
-- XDOGE (migrated, deep checks failed) – not checked yet
-- MetaMask (migrated, deep checks failed) – not checked yet
-- settle (final stretch, deep checks failed) – not checked yet
-- MetaMask (migrated, deep checks failed) – not checked yet
-- ORROW (final stretch, deep checks failed) – not checked yet
-- LUCI (final stretch, deep checks failed) – not checked yet
-- crickets (migrated, deep checks failed) – not checked yet
 - tundra (final stretch, deep checks failed) – not checked yet
 - MCU (migrated, deep checks failed) – not checked yet
 - Anthropic (migrated, deep checks failed) – not checked yet
@@ -363,3 +342,17 @@ Lessons: none yet
 - USOV (migrated, deep checks failed) – not checked yet
 - ELDENFLY (final stretch, deep checks failed) – not checked yet
 - CAT (final stretch, deep checks failed) – not checked yet
+- Quants (final stretch, deep checks failed) – not checked yet
+- Coca-Cola (final stretch, deep checks failed) – not checked yet
+- MINTMIND (final stretch, deep checks failed) – not checked yet
+- HODL (final stretch, deep checks failed) – not checked yet
+- moralfagging (final stretch, deep checks failed) – not checked yet
+- MINDS (final stretch, deep checks failed) – not checked yet
+- HEIGHTS (final stretch, deep checks failed) – not checked yet
+- Bodie (final stretch, deep checks failed) – not checked yet
+- RUNESHARE (final stretch, deep checks failed) – not checked yet
+- Goal (final stretch, deep checks failed) – not checked yet
+- Coca-Cola (final stretch, deep checks failed) – not checked yet
+- DOLLAR (migrated, deep checks failed) – not checked yet
+- TikTok US (final stretch, deep checks failed) – not checked yet
+- LOL (final stretch, deep checks failed) – not checked yet
