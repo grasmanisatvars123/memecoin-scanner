@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 05:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 05:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,18 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- LOL (final stretch, deep checks failed) – not checked yet
-- GOAL (final stretch, deep checks failed) – not checked yet
-- BASILISK (migrated, deep checks failed) – not checked yet
-- UGR (migrated, deep checks failed) – not checked yet
-- Emergent (final stretch, deep checks failed) – not checked yet
-- HOLOCAT (final stretch, deep checks failed) – not checked yet
-- Coca-Cola (final stretch, deep checks failed) – not checked yet
-- GTFS (migrated, deep checks failed) – not checked yet
-- DOF (migrated, deep checks failed) – not checked yet
-- Estela (final stretch, deep checks failed) – not checked yet
-- Grok AI (migrated, deep checks failed) – not checked yet
-- Estela (migrated, deep checks failed) – not checked yet
 - GIVAURA (final stretch, deep checks failed) – not checked yet
 - Snowchain (final stretch, deep checks failed) – not checked yet
 - GTA6 (final stretch, deep checks failed) – not checked yet
@@ -357,3 +345,17 @@ Lessons: none yet
 - fomo (migrated, deep checks failed) – not checked yet
 - assface (final stretch, deep checks failed) – not checked yet
 - Bear (final stretch, deep checks failed) – not checked yet
+- LUCI (migrated, deep checks failed) – not checked yet
+- THOU (final stretch, deep checks failed) – not checked yet
+- shelvicular (final stretch, deep checks failed) – not checked yet
+- DEFIB (migrated, deep checks failed) – not checked yet
+- EUPHORIA (final stretch, deep checks failed) – not checked yet
+- Jesus (final stretch, deep checks failed) – not checked yet
+- Everything (final stretch, deep checks failed) – not checked yet
+- DCA (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- BARRON (migrated, deep checks failed) – not checked yet
+- RUNESHARE (migrated, deep checks failed) – not checked yet
+- NOTWRONG (migrated, deep checks failed) – not checked yet
+- SI (migrated, deep checks failed) – not checked yet
+- VEST (final stretch, deep checks failed) – not checked yet
