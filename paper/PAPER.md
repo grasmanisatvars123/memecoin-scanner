@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 19:17 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 19:46 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,25 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SIMULATION (migrated, deep checks failed) – not checked yet
-- AVENGERS (final stretch, deep checks failed) – not checked yet
-- SIMULATION (final stretch, deep checks failed) – not checked yet
-- LUCI (migrated, deep checks failed) – not checked yet
-- EVE (migrated, deep checks failed) – not checked yet
-- ELFONTHESHELF (migrated, deep checks failed) – not checked yet
-- Squirrel (migrated, deep checks failed) – not checked yet
-- FINU (final stretch, deep checks failed) – not checked yet
-- OBVERSE (migrated, deep checks failed) – not checked yet
-- HYPERAGENT (migrated, deep checks failed) – not checked yet
-- Translan (migrated, deep checks failed) – not checked yet
-- 2HEARTS (migrated, deep checks failed) – not checked yet
-- NEURON (final stretch, deep checks failed) – not checked yet
-- SKLTN (migrated, deep checks failed) – not checked yet
-- zazu (final stretch, deep checks failed) – not checked yet
-- USOV (migrated, deep checks failed) – not checked yet
-- ORBIT (final stretch, deep checks failed) – not checked yet
-- G20 (final stretch, deep checks failed) – not checked yet
-- CAPX (final stretch, deep checks failed) – not checked yet
 - Keep (migrated, deep checks failed) – not checked yet
 - kEEPit (final stretch, deep checks failed) – not checked yet
 - CRASH (final stretch, deep checks failed) – not checked yet
@@ -376,3 +357,25 @@ Lessons: none yet
 - 2HEARTS (migrated, deep checks failed) – not checked yet
 - OMI (migrated, deep checks failed) – not checked yet
 - FLOKIMAS (final stretch, deep checks failed) – not checked yet
+- ORISIK (final stretch, deep checks failed) – not checked yet
+- pedolon (migrated, deep checks failed) – not checked yet
+- TAIL (final stretch, deep checks failed) – not checked yet
+- NBC (migrated, deep checks failed) – not checked yet
+- DOOMSDIH (final stretch, deep checks failed) – not checked yet
+- CLAUS (migrated, deep checks failed) – not checked yet
+- Okha (final stretch, deep checks failed) – not checked yet
+- ERB (final stretch, deep checks failed) – not checked yet
+- KEA (migrated, deep checks failed) – not checked yet
+- KEA (migrated, deep checks failed) – not checked yet
+- CTRL (final stretch, deep checks failed) – not checked yet
+- potato (migrated, deep checks failed) – not checked yet
+- ROSEPAY (final stretch, deep checks failed) – not checked yet
+- ORDYNALS (migrated, deep checks failed) – not checked yet
+- HORSEMEN (migrated, deep checks failed) – not checked yet
+- EVER (final stretch, deep checks failed) – not checked yet
+- JOB (migrated, deep checks failed) – not checked yet
+- Bobby (final stretch, deep checks ok) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- twompt (migrated, deep checks failed) – not checked yet
+- Clanker (final stretch, deep checks failed) – not checked yet
+- RuneStack (final stretch, deep checks failed) – not checked yet
