@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 10:14 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 10:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,24 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Baum (final stretch, deep checks failed) – not checked yet
-- BTC (final stretch, deep checks failed) – not checked yet
-- ETCHPAID (final stretch, deep checks failed) – not checked yet
-- SNOWHEEL (final stretch, deep checks failed) – not checked yet
-- WALK (final stretch, deep checks failed) – not checked yet
-- Pumpchy (final stretch, deep checks failed) – not checked yet
-- NANT (final stretch, deep checks failed) – not checked yet
-- PEPEMAN (final stretch, deep checks failed) – not checked yet
-- ECAT (final stretch, deep checks failed) – not checked yet
-- Martin (final stretch, deep checks failed) – not checked yet
-- BIZARD (migrated, deep checks failed) – not checked yet
-- LEANR (final stretch, deep checks failed) – not checked yet
-- MCU (migrated, deep checks failed) – not checked yet
-- cheems (final stretch, deep checks failed) – not checked yet
-- BANANA (final stretch, deep checks failed) – not checked yet
-- META (final stretch, deep checks failed) – not checked yet
-- BTC (migrated, deep checks failed) – not checked yet
-- santa (migrated, deep checks failed) – not checked yet
 - NANT (final stretch, deep checks failed) – not checked yet
 - Ballchy (final stretch, deep checks failed) – not checked yet
 - CHAT (final stretch, deep checks failed) – not checked yet
@@ -366,3 +348,14 @@ Lessons: none yet
 - Bluvvy (migrated, deep checks failed) – not checked yet
 - ACT (migrated, deep checks failed) – not checked yet
 - Benchpad (final stretch, deep checks ok) – not checked yet
+- ROXIOM (final stretch, deep checks failed) – not checked yet
+- Pool (final stretch, deep checks failed) – not checked yet
+- DATE (final stretch, deep checks failed) – not checked yet
+- SNOWHEEL (migrated, deep checks failed) – not checked yet
+- swag (final stretch, deep checks failed) – not checked yet
+- SWAG (migrated, deep checks failed) – not checked yet
+- Machi (final stretch, deep checks failed) – not checked yet
+- Snorb (final stretch, deep checks ok) – not checked yet
+- wAxiom (final stretch, deep checks failed) – not checked yet
+- ETCHYBALL (final stretch, deep checks failed) – not checked yet
+- TSS (final stretch, deep checks failed) – not checked yet
