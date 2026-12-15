@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 02:10 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 02:38 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,28 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- yuBot (final stretch, deep checks failed) – not checked yet
-- MAXIMUS (final stretch, deep checks failed) – not checked yet
-- Fairgate (final stretch, deep checks failed) – not checked yet
-- shitcoin (final stretch, deep checks failed) – not checked yet
-- RUNECAT (final stretch, deep checks failed) – not checked yet
-- GROKTORA (migrated, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- Anthropad (final stretch, deep checks failed) – not checked yet
-- BITMAS (final stretch, deep checks failed) – not checked yet
-- UPHOUSE (final stretch, deep checks failed) – not checked yet
-- BC (final stretch, deep checks failed) – not checked yet
-- SKYNET (migrated, deep checks failed) – not checked yet
-- USQR (migrated, deep checks failed) – not checked yet
-- MrBeast (final stretch, deep checks failed) – not checked yet
-- pppps (final stretch, deep checks failed) – not checked yet
-- Rein (final stretch, deep checks failed) – not checked yet
-- $NFL (migrated, deep checks failed) – not checked yet
-- FRANK (final stretch, deep checks failed) – not checked yet
-- wifmas (final stretch, deep checks failed) – not checked yet
-- Pubkey (final stretch, deep checks failed) – not checked yet
-- FATIGUE (migrated, deep checks failed) – not checked yet
-- HAMX (final stretch, deep checks failed) – not checked yet
 - YGGDRASIL (final stretch, deep checks failed) – not checked yet
 - GREG (final stretch, deep checks failed) – not checked yet
 - SwingVerse (migrated, deep checks failed) – not checked yet
@@ -381,3 +359,12 @@ Lessons: none yet
 - crickets (migrated, deep checks failed) – not checked yet
 - tundra (final stretch, deep checks failed) – not checked yet
 - MCU (migrated, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- USEFUL (final stretch, deep checks ok) – not checked yet
+- HIVE (final stretch, deep checks failed) – not checked yet
+- PEG (final stretch, deep checks failed) – not checked yet
+- BEAR (final stretch, deep checks failed) – not checked yet
+- NBR (migrated, deep checks failed) – not checked yet
+- TESLA SI (final stretch, deep checks failed) – not checked yet
+- PRESALE (final stretch, deep checks failed) – not checked yet
+- SPIKE (final stretch, deep checks failed) – not checked yet
