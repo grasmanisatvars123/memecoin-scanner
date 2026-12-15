@@ -1,14 +1,17 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-15 19:46 UTC · from 40 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-15 20:15 UTC · from 38 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **frog** | FINU, notfrog |
-| **brok** | BROK, BROKE |
-| **king** | BROKE, Stocking |
 | **usov** | USOV |
 | **gotf** | GOTF |
+| **banking** | NBC |
+| **currency** | NBC |
+| **national** | NBC |
+| **dogwifjob** | JOB |
+| **brok** | BROK |
 | **punch** | Punch |
 | **agenc** | AgenC |
 | **claudia** | CLAUDIA |
@@ -20,16 +23,16 @@ Updated 2026-12-15 19:46 UTC · from 40 coins running at $30k+ in the last 2 hou
 |---|---|---|
 | USOV | USOV | $1917.99M |
 | GOTF | GOTF | $114.77M |
-| CLAUDIA | CLAUDIA | $10.04M |
-| TWO | TWO | $4.41M |
-| mihao | mihao | $3.19M |
-| AgenC | AgenC | $2.82M |
-| BROK | BROK | $2.80M |
-| Punch | Punch | $1.31M |
-| PENGUIN | PENGUIN | $697.3k |
-| Pikku | Pikku | $593.6k |
-| LAST | LAST | $478.7k |
-| NOVA | NOVA | $395.3k |
-| FINU | Frog Inu | $219.2k |
-| HAMX | HAMX | $157.4k |
-| AVENGERS | Avengers: Doomsday | $113.5k |
+| NBC | National Banking Currency | $30.02M |
+| JOB | DogWifJob | $13.61M |
+| CLAUDIA | CLAUDIA | $9.89M |
+| TWO | TWO | $4.32M |
+| mihao | mihao | $3.13M |
+| AgenC | AgenC | $2.79M |
+| BROK | BROK | $2.14M |
+| Punch | Punch | $1.30M |
+| PENGUIN | PENGUIN | $670.1k |
+| DMR | DeadManRolln | $663.6k |
+| Pikku | Pikku | $545.9k |
+| LAST | LAST | $422.1k |
+| NOVA | NOVA | $386.4k |
