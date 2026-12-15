@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 18:49 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 19:17 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,27 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- 2HEARTS (migrated, deep checks failed) – not checked yet
-- GenZ (final stretch, deep checks failed) – not checked yet
-- XSolana (final stretch, deep checks failed) – not checked yet
-- SMALLFRY (final stretch, deep checks failed) – not checked yet
-- pNOT (migrated, deep checks failed) – not checked yet
-- QPROOF (final stretch, deep checks failed) – not checked yet
-- AMAZON (migrated, deep checks failed) – not checked yet
-- IRON RETURN (migrated, deep checks failed) – not checked yet
-- SPXUX (final stretch, deep checks failed) – not checked yet
-- Acquire (final stretch, deep checks failed) – not checked yet
-- FINU (migrated, deep checks failed) – not checked yet
-- ORDILINK (migrated, deep checks failed) – not checked yet
-- AETHER (final stretch, deep checks failed) – not checked yet
-- TWO (final stretch, deep checks failed) – not checked yet
-- REALITY (final stretch, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- Buffett (final stretch, deep checks failed) – not checked yet
-- QPROOF (final stretch, deep checks failed) – not checked yet
-- Web4 (migrated, deep checks failed) – not checked yet
-- ETCHYBALL (final stretch, deep checks ok) – not checked yet
-- RBECCA (migrated, deep checks failed) – not checked yet
 - SIMULATION (migrated, deep checks failed) – not checked yet
 - AVENGERS (final stretch, deep checks failed) – not checked yet
 - SIMULATION (final stretch, deep checks failed) – not checked yet
@@ -380,3 +359,20 @@ Lessons: none yet
 - Jimmy (final stretch, deep checks failed) – not checked yet
 - TwoHolders (final stretch, deep checks failed) – not checked yet
 - HYPE (migrated, deep checks failed) – not checked yet
+- BITCAT (final stretch, deep checks failed) – not checked yet
+- SpaceX (final stretch, deep checks failed) – not checked yet
+- ONERUNE (final stretch, deep checks failed) – not checked yet
+- CHIPTO (final stretch, deep checks failed) – not checked yet
+- QHACK (final stretch, deep checks failed) – not checked yet
+- CHIPTO (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- CAPX (final stretch, deep checks failed) – not checked yet
+- TWITCHPAD (final stretch, deep checks failed) – not checked yet
+- Up (final stretch, deep checks failed) – not checked yet
+- ORISIK (final stretch, deep checks failed) – not checked yet
+- 1A1zP1 (final stretch, deep checks failed) – not checked yet
+- fomo (final stretch, deep checks failed) – not checked yet
+- AMC (migrated, deep checks failed) – not checked yet
+- 2HEARTS (migrated, deep checks failed) – not checked yet
+- OMI (migrated, deep checks failed) – not checked yet
+- FLOKIMAS (final stretch, deep checks failed) – not checked yet

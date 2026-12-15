@@ -1,10 +1,11 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-15 18:48 UTC · from 32 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-15 19:17 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **usov** | USOV |
+| **gotf** | GOTF |
 | **brok** | BROK |
 | **punch** | Punch |
 | **agenc** | AgenC |
@@ -15,18 +16,18 @@ Updated 2026-12-15 18:48 UTC · from 32 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| USOV | USOV | $1924.82M |
-| CLAUDIA | CLAUDIA | $10.28M |
-| TWO | TWO | $4.73M |
-| mihao | mihao | $3.30M |
-| BROK | BROK | $2.87M |
-| AgenC | AgenC | $2.60M |
-| Punch | Punch | $1.30M |
-| PENGUIN | PENGUIN | $781.9k |
-| Pikku | Pikku | $614.8k |
-| NOVA | NOVA | $483.6k |
-| LAST | LAST | $414.4k |
-| VIBESCHOOL | Vibeschooling | $353.7k |
-| FINU | Frog Inu | $297.5k |
-| Squirrel | SpaceX Squirrel | $192.7k |
-| HAMX | HAMX | $170.8k |
+| USOV | USOV | $1919.44M |
+| GOTF | GOTF | $114.77M |
+| CLAUDIA | CLAUDIA | $10.04M |
+| TWO | TWO | $4.18M |
+| mihao | mihao | $3.16M |
+| AgenC | AgenC | $2.77M |
+| BROK | BROK | $2.62M |
+| Punch | Punch | $1.35M |
+| PENGUIN | PENGUIN | $734.6k |
+| VIBESCHOOL | Vibeschooling | $608.6k |
+| Pikku | Pikku | $570.9k |
+| LAST | LAST | $537.1k |
+| NOVA | NOVA | $419.2k |
+| FINU | Frog Inu | $270.8k |
+| HAMX | HAMX | $149.8k |
