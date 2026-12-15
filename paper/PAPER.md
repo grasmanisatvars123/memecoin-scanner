@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 17:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 18:20 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,24 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FLB (final stretch, deep checks failed) – not checked yet
-- XCAT (migrated, deep checks failed) – not checked yet
-- Tink (final stretch, deep checks failed) – not checked yet
-- AMMO (final stretch, deep checks ok) – not checked yet
-- SODL (migrated, deep checks failed) – not checked yet
-- ETCHYCASH (final stretch, deep checks failed) – not checked yet
-- AMAZON (migrated, deep checks failed) – not checked yet
-- AGENT (final stretch, deep checks failed) – not checked yet
-- MERCURY (final stretch, deep checks failed) – not checked yet
-- EGG (migrated, deep checks failed) – not checked yet
-- SI (migrated, deep checks failed) – not checked yet
-- SAT (final stretch, deep checks failed) – not checked yet
-- Solence (final stretch, deep checks failed) – not checked yet
-- EGG (migrated, deep checks failed) – not checked yet
-- MEVSME (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- FLIP (final stretch, deep checks failed) – not checked yet
-- Survivors (final stretch, deep checks failed) – not checked yet
 - SOLAR (final stretch, deep checks failed) – not checked yet
 - Looksmaxing (final stretch, deep checks failed) – not checked yet
 - FLIP (final stretch, deep checks ok) – not checked yet
@@ -371,3 +353,20 @@ Lessons: none yet
 - SIMULATION (migrated, deep checks failed) – not checked yet
 - AVENGERS (final stretch, deep checks failed) – not checked yet
 - SIMULATION (final stretch, deep checks failed) – not checked yet
+- LUCI (migrated, deep checks failed) – not checked yet
+- EVE (migrated, deep checks failed) – not checked yet
+- ELFONTHESHELF (migrated, deep checks failed) – not checked yet
+- Squirrel (migrated, deep checks failed) – not checked yet
+- FINU (final stretch, deep checks failed) – not checked yet
+- OBVERSE (migrated, deep checks failed) – not checked yet
+- HYPERAGENT (migrated, deep checks failed) – not checked yet
+- Translan (migrated, deep checks failed) – not checked yet
+- 2HEARTS (migrated, deep checks failed) – not checked yet
+- NEURON (final stretch, deep checks failed) – not checked yet
+- SKLTN (migrated, deep checks failed) – not checked yet
+- zazu (final stretch, deep checks failed) – not checked yet
+- USOV (migrated, deep checks failed) – not checked yet
+- ORBIT (final stretch, deep checks failed) – not checked yet
+- G20 (final stretch, deep checks failed) – not checked yet
+- CAPX (final stretch, deep checks failed) – not checked yet
+- Keep (migrated, deep checks failed) – not checked yet
