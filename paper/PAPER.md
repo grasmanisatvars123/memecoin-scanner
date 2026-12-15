@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-15 14:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-15 14:30 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CLASS (final stretch, deep checks failed) – not checked yet
-- POKECUP (final stretch, deep checks failed) – not checked yet
-- GTA6 Coin (final stretch, deep checks failed) – not checked yet
-- billy (final stretch, deep checks failed) – not checked yet
-- Sigil (final stretch, deep checks failed) – not checked yet
-- max (final stretch, deep checks failed) – not checked yet
-- GEMINI (final stretch, deep checks failed) – not checked yet
-- PropDesk (final stretch, deep checks failed) – not checked yet
-- ORDILINK (migrated, deep checks failed) – not checked yet
-- Lapis (final stretch, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- KST (final stretch, deep checks failed) – not checked yet
-- SLORK (final stretch, deep checks failed) – not checked yet
-- NVIDIA (final stretch, deep checks failed) – not checked yet
-- Riley (final stretch, deep checks failed) – not checked yet
-- QGUI (migrated, deep checks failed) – not checked yet
-- Puff (final stretch, deep checks failed) – not checked yet
 - Chill (final stretch, deep checks failed) – not checked yet
 - Royal (final stretch, deep checks failed) – not checked yet
 - LP (final stretch, deep checks failed) – not checked yet
@@ -360,3 +343,20 @@ Lessons: none yet
 - WEN (final stretch, deep checks failed) – not checked yet
 - ORIGAMI (final stretch, deep checks failed) – not checked yet
 - THR (migrated, deep checks failed) – not checked yet
+- StrangerUpon (final stretch, deep checks failed) – not checked yet
+- SALT (final stretch, deep checks failed) – not checked yet
+- GHOSTRAISE (final stretch, deep checks failed) – not checked yet
+- ORDISOL (final stretch, deep checks failed) – not checked yet
+- BUGKDD (final stretch, deep checks failed) – not checked yet
+- BELLA (final stretch, deep checks failed) – not checked yet
+- Miipʉvʉchi (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- Claude AI (final stretch, deep checks failed) – not checked yet
+- GOATS (migrated, deep checks failed) – not checked yet
+- EPIC UBI (migrated, deep checks failed) – not checked yet
+- gemini (final stretch, deep checks failed) – not checked yet
+- Bella (final stretch, deep checks failed) – not checked yet
+- Miipʉvʉchi (final stretch, deep checks failed) – not checked yet
+- X人 (migrated, deep checks failed) – not checked yet
+- Decepticon (final stretch, deep checks failed) – not checked yet
+- Feerin (final stretch, deep checks failed) – not checked yet
