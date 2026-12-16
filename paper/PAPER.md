@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 15:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 16:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,21 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- MrBeast (migrated, deep checks failed) – not checked yet
-- KimMani (final stretch, deep checks failed) – not checked yet
-- EDGAR (final stretch, deep checks failed) – not checked yet
-- paper (final stretch, deep checks failed) – not checked yet
-- Coca-Cola (final stretch, deep checks failed) – not checked yet
-- UODF (migrated, deep checks failed) – not checked yet
-- TENEO (migrated, deep checks failed) – not checked yet
-- DUOMSDAY (final stretch, deep checks failed) – not checked yet
-- WATCH (final stretch, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- NOVA (migrated, deep checks failed) – not checked yet
-- BANGER (final stretch, deep checks failed) – not checked yet
-- SIXNINE (final stretch, deep checks failed) – not checked yet
-- Molly (final stretch, deep checks failed) – not checked yet
-- Electrician (migrated, deep checks failed) – not checked yet
 - Electrician (final stretch, deep checks ok) – not checked yet
 - PumpGuy (final stretch, deep checks failed) – not checked yet
 - QBTC (final stretch, deep checks failed) – not checked yet
@@ -378,3 +363,24 @@ Lessons: none yet
 - PUP (migrated, deep checks failed) – not checked yet
 - fomo (migrated, deep checks failed) – not checked yet
 - BAIWAN (final stretch, deep checks ok) – not checked yet
+- SHIBA (migrated, deep checks failed) – not checked yet
+- KRSM (final stretch, deep checks failed) – not checked yet
+- Pixel (migrated, deep checks failed) – not checked yet
+- ONPAPER (migrated, deep checks failed) – not checked yet
+- RiskOn (migrated, deep checks failed) – not checked yet
+- CALL (final stretch, deep checks failed) – not checked yet
+- BROKIE (final stretch, deep checks failed) – not checked yet
+- PaperPop (final stretch, deep checks failed) – not checked yet
+- AI (final stretch, deep checks failed) – not checked yet
+- Gemini (final stretch, deep checks failed) – not checked yet
+- MOSAIC (migrated, deep checks failed) – not checked yet
+- RiskOn (migrated, deep checks failed) – not checked yet
+- PICKLE (migrated, deep checks failed) – not checked yet
+- CHIP (migrated, deep checks failed) – not checked yet
+- FROGGER (final stretch, deep checks failed) – not checked yet
+- TikTok US (final stretch, deep checks failed) – not checked yet
+- rock (migrated, deep checks failed) – not checked yet
+- TI (final stretch, deep checks ok) – not checked yet
+- ROCK (final stretch, deep checks failed) – not checked yet
+- gun (final stretch, deep checks failed) – not checked yet
+- TI (migrated, deep checks failed) – not checked yet
