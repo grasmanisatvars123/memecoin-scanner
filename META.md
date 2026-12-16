@@ -1,29 +1,31 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-16 17:10 UTC · from 27 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-16 17:39 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **gotf** | GOTF |
 | **agenc** | AgenC |
 | **brok** | BROK |
+| **digital** | DOF |
+| **fund** | DOF |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| NBC | NBC | $290.06M |
-| AgenC | AgenC | $5.90M |
-| TWO | TWO | $2.55M |
-| BROK | BROK | $2.13M |
-| JOB | JOB | $2.05M |
+| NBC | NBC | $290.18M |
+| DOF | Digital Oil Fund | $77.32M |
+| AgenC | AgenC | $5.15M |
+| TWO | TWO | $2.53M |
+| JOB | JOB | $1.98M |
 | GOTF | GOTF | $1.62M |
-| Punch | Punch | $965.7k |
-| PENGUIN | PENGUIN | $617.0k |
-| DMR | DMR | $535.4k |
-| rock | just a rock | $403.5k |
-| JARED | jaredfromsubway.eth | $315.5k |
-| BROK | BROK | $310.4k |
-| NOVA | NOVA | $295.9k |
-| Achi | Achi | $264.8k |
-| DOOMSDAY | Avengers Doomsday | $219.7k |
+| BROK | BROK | $1.55M |
+| Punch | Punch | $927.2k |
+| rock | just a rock | $728.8k |
+| PENGUIN | PENGUIN | $665.7k |
+| DMR | DMR | $480.9k |
+| JARED | jaredfromsubway.eth | $478.9k |
+| BROK | BROK | $394.1k |
+| NOVA | NOVA | $283.6k |
+| Achi | Achi | $221.1k |
