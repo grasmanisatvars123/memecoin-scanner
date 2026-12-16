@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-15 23:36 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-16 00:04 UTC · from 32 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -18,17 +18,17 @@ Updated 2026-12-15 23:36 UTC · from 34 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | NBC | NBC | $119.16M |
-| NBC | National Banking Currency | $113.80M |
-| CLAUDIA | CLAUDIA | $9.88M |
-| TWO | TWO | $3.82M |
-| mihao | mihao | $3.31M |
-| JOB | JOB | $3.11M |
-| AgenC | AgenC | $2.62M |
-| BROK | BROK | $1.91M |
-| DMR | DMR | $1.29M |
-| Punch | Punch | $1.17M |
-| PENGUIN | PENGUIN | $641.7k |
-| LAST | LAST | $522.2k |
-| Pikku | Pikku | $446.8k |
-| NOVA | NOVA | $361.3k |
-| BitBalls | BitBalls | $179.0k |
+| NBC | National Banking Currency | $113.29M |
+| CLAUDIA | CLAUDIA | $9.63M |
+| TWO | TWO | $3.91M |
+| mihao | mihao | $3.18M |
+| JOB | JOB | $3.16M |
+| AgenC | AgenC | $2.49M |
+| BROK | BROK | $2.22M |
+| Punch | Punch | $1.14M |
+| DMR | DMR | $1.11M |
+| PENGUIN | PENGUIN | $630.3k |
+| Pikku | Pikku | $469.0k |
+| LAST | LAST | $448.3k |
+| NOVA | NOVA | $396.5k |
+| BitBalls | BitBalls | $388.0k |
