@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 08:38 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 09:06 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,26 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BabyAchi (final stretch, deep checks failed) – not checked yet
-- Miipʉvʉchi (final stretch, deep checks failed) – not checked yet
-- IU Jieun (final stretch, deep checks failed) – not checked yet
-- YAPP (migrated, deep checks failed) – not checked yet
-- ANTHRAX (final stretch, deep checks failed) – not checked yet
-- Joker (final stretch, deep checks failed) – not checked yet
-- tora (final stretch, deep checks failed) – not checked yet
-- TTP (final stretch, deep checks failed) – not checked yet
-- SWEAT (migrated, deep checks failed) – not checked yet
-- BIGMAD (final stretch, deep checks failed) – not checked yet
-- GAMEJAM (final stretch, deep checks failed) – not checked yet
-- depth (final stretch, deep checks failed) – not checked yet
-- 2HEARTS (migrated, deep checks failed) – not checked yet
-- 宫百万 (final stretch, deep checks failed) – not checked yet
-- AI (final stretch, deep checks failed) – not checked yet
-- ZERO (migrated, deep checks failed) – not checked yet
-- nobody (migrated, deep checks failed) – not checked yet
-- JENSEN (final stretch, deep checks failed) – not checked yet
-- Starknet (final stretch, deep checks failed) – not checked yet
-- TOPPURR (migrated, deep checks failed) – not checked yet
 - FOLIO (migrated, deep checks failed) – not checked yet
 - dumsday (final stretch, deep checks failed) – not checked yet
 - ZERO (migrated, deep checks failed) – not checked yet
@@ -373,3 +353,24 @@ Lessons: none yet
 - GiftSolPack (final stretch, deep checks failed) – not checked yet
 - IU Jieun (final stretch, deep checks failed) – not checked yet
 - Marty (final stretch, deep checks failed) – not checked yet
+- Gireumee (final stretch, deep checks failed) – not checked yet
+- Haikuddle (final stretch, deep checks failed) – not checked yet
+- WRAW (final stretch, deep checks failed) – not checked yet
+- Calla (final stretch, deep checks failed) – not checked yet
+- TESLA SI (final stretch, deep checks failed) – not checked yet
+- 2HEARTS (migrated, deep checks failed) – not checked yet
+- OG (final stretch, deep checks failed) – not checked yet
+- MCU (migrated, deep checks failed) – not checked yet
+- Calla (final stretch, deep checks failed) – not checked yet
+- Starknet (final stretch, deep checks failed) – not checked yet
+- CALLA (final stretch, deep checks failed) – not checked yet
+- Spotify (final stretch, deep checks failed) – not checked yet
+- Calla (final stretch, deep checks failed) – not checked yet
+- Calla (final stretch, deep checks failed) – not checked yet
+- UGR (migrated, deep checks failed) – not checked yet
+- DEGENERATE (final stretch, deep checks failed) – not checked yet
+- Calla (final stretch, deep checks failed) – not checked yet
+- CALLA (final stretch, deep checks failed) – not checked yet
+- CALLA (final stretch, deep checks failed) – not checked yet
+- CALLA (final stretch, deep checks failed) – not checked yet
+- RUNE (final stretch, deep checks failed) – not checked yet
