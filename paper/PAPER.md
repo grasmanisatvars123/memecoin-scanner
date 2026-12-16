@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 20:02 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 20:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FunBank (final stretch, deep checks failed) – not checked yet
-- TetsuoPad (migrated, deep checks failed) – not checked yet
-- SPACEX GIFT (migrated, deep checks failed) – not checked yet
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- POPDOG (final stretch, deep checks failed) – not checked yet
-- CROW (migrated, deep checks failed) – not checked yet
-- TESLA SI (migrated, deep checks failed) – not checked yet
-- YAPP (final stretch, deep checks failed) – not checked yet
-- BROK (migrated, deep checks failed) – not checked yet
-- 🛡️ (final stretch, deep checks ok) – not checked yet
-- PGU (final stretch, deep checks failed) – not checked yet
-- TNDR (final stretch, deep checks failed) – not checked yet
-- BOOMER (final stretch, deep checks failed) – not checked yet
-- DOOMSDAY (migrated, deep checks failed) – not checked yet
-- SI (migrated, deep checks failed) – not checked yet
-- RAGNAR (final stretch, deep checks failed) – not checked yet
-- REPO (final stretch, deep checks failed) – not checked yet
 - PROVEN (final stretch, deep checks failed) – not checked yet
 - TETSUO (final stretch, deep checks failed) – not checked yet
 - ASSTRA (migrated, deep checks failed) – not checked yet
@@ -381,3 +364,16 @@ Lessons: none yet
 - CITEY (final stretch, deep checks failed) – not checked yet
 - Moonero (final stretch, deep checks failed) – not checked yet
 - Memeghanistan (migrated, deep checks failed) – not checked yet
+- BUCKY RETIRE (final stretch, deep checks failed) – not checked yet
+- CITEY (final stretch, deep checks failed) – not checked yet
+- KIMCHI (final stretch, deep checks failed) – not checked yet
+- MEMEGHANISTAN (final stretch, deep checks ok) – not checked yet
+- 🛡️ (final stretch, deep checks failed) – not checked yet
+- PUMPCHICULAR (migrated, deep checks failed) – not checked yet
+- PAIDPAL (final stretch, deep checks failed) – not checked yet
+- Fetanyahu (final stretch, deep checks failed) – not checked yet
+- PUMPCHICULAR (final stretch, deep checks failed) – not checked yet
+- PUNCH (final stretch, deep checks failed) – not checked yet
+- MOLLY (migrated, deep checks failed) – not checked yet
+- Fed Hike (migrated, deep checks failed) – not checked yet
+- Anna (final stretch, deep checks failed) – not checked yet
