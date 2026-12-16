@@ -1,12 +1,12 @@
 ---
 tags: [memecoin, scanner, paper]
-updated: 2026-12-16 02:56 UTC
+updated: 2026-12-16 03:24 UTC
 ---
 # Scanner Alerts (paper: nothing is bought)
 
 Coins that passed every automatic check. **An alert is not a buy signal.** Open the coin in Terminal and check what the scanner can't see: **Bundles %**, reused image count, "Bundler" tags in the live trades, and the community/narrative ([[Memecoin Research Template]]). Then write a plan with a −20% stop *before* any (paper) entry.
 
-Last scan: **2026-12-16 02:56 UTC** · checked so far: 26815 coins · passed: 929
+Last scan: **2026-12-16 03:24 UTC** · checked so far: 26841 coins · passed: 929
 
 | Time (UTC) | Coin | Stage | MC | Holders | Dev | Biggest holder | Top 10 | Insiders | Launch check | Funding check | After 15m / 1h / 4h / 24h | Open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -944,21 +944,21 @@ Last scan: **2026-12-16 02:56 UTC** · checked so far: 26815 coins · passed: 92
 
 | Reason | Coins |
 |---|---|
-| a holder has N% | 9518 |
-| dev wallet has N+ transactions (serial launcher) | 7467 |
-| top N hold N% | 6710 |
-| N wallets bought in the launch block (bundle) | 5271 |
-| only N holders | 5105 |
-| N insider-network wallets | 4136 |
-| dev holds N% | 3769 |
-| bonded in N min (one-candle bundle launch) | 3570 |
-| first buyers took N% of supply (snipe/bundle) | 2548 |
-| already dumped N% from its high in the last N min | 2533 |
-| RugCheck danger: Single holder ownership | 2484 |
-| RugCheck danger: Top N holders high ownership | 1532 |
-| RugCheck danger: Creator history of rugged tokens | 1528 |
-| ticker already ran Nx before (not OG) | 1492 |
-| DEX paid early / at a low market cap | 1374 |
+| a holder has N% | 9530 |
+| dev wallet has N+ transactions (serial launcher) | 7477 |
+| top N hold N% | 6717 |
+| N wallets bought in the launch block (bundle) | 5280 |
+| only N holders | 5110 |
+| N insider-network wallets | 4138 |
+| dev holds N% | 3774 |
+| bonded in N min (one-candle bundle launch) | 3573 |
+| first buyers took N% of supply (snipe/bundle) | 2551 |
+| already dumped N% from its high in the last N min | 2536 |
+| RugCheck danger: Single holder ownership | 2485 |
+| RugCheck danger: Top N holders high ownership | 1534 |
+| RugCheck danger: Creator history of rugged tokens | 1530 |
+| ticker already ran Nx before (not OG) | 1497 |
+| DEX paid early / at a low market cap | 1377 |
 
 Passed coins are also followed in [[Coin Tracker]]. Script: `05 Bot/memecoin_bt/scanner.py`.
 

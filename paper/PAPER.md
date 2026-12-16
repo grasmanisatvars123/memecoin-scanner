@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 02:56 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 03:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,20 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- uncommon (migrated, deep checks failed) – not checked yet
-- XPAY (migrated, deep checks failed) – not checked yet
-- TwoPumps (final stretch, deep checks failed) – not checked yet
-- WHOREHOUSE (final stretch, deep checks failed) – not checked yet
-- NOF (migrated, deep checks failed) – not checked yet
-- TikTokPad (final stretch, deep checks failed) – not checked yet
-- HIM (final stretch, deep checks failed) – not checked yet
-- RANKD (migrated, deep checks failed) – not checked yet
-- USQR (migrated, deep checks failed) – not checked yet
-- DMR🔥 (migrated, deep checks failed) – not checked yet
-- TENEO (migrated, deep checks failed) – not checked yet
-- JARED (final stretch, deep checks failed) – not checked yet
-- CHATS (final stretch, deep checks failed) – not checked yet
-- Mercury (final stretch, deep checks failed) – not checked yet
 - Mercury (migrated, deep checks failed) – not checked yet
 - Flood (final stretch, deep checks failed) – not checked yet
 - Netflix (final stretch, deep checks failed) – not checked yet
@@ -363,3 +349,20 @@ Lessons: none yet
 - MIMI (migrated, deep checks failed) – not checked yet
 - MCU (migrated, deep checks failed) – not checked yet
 - мeмє (migrated, deep checks failed) – not checked yet
+- ELF (final stretch, deep checks failed) – not checked yet
+- MIMI (migrated, deep checks failed) – not checked yet
+- Power (final stretch, deep checks failed) – not checked yet
+- Coin (final stretch, deep checks failed) – not checked yet
+- MP (final stretch, deep checks failed) – not checked yet
+- CNN (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- CRYPTOGUY (final stretch, deep checks failed) – not checked yet
+- OpiumBird (final stretch, deep checks failed) – not checked yet
+- getheb (final stretch, deep checks failed) – not checked yet
+- ant (final stretch, deep checks failed) – not checked yet
+- Fomofamily (final stretch, deep checks failed) – not checked yet
+- JM (final stretch, deep checks failed) – not checked yet
+- NURTURE (final stretch, deep checks failed) – not checked yet
+- something (final stretch, deep checks failed) – not checked yet
+- Charlie (final stretch, deep checks failed) – not checked yet
+- STUCKMUN (migrated, deep checks failed) – not checked yet
