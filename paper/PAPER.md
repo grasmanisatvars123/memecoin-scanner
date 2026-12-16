@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 01:30 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 01:59 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,32 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- EGG (final stretch, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- murder (final stretch, deep checks failed) – not checked yet
-- CrackTheEgg (final stretch, deep checks failed) – not checked yet
-- RECEIPT (final stretch, deep checks failed) – not checked yet
-- MEMEVIRUS (final stretch, deep checks failed) – not checked yet
-- Zach (migrated, deep checks failed) – not checked yet
-- FAIR (migrated, deep checks failed) – not checked yet
-- Slopios (final stretch, deep checks failed) – not checked yet
-- LOOM (final stretch, deep checks failed) – not checked yet
-- SWARMED (final stretch, deep checks failed) – not checked yet
-- BAM (migrated, deep checks failed) – not checked yet
-- MYRON (final stretch, deep checks failed) – not checked yet
-- GIVEMAS (migrated, deep checks failed) – not checked yet
-- AVENGERS (final stretch, deep checks failed) – not checked yet
-- entity (final stretch, deep checks failed) – not checked yet
-- GROK OMNI (migrated, deep checks failed) – not checked yet
-- horny (final stretch, deep checks failed) – not checked yet
-- DSMC (migrated, deep checks failed) – not checked yet
-- house (final stretch, deep checks failed) – not checked yet
-- DECAY (final stretch, deep checks failed) – not checked yet
-- Zach (migrated, deep checks failed) – not checked yet
-- WTF (final stretch, deep checks failed) – not checked yet
-- NVIDIA (migrated, deep checks failed) – not checked yet
-- AI (migrated, deep checks failed) – not checked yet
-- 6-7 (migrated, deep checks failed) – not checked yet
 - Freefall (final stretch, deep checks failed) – not checked yet
 - Gemini (final stretch, deep checks failed) – not checked yet
 - VOICEMAIL (final stretch, deep checks ok) – not checked yet
@@ -379,3 +353,17 @@ Lessons: none yet
 - unmasked (final stretch, deep checks failed) – not checked yet
 - uncommon (migrated, deep checks failed) – not checked yet
 - XPAY (migrated, deep checks failed) – not checked yet
+- TwoPumps (final stretch, deep checks failed) – not checked yet
+- WHOREHOUSE (final stretch, deep checks failed) – not checked yet
+- NOF (migrated, deep checks failed) – not checked yet
+- TikTokPad (final stretch, deep checks failed) – not checked yet
+- HIM (final stretch, deep checks failed) – not checked yet
+- RANKD (migrated, deep checks failed) – not checked yet
+- USQR (migrated, deep checks failed) – not checked yet
+- DMR🔥 (migrated, deep checks failed) – not checked yet
+- TENEO (migrated, deep checks failed) – not checked yet
+- JARED (final stretch, deep checks failed) – not checked yet
+- CHATS (final stretch, deep checks failed) – not checked yet
+- Mercury (final stretch, deep checks failed) – not checked yet
+- Mercury (migrated, deep checks failed) – not checked yet
+- Flood (final stretch, deep checks failed) – not checked yet
