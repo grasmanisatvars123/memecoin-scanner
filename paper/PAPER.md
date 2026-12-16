@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 15:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 15:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- HERES (final stretch, deep checks failed) – not checked yet
-- HOGWARTS (final stretch, deep checks failed) – not checked yet
-- FREEDOM (migrated, deep checks failed) – not checked yet
-- Snowroll (final stretch, deep checks failed) – not checked yet
-- Fed Hike (migrated, deep checks failed) – not checked yet
-- ONPAPER (final stretch, deep checks failed) – not checked yet
-- Coca-Cola (final stretch, deep checks failed) – not checked yet
-- HOGWARTS (final stretch, deep checks failed) – not checked yet
-- VAR (migrated, deep checks failed) – not checked yet
-- Pixel (final stretch, deep checks failed) – not checked yet
-- Couch (final stretch, deep checks failed) – not checked yet
-- Pixel (final stretch, deep checks failed) – not checked yet
-- BROK (migrated, deep checks failed) – not checked yet
-- Coca-Cola (final stretch, deep checks failed) – not checked yet
-- XPAY (migrated, deep checks failed) – not checked yet
-- XARA (final stretch, deep checks ok) – not checked yet
-- SAT (final stretch, deep checks failed) – not checked yet
 - MrBeast (migrated, deep checks failed) – not checked yet
 - KimMani (final stretch, deep checks failed) – not checked yet
 - EDGAR (final stretch, deep checks failed) – not checked yet
@@ -372,3 +355,26 @@ Lessons: none yet
 - Favela (final stretch, deep checks failed) – not checked yet
 - GTA6 Coin (migrated, deep checks failed) – not checked yet
 - PLOG (final stretch, deep checks failed) – not checked yet
+- SPACEX GIFT (final stretch, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- KimMani (migrated, deep checks failed) – not checked yet
+- AgenX (final stretch, deep checks failed) – not checked yet
+- Snowcra5h (migrated, deep checks failed) – not checked yet
+- MAX (final stretch, deep checks failed) – not checked yet
+- HEIST (final stretch, deep checks failed) – not checked yet
+- PQC (migrated, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- HEIST (final stretch, deep checks failed) – not checked yet
+- CHIP (final stretch, deep checks failed) – not checked yet
+- NORMAL (final stretch, deep checks failed) – not checked yet
+- GOTF (migrated, deep checks failed) – not checked yet
+- TENEO (migrated, deep checks failed) – not checked yet
+- Rackhouse (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- JARED (migrated, deep checks failed) – not checked yet
+- GM (final stretch, deep checks failed) – not checked yet
+- Maltese (final stretch, deep checks failed) – not checked yet
+- OFFSCREEN (final stretch, deep checks failed) – not checked yet
+- PUP (migrated, deep checks failed) – not checked yet
+- fomo (migrated, deep checks failed) – not checked yet
+- BAIWAN (final stretch, deep checks ok) – not checked yet
