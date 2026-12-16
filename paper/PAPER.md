@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 18:08 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 18:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,33 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- dot (final stretch, deep checks ok) – not checked yet
-- IMA (final stretch, deep checks ok) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- Trustless (migrated, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- Mixie (final stretch, deep checks failed) – not checked yet
-- Mixie (final stretch, deep checks failed) – not checked yet
-- DanceCat (final stretch, deep checks failed) – not checked yet
-- SPEND (final stretch, deep checks failed) – not checked yet
-- Mixie (final stretch, deep checks failed) – not checked yet
-- VAPE (final stretch, deep checks failed) – not checked yet
-- BLINK (final stretch, deep checks failed) – not checked yet
-- IMA (final stretch, deep checks failed) – not checked yet
-- seluna (migrated, deep checks failed) – not checked yet
-- MAX (migrated, deep checks failed) – not checked yet
-- KimMani (migrated, deep checks failed) – not checked yet
-- AgenB (migrated, deep checks failed) – not checked yet
-- KIDDING (migrated, deep checks failed) – not checked yet
-- TNDR (final stretch, deep checks failed) – not checked yet
-- TESLA SI (final stretch, deep checks failed) – not checked yet
-- Favela (final stretch, deep checks failed) – not checked yet
-- PLOG (final stretch, deep checks failed) – not checked yet
-- Hedge (final stretch, deep checks failed) – not checked yet
-- RUNEFI (final stretch, deep checks failed) – not checked yet
-- SAMO (final stretch, deep checks failed) – not checked yet
-- CROW (final stretch, deep checks failed) – not checked yet
 - astra (final stretch, deep checks ok) – not checked yet
 - NEURALINK (final stretch, deep checks failed) – not checked yet
 - Moe (final stretch, deep checks failed) – not checked yet
@@ -380,3 +353,23 @@ Lessons: none yet
 - PNutted (migrated, deep checks failed) – not checked yet
 - DOOM (final stretch, deep checks failed) – not checked yet
 - SANTACHAT (final stretch, deep checks failed) – not checked yet
+- SANTACHAT (final stretch, deep checks failed) – not checked yet
+- DELTA (final stretch, deep checks ok) – not checked yet
+- NEURALINK (final stretch, deep checks failed) – not checked yet
+- vibecrafting (migrated, deep checks failed) – not checked yet
+- rock (final stretch, deep checks failed) – not checked yet
+- Nvidia Crash (migrated, deep checks failed) – not checked yet
+- VIBECODING (final stretch, deep checks failed) – not checked yet
+- VAPE (migrated, deep checks failed) – not checked yet
+- DanceCat (final stretch, deep checks failed) – not checked yet
+- e/alt (final stretch, deep checks ok) – not checked yet
+- sDog (final stretch, deep checks failed) – not checked yet
+- ESLint (migrated, deep checks failed) – not checked yet
+- ZOO (migrated, deep checks failed) – not checked yet
+- BOTTOM (final stretch, deep checks failed) – not checked yet
+- Electrician (final stretch, deep checks failed) – not checked yet
+- SpaceX (final stretch, deep checks failed) – not checked yet
+- FunBank (final stretch, deep checks failed) – not checked yet
+- TetsuoPad (migrated, deep checks failed) – not checked yet
+- SPACEX GIFT (migrated, deep checks failed) – not checked yet
+- Claude AI (final stretch, deep checks failed) – not checked yet

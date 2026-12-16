@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-16 18:08 UTC · from 24 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-16 18:36 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -12,18 +12,18 @@ Updated 2026-12-16 18:08 UTC · from 24 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| NBC | NBC | $288.04M |
+| NBC | NBC | $290.03M |
 | DOF | Digital Oil Fund | $77.32M |
-| AgenC | AgenC | $4.67M |
-| TWO | TWO | $2.48M |
-| JOB | JOB | $2.15M |
-| Punch | Punch | $960.9k |
-| BROK | BROK | $846.4k |
-| rock | just a rock | $816.0k |
-| PENGUIN | PENGUIN | $589.2k |
-| DMR | DMR | $556.7k |
-| BROK | BROK | $508.3k |
-| NOVA | NOVA | $276.6k |
-| Achi | Achi | $240.9k |
-| SANTA | SANTA INU | $206.8k |
+| AgenC | AgenC | $4.38M |
+| TWO | TWO | $2.67M |
+| JOB | JOB | $2.42M |
+| Punch | Punch | $982.7k |
+| BROK | BROK | $680.6k |
+| DMR | DMR | $662.6k |
+| PENGUIN | PENGUIN | $580.0k |
+| BROK | BROK | $407.7k |
+| Achi | Achi | $261.5k |
+| NOVA | NOVA | $261.1k |
+| SANTA | SANTA INU | $211.2k |
+| ASSTRA | GPT Astra 6.3 | $163.3k |
 | SOLQUEEN | Solana Queen | $101.7k |
