@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 10:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 11:00 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,22 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- CALLA (final stretch, deep checks failed) – not checked yet
-- CALLA (final stretch, deep checks failed) – not checked yet
-- RUNE (final stretch, deep checks failed) – not checked yet
-- TESLA SI (final stretch, deep checks failed) – not checked yet
-- fwog (final stretch, deep checks failed) – not checked yet
-- MIMI (migrated, deep checks failed) – not checked yet
-- fwog (final stretch, deep checks failed) – not checked yet
-- UP (final stretch, deep checks failed) – not checked yet
-- fwog (migrated, deep checks failed) – not checked yet
-- 2 (final stretch, deep checks failed) – not checked yet
-- CALLA (final stretch, deep checks failed) – not checked yet
-- FREEFLOW (final stretch, deep checks ok) – not checked yet
-- nobody (migrated, deep checks failed) – not checked yet
-- QL (final stretch, deep checks failed) – not checked yet
-- FOLIO (migrated, deep checks failed) – not checked yet
-- GALLERI (final stretch, deep checks failed) – not checked yet
 - FUMI (final stretch, deep checks failed) – not checked yet
 - bench (final stretch, deep checks failed) – not checked yet
 - Wade (final stretch, deep checks failed) – not checked yet
@@ -356,3 +340,19 @@ Lessons: none yet
 - NOAF (migrated, deep checks failed) – not checked yet
 - Liberty (final stretch, deep checks failed) – not checked yet
 - NEURANOVA (final stretch, deep checks failed) – not checked yet
+- Tipped (final stretch, deep checks failed) – not checked yet
+- FomoFamily (migrated, deep checks failed) – not checked yet
+- BROK (migrated, deep checks failed) – not checked yet
+- WORST30K (migrated, deep checks failed) – not checked yet
+- Deathday (final stretch, deep checks failed) – not checked yet
+- Joker (final stretch, deep checks failed) – not checked yet
+- ASTEROID (final stretch, deep checks failed) – not checked yet
+- DULUR (final stretch, deep checks ok) – not checked yet
+- AI (final stretch, deep checks failed) – not checked yet
+- TITS (final stretch, deep checks failed) – not checked yet
+- TITS (final stretch, deep checks ok) – not checked yet
+- JENSEN (final stretch, deep checks failed) – not checked yet
+- GPUINU (final stretch, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- Peng (final stretch, deep checks failed) – not checked yet
+- FIRSTMARK (final stretch, deep checks failed) – not checked yet
