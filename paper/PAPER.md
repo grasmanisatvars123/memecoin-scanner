@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 12:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 12:54 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FIGHT (migrated, deep checks failed) – not checked yet
-- Peng (final stretch, deep checks failed) – not checked yet
-- FIRSTMARK (final stretch, deep checks failed) – not checked yet
-- FOLIO (migrated, deep checks failed) – not checked yet
-- Ishicoin (final stretch, deep checks failed) – not checked yet
-- TITS (final stretch, deep checks failed) – not checked yet
-- TITS (final stretch, deep checks failed) – not checked yet
-- Matrioshka (final stretch, deep checks failed) – not checked yet
-- Matrioshka (final stretch, deep checks failed) – not checked yet
-- WAVE (final stretch, deep checks failed) – not checked yet
-- Orechy (final stretch, deep checks failed) – not checked yet
-- THREE (final stretch, deep checks failed) – not checked yet
-- Waah (final stretch, deep checks failed) – not checked yet
-- CTHULHU (final stretch, deep checks failed) – not checked yet
-- bench (migrated, deep checks failed) – not checked yet
-- Nakacoin (final stretch, deep checks failed) – not checked yet
-- LEAP (final stretch, deep checks failed) – not checked yet
 - Edgar (migrated, deep checks failed) – not checked yet
 - Krabs (final stretch, deep checks failed) – not checked yet
 - EDGAR (final stretch, deep checks failed) – not checked yet
@@ -363,3 +346,23 @@ Lessons: none yet
 - USD (final stretch, deep checks failed) – not checked yet
 - Horse (migrated, deep checks failed) – not checked yet
 - CASHMAXX (final stretch, deep checks ok) – not checked yet
+- DMR (final stretch, deep checks failed) – not checked yet
+- Tommie (final stretch, deep checks failed) – not checked yet
+- DMR (migrated, deep checks failed) – not checked yet
+- XPAY (migrated, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- Prop (final stretch, deep checks failed) – not checked yet
+- GTC (final stretch, deep checks failed) – not checked yet
+- BALLS (final stretch, deep checks failed) – not checked yet
+- Orechy (final stretch, deep checks failed) – not checked yet
+- GIFTMAS (final stretch, deep checks failed) – not checked yet
+- TITS (migrated, deep checks failed) – not checked yet
+- PIPDECK (final stretch, deep checks failed) – not checked yet
+- Rackhouse (final stretch, deep checks ok) – not checked yet
+- ALBERT (final stretch, deep checks failed) – not checked yet
+- zmoney (final stretch, deep checks failed) – not checked yet
+- BROK (final stretch, deep checks failed) – not checked yet
+- OLIVIA (final stretch, deep checks failed) – not checked yet
+- MILLY (final stretch, deep checks failed) – not checked yet
+- ASML (migrated, deep checks failed) – not checked yet
+- FOLIO (migrated, deep checks failed) – not checked yet
