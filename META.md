@@ -1,18 +1,18 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-16 11:57 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-16 12:25 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **noaf** | NOAF |
-| **asset** | NOAF |
 | **national** | NOAF |
 | **fund** | NOAF |
+| **noaf** | NOAF |
+| **asset** | NOAF |
+| **usqr** | USQR |
 | **united** | USQR |
+| **quantum** | USQR |
 | **states** | USQR |
 | **reserve** | USQR |
-| **usqr** | USQR |
-| **quantum** | USQR |
 | **agenc** | AgenC |
 | **punch** | Punch |
 | **brok** | BROK |
@@ -22,18 +22,18 @@ Updated 2026-12-16 11:57 UTC · from 25 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| NBC | NBC | $277.99M |
+| NBC | NBC | $280.71M |
 | NOAF | National Oil Asset Fund | $114.30M |
 | DOF | DOF | $80.12M |
 | USQR | United States Quantum Reserve | $7.64M |
-| AgenC | AgenC | $3.83M |
-| TWO | TWO | $3.81M |
+| AgenC | AgenC | $5.24M |
+| TWO | TWO | $3.75M |
 | mihao | mihao | $3.16M |
-| JOB | JOB | $2.63M |
-| BROK | BROK | $2.53M |
-| Punch | Punch | $1.23M |
-| DMR | DMR | $807.4k |
-| PENGUIN | PENGUIN | $714.0k |
-| Achi | Achi | $524.7k |
-| Pikku | Pikku | $497.1k |
-| NOVA | NOVA | $339.6k |
+| JOB | JOB | $2.46M |
+| BROK | BROK | $2.12M |
+| Punch | Punch | $1.21M |
+| PENGUIN | PENGUIN | $852.8k |
+| DMR | DMR | $712.5k |
+| Pikku | Pikku | $434.6k |
+| Achi | Achi | $400.6k |
+| NOVA | NOVA | $334.8k |

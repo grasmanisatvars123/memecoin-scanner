@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 11:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 12:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,21 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Liberty (final stretch, deep checks failed) – not checked yet
-- NEURANOVA (final stretch, deep checks failed) – not checked yet
-- Tipped (final stretch, deep checks failed) – not checked yet
-- FomoFamily (migrated, deep checks failed) – not checked yet
-- BROK (migrated, deep checks failed) – not checked yet
-- WORST30K (migrated, deep checks failed) – not checked yet
-- Deathday (final stretch, deep checks failed) – not checked yet
-- Joker (final stretch, deep checks failed) – not checked yet
-- ASTEROID (final stretch, deep checks failed) – not checked yet
-- DULUR (final stretch, deep checks ok) – not checked yet
-- AI (final stretch, deep checks failed) – not checked yet
-- TITS (final stretch, deep checks failed) – not checked yet
-- TITS (final stretch, deep checks ok) – not checked yet
-- JENSEN (final stretch, deep checks failed) – not checked yet
-- GPUINU (final stretch, deep checks failed) – not checked yet
 - FIGHT (migrated, deep checks failed) – not checked yet
 - Peng (final stretch, deep checks failed) – not checked yet
 - FIRSTMARK (final stretch, deep checks failed) – not checked yet
@@ -359,3 +344,22 @@ Lessons: none yet
 - Alouatta (final stretch, deep checks failed) – not checked yet
 - Xingxing (final stretch, deep checks failed) – not checked yet
 - Matrioshka (final stretch, deep checks failed) – not checked yet
+- Pokémon (final stretch, deep checks failed) – not checked yet
+- Token (final stretch, deep checks failed) – not checked yet
+- ORDYNALS (final stretch, deep checks failed) – not checked yet
+- PARTY (final stretch, deep checks failed) – not checked yet
+- Maxing (migrated, deep checks failed) – not checked yet
+- TOMMY (final stretch, deep checks failed) – not checked yet
+- WanHu (final stretch, deep checks failed) – not checked yet
+- HODLING (final stretch, deep checks failed) – not checked yet
+- FomoFamily (migrated, deep checks failed) – not checked yet
+- BLACK (final stretch, deep checks failed) – not checked yet
+- SUDOKU (final stretch, deep checks failed) – not checked yet
+- TOMMY (final stretch, deep checks failed) – not checked yet
+- ASTEROID (final stretch, deep checks failed) – not checked yet
+- SWAP (final stretch, deep checks failed) – not checked yet
+- VAR (migrated, deep checks failed) – not checked yet
+- PAN (final stretch, deep checks failed) – not checked yet
+- USD (final stretch, deep checks failed) – not checked yet
+- Horse (migrated, deep checks failed) – not checked yet
+- CASHMAXX (final stretch, deep checks ok) – not checked yet
