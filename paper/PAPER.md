@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 03:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 04:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- AgentOSS (final stretch, deep checks failed) – not checked yet
-- Capy (final stretch, deep checks failed) – not checked yet
-- NBC (migrated, deep checks failed) – not checked yet
-- co1n (final stretch, deep checks failed) – not checked yet
-- FETCHY (final stretch, deep checks failed) – not checked yet
-- Matrioshka (final stretch, deep checks failed) – not checked yet
-- PAWS (final stretch, deep checks failed) – not checked yet
-- Glimmas (migrated, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- SOAR (migrated, deep checks failed) – not checked yet
-- WAR (final stretch, deep checks failed) – not checked yet
-- MIMI (migrated, deep checks failed) – not checked yet
-- Tibo (final stretch, deep checks failed) – not checked yet
-- QUOTA (migrated, deep checks failed) – not checked yet
-- BAIL (final stretch, deep checks failed) – not checked yet
-- 2HEARTS (migrated, deep checks failed) – not checked yet
 - MIMI (migrated, deep checks failed) – not checked yet
 - MCU (migrated, deep checks failed) – not checked yet
 - мeмє (migrated, deep checks failed) – not checked yet
@@ -362,3 +345,20 @@ Lessons: none yet
 - MEME  (final stretch, deep checks failed) – not checked yet
 - cyberpad (final stretch, deep checks failed) – not checked yet
 - ORDYNALS (migrated, deep checks failed) – not checked yet
+- POPCAT (final stretch, deep checks failed) – not checked yet
+- NEURALINK (migrated, deep checks failed) – not checked yet
+- Open AI (final stretch, deep checks failed) – not checked yet
+- ORDERS (final stretch, deep checks failed) – not checked yet
+- Popcat (migrated, deep checks failed) – not checked yet
+- ULTIMA (migrated, deep checks failed) – not checked yet
+- CATEMAS (final stretch, deep checks failed) – not checked yet
+- DROPZONE (final stretch, deep checks failed) – not checked yet
+- bastion (final stretch, deep checks failed) – not checked yet
+- JEPA (migrated, deep checks failed) – not checked yet
+- TIDE (final stretch, deep checks failed) – not checked yet
+- NEURO (final stretch, deep checks failed) – not checked yet
+- offline (final stretch, deep checks failed) – not checked yet
+- 2AGENTS (final stretch, deep checks failed) – not checked yet
+- COPYCAT (final stretch, deep checks failed) – not checked yet
+- SpaceX (final stretch, deep checks failed) – not checked yet
+- bastion (final stretch, deep checks failed) – not checked yet
