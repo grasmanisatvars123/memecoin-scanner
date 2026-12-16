@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 04:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 04:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,22 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- MIMI (migrated, deep checks failed) – not checked yet
-- MCU (migrated, deep checks failed) – not checked yet
-- мeмє (migrated, deep checks failed) – not checked yet
-- ELF (final stretch, deep checks failed) – not checked yet
-- MIMI (migrated, deep checks failed) – not checked yet
-- Power (final stretch, deep checks failed) – not checked yet
-- Coin (final stretch, deep checks failed) – not checked yet
-- MP (final stretch, deep checks failed) – not checked yet
-- CNN (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- CRYPTOGUY (final stretch, deep checks failed) – not checked yet
-- OpiumBird (final stretch, deep checks failed) – not checked yet
-- getheb (final stretch, deep checks failed) – not checked yet
-- ant (final stretch, deep checks failed) – not checked yet
-- Fomofamily (final stretch, deep checks failed) – not checked yet
-- JM (final stretch, deep checks failed) – not checked yet
 - NURTURE (final stretch, deep checks failed) – not checked yet
 - something (final stretch, deep checks failed) – not checked yet
 - Charlie (final stretch, deep checks failed) – not checked yet
@@ -362,3 +346,15 @@ Lessons: none yet
 - COPYCAT (final stretch, deep checks failed) – not checked yet
 - SpaceX (final stretch, deep checks failed) – not checked yet
 - bastion (final stretch, deep checks failed) – not checked yet
+- WET (migrated, deep checks failed) – not checked yet
+- Ð0GΞ (final stretch, deep checks failed) – not checked yet
+- METHG (final stretch, deep checks failed) – not checked yet
+- JUMBO (final stretch, deep checks failed) – not checked yet
+- WOBUNJA (migrated, deep checks failed) – not checked yet
+- JUMBO (final stretch, deep checks failed) – not checked yet
+- MOTION (final stretch, deep checks failed) – not checked yet
+- ORDILINK (migrated, deep checks failed) – not checked yet
+- GIVEMAS (final stretch, deep checks failed) – not checked yet
+- MON (migrated, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- COMEBACK (final stretch, deep checks failed) – not checked yet
