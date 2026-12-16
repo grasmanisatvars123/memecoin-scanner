@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 21:00 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 21:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,25 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- AgenD (final stretch, deep checks failed) – not checked yet
-- CATEMAS (final stretch, deep checks failed) – not checked yet
-- ROCKET (final stretch, deep checks failed) – not checked yet
-- PocketBrok (migrated, deep checks failed) – not checked yet
-- Spread (final stretch, deep checks failed) – not checked yet
-- 2.5chan (migrated, deep checks failed) – not checked yet
-- Paidpple (final stretch, deep checks ok) – not checked yet
-- CLAVTOSHI (migrated, deep checks failed) – not checked yet
-- LIVE (final stretch, deep checks failed) – not checked yet
-- DONKEY (final stretch, deep checks failed) – not checked yet
-- ASSTRA (migrated, deep checks failed) – not checked yet
-- BEANIE (final stretch, deep checks failed) – not checked yet
-- PocketBrok (migrated, deep checks failed) – not checked yet
-- TIPCOIN (final stretch, deep checks failed) – not checked yet
-- LLM (final stretch, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- KIMCHI (final stretch, deep checks failed) – not checked yet
-- KIMCHI (final stretch, deep checks failed) – not checked yet
-- KIMCHI (final stretch, deep checks failed) – not checked yet
 - Miipʉvʉchi (migrated, deep checks failed) – not checked yet
 - PocketBrok (migrated, deep checks failed) – not checked yet
 - CITEY (final stretch, deep checks failed) – not checked yet
@@ -372,3 +353,20 @@ Lessons: none yet
 - AGORIA (final stretch, deep checks failed) – not checked yet
 - SpaceChip (final stretch, deep checks failed) – not checked yet
 - Raven (final stretch, deep checks failed) – not checked yet
+- SANTACHAT (migrated, deep checks failed) – not checked yet
+- BOOMER (migrated, deep checks failed) – not checked yet
+- Lift (final stretch, deep checks failed) – not checked yet
+- YouArt (final stretch, deep checks ok) – not checked yet
+- BRECKIE (migrated, deep checks failed) – not checked yet
+- ADVENT (final stretch, deep checks failed) – not checked yet
+- Ducat (final stretch, deep checks ok) – not checked yet
+- Trenchmas (final stretch, deep checks failed) – not checked yet
+- SHIBU (final stretch, deep checks failed) – not checked yet
+- pumpcraft (final stretch, deep checks failed) – not checked yet
+- TOKEN (final stretch, deep checks failed) – not checked yet
+- DUCAT (final stretch, deep checks failed) – not checked yet
+- CNN (migrated, deep checks failed) – not checked yet
+- NOF (migrated, deep checks failed) – not checked yet
+- SLM (final stretch, deep checks failed) – not checked yet
+- Berentstei (final stretch, deep checks failed) – not checked yet
+- INVEST (final stretch, deep checks failed) – not checked yet

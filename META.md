@@ -1,30 +1,33 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-16 21:00 UTC · from 33 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-16 21:29 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **agen** | AI, AgenC |
+| **space** | QSD, SpaceChip |
 | **brok** | BROK, PocketBrok |
+| **lmao** | LM52, LMAO |
 | **agenc** | AgenC |
+| **punch** | Punch |
 | **claudia** | CLAUDIA |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| NBC | NBC | $304.44M |
-| CLAUDIA | CLAUDIA | $9.98M |
-| AgenC | AgenC | $4.25M |
-| JOB | JOB | $3.38M |
-| TWO | TWO | $2.64M |
-| Punch | Punch | $971.2k |
-| BROK | BROK | $732.5k |
-| PENGUIN | PENGUIN | $630.4k |
-| BROK | BROK | $339.9k |
-| DMR | DMR | $317.6k |
-| PUMPDOG | PUMPDOG | $306.5k |
-| AI | Agen Inu | $294.8k |
-| DOOMSDAY | Avengers Doomsday | $262.0k |
-| Achi | Achi | $261.1k |
-| NOVA | NOVA | $233.1k |
+| NBC | NBC | $305.68M |
+| CLAUDIA | CLAUDIA | $9.51M |
+| AgenC | AgenC | $4.61M |
+| JOB | JOB | $3.70M |
+| TWO | TWO | $2.77M |
+| Punch | Punch | $1.04M |
+| BROK | BROK | $875.0k |
+| PENGUIN | PENGUIN | $646.3k |
+| BROK | BROK | $329.9k |
+| DMR | DMR | $321.5k |
+| AI | Agen Inu | $281.4k |
+| PUMPDOG | PUMPDOG | $273.5k |
+| Achi | Achi | $222.1k |
+| ASSTRA | GPT Astra 6.3 | $196.8k |
+| Matrioshka | Matrioshka | $145.9k |
