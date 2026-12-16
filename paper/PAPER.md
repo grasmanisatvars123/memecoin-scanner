@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 07:41 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 08:09 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,19 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Gepe (final stretch, deep checks failed) – not checked yet
-- NOTFINE (final stretch, deep checks failed) – not checked yet
-- POPCAT (migrated, deep checks failed) – not checked yet
-- BROK (migrated, deep checks failed) – not checked yet
-- friends (final stretch, deep checks failed) – not checked yet
-- SONNY (migrated, deep checks failed) – not checked yet
-- COMPOUND (final stretch, deep checks failed) – not checked yet
-- zoolander  (final stretch, deep checks failed) – not checked yet
-- BITPE (final stretch, deep checks failed) – not checked yet
-- Electrician (final stretch, deep checks failed) – not checked yet
-- TETSUOCODE (final stretch, deep checks ok) – not checked yet
-- SatPad (final stretch, deep checks failed) – not checked yet
-- Flood (migrated, deep checks failed) – not checked yet
 - COLOSSUS (migrated, deep checks failed) – not checked yet
 - Miipʉvʉchi (migrated, deep checks failed) – not checked yet
 - Joker (final stretch, deep checks failed) – not checked yet
@@ -359,3 +346,24 @@ Lessons: none yet
 - dumsday (final stretch, deep checks failed) – not checked yet
 - ZERO (migrated, deep checks failed) – not checked yet
 - BURN (final stretch, deep checks failed) – not checked yet
+- Joker (final stretch, deep checks failed) – not checked yet
+- DISSENT (final stretch, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- Element (final stretch, deep checks failed) – not checked yet
+- PAX (final stretch, deep checks failed) – not checked yet
+- shrektus (final stretch, deep checks failed) – not checked yet
+- LIBRARY (migrated, deep checks failed) – not checked yet
+- UP (final stretch, deep checks failed) – not checked yet
+- AVA (migrated, deep checks failed) – not checked yet
+- 奶龙 (final stretch, deep checks failed) – not checked yet
+- ZERO (final stretch, deep checks failed) – not checked yet
+- CARAMEL (final stretch, deep checks failed) – not checked yet
+- DMR (migrated, deep checks failed) – not checked yet
+- ZERO (final stretch, deep checks failed) – not checked yet
+- 奶龙 (final stretch, deep checks failed) – not checked yet
+- SONNY (migrated, deep checks failed) – not checked yet
+- Neko (final stretch, deep checks failed) – not checked yet
+- Mon-kichi (final stretch, deep checks failed) – not checked yet
+- Chuchu (final stretch, deep checks failed) – not checked yet
+- JENSEN (final stretch, deep checks failed) – not checked yet
+- pepin (final stretch, deep checks failed) – not checked yet
