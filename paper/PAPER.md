@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 06:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 06:44 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- MOTION (final stretch, deep checks failed) – not checked yet
-- ORDILINK (migrated, deep checks failed) – not checked yet
-- GIVEMAS (final stretch, deep checks failed) – not checked yet
-- MON (migrated, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- COMEBACK (final stretch, deep checks failed) – not checked yet
-- chipto (migrated, deep checks failed) – not checked yet
-- Fomofamily (final stretch, deep checks failed) – not checked yet
-- YAPP (final stretch, deep checks failed) – not checked yet
-- SONNY (final stretch, deep checks failed) – not checked yet
-- PILLAX (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- Glance (final stretch, deep checks failed) – not checked yet
-- MCU (migrated, deep checks failed) – not checked yet
-- PICO (final stretch, deep checks failed) – not checked yet
-- QENTIA (final stretch, deep checks failed) – not checked yet
-- ESLINT (final stretch, deep checks ok) – not checked yet
 - NOS1GNAL (final stretch, deep checks failed) – not checked yet
 - cheems (final stretch, deep checks failed) – not checked yet
 - SpaceX (final stretch, deep checks failed) – not checked yet
@@ -354,3 +337,14 @@ Lessons: none yet
 - Gepe (final stretch, deep checks failed) – not checked yet
 - NOTFINE (final stretch, deep checks failed) – not checked yet
 - POPCAT (migrated, deep checks failed) – not checked yet
+- BROK (migrated, deep checks failed) – not checked yet
+- friends (final stretch, deep checks failed) – not checked yet
+- SONNY (migrated, deep checks failed) – not checked yet
+- COMPOUND (final stretch, deep checks failed) – not checked yet
+- zoolander  (final stretch, deep checks failed) – not checked yet
+- BITPE (final stretch, deep checks failed) – not checked yet
+- Electrician (final stretch, deep checks failed) – not checked yet
+- TETSUOCODE (final stretch, deep checks ok) – not checked yet
+- SatPad (final stretch, deep checks failed) – not checked yet
+- Flood (migrated, deep checks failed) – not checked yet
+- COLOSSUS (migrated, deep checks failed) – not checked yet
