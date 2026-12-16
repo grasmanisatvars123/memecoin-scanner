@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 09:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 10:03 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Mon-kichi (final stretch, deep checks failed) – not checked yet
-- Chuchu (final stretch, deep checks failed) – not checked yet
-- JENSEN (final stretch, deep checks failed) – not checked yet
-- pepin (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- oatmeal (final stretch, deep checks failed) – not checked yet
-- $BTC (final stretch, deep checks failed) – not checked yet
-- Joker (final stretch, deep checks failed) – not checked yet
-- Achi (migrated (trending), deep checks failed) – not checked yet
-- Inu (final stretch, deep checks failed) – not checked yet
-- IU Jieun (final stretch, deep checks failed) – not checked yet
-- FREEFLOW (final stretch, deep checks failed) – not checked yet
-- NOF (migrated, deep checks failed) – not checked yet
-- ORDYNALS (migrated, deep checks failed) – not checked yet
-- CHIBI (final stretch, deep checks failed) – not checked yet
-- FunBank (final stretch, deep checks failed) – not checked yet
-- 1NU (final stretch, deep checks failed) – not checked yet
 - GiftSolPack (final stretch, deep checks failed) – not checked yet
 - IU Jieun (final stretch, deep checks failed) – not checked yet
 - Marty (final stretch, deep checks failed) – not checked yet
@@ -367,3 +350,16 @@ Lessons: none yet
 - FOLIO (migrated, deep checks failed) – not checked yet
 - GALLERI (final stretch, deep checks failed) – not checked yet
 - FUMI (final stretch, deep checks failed) – not checked yet
+- bench (final stretch, deep checks failed) – not checked yet
+- Wade (final stretch, deep checks failed) – not checked yet
+- MIMI (final stretch, deep checks failed) – not checked yet
+- Achi (final stretch, deep checks failed) – not checked yet
+- 521R1 (final stretch, deep checks failed) – not checked yet
+- P7 (final stretch, deep checks failed) – not checked yet
+- dumsday (migrated, deep checks failed) – not checked yet
+- Glyphlsle (final stretch, deep checks failed) – not checked yet
+- Horizon (final stretch, deep checks failed) – not checked yet
+- BROK (migrated, deep checks failed) – not checked yet
+- Yoshitoki (final stretch, deep checks failed) – not checked yet
+- Goyminator (final stretch, deep checks failed) – not checked yet
+- DOF (migrated, deep checks failed) – not checked yet
