@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 02:27 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 02:56 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,22 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- singularity (final stretch, deep checks failed) – not checked yet
-- LBB (final stretch, deep checks failed) – not checked yet
-- G20 (migrated, deep checks failed) – not checked yet
-- peppy (final stretch, deep checks failed) – not checked yet
-- TACONA (final stretch, deep checks failed) – not checked yet
-- LOOKSMAX (migrated, deep checks failed) – not checked yet
-- MMM (migrated, deep checks failed) – not checked yet
-- QUOTA (final stretch, deep checks failed) – not checked yet
-- POV (final stretch, deep checks failed) – not checked yet
-- neurapad (final stretch, deep checks failed) – not checked yet
-- SPOTIFY (migrated, deep checks failed) – not checked yet
-- $SATOSHI (migrated, deep checks failed) – not checked yet
-- q-chain (final stretch, deep checks failed) – not checked yet
-- GOAT  (migrated, deep checks failed) – not checked yet
-- CALLMAS (final stretch, deep checks failed) – not checked yet
-- unmasked (final stretch, deep checks failed) – not checked yet
 - uncommon (migrated, deep checks failed) – not checked yet
 - XPAY (migrated, deep checks failed) – not checked yet
 - TwoPumps (final stretch, deep checks failed) – not checked yet
@@ -360,3 +344,22 @@ Lessons: none yet
 - Gulfstream (migrated, deep checks failed) – not checked yet
 - MIMI (migrated, deep checks failed) – not checked yet
 - Claude AI (final stretch, deep checks failed) – not checked yet
+- AgentOSS (final stretch, deep checks failed) – not checked yet
+- Capy (final stretch, deep checks failed) – not checked yet
+- NBC (migrated, deep checks failed) – not checked yet
+- co1n (final stretch, deep checks failed) – not checked yet
+- FETCHY (final stretch, deep checks failed) – not checked yet
+- Matrioshka (final stretch, deep checks failed) – not checked yet
+- PAWS (final stretch, deep checks failed) – not checked yet
+- Glimmas (migrated, deep checks failed) – not checked yet
+- FIGHT (migrated, deep checks failed) – not checked yet
+- SOAR (migrated, deep checks failed) – not checked yet
+- WAR (final stretch, deep checks failed) – not checked yet
+- MIMI (migrated, deep checks failed) – not checked yet
+- Tibo (final stretch, deep checks failed) – not checked yet
+- QUOTA (migrated, deep checks failed) – not checked yet
+- BAIL (final stretch, deep checks failed) – not checked yet
+- 2HEARTS (migrated, deep checks failed) – not checked yet
+- MIMI (migrated, deep checks failed) – not checked yet
+- MCU (migrated, deep checks failed) – not checked yet
+- мeмє (migrated, deep checks failed) – not checked yet
