@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 03:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 03:53 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Mercury (migrated, deep checks failed) – not checked yet
-- Flood (final stretch, deep checks failed) – not checked yet
-- Netflix (final stretch, deep checks failed) – not checked yet
-- WCSR (migrated, deep checks failed) – not checked yet
-- LFR (final stretch, deep checks failed) – not checked yet
-- IAMFINEBRO (final stretch, deep checks failed) – not checked yet
-- SKYDIVE (final stretch, deep checks failed) – not checked yet
-- skydive (final stretch, deep checks failed) – not checked yet
-- PRINTED (final stretch, deep checks failed) – not checked yet
-- ABSORB (final stretch, deep checks failed) – not checked yet
-- MIMI (migrated, deep checks failed) – not checked yet
-- DOGEMAS (final stretch, deep checks failed) – not checked yet
-- WAiNK (migrated, deep checks failed) – not checked yet
-- MIMI (final stretch, deep checks failed) – not checked yet
-- MIMI (final stretch, deep checks failed) – not checked yet
-- Gulfstream (migrated, deep checks failed) – not checked yet
-- MIMI (migrated, deep checks failed) – not checked yet
 - Claude AI (final stretch, deep checks failed) – not checked yet
 - AgentOSS (final stretch, deep checks failed) – not checked yet
 - Capy (final stretch, deep checks failed) – not checked yet
@@ -366,3 +349,16 @@ Lessons: none yet
 - something (final stretch, deep checks failed) – not checked yet
 - Charlie (final stretch, deep checks failed) – not checked yet
 - STUCKMUN (migrated, deep checks failed) – not checked yet
+- Glimmas (migrated, deep checks failed) – not checked yet
+- IAMFINEBRO (final stretch, deep checks failed) – not checked yet
+- FACELESS (final stretch, deep checks failed) – not checked yet
+- MIMI (migrated, deep checks failed) – not checked yet
+- SOLMAS (final stretch, deep checks failed) – not checked yet
+- Achi (final stretch, deep checks failed) – not checked yet
+- NWGWS (final stretch, deep checks failed) – not checked yet
+- GEMINI (final stretch, deep checks failed) – not checked yet
+- DI (final stretch, deep checks failed) – not checked yet
+- BW (final stretch, deep checks failed) – not checked yet
+- MEME  (final stretch, deep checks failed) – not checked yet
+- cyberpad (final stretch, deep checks failed) – not checked yet
+- ORDYNALS (migrated, deep checks failed) – not checked yet
