@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 11:00 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 11:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,17 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- FUMI (final stretch, deep checks failed) – not checked yet
-- bench (final stretch, deep checks failed) – not checked yet
-- Wade (final stretch, deep checks failed) – not checked yet
-- MIMI (final stretch, deep checks failed) – not checked yet
-- Achi (final stretch, deep checks failed) – not checked yet
-- 521R1 (final stretch, deep checks failed) – not checked yet
-- P7 (final stretch, deep checks failed) – not checked yet
-- dumsday (migrated, deep checks failed) – not checked yet
-- Glyphlsle (final stretch, deep checks failed) – not checked yet
-- Horizon (final stretch, deep checks failed) – not checked yet
-- BROK (migrated, deep checks failed) – not checked yet
 - Yoshitoki (final stretch, deep checks failed) – not checked yet
 - Goyminator (final stretch, deep checks failed) – not checked yet
 - DOF (migrated, deep checks failed) – not checked yet
@@ -356,3 +345,17 @@ Lessons: none yet
 - FIGHT (migrated, deep checks failed) – not checked yet
 - Peng (final stretch, deep checks failed) – not checked yet
 - FIRSTMARK (final stretch, deep checks failed) – not checked yet
+- FOLIO (migrated, deep checks failed) – not checked yet
+- Ishicoin (final stretch, deep checks failed) – not checked yet
+- TITS (final stretch, deep checks failed) – not checked yet
+- TITS (final stretch, deep checks failed) – not checked yet
+- Matrioshka (final stretch, deep checks failed) – not checked yet
+- Matrioshka (final stretch, deep checks failed) – not checked yet
+- WAVE (final stretch, deep checks failed) – not checked yet
+- Orechy (final stretch, deep checks failed) – not checked yet
+- THREE (final stretch, deep checks failed) – not checked yet
+- Waah (final stretch, deep checks failed) – not checked yet
+- CTHULHU (final stretch, deep checks failed) – not checked yet
+- bench (migrated, deep checks failed) – not checked yet
+- Nakacoin (final stretch, deep checks failed) – not checked yet
+- LEAP (final stretch, deep checks failed) – not checked yet
