@@ -1,13 +1,13 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-16 05:47 UTC · from 24 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-16 06:15 UTC · from 23 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **currency** | NBC |
+| **ultima** | ULTIMA |
 | **banking** | NBC |
 | **national** | NBC |
-| **ultima** | ULTIMA |
+| **currency** | NBC |
 | **brok** | BROK |
 | **punch** | Punch |
 | **agenc** | AgenC |
@@ -16,18 +16,18 @@ Updated 2026-12-16 05:47 UTC · from 24 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| MCU | MCU | $375.39M |
-| NBC | National Banking Currency | $5.78M |
+| MCU | MCU | $436.33M |
+| NBC | National Banking Currency | $202.97M |
 | ULTIMA | Ultima | $5.13M |
-| TWO | TWO | $4.31M |
-| BROK | BROK | $3.61M |
-| AgenC | AgenC | $3.36M |
-| JOB | JOB | $2.79M |
-| Punch | Punch | $1.17M |
-| DMR | DMR | $1.08M |
-| PENGUIN | PENGUIN | $664.7k |
-| Pikku | Pikku | $458.8k |
-| NOVA | NOVA | $416.0k |
-| LAST | LAST | $365.0k |
-| Achi | Achi | $205.4k |
-| NEURALINK | Neuralink Coin | $181.1k |
+| TWO | TWO | $4.08M |
+| BROK | BROK | $3.90M |
+| AgenC | AgenC | $3.35M |
+| JOB | JOB | $2.82M |
+| Punch | Punch | $1.21M |
+| DMR | DMR | $1.05M |
+| PENGUIN | PENGUIN | $671.1k |
+| NOVA | NOVA | $409.8k |
+| Pikku | Pikku | $385.8k |
+| LAST | LAST | $349.5k |
+| RUNE | RUNE | $70.6k |
+| ORDILINK | OrdiLink | $68.4k |

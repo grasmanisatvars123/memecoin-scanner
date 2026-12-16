@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 05:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 06:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,16 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- 2AGENTS (final stretch, deep checks failed) – not checked yet
-- COPYCAT (final stretch, deep checks failed) – not checked yet
-- SpaceX (final stretch, deep checks failed) – not checked yet
-- bastion (final stretch, deep checks failed) – not checked yet
-- WET (migrated, deep checks failed) – not checked yet
-- Ð0GΞ (final stretch, deep checks failed) – not checked yet
-- METHG (final stretch, deep checks failed) – not checked yet
-- JUMBO (final stretch, deep checks failed) – not checked yet
-- WOBUNJA (migrated, deep checks failed) – not checked yet
-- JUMBO (final stretch, deep checks failed) – not checked yet
 - MOTION (final stretch, deep checks failed) – not checked yet
 - ORDILINK (migrated, deep checks failed) – not checked yet
 - GIVEMAS (final stretch, deep checks failed) – not checked yet
@@ -350,3 +340,17 @@ Lessons: none yet
 - NBC (migrated, deep checks failed) – not checked yet
 - CHRISTMAS (final stretch, deep checks failed) – not checked yet
 - TESLA SI (final stretch, deep checks failed) – not checked yet
+- MARROW (final stretch, deep checks failed) – not checked yet
+- OIF (final stretch, deep checks failed) – not checked yet
+- GEN (migrated, deep checks failed) – not checked yet
+- OIF (final stretch, deep checks failed) – not checked yet
+- TOPPURR (final stretch, deep checks failed) – not checked yet
+- AvaNexus (final stretch, deep checks failed) – not checked yet
+- Horse (final stretch, deep checks failed) – not checked yet
+- Meow (final stretch, deep checks failed) – not checked yet
+- SONNY (migrated, deep checks failed) – not checked yet
+- BEPE (final stretch, deep checks failed) – not checked yet
+- AVA (final stretch, deep checks failed) – not checked yet
+- Gepe (final stretch, deep checks failed) – not checked yet
+- NOTFINE (final stretch, deep checks failed) – not checked yet
+- POPCAT (migrated, deep checks failed) – not checked yet
