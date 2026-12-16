@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 23:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 23:52 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- DONKEY (migrated, deep checks failed) – not checked yet
-- Electrician (final stretch, deep checks failed) – not checked yet
-- PERSIMLABS (migrated, deep checks failed) – not checked yet
-- 40K WAR (migrated, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- BMARK (final stretch, deep checks failed) – not checked yet
-- ZackD (migrated, deep checks ok) – not checked yet
-- Hermès (final stretch, deep checks failed) – not checked yet
-- APU (final stretch, deep checks ok) – not checked yet
-- REVV (migrated, deep checks failed) – not checked yet
-- EVIL (final stretch, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- IP (migrated, deep checks failed) – not checked yet
-- ANYMODEL (final stretch, deep checks failed) – not checked yet
-- Finger (final stretch, deep checks failed) – not checked yet
-- BROK (final stretch, deep checks failed) – not checked yet
-- ZackD (final stretch, deep checks ok) – not checked yet
 - Num (final stretch, deep checks failed) – not checked yet
 - Deadnet (final stretch, deep checks failed) – not checked yet
 - 0772 (final stretch, deep checks failed) – not checked yet
@@ -373,3 +356,25 @@ Lessons: none yet
 - $JARED (migrated, deep checks failed) – not checked yet
 - UNEMPLOYED (final stretch, deep checks failed) – not checked yet
 - Signet (final stretch, deep checks failed) – not checked yet
+- SPACEX GIFT (migrated, deep checks failed) – not checked yet
+- stonks (migrated, deep checks failed) – not checked yet
+- TWTR (final stretch, deep checks failed) – not checked yet
+- fuck (final stretch, deep checks failed) – not checked yet
+- twtr (migrated, deep checks failed) – not checked yet
+- pretend (final stretch, deep checks failed) – not checked yet
+- SatPad (final stretch, deep checks failed) – not checked yet
+- PGC (final stretch, deep checks failed) – not checked yet
+- JARED (final stretch, deep checks failed) – not checked yet
+- VASYA (migrated, deep checks failed) – not checked yet
+- ?? (final stretch, deep checks failed) – not checked yet
+- HOLDMAS (final stretch, deep checks failed) – not checked yet
+- Mikol (final stretch, deep checks failed) – not checked yet
+- TikTok US (final stretch, deep checks failed) – not checked yet
+- ANGEL (final stretch, deep checks failed) – not checked yet
+- if (migrated, deep checks failed) – not checked yet
+- WIN (final stretch, deep checks failed) – not checked yet
+- Beginner (migrated, deep checks failed) – not checked yet
+- higher (final stretch, deep checks failed) – not checked yet
+- XRAY (final stretch, deep checks failed) – not checked yet
+- illegals (migrated, deep checks failed) – not checked yet
+- SOMEONE (final stretch, deep checks failed) – not checked yet
