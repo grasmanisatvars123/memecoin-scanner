@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 19:05 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 19:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,18 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SBC (migrated, deep checks failed) – not checked yet
-- BRG (migrated, deep checks failed) – not checked yet
-- Enrique (migrated, deep checks failed) – not checked yet
-- ORDYNALS (migrated, deep checks failed) – not checked yet
-- goaty (final stretch, deep checks ok) – not checked yet
-- Solmon (migrated, deep checks failed) – not checked yet
-- jef (final stretch, deep checks failed) – not checked yet
-- TALENT (final stretch, deep checks failed) – not checked yet
-- LI (final stretch, deep checks failed) – not checked yet
-- Sminem (final stretch, deep checks failed) – not checked yet
-- VAPE (migrated, deep checks failed) – not checked yet
-- 40K WAR (migrated, deep checks failed) – not checked yet
 - PNutted (migrated, deep checks failed) – not checked yet
 - DOOM (final stretch, deep checks failed) – not checked yet
 - SANTACHAT (final stretch, deep checks failed) – not checked yet
@@ -368,3 +356,25 @@ Lessons: none yet
 - LOTH-CAT (migrated, deep checks failed) – not checked yet
 - SI (final stretch, deep checks failed) – not checked yet
 - CSM (migrated, deep checks failed) – not checked yet
+- Shrew (migrated, deep checks failed) – not checked yet
+- HAMAM (final stretch, deep checks failed) – not checked yet
+- MIX (final stretch, deep checks failed) – not checked yet
+- WIKIVERSE (final stretch, deep checks failed) – not checked yet
+- CLICKING (migrated, deep checks failed) – not checked yet
+- GRABE (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- deg (migrated, deep checks failed) – not checked yet
+- PUMPDOG (migrated, deep checks failed) – not checked yet
+- ASSTRA (migrated, deep checks failed) – not checked yet
+- ORDERS (migrated, deep checks failed) – not checked yet
+- LOTH-CAT (final stretch, deep checks failed) – not checked yet
+- NOT ART (migrated, deep checks failed) – not checked yet
+- DOLLAR (final stretch, deep checks failed) – not checked yet
+- Crank (final stretch, deep checks failed) – not checked yet
+- LOOT (final stretch, deep checks failed) – not checked yet
+- Etch (final stretch, deep checks failed) – not checked yet
+- SHIB (final stretch, deep checks failed) – not checked yet
+- HULKED (final stretch, deep checks failed) – not checked yet
+- BEANIE (final stretch, deep checks failed) – not checked yet
+- AgenD (final stretch, deep checks failed) – not checked yet
+- CATEMAS (final stretch, deep checks failed) – not checked yet
