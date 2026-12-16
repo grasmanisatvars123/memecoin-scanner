@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 22:55 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 23:24 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Berentstei (final stretch, deep checks failed) – not checked yet
-- INVEST (final stretch, deep checks failed) – not checked yet
-- NOT ART (migrated, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- Tobby (final stretch, deep checks failed) – not checked yet
-- ZackD (migrated, deep checks failed) – not checked yet
-- USQR (migrated, deep checks failed) – not checked yet
-- CREDIT (final stretch, deep checks failed) – not checked yet
-- UNO (migrated, deep checks failed) – not checked yet
-- vibe (final stretch, deep checks failed) – not checked yet
-- SpaceChip (final stretch, deep checks failed) – not checked yet
-- BrokAgenC (migrated, deep checks failed) – not checked yet
-- ZackD (migrated, deep checks failed) – not checked yet
-- BROKBTC (migrated, deep checks failed) – not checked yet
-- ElonMusk (migrated, deep checks failed) – not checked yet
-- ASWCT (final stretch, deep checks failed) – not checked yet
-- HandsOn (final stretch, deep checks failed) – not checked yet
 - DONKEY (migrated, deep checks failed) – not checked yet
 - Electrician (final stretch, deep checks failed) – not checked yet
 - PERSIMLABS (migrated, deep checks failed) – not checked yet
@@ -368,3 +351,25 @@ Lessons: none yet
 - ONE (migrated, deep checks failed) – not checked yet
 - INHERIT (final stretch, deep checks failed) – not checked yet
 - XingXing (migrated, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- Fly (final stretch, deep checks failed) – not checked yet
+- APU (final stretch, deep checks failed) – not checked yet
+- OLDCRAFT (final stretch, deep checks failed) – not checked yet
+- 420 (migrated, deep checks failed) – not checked yet
+- clav (final stretch, deep checks failed) – not checked yet
+- whale (final stretch, deep checks failed) – not checked yet
+- BITBUX (final stretch, deep checks failed) – not checked yet
+- MADNESS (final stretch, deep checks failed) – not checked yet
+- GHANISTAN (final stretch, deep checks failed) – not checked yet
+- CURLEW (migrated, deep checks failed) – not checked yet
+- Sigil (final stretch, deep checks failed) – not checked yet
+- WRONGMODE (migrated, deep checks failed) – not checked yet
+- SWARMCONTROL (final stretch, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- PΞPΞ (final stretch, deep checks failed) – not checked yet
+- FMC (final stretch, deep checks failed) – not checked yet
+- SLTY (final stretch, deep checks failed) – not checked yet
+- NEURALINK (final stretch, deep checks failed) – not checked yet
+- $JARED (migrated, deep checks failed) – not checked yet
+- UNEMPLOYED (final stretch, deep checks failed) – not checked yet
+- Signet (final stretch, deep checks failed) – not checked yet
