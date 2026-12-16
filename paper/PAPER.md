@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 21:29 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 21:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,22 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Miipʉvʉchi (migrated, deep checks failed) – not checked yet
-- PocketBrok (migrated, deep checks failed) – not checked yet
-- CITEY (final stretch, deep checks failed) – not checked yet
-- Moonero (final stretch, deep checks failed) – not checked yet
-- Memeghanistan (migrated, deep checks failed) – not checked yet
-- BUCKY RETIRE (final stretch, deep checks failed) – not checked yet
-- CITEY (final stretch, deep checks failed) – not checked yet
-- KIMCHI (final stretch, deep checks failed) – not checked yet
-- MEMEGHANISTAN (final stretch, deep checks ok) – not checked yet
-- 🛡️ (final stretch, deep checks failed) – not checked yet
-- PUMPCHICULAR (migrated, deep checks failed) – not checked yet
-- PAIDPAL (final stretch, deep checks failed) – not checked yet
-- Fetanyahu (final stretch, deep checks failed) – not checked yet
-- PUMPCHICULAR (final stretch, deep checks failed) – not checked yet
-- PUNCH (final stretch, deep checks failed) – not checked yet
-- MOLLY (migrated, deep checks failed) – not checked yet
 - Fed Hike (migrated, deep checks failed) – not checked yet
 - Anna (final stretch, deep checks failed) – not checked yet
 - Rudolph (migrated, deep checks failed) – not checked yet
@@ -370,3 +354,20 @@ Lessons: none yet
 - SLM (final stretch, deep checks failed) – not checked yet
 - Berentstei (final stretch, deep checks failed) – not checked yet
 - INVEST (final stretch, deep checks failed) – not checked yet
+- NOT ART (migrated, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- Tobby (final stretch, deep checks failed) – not checked yet
+- ZackD (migrated, deep checks failed) – not checked yet
+- USQR (migrated, deep checks failed) – not checked yet
+- CREDIT (final stretch, deep checks failed) – not checked yet
+- UNO (migrated, deep checks failed) – not checked yet
+- vibe (final stretch, deep checks failed) – not checked yet
+- SpaceChip (final stretch, deep checks failed) – not checked yet
+- BrokAgenC (migrated, deep checks failed) – not checked yet
+- ZackD (migrated, deep checks failed) – not checked yet
+- BROKBTC (migrated, deep checks failed) – not checked yet
+- ElonMusk (migrated, deep checks failed) – not checked yet
+- ASWCT (final stretch, deep checks failed) – not checked yet
+- HandsOn (final stretch, deep checks failed) – not checked yet
+- DONKEY (migrated, deep checks failed) – not checked yet
+- Electrician (final stretch, deep checks failed) – not checked yet

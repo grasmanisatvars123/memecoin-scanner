@@ -1,33 +1,31 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-16 21:29 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-16 21:57 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **agen** | AI, AgenC |
-| **space** | QSD, SpaceChip |
-| **brok** | BROK, PocketBrok |
-| **lmao** | LM52, LMAO |
-| **agenc** | AgenC |
-| **punch** | Punch |
+| **brok** | BROK, BrokAgenC |
+| **agenc** | AgenC, BrokAgenC |
+| **national** | NOF |
+| **fund** | NOF |
 | **claudia** | CLAUDIA |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| NBC | NBC | $305.68M |
-| CLAUDIA | CLAUDIA | $9.51M |
-| AgenC | AgenC | $4.61M |
-| JOB | JOB | $3.70M |
-| TWO | TWO | $2.77M |
-| Punch | Punch | $1.04M |
-| BROK | BROK | $875.0k |
-| PENGUIN | PENGUIN | $646.3k |
-| BROK | BROK | $329.9k |
-| DMR | DMR | $321.5k |
-| AI | Agen Inu | $281.4k |
-| PUMPDOG | PUMPDOG | $273.5k |
-| Achi | Achi | $222.1k |
-| ASSTRA | GPT Astra 6.3 | $196.8k |
-| Matrioshka | Matrioshka | $145.9k |
+| NBC | NBC | $306.96M |
+| NOF | National Oil Fund | $28.90M |
+| CLAUDIA | CLAUDIA | $9.55M |
+| AgenC | AgenC | $4.67M |
+| JOB | JOB | $3.13M |
+| TWO | TWO | $2.70M |
+| BROK | BROK | $1.00M |
+| Punch | Punch | $991.7k |
+| PENGUIN | PENGUIN | $655.5k |
+| DMR | DMR | $378.0k |
+| BROK | BROK | $300.2k |
+| Achi | Achi | $222.4k |
+| ASSTRA | GPT Astra 6.3 | $198.0k |
+| Matrioshka | Matrioshka | $139.8k |
+| BrokAgenC | Brok AgenC | $134.2k |
