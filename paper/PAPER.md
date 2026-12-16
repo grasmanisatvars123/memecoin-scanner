@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 16:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 16:42 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,30 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Electrician (final stretch, deep checks ok) – not checked yet
-- PumpGuy (final stretch, deep checks failed) – not checked yet
-- QBTC (final stretch, deep checks failed) – not checked yet
-- Earth (migrated, deep checks failed) – not checked yet
-- Pumpers (migrated, deep checks failed) – not checked yet
-- SPACEX GIFT (final stretch, deep checks failed) – not checked yet
-- FOLIO (migrated, deep checks failed) – not checked yet
-- TANUKI (final stretch, deep checks failed) – not checked yet
-- PI (final stretch, deep checks failed) – not checked yet
-- 2HEARTS (migrated, deep checks failed) – not checked yet
-- BROK (migrated, deep checks failed) – not checked yet
-- LaMisery (final stretch, deep checks failed) – not checked yet
-- Horse (final stretch, deep checks failed) – not checked yet
-- DUOMSDAY (final stretch, deep checks failed) – not checked yet
-- zPepe (migrated, deep checks failed) – not checked yet
-- BLOCKFLY (final stretch, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- LOCHLAN (migrated, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- BLOCKFLY (final stretch, deep checks failed) – not checked yet
-- SELLOR (final stretch, deep checks failed) – not checked yet
-- PQZ (final stretch, deep checks failed) – not checked yet
-- GROTLINGS (migrated, deep checks failed) – not checked yet
-- BUMPY (final stretch, deep checks failed) – not checked yet
 - AgenB (final stretch, deep checks failed) – not checked yet
 - Favela (final stretch, deep checks failed) – not checked yet
 - GTA6 Coin (migrated, deep checks failed) – not checked yet
@@ -384,3 +360,26 @@ Lessons: none yet
 - ROCK (final stretch, deep checks failed) – not checked yet
 - gun (final stretch, deep checks failed) – not checked yet
 - TI (migrated, deep checks failed) – not checked yet
+- TGE (final stretch, deep checks failed) – not checked yet
+- FEE (final stretch, deep checks failed) – not checked yet
+- EVE (migrated, deep checks failed) – not checked yet
+- 40K WAR (migrated, deep checks failed) – not checked yet
+- Life (final stretch, deep checks failed) – not checked yet
+- QBTC (migrated, deep checks failed) – not checked yet
+- pixel (final stretch, deep checks failed) – not checked yet
+- DOOMSDAY (migrated, deep checks failed) – not checked yet
+- Lisp (final stretch, deep checks failed) – not checked yet
+- EVE (migrated, deep checks failed) – not checked yet
+- coal (final stretch, deep checks failed) – not checked yet
+- CTRL (final stretch, deep checks failed) – not checked yet
+- RiskOn (final stretch, deep checks failed) – not checked yet
+- CSM (migrated, deep checks failed) – not checked yet
+- PUMPMEN (migrated, deep checks failed) – not checked yet
+- PUMPMEN (final stretch, deep checks failed) – not checked yet
+- RiskOn (migrated, deep checks failed) – not checked yet
+- If (final stretch, deep checks failed) – not checked yet
+- TBC (final stretch, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- dot (final stretch, deep checks ok) – not checked yet
+- IMA (final stretch, deep checks ok) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
