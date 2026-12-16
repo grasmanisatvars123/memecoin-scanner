@@ -1,10 +1,9 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-16 16:41 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-16 17:10 UTC · from 27 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **uodf** | UODF |
 | **gotf** | GOTF |
 | **agenc** | AgenC |
 | **brok** | BROK |
@@ -13,18 +12,18 @@ Updated 2026-12-16 16:41 UTC · from 29 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| NBC | NBC | $284.67M |
-| AgenC | AgenC | $5.77M |
-| TWO | TWO | $2.30M |
-| BROK | BROK | $2.15M |
-| JOB | JOB | $2.00M |
+| NBC | NBC | $290.06M |
+| AgenC | AgenC | $5.90M |
+| TWO | TWO | $2.55M |
+| BROK | BROK | $2.13M |
+| JOB | JOB | $2.05M |
 | GOTF | GOTF | $1.62M |
-| UODF | UODF | $1.04M |
-| Punch | Punch | $950.7k |
-| PENGUIN | PENGUIN | $615.3k |
-| DMR | DMR | $572.2k |
-| JARED | jaredfromsubway.eth | $352.0k |
-| Achi | Achi | $289.4k |
-| BROK | BROK | $284.8k |
-| NOVA | NOVA | $249.5k |
-| rock | just a rock | $197.6k |
+| Punch | Punch | $965.7k |
+| PENGUIN | PENGUIN | $617.0k |
+| DMR | DMR | $535.4k |
+| rock | just a rock | $403.5k |
+| JARED | jaredfromsubway.eth | $315.5k |
+| BROK | BROK | $310.4k |
+| NOVA | NOVA | $295.9k |
+| Achi | Achi | $264.8k |
+| DOOMSDAY | Avengers Doomsday | $219.7k |
