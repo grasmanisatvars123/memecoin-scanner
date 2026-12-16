@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 14:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 15:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,25 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- BISCUIT (final stretch, deep checks failed) – not checked yet
-- PUSHUP98 (final stretch, deep checks failed) – not checked yet
-- ORDYNALS (final stretch, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- Grow (migrated, deep checks failed) – not checked yet
-- TITS (final stretch, deep checks failed) – not checked yet
-- ape (final stretch, deep checks failed) – not checked yet
-- Wif (final stretch, deep checks failed) – not checked yet
-- ORDYNALS (migrated, deep checks failed) – not checked yet
-- USQR (migrated, deep checks failed) – not checked yet
-- VOMO (final stretch, deep checks failed) – not checked yet
-- Pokémon (final stretch, deep checks failed) – not checked yet
-- Law (final stretch, deep checks failed) – not checked yet
-- AGGIE (final stretch, deep checks failed) – not checked yet
-- Snowcra5h (final stretch, deep checks failed) – not checked yet
-- USQR (migrated, deep checks failed) – not checked yet
-- TITS (migrated, deep checks failed) – not checked yet
-- SI-01 (final stretch, deep checks failed) – not checked yet
 - HERES (final stretch, deep checks failed) – not checked yet
 - HOGWARTS (final stretch, deep checks failed) – not checked yet
 - FREEDOM (migrated, deep checks failed) – not checked yet
@@ -365,3 +346,29 @@ Lessons: none yet
 - Electrician (migrated, deep checks failed) – not checked yet
 - Electrician (final stretch, deep checks ok) – not checked yet
 - PumpGuy (final stretch, deep checks failed) – not checked yet
+- QBTC (final stretch, deep checks failed) – not checked yet
+- Earth (migrated, deep checks failed) – not checked yet
+- Pumpers (migrated, deep checks failed) – not checked yet
+- SPACEX GIFT (final stretch, deep checks failed) – not checked yet
+- FOLIO (migrated, deep checks failed) – not checked yet
+- TANUKI (final stretch, deep checks failed) – not checked yet
+- PI (final stretch, deep checks failed) – not checked yet
+- 2HEARTS (migrated, deep checks failed) – not checked yet
+- BROK (migrated, deep checks failed) – not checked yet
+- LaMisery (final stretch, deep checks failed) – not checked yet
+- Horse (final stretch, deep checks failed) – not checked yet
+- DUOMSDAY (final stretch, deep checks failed) – not checked yet
+- zPepe (migrated, deep checks failed) – not checked yet
+- BLOCKFLY (final stretch, deep checks failed) – not checked yet
+- PQC (final stretch, deep checks failed) – not checked yet
+- LOCHLAN (migrated, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- BLOCKFLY (final stretch, deep checks failed) – not checked yet
+- SELLOR (final stretch, deep checks failed) – not checked yet
+- PQZ (final stretch, deep checks failed) – not checked yet
+- GROTLINGS (migrated, deep checks failed) – not checked yet
+- BUMPY (final stretch, deep checks failed) – not checked yet
+- AgenB (final stretch, deep checks failed) – not checked yet
+- Favela (final stretch, deep checks failed) – not checked yet
+- GTA6 Coin (migrated, deep checks failed) – not checked yet
+- PLOG (final stretch, deep checks failed) – not checked yet
