@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 00:32 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 01:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,24 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SpaceDrop (migrated, deep checks failed) – not checked yet
-- M69Q (final stretch, deep checks failed) – not checked yet
-- CIA (migrated, deep checks failed) – not checked yet
-- Etch (final stretch, deep checks failed) – not checked yet
-- UEI (final stretch, deep checks failed) – not checked yet
-- Downald (final stretch, deep checks failed) – not checked yet
-- e/dec (final stretch, deep checks failed) – not checked yet
-- PARTY (migrated, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- PAIDPAL (final stretch, deep checks failed) – not checked yet
-- galaxy (final stretch, deep checks failed) – not checked yet
-- BLOXFI (final stretch, deep checks failed) – not checked yet
-- FRONKS (migrated, deep checks failed) – not checked yet
-- PAWS (final stretch, deep checks failed) – not checked yet
-- RIZZMAS3 (final stretch, deep checks failed) – not checked yet
-- COOPER (migrated, deep checks failed) – not checked yet
-- CAKE (migrated, deep checks failed) – not checked yet
-- 2DEGENS (migrated, deep checks failed) – not checked yet
 - COOPER (migrated, deep checks failed) – not checked yet
 - MIM (migrated, deep checks failed) – not checked yet
 - Seal (final stretch, deep checks failed) – not checked yet
@@ -380,3 +362,30 @@ Lessons: none yet
 - AI (migrated, deep checks failed) – not checked yet
 - 6-7 (migrated, deep checks failed) – not checked yet
 - Freefall (final stretch, deep checks failed) – not checked yet
+- Gemini (final stretch, deep checks failed) – not checked yet
+- VOICEMAIL (final stretch, deep checks ok) – not checked yet
+- CHIPTO (migrated, deep checks failed) – not checked yet
+- ANGRYBIRD (migrated, deep checks failed) – not checked yet
+- Desk (final stretch, deep checks failed) – not checked yet
+- JOHNSTON (final stretch, deep checks failed) – not checked yet
+- backrooms (migrated, deep checks failed) – not checked yet
+- NCAT (final stretch, deep checks failed) – not checked yet
+- SI (migrated, deep checks failed) – not checked yet
+- GIVEMAS (migrated, deep checks failed) – not checked yet
+- TREE (final stretch, deep checks failed) – not checked yet
+- THROWIN (final stretch, deep checks failed) – not checked yet
+- CALLOTO (final stretch, deep checks failed) – not checked yet
+- OMNI (final stretch, deep checks failed) – not checked yet
+- OPENWORM (migrated, deep checks failed) – not checked yet
+- btrumpet (migrated, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- NOVA (final stretch, deep checks failed) – not checked yet
+- ANIMAKER (migrated, deep checks failed) – not checked yet
+- GTA6 Coin (final stretch, deep checks failed) – not checked yet
+- FOLIO (migrated, deep checks failed) – not checked yet
+- FULCRUM (migrated, deep checks failed) – not checked yet
+- singularity (final stretch, deep checks failed) – not checked yet
+- LBB (final stretch, deep checks failed) – not checked yet
+- G20 (migrated, deep checks failed) – not checked yet
+- peppy (final stretch, deep checks failed) – not checked yet
+- TACONA (final stretch, deep checks failed) – not checked yet
