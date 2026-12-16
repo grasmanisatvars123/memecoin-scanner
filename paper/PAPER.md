@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 08:09 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 08:38 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,16 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- COLOSSUS (migrated, deep checks failed) – not checked yet
-- Miipʉvʉchi (migrated, deep checks failed) – not checked yet
-- Joker (final stretch, deep checks failed) – not checked yet
-- VISI (final stretch, deep checks ok) – not checked yet
-- Miipʉvʉchi (final stretch, deep checks failed) – not checked yet
-- nobody (final stretch, deep checks failed) – not checked yet
-- ORDYNALS (migrated, deep checks failed) – not checked yet
-- POPCAT (final stretch, deep checks failed) – not checked yet
-- Horse (final stretch, deep checks failed) – not checked yet
-- Horse (final stretch, deep checks ok) – not checked yet
 - BabyAchi (final stretch, deep checks failed) – not checked yet
 - Miipʉvʉchi (final stretch, deep checks failed) – not checked yet
 - IU Jieun (final stretch, deep checks failed) – not checked yet
@@ -367,3 +357,19 @@ Lessons: none yet
 - Chuchu (final stretch, deep checks failed) – not checked yet
 - JENSEN (final stretch, deep checks failed) – not checked yet
 - pepin (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- oatmeal (final stretch, deep checks failed) – not checked yet
+- $BTC (final stretch, deep checks failed) – not checked yet
+- Joker (final stretch, deep checks failed) – not checked yet
+- Achi (migrated (trending), deep checks failed) – not checked yet
+- Inu (final stretch, deep checks failed) – not checked yet
+- IU Jieun (final stretch, deep checks failed) – not checked yet
+- FREEFLOW (final stretch, deep checks failed) – not checked yet
+- NOF (migrated, deep checks failed) – not checked yet
+- ORDYNALS (migrated, deep checks failed) – not checked yet
+- CHIBI (final stretch, deep checks failed) – not checked yet
+- FunBank (final stretch, deep checks failed) – not checked yet
+- 1NU (final stretch, deep checks failed) – not checked yet
+- GiftSolPack (final stretch, deep checks failed) – not checked yet
+- IU Jieun (final stretch, deep checks failed) – not checked yet
+- Marty (final stretch, deep checks failed) – not checked yet
