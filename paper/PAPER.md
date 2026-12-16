@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 01:01 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 01:30 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,29 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- COOPER (migrated, deep checks failed) – not checked yet
-- MIM (migrated, deep checks failed) – not checked yet
-- Seal (final stretch, deep checks failed) – not checked yet
-- fomo (final stretch, deep checks failed) – not checked yet
-- NEURANOVA9 (final stretch, deep checks failed) – not checked yet
-- Ganadi (final stretch, deep checks ok) – not checked yet
-- vibecat (migrated, deep checks failed) – not checked yet
-- MIM (migrated, deep checks failed) – not checked yet
-- BOMBER (final stretch, deep checks failed) – not checked yet
-- Question (final stretch, deep checks failed) – not checked yet
-- 2027 (migrated, deep checks failed) – not checked yet
-- Percy (final stretch, deep checks failed) – not checked yet
-- MECATNIC (final stretch, deep checks ok) – not checked yet
-- EMOJI (final stretch, deep checks failed) – not checked yet
-- MESH (final stretch, deep checks failed) – not checked yet
-- SHOCK (final stretch, deep checks failed) – not checked yet
-- LANI (final stretch, deep checks failed) – not checked yet
-- CYBORG21 (final stretch, deep checks failed) – not checked yet
-- Kidmas (final stretch, deep checks failed) – not checked yet
-- HI-001 (migrated, deep checks failed) – not checked yet
-- Swarm (final stretch, deep checks failed) – not checked yet
-- APE (migrated, deep checks failed) – not checked yet
-- G20 (migrated, deep checks failed) – not checked yet
 - EGG (final stretch, deep checks failed) – not checked yet
 - Anthropic (final stretch, deep checks failed) – not checked yet
 - murder (final stretch, deep checks failed) – not checked yet
@@ -389,3 +366,16 @@ Lessons: none yet
 - G20 (migrated, deep checks failed) – not checked yet
 - peppy (final stretch, deep checks failed) – not checked yet
 - TACONA (final stretch, deep checks failed) – not checked yet
+- LOOKSMAX (migrated, deep checks failed) – not checked yet
+- MMM (migrated, deep checks failed) – not checked yet
+- QUOTA (final stretch, deep checks failed) – not checked yet
+- POV (final stretch, deep checks failed) – not checked yet
+- neurapad (final stretch, deep checks failed) – not checked yet
+- SPOTIFY (migrated, deep checks failed) – not checked yet
+- $SATOSHI (migrated, deep checks failed) – not checked yet
+- q-chain (final stretch, deep checks failed) – not checked yet
+- GOAT  (migrated, deep checks failed) – not checked yet
+- CALLMAS (final stretch, deep checks failed) – not checked yet
+- unmasked (final stretch, deep checks failed) – not checked yet
+- uncommon (migrated, deep checks failed) – not checked yet
+- XPAY (migrated, deep checks failed) – not checked yet
