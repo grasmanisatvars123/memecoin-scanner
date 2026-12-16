@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 19:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 20:02 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,25 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PNutted (migrated, deep checks failed) – not checked yet
-- DOOM (final stretch, deep checks failed) – not checked yet
-- SANTACHAT (final stretch, deep checks failed) – not checked yet
-- SANTACHAT (final stretch, deep checks failed) – not checked yet
-- DELTA (final stretch, deep checks ok) – not checked yet
-- NEURALINK (final stretch, deep checks failed) – not checked yet
-- vibecrafting (migrated, deep checks failed) – not checked yet
-- rock (final stretch, deep checks failed) – not checked yet
-- Nvidia Crash (migrated, deep checks failed) – not checked yet
-- VIBECODING (final stretch, deep checks failed) – not checked yet
-- VAPE (migrated, deep checks failed) – not checked yet
-- DanceCat (final stretch, deep checks failed) – not checked yet
-- e/alt (final stretch, deep checks ok) – not checked yet
-- sDog (final stretch, deep checks failed) – not checked yet
-- ESLint (migrated, deep checks failed) – not checked yet
-- ZOO (migrated, deep checks failed) – not checked yet
-- BOTTOM (final stretch, deep checks failed) – not checked yet
-- Electrician (final stretch, deep checks failed) – not checked yet
-- SpaceX (final stretch, deep checks failed) – not checked yet
 - FunBank (final stretch, deep checks failed) – not checked yet
 - TetsuoPad (migrated, deep checks failed) – not checked yet
 - SPACEX GIFT (migrated, deep checks failed) – not checked yet
@@ -378,3 +359,25 @@ Lessons: none yet
 - BEANIE (final stretch, deep checks failed) – not checked yet
 - AgenD (final stretch, deep checks failed) – not checked yet
 - CATEMAS (final stretch, deep checks failed) – not checked yet
+- ROCKET (final stretch, deep checks failed) – not checked yet
+- PocketBrok (migrated, deep checks failed) – not checked yet
+- Spread (final stretch, deep checks failed) – not checked yet
+- 2.5chan (migrated, deep checks failed) – not checked yet
+- Paidpple (final stretch, deep checks ok) – not checked yet
+- CLAVTOSHI (migrated, deep checks failed) – not checked yet
+- LIVE (final stretch, deep checks failed) – not checked yet
+- DONKEY (final stretch, deep checks failed) – not checked yet
+- ASSTRA (migrated, deep checks failed) – not checked yet
+- BEANIE (final stretch, deep checks failed) – not checked yet
+- PocketBrok (migrated, deep checks failed) – not checked yet
+- TIPCOIN (final stretch, deep checks failed) – not checked yet
+- LLM (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- KIMCHI (final stretch, deep checks failed) – not checked yet
+- KIMCHI (final stretch, deep checks failed) – not checked yet
+- KIMCHI (final stretch, deep checks failed) – not checked yet
+- Miipʉvʉchi (migrated, deep checks failed) – not checked yet
+- PocketBrok (migrated, deep checks failed) – not checked yet
+- CITEY (final stretch, deep checks failed) – not checked yet
+- Moonero (final stretch, deep checks failed) – not checked yet
+- Memeghanistan (migrated, deep checks failed) – not checked yet
