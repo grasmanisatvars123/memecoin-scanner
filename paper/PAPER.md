@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 18:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 19:05 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,32 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- astra (final stretch, deep checks ok) – not checked yet
-- NEURALINK (final stretch, deep checks failed) – not checked yet
-- Moe (final stretch, deep checks failed) – not checked yet
-- TENEO (migrated, deep checks failed) – not checked yet
-- LEGO (final stretch, deep checks failed) – not checked yet
-- IMA (final stretch, deep checks failed) – not checked yet
-- MIMI (migrated, deep checks failed) – not checked yet
-- NVIDIA (final stretch, deep checks failed) – not checked yet
-- AgenD (final stretch, deep checks failed) – not checked yet
-- POICHONK (migrated, deep checks failed) – not checked yet
-- VCF (final stretch, deep checks failed) – not checked yet
-- SANTA (migrated, deep checks failed) – not checked yet
-- SOLANA (final stretch, deep checks failed) – not checked yet
-- ASSTRA (final stretch, deep checks failed) – not checked yet
-- Sigil (final stretch, deep checks failed) – not checked yet
-- CSM (migrated, deep checks failed) – not checked yet
-- 40K WAR (final stretch, deep checks failed) – not checked yet
-- AgenC (migrated, deep checks failed) – not checked yet
-- Apollo (final stretch, deep checks failed) – not checked yet
-- HAMAM (final stretch, deep checks failed) – not checked yet
-- ASSTRA (migrated, deep checks failed) – not checked yet
-- eepy (final stretch, deep checks failed) – not checked yet
-- Apollo (final stretch, deep checks failed) – not checked yet
-- BROK (migrated, deep checks failed) – not checked yet
-- ORDYNALS (final stretch, deep checks failed) – not checked yet
-- TOPS (migrated, deep checks failed) – not checked yet
 - SBC (migrated, deep checks failed) – not checked yet
 - BRG (migrated, deep checks failed) – not checked yet
 - Enrique (migrated, deep checks failed) – not checked yet
@@ -373,3 +347,24 @@ Lessons: none yet
 - TetsuoPad (migrated, deep checks failed) – not checked yet
 - SPACEX GIFT (migrated, deep checks failed) – not checked yet
 - Claude AI (final stretch, deep checks failed) – not checked yet
+- POPDOG (final stretch, deep checks failed) – not checked yet
+- CROW (migrated, deep checks failed) – not checked yet
+- TESLA SI (migrated, deep checks failed) – not checked yet
+- YAPP (final stretch, deep checks failed) – not checked yet
+- BROK (migrated, deep checks failed) – not checked yet
+- 🛡️ (final stretch, deep checks ok) – not checked yet
+- PGU (final stretch, deep checks failed) – not checked yet
+- TNDR (final stretch, deep checks failed) – not checked yet
+- BOOMER (final stretch, deep checks failed) – not checked yet
+- DOOMSDAY (migrated, deep checks failed) – not checked yet
+- SI (migrated, deep checks failed) – not checked yet
+- RAGNAR (final stretch, deep checks failed) – not checked yet
+- REPO (final stretch, deep checks failed) – not checked yet
+- PROVEN (final stretch, deep checks failed) – not checked yet
+- TETSUO (final stretch, deep checks failed) – not checked yet
+- ASSTRA (migrated, deep checks failed) – not checked yet
+- AI (migrated, deep checks failed) – not checked yet
+- RUNEFI (final stretch, deep checks failed) – not checked yet
+- LOTH-CAT (migrated, deep checks failed) – not checked yet
+- SI (final stretch, deep checks failed) – not checked yet
+- CSM (migrated, deep checks failed) – not checked yet
