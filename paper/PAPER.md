@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 13:22 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 13:51 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,26 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Alouatta (final stretch, deep checks failed) – not checked yet
-- Xingxing (final stretch, deep checks failed) – not checked yet
-- Matrioshka (final stretch, deep checks failed) – not checked yet
-- Pokémon (final stretch, deep checks failed) – not checked yet
-- Token (final stretch, deep checks failed) – not checked yet
-- ORDYNALS (final stretch, deep checks failed) – not checked yet
-- PARTY (final stretch, deep checks failed) – not checked yet
-- Maxing (migrated, deep checks failed) – not checked yet
-- TOMMY (final stretch, deep checks failed) – not checked yet
-- WanHu (final stretch, deep checks failed) – not checked yet
-- HODLING (final stretch, deep checks failed) – not checked yet
-- FomoFamily (migrated, deep checks failed) – not checked yet
-- BLACK (final stretch, deep checks failed) – not checked yet
-- SUDOKU (final stretch, deep checks failed) – not checked yet
-- TOMMY (final stretch, deep checks failed) – not checked yet
-- ASTEROID (final stretch, deep checks failed) – not checked yet
-- SWAP (final stretch, deep checks failed) – not checked yet
-- VAR (migrated, deep checks failed) – not checked yet
-- PAN (final stretch, deep checks failed) – not checked yet
-- USD (final stretch, deep checks failed) – not checked yet
 - Horse (migrated, deep checks failed) – not checked yet
 - CASHMAXX (final stretch, deep checks ok) – not checked yet
 - DMR (final stretch, deep checks failed) – not checked yet
@@ -371,3 +351,24 @@ Lessons: none yet
 - ORDYNALS (final stretch, deep checks failed) – not checked yet
 - Anthropic (final stretch, deep checks failed) – not checked yet
 - BISCUIT (final stretch, deep checks failed) – not checked yet
+- PUSHUP98 (final stretch, deep checks failed) – not checked yet
+- ORDYNALS (final stretch, deep checks failed) – not checked yet
+- Anthropic (final stretch, deep checks failed) – not checked yet
+- Grow (migrated, deep checks failed) – not checked yet
+- TITS (final stretch, deep checks failed) – not checked yet
+- ape (final stretch, deep checks failed) – not checked yet
+- Wif (final stretch, deep checks failed) – not checked yet
+- ORDYNALS (migrated, deep checks failed) – not checked yet
+- USQR (migrated, deep checks failed) – not checked yet
+- VOMO (final stretch, deep checks failed) – not checked yet
+- Pokémon (final stretch, deep checks failed) – not checked yet
+- Law (final stretch, deep checks failed) – not checked yet
+- AGGIE (final stretch, deep checks failed) – not checked yet
+- Snowcra5h (final stretch, deep checks failed) – not checked yet
+- USQR (migrated, deep checks failed) – not checked yet
+- TITS (migrated, deep checks failed) – not checked yet
+- SI-01 (final stretch, deep checks failed) – not checked yet
+- HERES (final stretch, deep checks failed) – not checked yet
+- HOGWARTS (final stretch, deep checks failed) – not checked yet
+- FREEDOM (migrated, deep checks failed) – not checked yet
+- Snowroll (final stretch, deep checks failed) – not checked yet
