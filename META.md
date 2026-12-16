@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-16 20:31 UTC · from 33 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-16 21:00 UTC · from 33 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -13,18 +13,18 @@ Updated 2026-12-16 20:31 UTC · from 33 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| NBC | NBC | $302.64M |
-| CLAUDIA | CLAUDIA | $9.32M |
-| AgenC | AgenC | $4.19M |
-| JOB | JOB | $3.47M |
-| TWO | TWO | $2.75M |
-| Punch | Punch | $961.1k |
-| BROK | BROK | $743.7k |
-| PENGUIN | PENGUIN | $620.0k |
-| PUMPDOG | PUMPDOG | $505.4k |
-| DMR | DMR | $446.9k |
-| BROK | BROK | $340.6k |
-| AI | Agen Inu | $297.0k |
-| Achi | Achi | $279.0k |
-| DOOMSDAY | Avengers Doomsday | $223.3k |
-| NOVA | NOVA | $220.5k |
+| NBC | NBC | $304.44M |
+| CLAUDIA | CLAUDIA | $9.98M |
+| AgenC | AgenC | $4.25M |
+| JOB | JOB | $3.38M |
+| TWO | TWO | $2.64M |
+| Punch | Punch | $971.2k |
+| BROK | BROK | $732.5k |
+| PENGUIN | PENGUIN | $630.4k |
+| BROK | BROK | $339.9k |
+| DMR | DMR | $317.6k |
+| PUMPDOG | PUMPDOG | $306.5k |
+| AI | Agen Inu | $294.8k |
+| DOOMSDAY | Avengers Doomsday | $262.0k |
+| Achi | Achi | $261.1k |
+| NOVA | NOVA | $233.1k |

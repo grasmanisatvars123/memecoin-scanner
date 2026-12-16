@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 20:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 21:00 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,34 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PROVEN (final stretch, deep checks failed) – not checked yet
-- TETSUO (final stretch, deep checks failed) – not checked yet
-- ASSTRA (migrated, deep checks failed) – not checked yet
-- AI (migrated, deep checks failed) – not checked yet
-- RUNEFI (final stretch, deep checks failed) – not checked yet
-- LOTH-CAT (migrated, deep checks failed) – not checked yet
-- SI (final stretch, deep checks failed) – not checked yet
-- CSM (migrated, deep checks failed) – not checked yet
-- Shrew (migrated, deep checks failed) – not checked yet
-- HAMAM (final stretch, deep checks failed) – not checked yet
-- MIX (final stretch, deep checks failed) – not checked yet
-- WIKIVERSE (final stretch, deep checks failed) – not checked yet
-- CLICKING (migrated, deep checks failed) – not checked yet
-- GRABE (final stretch, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- deg (migrated, deep checks failed) – not checked yet
-- PUMPDOG (migrated, deep checks failed) – not checked yet
-- ASSTRA (migrated, deep checks failed) – not checked yet
-- ORDERS (migrated, deep checks failed) – not checked yet
-- LOTH-CAT (final stretch, deep checks failed) – not checked yet
-- NOT ART (migrated, deep checks failed) – not checked yet
-- DOLLAR (final stretch, deep checks failed) – not checked yet
-- Crank (final stretch, deep checks failed) – not checked yet
-- LOOT (final stretch, deep checks failed) – not checked yet
-- Etch (final stretch, deep checks failed) – not checked yet
-- SHIB (final stretch, deep checks failed) – not checked yet
-- HULKED (final stretch, deep checks failed) – not checked yet
-- BEANIE (final stretch, deep checks failed) – not checked yet
 - AgenD (final stretch, deep checks failed) – not checked yet
 - CATEMAS (final stretch, deep checks failed) – not checked yet
 - ROCKET (final stretch, deep checks failed) – not checked yet
@@ -377,3 +349,26 @@ Lessons: none yet
 - MOLLY (migrated, deep checks failed) – not checked yet
 - Fed Hike (migrated, deep checks failed) – not checked yet
 - Anna (final stretch, deep checks failed) – not checked yet
+- Rudolph (migrated, deep checks failed) – not checked yet
+- MetaMask (final stretch, deep checks failed) – not checked yet
+- Anna (final stretch, deep checks failed) – not checked yet
+- SWARM (final stretch, deep checks failed) – not checked yet
+- OpenNeon (final stretch, deep checks failed) – not checked yet
+- PLOG (migrated, deep checks failed) – not checked yet
+- OpenNeon (final stretch, deep checks failed) – not checked yet
+- USQR (final stretch, deep checks failed) – not checked yet
+- ALPEN (migrated, deep checks failed) – not checked yet
+- SANTA (final stretch, deep checks failed) – not checked yet
+- Claude AI (final stretch, deep checks failed) – not checked yet
+- SENDMAS (final stretch, deep checks failed) – not checked yet
+- Neurex (final stretch, deep checks failed) – not checked yet
+- Grokmas (final stretch, deep checks failed) – not checked yet
+- AGORIA (migrated, deep checks failed) – not checked yet
+- MMNG (final stretch, deep checks failed) – not checked yet
+- Raven (final stretch, deep checks failed) – not checked yet
+- Anthropad (final stretch, deep checks failed) – not checked yet
+- SpaceChip (migrated, deep checks failed) – not checked yet
+- BITHUB (final stretch, deep checks failed) – not checked yet
+- AGORIA (final stretch, deep checks failed) – not checked yet
+- SpaceChip (final stretch, deep checks failed) – not checked yet
+- Raven (final stretch, deep checks failed) – not checked yet
