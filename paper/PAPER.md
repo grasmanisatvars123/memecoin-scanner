@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 21:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 22:26 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,28 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Fed Hike (migrated, deep checks failed) – not checked yet
-- Anna (final stretch, deep checks failed) – not checked yet
-- Rudolph (migrated, deep checks failed) – not checked yet
-- MetaMask (final stretch, deep checks failed) – not checked yet
-- Anna (final stretch, deep checks failed) – not checked yet
-- SWARM (final stretch, deep checks failed) – not checked yet
-- OpenNeon (final stretch, deep checks failed) – not checked yet
-- PLOG (migrated, deep checks failed) – not checked yet
-- OpenNeon (final stretch, deep checks failed) – not checked yet
-- USQR (final stretch, deep checks failed) – not checked yet
-- ALPEN (migrated, deep checks failed) – not checked yet
-- SANTA (final stretch, deep checks failed) – not checked yet
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- SENDMAS (final stretch, deep checks failed) – not checked yet
-- Neurex (final stretch, deep checks failed) – not checked yet
-- Grokmas (final stretch, deep checks failed) – not checked yet
-- AGORIA (migrated, deep checks failed) – not checked yet
-- MMNG (final stretch, deep checks failed) – not checked yet
-- Raven (final stretch, deep checks failed) – not checked yet
-- Anthropad (final stretch, deep checks failed) – not checked yet
-- SpaceChip (migrated, deep checks failed) – not checked yet
-- BITHUB (final stretch, deep checks failed) – not checked yet
 - AGORIA (final stretch, deep checks failed) – not checked yet
 - SpaceChip (final stretch, deep checks failed) – not checked yet
 - Raven (final stretch, deep checks failed) – not checked yet
@@ -371,3 +349,20 @@ Lessons: none yet
 - HandsOn (final stretch, deep checks failed) – not checked yet
 - DONKEY (migrated, deep checks failed) – not checked yet
 - Electrician (final stretch, deep checks failed) – not checked yet
+- PERSIMLABS (migrated, deep checks failed) – not checked yet
+- 40K WAR (migrated, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- BMARK (final stretch, deep checks failed) – not checked yet
+- ZackD (migrated, deep checks ok) – not checked yet
+- Hermès (final stretch, deep checks failed) – not checked yet
+- APU (final stretch, deep checks ok) – not checked yet
+- REVV (migrated, deep checks failed) – not checked yet
+- EVIL (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- IP (migrated, deep checks failed) – not checked yet
+- ANYMODEL (final stretch, deep checks failed) – not checked yet
+- Finger (final stretch, deep checks failed) – not checked yet
+- BROK (final stretch, deep checks failed) – not checked yet
+- ZackD (final stretch, deep checks ok) – not checked yet
+- Num (final stretch, deep checks failed) – not checked yet
+- Deadnet (final stretch, deep checks failed) – not checked yet

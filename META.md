@@ -1,31 +1,32 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-16 21:57 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-16 22:26 UTC · from 32 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **brok** | BROK, BrokAgenC |
+| **brok** | BROK, BROKBTC, BrokAgenC |
 | **agenc** | AgenC, BrokAgenC |
-| **national** | NOF |
+| **punch** | PUNCH, Punch |
 | **fund** | NOF |
-| **claudia** | CLAUDIA |
+| **national** | NOF |
+| **usqr** | USQR |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| NBC | NBC | $306.96M |
+| NBC | NBC | $311.66M |
+| NOF | National Oil Fund | $81.83M |
+| USQR | USQR | $78.02M |
 | NOF | National Oil Fund | $28.90M |
-| CLAUDIA | CLAUDIA | $9.55M |
-| AgenC | AgenC | $4.67M |
-| JOB | JOB | $3.13M |
-| TWO | TWO | $2.70M |
-| BROK | BROK | $1.00M |
-| Punch | Punch | $991.7k |
-| PENGUIN | PENGUIN | $655.5k |
-| DMR | DMR | $378.0k |
-| BROK | BROK | $300.2k |
-| Achi | Achi | $222.4k |
-| ASSTRA | GPT Astra 6.3 | $198.0k |
-| Matrioshka | Matrioshka | $139.8k |
-| BrokAgenC | Brok AgenC | $134.2k |
+| AgenC | AgenC | $4.13M |
+| JOB | JOB | $2.92M |
+| TWO | TWO | $2.77M |
+| Punch | Punch | $1.05M |
+| BROK | BROK | $844.6k |
+| BROKBTC | Brok on Bitcoin | $839.5k |
+| PENGUIN | PENGUIN | $724.1k |
+| DMR | DMR | $323.6k |
+| BROK | BROK | $242.8k |
+| BrokAgenC | Brok AgenC | $194.2k |
+| Achi | Achi | $183.4k |
