@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 14:19 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 14:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,30 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PIPDECK (final stretch, deep checks failed) – not checked yet
-- Rackhouse (final stretch, deep checks ok) – not checked yet
-- ALBERT (final stretch, deep checks failed) – not checked yet
-- zmoney (final stretch, deep checks failed) – not checked yet
-- BROK (final stretch, deep checks failed) – not checked yet
-- OLIVIA (final stretch, deep checks failed) – not checked yet
-- MILLY (final stretch, deep checks failed) – not checked yet
-- ASML (migrated, deep checks failed) – not checked yet
-- FOLIO (migrated, deep checks failed) – not checked yet
-- OLIVIA (final stretch, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- KLING (migrated, deep checks failed) – not checked yet
-- FIGHT (migrated, deep checks failed) – not checked yet
-- Pumpers (final stretch, deep checks failed) – not checked yet
-- OLIVIA (final stretch, deep checks failed) – not checked yet
-- BUDDY (final stretch, deep checks failed) – not checked yet
-- USQR (migrated, deep checks failed) – not checked yet
-- StrepZoo (final stretch, deep checks failed) – not checked yet
-- COMPANY (final stretch, deep checks ok) – not checked yet
-- Edgar (migrated, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- TANUKI (final stretch, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- ORDYNALS (final stretch, deep checks failed) – not checked yet
 - Anthropic (final stretch, deep checks failed) – not checked yet
 - BISCUIT (final stretch, deep checks failed) – not checked yet
 - PUSHUP98 (final stretch, deep checks failed) – not checked yet
@@ -374,3 +350,18 @@ Lessons: none yet
 - SAT (final stretch, deep checks failed) – not checked yet
 - MrBeast (migrated, deep checks failed) – not checked yet
 - KimMani (final stretch, deep checks failed) – not checked yet
+- EDGAR (final stretch, deep checks failed) – not checked yet
+- paper (final stretch, deep checks failed) – not checked yet
+- Coca-Cola (final stretch, deep checks failed) – not checked yet
+- UODF (migrated, deep checks failed) – not checked yet
+- TENEO (migrated, deep checks failed) – not checked yet
+- DUOMSDAY (final stretch, deep checks failed) – not checked yet
+- WATCH (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- NOVA (migrated, deep checks failed) – not checked yet
+- BANGER (final stretch, deep checks failed) – not checked yet
+- SIXNINE (final stretch, deep checks failed) – not checked yet
+- Molly (final stretch, deep checks failed) – not checked yet
+- Electrician (migrated, deep checks failed) – not checked yet
+- Electrician (final stretch, deep checks ok) – not checked yet
+- PumpGuy (final stretch, deep checks failed) – not checked yet
