@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-16 22:26 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-16 22:55 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,24 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- AGORIA (final stretch, deep checks failed) – not checked yet
-- SpaceChip (final stretch, deep checks failed) – not checked yet
-- Raven (final stretch, deep checks failed) – not checked yet
-- SANTACHAT (migrated, deep checks failed) – not checked yet
-- BOOMER (migrated, deep checks failed) – not checked yet
-- Lift (final stretch, deep checks failed) – not checked yet
-- YouArt (final stretch, deep checks ok) – not checked yet
-- BRECKIE (migrated, deep checks failed) – not checked yet
-- ADVENT (final stretch, deep checks failed) – not checked yet
-- Ducat (final stretch, deep checks ok) – not checked yet
-- Trenchmas (final stretch, deep checks failed) – not checked yet
-- SHIBU (final stretch, deep checks failed) – not checked yet
-- pumpcraft (final stretch, deep checks failed) – not checked yet
-- TOKEN (final stretch, deep checks failed) – not checked yet
-- DUCAT (final stretch, deep checks failed) – not checked yet
-- CNN (migrated, deep checks failed) – not checked yet
-- NOF (migrated, deep checks failed) – not checked yet
-- SLM (final stretch, deep checks failed) – not checked yet
 - Berentstei (final stretch, deep checks failed) – not checked yet
 - INVEST (final stretch, deep checks failed) – not checked yet
 - NOT ART (migrated, deep checks failed) – not checked yet
@@ -366,3 +348,23 @@ Lessons: none yet
 - ZackD (final stretch, deep checks ok) – not checked yet
 - Num (final stretch, deep checks failed) – not checked yet
 - Deadnet (final stretch, deep checks failed) – not checked yet
+- 0772 (final stretch, deep checks failed) – not checked yet
+- PQC (final stretch, deep checks failed) – not checked yet
+- DANK (final stretch, deep checks failed) – not checked yet
+- TAILME (final stretch, deep checks failed) – not checked yet
+- whale (migrated, deep checks failed) – not checked yet
+- AGI (final stretch, deep checks failed) – not checked yet
+- Fed Hike (migrated, deep checks failed) – not checked yet
+- unmasked (migrated, deep checks failed) – not checked yet
+- Gambull (migrated, deep checks failed) – not checked yet
+- VVAgen (final stretch, deep checks failed) – not checked yet
+- doginbred (final stretch, deep checks ok) – not checked yet
+- Peoples (migrated, deep checks failed) – not checked yet
+- Abeba (final stretch, deep checks failed) – not checked yet
+- Nvidia Crash (final stretch, deep checks failed) – not checked yet
+- DOGEMAS (final stretch, deep checks failed) – not checked yet
+- BITBUX (final stretch, deep checks failed) – not checked yet
+- co1n (migrated, deep checks failed) – not checked yet
+- ONE (migrated, deep checks failed) – not checked yet
+- INHERIT (final stretch, deep checks failed) – not checked yet
+- XingXing (migrated, deep checks failed) – not checked yet
