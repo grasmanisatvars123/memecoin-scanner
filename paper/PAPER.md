@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 04:09 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 04:38 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,27 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- ORDYNALS (migrated, deep checks failed) – not checked yet
-- Raxer (final stretch, deep checks failed) – not checked yet
-- NVIDIA (migrated, deep checks failed) – not checked yet
-- WRLD (final stretch, deep checks failed) – not checked yet
-- XERS (final stretch, deep checks failed) – not checked yet
-- LOUD (migrated, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- XERS (final stretch, deep checks failed) – not checked yet
-- SPACEX GIFT (migrated, deep checks failed) – not checked yet
-- Favela (migrated, deep checks failed) – not checked yet
-- t/def (final stretch, deep checks failed) – not checked yet
-- 0772 (migrated, deep checks failed) – not checked yet
-- BTC (migrated, deep checks failed) – not checked yet
-- ORDYNALS (migrated, deep checks failed) – not checked yet
-- LUST (migrated, deep checks failed) – not checked yet
-- incubation (final stretch, deep checks failed) – not checked yet
-- PQC (migrated, deep checks failed) – not checked yet
-- GrinchInu (final stretch, deep checks failed) – not checked yet
-- BALLS (final stretch, deep checks failed) – not checked yet
-- PQEPE (final stretch, deep checks failed) – not checked yet
-- JSHRED (migrated, deep checks failed) – not checked yet
 - Fishtral (final stretch, deep checks failed) – not checked yet
 - TWO (migrated, deep checks failed) – not checked yet
 - BROK (migrated, deep checks failed) – not checked yet
@@ -361,3 +340,23 @@ Lessons: none yet
 - Horse (migrated, deep checks failed) – not checked yet
 - Grokmas (migrated, deep checks failed) – not checked yet
 - Samsung (final stretch, deep checks failed) – not checked yet
+- FROGGER (final stretch, deep checks failed) – not checked yet
+- PQZ (final stretch, deep checks failed) – not checked yet
+- Token (final stretch, deep checks failed) – not checked yet
+- spinn (final stretch, deep checks failed) – not checked yet
+- Samsung (final stretch, deep checks failed) – not checked yet
+- CRACK (final stretch, deep checks failed) – not checked yet
+- fomo (migrated, deep checks failed) – not checked yet
+- UOX (migrated, deep checks failed) – not checked yet
+- ORDYNALS (migrated, deep checks failed) – not checked yet
+- ORDOK (final stretch, deep checks failed) – not checked yet
+- DICE (final stretch, deep checks failed) – not checked yet
+- 1SOL (final stretch, deep checks failed) – not checked yet
+- Spread (final stretch, deep checks failed) – not checked yet
+- 25CH (migrated, deep checks failed) – not checked yet
+- PWPNCH (final stretch, deep checks failed) – not checked yet
+- PQC (final stretch, deep checks failed) – not checked yet
+- Jmail (migrated, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- INK (final stretch, deep checks failed) – not checked yet
+- XCALL (final stretch, deep checks failed) – not checked yet
