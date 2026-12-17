@@ -1,12 +1,12 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-17 08:54 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-17 09:23 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **monkey** | MONKEY, dirt |
 | **agenc** | AgenC |
 | **brok** | BROK |
+| **punch** | Punch |
 | **pino** | PINO |
 | **claudia** | CLAUDIA |
 
@@ -14,18 +14,18 @@ Updated 2026-12-17 08:54 UTC · from 31 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| NBC | NBC | $363.12M |
-| CLAUDIA | CLAUDIA | $10.09M |
-| AgenC | AgenC | $3.91M |
-| PINO | PINO | $3.10M |
-| TWO | TWO | $2.35M |
-| JOB | JOB | $2.16M |
-| BROK | BROK | $1.08M |
-| Punch | Punch | $999.3k |
-| PENGUIN | PENGUIN | $719.1k |
-| DMR | DMR | $308.9k |
-| Matrioshka | Matrioshka | $173.6k |
-| BROK | BROK | $117.9k |
-| Achi | Achi | $99.6k |
-| DOOB | DOOBIE | $76.8k |
-| winner | NUT | $70.4k |
+| NBC | NBC | $366.37M |
+| CLAUDIA | CLAUDIA | $9.95M |
+| AgenC | AgenC | $4.02M |
+| PINO | PINO | $3.19M |
+| TWO | TWO | $2.41M |
+| JOB | JOB | $2.21M |
+| BROK | BROK | $1.07M |
+| Punch | Punch | $1.02M |
+| PENGUIN | PENGUIN | $719.9k |
+| DMR | DMR | $299.7k |
+| SI | Santa Inu | $256.2k |
+| AI | Anthropic Inu | $206.9k |
+| Matrioshka | Matrioshka | $181.6k |
+| BROK | BROK | $115.1k |
+| ORDYNALS | ordynals | $107.3k |

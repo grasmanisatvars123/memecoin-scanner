@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 08:54 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 09:23 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,18 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- BROK (migrated, deep checks failed) – not checked yet
-- FORTMAS (final stretch, deep checks failed) – not checked yet
-- Tutu (final stretch, deep checks failed) – not checked yet
-- 2HEARTS (migrated, deep checks failed) – not checked yet
-- DAWN (final stretch, deep checks failed) – not checked yet
-- NVIDIA (final stretch, deep checks failed) – not checked yet
-- STEEDRISE (final stretch, deep checks failed) – not checked yet
-- GOAT (final stretch, deep checks failed) – not checked yet
-- GENOME (migrated, deep checks failed) – not checked yet
-- spcx (migrated, deep checks failed) – not checked yet
-- WEE (migrated, deep checks failed) – not checked yet
-- DRIP (final stretch, deep checks failed) – not checked yet
 - Claude AI (final stretch, deep checks failed) – not checked yet
 - WEE (final stretch, deep checks failed) – not checked yet
 - qBTC (final stretch, deep checks failed) – not checked yet
@@ -360,3 +348,18 @@ Lessons: none yet
 - qSWARM (final stretch, deep checks failed) – not checked yet
 - SEND (final stretch, deep checks failed) – not checked yet
 - НISSWIRE (final stretch, deep checks failed) – not checked yet
+- XPAY (final stretch, deep checks failed) – not checked yet
+- TUR (final stretch, deep checks failed) – not checked yet
+- MOG (final stretch, deep checks failed) – not checked yet
+- ADM (final stretch, deep checks failed) – not checked yet
+- FOLIO (migrated, deep checks failed) – not checked yet
+- PILOT (final stretch, deep checks failed) – not checked yet
+- DUPLEX (final stretch, deep checks failed) – not checked yet
+- CSM (migrated, deep checks failed) – not checked yet
+- XPAY (final stretch, deep checks failed) – not checked yet
+- Tesla (final stretch, deep checks failed) – not checked yet
+- YOKAI (final stretch, deep checks failed) – not checked yet
+- YOKAI (final stretch, deep checks failed) – not checked yet
+- 0X (final stretch, deep checks ok) – not checked yet
+- SWARM (final stretch, deep checks failed) – not checked yet
+- AI (migrated, deep checks failed) – not checked yet
