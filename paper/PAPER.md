@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 06:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 07:00 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,17 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PDF (final stretch, deep checks failed) – not checked yet
-- ORDYNALS (migrated, deep checks failed) – not checked yet
-- MCU (final stretch, deep checks failed) – not checked yet
-- FUCKBOT (final stretch, deep checks failed) – not checked yet
-- TikTok US (migrated, deep checks failed) – not checked yet
-- Nubo (final stretch, deep checks failed) – not checked yet
-- MEV (final stretch, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- NEMO (final stretch, deep checks failed) – not checked yet
-- FAKE (final stretch, deep checks failed) – not checked yet
-- Rusty (final stretch, deep checks failed) – not checked yet
 - SMALLFLY (final stretch, deep checks failed) – not checked yet
 - SANDWICH (final stretch, deep checks failed) – not checked yet
 - RADARSWAP (final stretch, deep checks failed) – not checked yet
@@ -345,3 +334,17 @@ Lessons: none yet
 - TRUMPEDO (migrated, deep checks failed) – not checked yet
 - HODL (final stretch, deep checks failed) – not checked yet
 - Greg (final stretch, deep checks failed) – not checked yet
+- IU Jieun (final stretch, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- CPR (migrated, deep checks failed) – not checked yet
+- SEA (final stretch, deep checks failed) – not checked yet
+- X-Grok (final stretch, deep checks failed) – not checked yet
+- buddy (final stretch, deep checks failed) – not checked yet
+- Pixel (final stretch, deep checks failed) – not checked yet
+- FUCKBOT (final stretch, deep checks failed) – not checked yet
+- IU Jieun (migrated, deep checks failed) – not checked yet
+- ON1 (final stretch, deep checks failed) – not checked yet
+- SMALLFLY (final stretch, deep checks failed) – not checked yet
+- SAT (final stretch, deep checks failed) – not checked yet
+- Haikuddle (final stretch, deep checks failed) – not checked yet
+- CallCash (final stretch, deep checks failed) – not checked yet
