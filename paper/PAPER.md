@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 03:41 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 04:09 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,24 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PROBATION (final stretch, deep checks failed) – not checked yet
-- Coin (migrated, deep checks failed) – not checked yet
-- IU Jieun (final stretch, deep checks failed) – not checked yet
-- FLEX (final stretch, deep checks failed) – not checked yet
-- ThorDead (migrated, deep checks failed) – not checked yet
-- HURRI (final stretch, deep checks failed) – not checked yet
-- MMGA (final stretch, deep checks failed) – not checked yet
-- ROUTR (final stretch, deep checks failed) – not checked yet
-- Horse (migrated, deep checks failed) – not checked yet
-- bottom (final stretch, deep checks failed) – not checked yet
-- BatMiaw (migrated, deep checks failed) – not checked yet
-- m/451 (final stretch, deep checks failed) – not checked yet
-- IU Jieun (final stretch, deep checks failed) – not checked yet
-- Humanoit (final stretch, deep checks ok) – not checked yet
-- CORVIN (final stretch, deep checks failed) – not checked yet
-- BERRY (final stretch, deep checks failed) – not checked yet
-- WIKI (final stretch, deep checks failed) – not checked yet
-- CALDER (final stretch, deep checks failed) – not checked yet
 - ORDYNALS (migrated, deep checks failed) – not checked yet
 - Raxer (final stretch, deep checks failed) – not checked yet
 - NVIDIA (migrated, deep checks failed) – not checked yet
@@ -366,3 +348,16 @@ Lessons: none yet
 - Fishchonk (final stretch, deep checks failed) – not checked yet
 - まめこ (final stretch, deep checks failed) – not checked yet
 - SwarmFinance (final stretch, deep checks failed) – not checked yet
+- Yumi (final stretch, deep checks failed) – not checked yet
+- FOLIO (migrated, deep checks failed) – not checked yet
+- PAIN (final stretch, deep checks failed) – not checked yet
+- USPR (migrated, deep checks failed) – not checked yet
+- Saberspark (final stretch, deep checks failed) – not checked yet
+- Apple (migrated, deep checks failed) – not checked yet
+- Achimas (migrated, deep checks failed) – not checked yet
+- HEDGE (final stretch, deep checks failed) – not checked yet
+- NOF (migrated, deep checks failed) – not checked yet
+- ORDIORA (final stretch, deep checks failed) – not checked yet
+- Horse (migrated, deep checks failed) – not checked yet
+- Grokmas (migrated, deep checks failed) – not checked yet
+- Samsung (final stretch, deep checks failed) – not checked yet
