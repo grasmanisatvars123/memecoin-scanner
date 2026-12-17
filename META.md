@@ -1,15 +1,13 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-17 03:12 UTC · from 32 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-17 03:41 UTC · from 27 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **club** | CAT, HAT |
-| **vault** | VLT |
 | **enter** | MCU |
 | **marvel** | MCU |
 | **agenc** | AgenC |
-| **brok** | BROK |
 | **punch** | Punch |
 | **claudia** | CLAUDIA |
 | **fund** |  |
@@ -19,18 +17,18 @@ Updated 2026-12-17 03:12 UTC · from 32 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| NBC | NBC | $335.40M |
+| NBC | NBC | $337.55M |
 | NOF | National Oil Fund | $82.80M |
-| NOF | NOF | $80.12M |
 | MCU | MARVEL ENTER | $79.70M |
 | NOF | NOF | $79.62M |
-| CLAUDIA | CLAUDIA | $10.02M |
-| UCR | UCR | $4.28M |
-| AgenC | AgenC | $4.26M |
-| VLT | The Vault | $3.67M |
-| TWO | TWO | $2.87M |
-| JOB | JOB | $2.50M |
-| Punch | Punch | $1.11M |
-| BROK | BROK | $1.11M |
-| PENGUIN | PENGUIN | $725.6k |
-| DMR | DMR | $389.6k |
+| CLAUDIA | CLAUDIA | $10.23M |
+| UCR | UCR | $4.25M |
+| AgenC | AgenC | $4.14M |
+| TWO | TWO | $2.90M |
+| JOB | JOB | $2.47M |
+| Punch | Punch | $1.01M |
+| BROK | BROK | $911.8k |
+| PENGUIN | PENGUIN | $766.2k |
+| DMR | DMR | $366.1k |
+| Achi | Achi | $230.1k |
+| Matrioshka | Matrioshka | $166.1k |

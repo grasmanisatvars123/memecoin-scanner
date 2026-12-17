@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 03:12 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 03:41 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,20 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- *** (migrated, deep checks failed) – not checked yet
-- PLUFFI (final stretch, deep checks failed) – not checked yet
-- 财运猫 (migrated, deep checks failed) – not checked yet
-- m/451 (final stretch, deep checks failed) – not checked yet
-- Pablito (migrated, deep checks failed) – not checked yet
-- Pablito (migrated, deep checks failed) – not checked yet
-- titmas (final stretch, deep checks ok) – not checked yet
-- NOF (migrated, deep checks failed) – not checked yet
-- Farzad (final stretch, deep checks ok) – not checked yet
-- Pablo (final stretch, deep checks failed) – not checked yet
-- CC (final stretch, deep checks failed) – not checked yet
-- FOLIO (migrated, deep checks failed) – not checked yet
-- Pablo (migrated, deep checks failed) – not checked yet
-- PAIN (final stretch, deep checks failed) – not checked yet
 - PROBATION (final stretch, deep checks failed) – not checked yet
 - Coin (migrated, deep checks failed) – not checked yet
 - IU Jieun (final stretch, deep checks failed) – not checked yet
@@ -366,3 +352,17 @@ Lessons: none yet
 - PQEPE (final stretch, deep checks failed) – not checked yet
 - JSHRED (migrated, deep checks failed) – not checked yet
 - Fishtral (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- BROK (migrated, deep checks failed) – not checked yet
+- TIME (final stretch, deep checks failed) – not checked yet
+- GOON (final stretch, deep checks failed) – not checked yet
+- AgenC (migrated, deep checks failed) – not checked yet
+- MECHANTA (final stretch, deep checks failed) – not checked yet
+- MCU (migrated, deep checks failed) – not checked yet
+- TESLA SI (final stretch, deep checks failed) – not checked yet
+- WORLD (final stretch, deep checks failed) – not checked yet
+- MECHANTA (migrated, deep checks failed) – not checked yet
+- PUNGU (final stretch, deep checks ok) – not checked yet
+- Fishchonk (final stretch, deep checks failed) – not checked yet
+- まめこ (final stretch, deep checks failed) – not checked yet
+- SwarmFinance (final stretch, deep checks failed) – not checked yet
