@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 14:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 15:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,16 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Crinch (final stretch, deep checks failed) – not checked yet
-- Binu (migrated, deep checks failed) – not checked yet
-- PAWN (final stretch, deep checks failed) – not checked yet
-- givooor (final stretch, deep checks failed) – not checked yet
-- Pillworks (migrated, deep checks failed) – not checked yet
-- ORDYNALS (migrated, deep checks failed) – not checked yet
-- NVIDIA (final stretch, deep checks failed) – not checked yet
-- 2HEARTS (migrated, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- BLOCK (final stretch, deep checks failed) – not checked yet
 - PUMPCOBAR (final stretch, deep checks failed) – not checked yet
 - fungus (final stretch, deep checks failed) – not checked yet
 - NVIDIA (final stretch, deep checks failed) – not checked yet
@@ -341,3 +331,10 @@ Lessons: none yet
 - NVIDIA (migrated, deep checks failed) – not checked yet
 - ANT (migrated, deep checks failed) – not checked yet
 - fomo (migrated, deep checks failed) – not checked yet
+- Samsung (final stretch, deep checks failed) – not checked yet
+- Raul (migrated, deep checks failed) – not checked yet
+- Paul (migrated, deep checks failed) – not checked yet
+- raul (final stretch, deep checks failed) – not checked yet
+- CSM (migrated, deep checks failed) – not checked yet
+- HOLDMAS (final stretch, deep checks failed) – not checked yet
+- Vorils (migrated, deep checks failed) – not checked yet
