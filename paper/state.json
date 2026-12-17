@@ -62,6 +62,23 @@
    "rug_ok": false,
    "dex": "pumpswap",
    "pool_t": 1797541676.4020395
+  },
+  "uf4AeNgqY83kvVtEREMEBzcZqVd8DC5PDSAQ5dYpump": {
+   "name": "DEVILCAT",
+   "stage": "migrated",
+   "since": 1797545574.3256829,
+   "mc0": 15013.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "15 wallets bought in the launch block (bundle)",
+    "first buyers took 30% of supply (snipe/bundle)",
+    "DEX paid early / at a low market cap",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": "9gC8umCvHfcJcHnyGWsdKD6hLx7dZ5BpFpgohpU7yfEx",
+   "rug_ok": true,
+   "dex": "pumpswap",
+   "pool_t": 1797545574.32569
   }
  },
  "accounts": {
@@ -11058,50 +11075,6 @@
    ],
    "equity_log": [
     [
-     "05:18",
-     0.0917
-    ],
-    [
-     "05:21",
-     0.0917
-    ],
-    [
-     "05:24",
-     0.0917
-    ],
-    [
-     "05:27",
-     0.0917
-    ],
-    [
-     "05:29",
-     0.0917
-    ],
-    [
-     "05:32",
-     0.0917
-    ],
-    [
-     "05:34",
-     0.0917
-    ],
-    [
-     "05:35",
-     0.0917
-    ],
-    [
-     "05:38",
-     0.0917
-    ],
-    [
-     "05:41",
-     0.0917
-    ],
-    [
-     "05:44",
-     0.0917
-    ],
-    [
      "05:46",
      0.0917
     ],
@@ -12656,6 +12629,50 @@
     [
      "21:44",
      0.0917
+    ],
+    [
+     "21:46",
+     0.0917
+    ],
+    [
+     "21:49",
+     0.0917
+    ],
+    [
+     "21:52",
+     0.0917
+    ],
+    [
+     "21:55",
+     0.0917
+    ],
+    [
+     "21:58",
+     0.0917
+    ],
+    [
+     "22:01",
+     0.0917
+    ],
+    [
+     "22:04",
+     0.0917
+    ],
+    [
+     "22:07",
+     0.0917
+    ],
+    [
+     "22:10",
+     0.0917
+    ],
+    [
+     "22:13",
+     0.0917
+    ],
+    [
+     "22:13",
+     0.0917
     ]
    ],
    "learn": {
@@ -12667,47 +12684,8 @@
    }
   },
   "T Trending outside crypto": {
-   "cash_sol": 1.4734072097317408,
-   "open": [
-    {
-     "ca": "FtfLkdCLxKSUwKtJFw22DwvY8yfkJWbqxMQ51YLCpump",
-     "name": "SBLXI",
-     "setup": "LIVE +15s",
-     "deep_ok": false,
-     "deep_fails": [
-      "27 wallets bought in the launch block (bundle)",
-      "first buyers took 34% of supply (snipe/bundle)"
-     ],
-     "entry_ts": 1797541508,
-     "last_ts": 1797543840,
-     "entry_mc": 15482.351834335972,
-     "entry_t": "21:05",
-     "qty": 0.07732035200539715,
-     "cost": 0.07765301103851269,
-     "dex": "pumpswap",
-     "stop_mc": 7741.175917167986,
-     "tp1_done": false,
-     "left": 1.0,
-     "proceeds": 0.0,
-     "exits": [],
-     "w": {
-      "name": "SBLXI",
-      "pool": "88Hv6T2g9zWcWvu6qWujgrcjv1SLroECQ8fgmGu6Z6A1",
-      "dex": "pumpswap",
-      "pool_t": 1797543523.447079
-     },
-     "live_ts": 1797543855,
-     "flow15": {
-      "net_sol": 0.925,
-      "buyers": 3,
-      "trades": 9,
-      "trend": 1.028,
-      "smart": 0
-     },
-     "now_mc": 18554.62080418932,
-     "live": true
-    }
-   ],
+   "cash_sol": 1.5260656173743392,
+   "open": [],
    "closed": [
     {
      "ca": "9L7GLpQvCAMPk5sYnoSiQmrTzxQLCqzpXcKSgbCmpump",
@@ -12793,53 +12771,50 @@
      "live": true,
      "pnl_sol": -0.060503068906171686,
      "pnl_pct": -0.7499311529119458
+    },
+    {
+     "ca": "FtfLkdCLxKSUwKtJFw22DwvY8yfkJWbqxMQ51YLCpump",
+     "name": "SBLXI",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "27 wallets bought in the launch block (bundle)",
+      "first buyers took 34% of supply (snipe/bundle)"
+     ],
+     "entry_ts": 1797541508,
+     "last_ts": 1797544740,
+     "entry_mc": 15482.351834335972,
+     "entry_t": "21:05",
+     "qty": 0.07732035200539715,
+     "cost": 0.07765301103851269,
+     "dex": "pumpswap",
+     "stop_mc": 7741.175917167986,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.052658407642598416,
+     "exits": [
+      {
+       "t": "22:00:58",
+       "mc": 10757.795922864043,
+       "why": "time stop 55 min (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1797544858,
+     "flow15": {
+      "net_sol": 0.925,
+      "buyers": 3,
+      "trades": 9,
+      "trend": 1.028,
+      "smart": 0
+     },
+     "now_mc": 10921.620226257912,
+     "live": true,
+     "pnl_sol": -0.02499460339591427,
+     "pnl_pct": -0.3218755211374608
     }
    ],
    "equity_log": [
-    [
-     "05:18",
-     1.5408
-    ],
-    [
-     "05:21",
-     1.5408
-    ],
-    [
-     "05:24",
-     1.5408
-    ],
-    [
-     "05:27",
-     1.5408
-    ],
-    [
-     "05:29",
-     1.5408
-    ],
-    [
-     "05:32",
-     1.5408
-    ],
-    [
-     "05:34",
-     1.5408
-    ],
-    [
-     "05:35",
-     1.5408
-    ],
-    [
-     "05:38",
-     1.5408
-    ],
-    [
-     "05:41",
-     1.5408
-    ],
-    [
-     "05:44",
-     1.5408
-    ],
     [
      "05:46",
      1.5408
@@ -14395,6 +14370,50 @@
     [
      "21:44",
      1.5661
+    ],
+    [
+     "21:46",
+     1.5696
+    ],
+    [
+     "21:49",
+     1.5849
+    ],
+    [
+     "21:52",
+     1.6002
+    ],
+    [
+     "21:55",
+     1.5778
+    ],
+    [
+     "21:58",
+     1.5812
+    ],
+    [
+     "22:01",
+     1.5261
+    ],
+    [
+     "22:04",
+     1.5261
+    ],
+    [
+     "22:07",
+     1.5261
+    ],
+    [
+     "22:10",
+     1.5261
+    ],
+    [
+     "22:13",
+     1.5261
+    ],
+    [
+     "22:13",
+     1.5261
     ]
    ],
    "learn": {
