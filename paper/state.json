@@ -2,52 +2,6 @@
  "sol_eur": 64.9,
  "start_sol": 1.5408320493066254,
  "watch": {
-  "Dp7CZi2xfQkmatqxSC4XyjGhWdg4T5du4AR245m8pump": {
-   "name": "DKR",
-   "stage": "final stretch",
-   "since": 1797520158.3572721,
-   "mc0": 6006.94,
-   "deep_ok": false,
-   "deep_fails": [
-    "4 wallets bought in the launch block (bundle)",
-    "RugCheck danger: Creator history of rugged tokens",
-    "only 57 holders",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH": {
-   "name": "SATOSHI",
-   "stage": "final stretch",
-   "since": 1797520963.3708727,
-   "mc0": 9920.29,
-   "deep_ok": false,
-   "deep_fails": [
-    "a holder has 7.6%",
-    "only 31 holders",
-    "ticker already ran 4x before (not OG)",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "9L7GLpQvCAMPk5sYnoSiQmrTzxQLCqzpXcKSgbCmpump": {
-   "name": "Netaninu",
-   "stage": "final stretch",
-   "since": 1797521134.1329827,
-   "mc0": 10518.78,
-   "deep_ok": false,
-   "deep_fails": [
-    "13 top wallets first used in the same 10 min (wallet farm)",
-    "13 of top 15 wallets are < 24h old"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
   "2o5y8mn1ExYxS7nj7DFQBDu4Y9nqYcq4dMD4R7q1pump": {
    "name": "Animeslop",
    "stage": "migrated",
@@ -107,6 +61,20 @@
    "rug_ok": false,
    "dex": "pumpswap",
    "pool_t": 1797524382.9730828
+  },
+  "G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump": {
+   "name": "ANIMUS",
+   "stage": "migrated",
+   "since": 1797525561.147895,
+   "mc0": 16041.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "3 top holders hold exactly the same %"
+   ],
+   "pool": "ETeucYamgnkM6dghptV6G3XSjGmTnfjrP9y8VVSQzMNo",
+   "rug_ok": true,
+   "dex": "pumpswap",
+   "pool_t": 1797525561.1479044
   }
  },
  "accounts": {
@@ -11103,50 +11071,6 @@
    ],
    "equity_log": [
     [
-     "00:14",
-     0.0917
-    ],
-    [
-     "00:17",
-     0.0917
-    ],
-    [
-     "00:20",
-     0.0917
-    ],
-    [
-     "00:21",
-     0.0917
-    ],
-    [
-     "00:23",
-     0.0917
-    ],
-    [
-     "00:25",
-     0.0917
-    ],
-    [
-     "00:28",
-     0.0917
-    ],
-    [
-     "00:31",
-     0.0917
-    ],
-    [
-     "00:34",
-     0.0917
-    ],
-    [
-     "00:37",
-     0.0917
-    ],
-    [
-     "00:40",
-     0.0917
-    ],
-    [
      "00:43",
      0.0917
     ],
@@ -12701,6 +12625,50 @@
     [
      "16:30",
      0.0917
+    ],
+    [
+     "16:31",
+     0.0917
+    ],
+    [
+     "16:34",
+     0.0917
+    ],
+    [
+     "16:37",
+     0.0917
+    ],
+    [
+     "16:40",
+     0.0917
+    ],
+    [
+     "16:43",
+     0.0917
+    ],
+    [
+     "16:46",
+     0.0917
+    ],
+    [
+     "16:49",
+     0.0917
+    ],
+    [
+     "16:52",
+     0.0917
+    ],
+    [
+     "16:55",
+     0.0917
+    ],
+    [
+     "16:58",
+     0.0917
+    ],
+    [
+     "16:58",
+     0.0917
     ]
    ],
    "learn": {
@@ -12758,50 +12726,6 @@
     }
    ],
    "equity_log": [
-    [
-     "00:14",
-     1.5408
-    ],
-    [
-     "00:17",
-     1.5408
-    ],
-    [
-     "00:20",
-     1.5408
-    ],
-    [
-     "00:21",
-     1.5408
-    ],
-    [
-     "00:23",
-     1.5408
-    ],
-    [
-     "00:25",
-     1.5408
-    ],
-    [
-     "00:28",
-     1.5408
-    ],
-    [
-     "00:31",
-     1.5408
-    ],
-    [
-     "00:34",
-     1.5408
-    ],
-    [
-     "00:37",
-     1.5408
-    ],
-    [
-     "00:40",
-     1.5408
-    ],
     [
      "00:43",
      1.5408
@@ -14356,6 +14280,50 @@
     ],
     [
      "16:30",
+     1.6116
+    ],
+    [
+     "16:31",
+     1.6116
+    ],
+    [
+     "16:34",
+     1.6116
+    ],
+    [
+     "16:37",
+     1.6116
+    ],
+    [
+     "16:40",
+     1.6116
+    ],
+    [
+     "16:43",
+     1.6116
+    ],
+    [
+     "16:46",
+     1.6116
+    ],
+    [
+     "16:49",
+     1.6116
+    ],
+    [
+     "16:52",
+     1.6116
+    ],
+    [
+     "16:55",
+     1.6116
+    ],
+    [
+     "16:58",
+     1.6116
+    ],
+    [
+     "16:58",
      1.6116
     ]
    ],
