@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 10:48 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 11:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,19 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- YOKAI (final stretch, deep checks failed) – not checked yet
-- YOKAI (final stretch, deep checks failed) – not checked yet
-- 0X (final stretch, deep checks ok) – not checked yet
-- SWARM (final stretch, deep checks failed) – not checked yet
-- AI (migrated, deep checks failed) – not checked yet
-- Imakku (final stretch, deep checks failed) – not checked yet
-- POB (final stretch, deep checks failed) – not checked yet
-- donkey (final stretch, deep checks failed) – not checked yet
-- Noob (migrated, deep checks failed) – not checked yet
-- SI (migrated, deep checks failed) – not checked yet
-- ORDYNALS (migrated, deep checks failed) – not checked yet
-- Potato (final stretch, deep checks failed) – not checked yet
-- 宮百萬 (final stretch, deep checks failed) – not checked yet
 - RUNEFI (migrated, deep checks failed) – not checked yet
 - DMR (migrated, deep checks failed) – not checked yet
 - YouArt (final stretch, deep checks failed) – not checked yet
@@ -354,3 +341,13 @@ Lessons: none yet
 - Class (final stretch, deep checks failed) – not checked yet
 - sol (migrated, deep checks failed) – not checked yet
 - Orca (final stretch, deep checks ok) – not checked yet
+- Samsung (final stretch, deep checks failed) – not checked yet
+- Mando (final stretch, deep checks failed) – not checked yet
+- BITPE (migrated, deep checks failed) – not checked yet
+- 善绵绵 (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- Genius (final stretch, deep checks failed) – not checked yet
+- BPAD (final stretch, deep checks failed) – not checked yet
+- Gemini (final stretch, deep checks failed) – not checked yet
+- POB (final stretch, deep checks failed) – not checked yet
+- Snowball (final stretch, deep checks failed) – not checked yet
