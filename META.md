@@ -1,11 +1,11 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-17 10:20 UTC · from 35 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-17 10:48 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
+| **rizzmas** | Rizzmas |
 | **agenc** | AgenC |
-| **brok** | BROK |
 | **pino** | PINO |
 | **punch** | Punch |
 | **claudia** | CLAUDIA |
@@ -14,18 +14,18 @@ Updated 2026-12-17 10:20 UTC · from 35 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| NBC | NBC | $372.08M |
+| NBC | NBC | $375.85M |
+| Rizzmas | Rizzmas | $13.51M |
 | CLAUDIA | CLAUDIA | $9.98M |
-| AgenC | AgenC | $3.86M |
-| PINO | PINO | $3.33M |
-| TWO | TWO | $2.57M |
-| JOB | JOB | $2.09M |
-| BROK | BROK | $1.11M |
-| Punch | Punch | $1.02M |
-| PENGUIN | PENGUIN | $752.3k |
-| DMR | DMR | $285.8k |
-| AI | Anthropic Inu | $228.1k |
-| Matrioshka | Matrioshka | $222.2k |
-| SI | Santa Inu | $189.7k |
-| BROK | BROK | $118.1k |
-| Achi | Achi | $100.9k |
+| AgenC | AgenC | $3.70M |
+| PINO | PINO | $3.56M |
+| TWO | TWO | $2.56M |
+| JOB | JOB | $2.02M |
+| Punch | Punch | $1.01M |
+| BROK | BROK | $963.4k |
+| PENGUIN | PENGUIN | $724.2k |
+| GTFS | GTFS | $710.4k |
+| DMR | DMR | $315.8k |
+| AI | Anthropic Inu | $240.1k |
+| Matrioshka | Matrioshka | $212.3k |
+| SI | Santa Inu | $178.9k |
