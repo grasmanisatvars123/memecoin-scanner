@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 02:44 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 03:12 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- INUFLATION (migrated, deep checks failed) – not checked yet
-- Fed Hike (migrated, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
-- CrackTheEgg (migrated, deep checks failed) – not checked yet
-- BI (migrated, deep checks failed) – not checked yet
-- UCR (migrated, deep checks failed) – not checked yet
-- NEURON (final stretch, deep checks failed) – not checked yet
-- Joyride (final stretch, deep checks failed) – not checked yet
-- SPACEX GIFT (migrated, deep checks failed) – not checked yet
-- SLEEPYTOKEN (final stretch, deep checks failed) – not checked yet
-- Christmas (migrated, deep checks failed) – not checked yet
-- Christmas (final stretch, deep checks failed) – not checked yet
-- Offspring (final stretch, deep checks failed) – not checked yet
-- 招财猫 (migrated, deep checks failed) – not checked yet
-- JEPA (final stretch, deep checks failed) – not checked yet
-- 招财猫 (migrated, deep checks failed) – not checked yet
-- gib (migrated, deep checks failed) – not checked yet
 - *** (migrated, deep checks failed) – not checked yet
 - PLUFFI (final stretch, deep checks failed) – not checked yet
 - 财运猫 (migrated, deep checks failed) – not checked yet
@@ -365,3 +348,21 @@ Lessons: none yet
 - Raxer (final stretch, deep checks failed) – not checked yet
 - NVIDIA (migrated, deep checks failed) – not checked yet
 - WRLD (final stretch, deep checks failed) – not checked yet
+- XERS (final stretch, deep checks failed) – not checked yet
+- LOUD (migrated, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- XERS (final stretch, deep checks failed) – not checked yet
+- SPACEX GIFT (migrated, deep checks failed) – not checked yet
+- Favela (migrated, deep checks failed) – not checked yet
+- t/def (final stretch, deep checks failed) – not checked yet
+- 0772 (migrated, deep checks failed) – not checked yet
+- BTC (migrated, deep checks failed) – not checked yet
+- ORDYNALS (migrated, deep checks failed) – not checked yet
+- LUST (migrated, deep checks failed) – not checked yet
+- incubation (final stretch, deep checks failed) – not checked yet
+- PQC (migrated, deep checks failed) – not checked yet
+- GrinchInu (final stretch, deep checks failed) – not checked yet
+- BALLS (final stretch, deep checks failed) – not checked yet
+- PQEPE (final stretch, deep checks failed) – not checked yet
+- JSHRED (migrated, deep checks failed) – not checked yet
+- Fishtral (final stretch, deep checks failed) – not checked yet
