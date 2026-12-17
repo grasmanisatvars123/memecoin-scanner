@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 07:28 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 07:57 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,15 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- ACTII (final stretch, deep checks failed) – not checked yet
-- Worse (final stretch, deep checks failed) – not checked yet
-- TWO (migrated, deep checks failed) – not checked yet
-- HORSEDAY (migrated, deep checks failed) – not checked yet
-- elf (final stretch, deep checks ok) – not checked yet
-- UNSEALR (final stretch, deep checks failed) – not checked yet
-- TRUMPEDO (migrated, deep checks failed) – not checked yet
-- HODL (final stretch, deep checks failed) – not checked yet
 - Greg (final stretch, deep checks failed) – not checked yet
 - IU Jieun (final stretch, deep checks failed) – not checked yet
 - Anthropic (migrated, deep checks failed) – not checked yet
@@ -351,3 +342,16 @@ Lessons: none yet
 - BROK (migrated, deep checks failed) – not checked yet
 - FORTMAS (final stretch, deep checks failed) – not checked yet
 - Tutu (final stretch, deep checks failed) – not checked yet
+- 2HEARTS (migrated, deep checks failed) – not checked yet
+- DAWN (final stretch, deep checks failed) – not checked yet
+- NVIDIA (final stretch, deep checks failed) – not checked yet
+- STEEDRISE (final stretch, deep checks failed) – not checked yet
+- GOAT (final stretch, deep checks failed) – not checked yet
+- GENOME (migrated, deep checks failed) – not checked yet
+- spcx (migrated, deep checks failed) – not checked yet
+- WEE (migrated, deep checks failed) – not checked yet
+- DRIP (final stretch, deep checks failed) – not checked yet
+- Claude AI (final stretch, deep checks failed) – not checked yet
+- WEE (final stretch, deep checks failed) – not checked yet
+- qBTC (final stretch, deep checks failed) – not checked yet
+- ORDYNALS (migrated, deep checks failed) – not checked yet
