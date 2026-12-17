@@ -23,7 +23,7 @@ concurrency:
 jobs:
   lab:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
         with:
@@ -47,7 +47,7 @@ jobs:
           HOURS: ${{ inputs.hours || '14' }}
         run: |
           since=$(date -u -d "${HOURS} hours ago" +%FT%TZ)
-          gh run list -R "$GITHUB_REPOSITORY" -w scan.yml -s completed -L 300 --json databaseId,createdAt \
+          gh run list -R "$GITHUB_REPOSITORY" -w scan.yml -s completed -L 1000 --json databaseId,createdAt \
             --jq ".[] | select(.createdAt > \"$since\") | \"\(.databaseId) \(.createdAt)\"" > runs.txt
           wc -l < runs.txt
           while read id created; do

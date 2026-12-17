@@ -1113,7 +1113,10 @@ def main():
             if evs:
                 o["rx"] = evs[-1]["rx"]
                 rows = [[e["ts"], round(e["mc_sol"], 4), round(e["sol"], 4), int(e["buy"]), e["user"], e["dex"], e["pool"]]
-                        for e in evs if e["dex"] == "pump-fun" or not o["pools"] or e["pool"] in o["pools"]]
+                        for e in evs if (e["dex"] == "pump-fun" or not o["pools"] or e["pool"] in o["pools"])
+                        # nothing from before the check: the newborn study may have followed the coin since birth, and
+                        # entering there = buying coins because they pumped LATER (fake +75% per trade, 2026-12-17)
+                        and e["ts"] >= o["t"] - 1]
                 if rows:
                     with open(os.path.join(TICKS_DIR, f"{ca}.jsonl"), "a", encoding="utf-8") as fh:
                         fh.write("".join(json.dumps(r, separators=(",", ":")) + "\n" for r in rows))

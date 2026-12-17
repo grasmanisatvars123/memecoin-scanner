@@ -111,6 +111,28 @@ def _main_pool(rows):
     return [r for r in rows if not (len(r) > 6 and r[5] == "pumpswap" and r[6] != main)]
 
 
+def after_check(ticks, chk):
+    """Keep only trades from the scanner's check on. Until 2026-12-17 the recorder also wrote trades from BEFORE the
+    check for coins the newborn study had followed since birth (~14% of coins). The scanner checks a coin because it
+    went up, so entering there bought the past: +75% per trade, all fake, and every lab rule looked better than it
+    was. lab/check_times.json = check times of older coins, recovered from the git history of state/seen.json.
+    Coins with no known check time are dropped. Adds the attention tag of older coins to chk too."""
+    try:
+        old = json.load(open(os.path.join(OUT, "check_times.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        old = {"ts": {}, "attn": {}}
+    for m, (words, first) in old["attn"].items():
+        chk.setdefault(m, {"ts": old["ts"][m], "attn": words, "attn_first": first})
+    out = {}
+    for m, rows in ticks.items():
+        t = (chk.get(m) or {}).get("ts") or old["ts"].get(m)
+        if t:
+            rows = [r for r in rows if r[0] >= t - 1]
+            if rows:
+                out[m] = rows
+    return out
+
+
 def _first_at(rows, t, i0=0):
     for i in range(i0, len(rows)):
         if rows[i][0] >= t:
@@ -248,14 +270,15 @@ def stats(xs):
 def main(d, only=None):
     os.makedirs(OUT, exist_ok=True)
     R = json.load(open(RES, encoding="utf-8")) if os.path.exists(RES) else {}
-    if R.get("version") != 5:  # v5 (2026-12-05): + take-profits fill at the target: rescore
-        R = {"version": 5, "coins": {}, "newborn": R.get("newborn", {}), "wallets": {}, "pending_w": [],
+    if R.get("version") != 6:  # v6 (2026-12-17): only trades after the scanner's check (look-ahead fix): rescore
+        R = {"version": 6, "coins": {}, "newborn": R.get("newborn", {}), "wallets": {}, "pending_w": [],
              "pinged": R.get("pinged")}
     ticks, newest = load_ticks(d, only)
     try:  # the scanner's check record of each coin (attention match); the repo checkout has the latest state
         CHK = json.load(open(os.path.join(HERE, "state", "seen.json"), encoding="utf-8")).get("coins", {})
     except (OSError, ValueError):
         CHK = {}
+    ticks = after_check(ticks, CHK)
     oldest_run_start = min((r[0][0] for r in ticks.values()), default=0)
     added = 0
     W = R["wallets"]  # wallet -> [early buys in coins that went 2x, early buys]
