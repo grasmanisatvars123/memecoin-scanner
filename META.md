@@ -1,11 +1,11 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-17 19:21 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-17 19:50 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **christmas** | AMC, X-Miss$ |
 | **agenc** | AgenC, SI-02 |
+| **spcx** | SPCX25T |
 | **pino** | PINO |
 | **claudia** | CLAUDIA |
 
@@ -13,18 +13,18 @@ Updated 2026-12-17 19:21 UTC · from 25 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CLAUDIA | CLAUDIA | $16.01M |
-| PINO | PINO | $3.56M |
-| AgenC | AgenC | $2.85M |
-| JOB | JOB | $2.23M |
-| TWO | TWO | $2.03M |
-| Punch | Punch | $912.7k |
-| BROK | BROK | $692.7k |
-| SLEEPCAT | SLEEPCAT | $278.5k |
-| DMR | DMR | $276.1k |
-| JIMMY | JIMMY | $166.5k |
-| BROK | BROK | $133.5k |
-| Achi | Achi | $113.6k |
-| PMP | PUMPMAS | $111.0k |
+| CLAUDIA | CLAUDIA | $13.34M |
+| SPCX25T | SPCX25T | $3.72M |
+| PINO | PINO | $3.29M |
+| AgenC | AgenC | $2.82M |
+| JOB | JOB | $2.28M |
+| TWO | TWO | $2.09M |
+| Punch | Punch | $886.5k |
+| BROK | BROK | $636.3k |
+| DMR | DMR | $274.1k |
+| DOOM | Doctor Doom | $183.0k |
+| JIMMY | JIMMY | $162.7k |
+| Achi | Achi | $113.9k |
 | kittylick | Freaky ah | $109.0k |
-| PUMPERS | Pumpers World | $94.4k |
+| AssCoin | AssCoin | $84.3k |
+| PUMPERS | Pumpers World | $83.6k |
