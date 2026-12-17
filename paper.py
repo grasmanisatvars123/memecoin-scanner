@@ -77,7 +77,12 @@ STOPPED_2026_12_02 = {  # 2026-11-30: owner wants MANY trades to learn which coi
 # 1 h after the check the median coin is -67%, only 16% are up, 6% are 2x+, 33% are -80% or worse, and no check or
 # feature (stage, MC, holders, socials, meta) picked the risers. The checks only cut rugs (dead 10% vs 49%).
 # load() moves the old accounts to the archive. New tests start here once there is a new idea worth testing.
-ACCOUNTS = {
+# 2026-12-18: S and T stopped (owner: "yes, stop them"). Rescored without the look-ahead error (lab v6), every
+# lab rule with a stop or target loses (smart -11.5%, trend coins -9.0%, all coins -15.0% per trade), and 692
+# stop / take-profit exits tested on 10,192 coins found none that makes money. S ended at ~EUR 6 (265 trades),
+# T after 3 trades. No paper account trades now; the scanner still checks coins and records ticks.
+ACCOUNTS = {}
+STOPPED_2026_12_18 = {  # moved to the archive by load()
     # S (2026-12-06, owner: "go" on a new, frozen test). Smart wallets are learned walk-forward by the lab: wallets
     # with 2+ early buys (before the entry), 2/3+ of them in coins that later went 2x, learned only from coins whose
     # hour had ended. The lab's rule "a smart wallet bought in the 15 s before entry" was frozen 2026-12-02 22:30 UTC
@@ -189,7 +194,7 @@ def void_bad_trades(s):
         # The fake wins also inflated the balance, so later trades were sized on money that never existed. Replay
         # every trade of the hit accounts in entry order at its real size (size_pct of the real balance), same % result.
         for name, a in s.get("accounts", {}).items():
-            R = ACCOUNTS.get(name) or STOPPED_2026_12_03.get(name) or STOPPED_2026_12_02.get(name) or {}
+            R = ACCOUNTS.get(name) or STOPPED_2026_12_18.get(name) or STOPPED_2026_12_03.get(name) or STOPPED_2026_12_02.get(name) or {}
             if name not in hit or not R.get("size_pct") or s.get("start_sol") is None:
                 continue
             eq = s["start_sol"]
