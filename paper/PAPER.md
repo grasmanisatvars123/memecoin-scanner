@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 01:47 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 02:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- MEMES (migrated, deep checks failed) – not checked yet
-- FNTG (migrated, deep checks failed) – not checked yet
-- OUTBID (final stretch, deep checks failed) – not checked yet
-- GIN (migrated, deep checks failed) – not checked yet
-- SPLIT (final stretch, deep checks failed) – not checked yet
-- FUMO (migrated, deep checks failed) – not checked yet
-- lil (final stretch, deep checks failed) – not checked yet
-- BOUNCE (final stretch, deep checks failed) – not checked yet
-- TREE (migrated, deep checks failed) – not checked yet
-- LAR (final stretch, deep checks failed) – not checked yet
-- trump (migrated, deep checks failed) – not checked yet
-- KOI (final stretch, deep checks failed) – not checked yet
-- INU (migrated, deep checks failed) – not checked yet
-- Smol (final stretch, deep checks failed) – not checked yet
-- Jarhead (migrated, deep checks failed) – not checked yet
-- DOOMSDAY (final stretch, deep checks failed) – not checked yet
-- FAKE (final stretch, deep checks failed) – not checked yet
 - VIRUS (final stretch, deep checks failed) – not checked yet
 - ORBIT (final stretch, deep checks failed) – not checked yet
 - 40K WAR (migrated, deep checks failed) – not checked yet
@@ -377,3 +360,16 @@ Lessons: none yet
 - *** (migrated, deep checks failed) – not checked yet
 - PLUFFI (final stretch, deep checks failed) – not checked yet
 - 财运猫 (migrated, deep checks failed) – not checked yet
+- m/451 (final stretch, deep checks failed) – not checked yet
+- Pablito (migrated, deep checks failed) – not checked yet
+- Pablito (migrated, deep checks failed) – not checked yet
+- titmas (final stretch, deep checks ok) – not checked yet
+- NOF (migrated, deep checks failed) – not checked yet
+- Farzad (final stretch, deep checks ok) – not checked yet
+- Pablo (final stretch, deep checks failed) – not checked yet
+- CC (final stretch, deep checks failed) – not checked yet
+- FOLIO (migrated, deep checks failed) – not checked yet
+- Pablo (migrated, deep checks failed) – not checked yet
+- PAIN (final stretch, deep checks failed) – not checked yet
+- PROBATION (final stretch, deep checks failed) – not checked yet
+- Coin (migrated, deep checks failed) – not checked yet
