@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 22:13 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 22:41 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -314,8 +314,5 @@ Lessons: none yet
 
 ## Watching for entries
 
-- AVENGERS (migrated, deep checks failed) – not checked yet
-- SBLXI (migrated, deep checks failed) – not checked yet
-- eepy (migrated, deep checks failed) – not checked yet
-- MOUSE (migrated, deep checks failed) – not checked yet
 - DEVILCAT (migrated, deep checks failed) – not checked yet
+- FAK (migrated, deep checks failed) – not checked yet
