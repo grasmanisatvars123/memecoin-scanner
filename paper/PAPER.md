@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 00:21 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 00:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,27 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- XingXing (migrated, deep checks failed) – not checked yet
-- AMC (final stretch, deep checks failed) – not checked yet
-- Fly (final stretch, deep checks failed) – not checked yet
-- APU (final stretch, deep checks failed) – not checked yet
-- OLDCRAFT (final stretch, deep checks failed) – not checked yet
-- 420 (migrated, deep checks failed) – not checked yet
-- clav (final stretch, deep checks failed) – not checked yet
-- whale (final stretch, deep checks failed) – not checked yet
-- BITBUX (final stretch, deep checks failed) – not checked yet
-- MADNESS (final stretch, deep checks failed) – not checked yet
-- GHANISTAN (final stretch, deep checks failed) – not checked yet
-- CURLEW (migrated, deep checks failed) – not checked yet
-- Sigil (final stretch, deep checks failed) – not checked yet
-- WRONGMODE (migrated, deep checks failed) – not checked yet
-- SWARMCONTROL (final stretch, deep checks failed) – not checked yet
-- Anthropic (final stretch, deep checks failed) – not checked yet
-- PΞPΞ (final stretch, deep checks failed) – not checked yet
-- FMC (final stretch, deep checks failed) – not checked yet
-- SLTY (final stretch, deep checks failed) – not checked yet
-- NEURALINK (final stretch, deep checks failed) – not checked yet
-- $JARED (migrated, deep checks failed) – not checked yet
 - UNEMPLOYED (final stretch, deep checks failed) – not checked yet
 - Signet (final stretch, deep checks failed) – not checked yet
 - SPACEX GIFT (migrated, deep checks failed) – not checked yet
@@ -375,3 +354,22 @@ Lessons: none yet
 - FNTG (migrated, deep checks failed) – not checked yet
 - OUTBID (final stretch, deep checks failed) – not checked yet
 - GIN (migrated, deep checks failed) – not checked yet
+- SPLIT (final stretch, deep checks failed) – not checked yet
+- FUMO (migrated, deep checks failed) – not checked yet
+- lil (final stretch, deep checks failed) – not checked yet
+- BOUNCE (final stretch, deep checks failed) – not checked yet
+- TREE (migrated, deep checks failed) – not checked yet
+- LAR (final stretch, deep checks failed) – not checked yet
+- trump (migrated, deep checks failed) – not checked yet
+- KOI (final stretch, deep checks failed) – not checked yet
+- INU (migrated, deep checks failed) – not checked yet
+- Smol (final stretch, deep checks failed) – not checked yet
+- Jarhead (migrated, deep checks failed) – not checked yet
+- DOOMSDAY (final stretch, deep checks failed) – not checked yet
+- FAKE (final stretch, deep checks failed) – not checked yet
+- VIRUS (final stretch, deep checks failed) – not checked yet
+- ORBIT (final stretch, deep checks failed) – not checked yet
+- 40K WAR (migrated, deep checks failed) – not checked yet
+- VLT (migrated, deep checks failed) – not checked yet
+- ORBIT (final stretch, deep checks failed) – not checked yet
+- Orbit (final stretch, deep checks failed) – not checked yet
