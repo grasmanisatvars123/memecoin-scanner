@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 05:06 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 05:34 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,16 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SwarmFinance (final stretch, deep checks failed) – not checked yet
-- Yumi (final stretch, deep checks failed) – not checked yet
-- FOLIO (migrated, deep checks failed) – not checked yet
-- PAIN (final stretch, deep checks failed) – not checked yet
-- USPR (migrated, deep checks failed) – not checked yet
-- Saberspark (final stretch, deep checks failed) – not checked yet
-- Apple (migrated, deep checks failed) – not checked yet
-- Achimas (migrated, deep checks failed) – not checked yet
-- HEDGE (final stretch, deep checks failed) – not checked yet
-- NOF (migrated, deep checks failed) – not checked yet
 - ORDIORA (final stretch, deep checks failed) – not checked yet
 - Horse (migrated, deep checks failed) – not checked yet
 - Grokmas (migrated, deep checks failed) – not checked yet
@@ -362,3 +352,16 @@ Lessons: none yet
 - DUH (migrated, deep checks failed) – not checked yet
 - PDF (final stretch, deep checks failed) – not checked yet
 - ORDYNALS (migrated, deep checks failed) – not checked yet
+- MCU (final stretch, deep checks failed) – not checked yet
+- FUCKBOT (final stretch, deep checks failed) – not checked yet
+- TikTok US (migrated, deep checks failed) – not checked yet
+- Nubo (final stretch, deep checks failed) – not checked yet
+- MEV (final stretch, deep checks failed) – not checked yet
+- AMC (final stretch, deep checks failed) – not checked yet
+- NEMO (final stretch, deep checks failed) – not checked yet
+- FAKE (final stretch, deep checks failed) – not checked yet
+- Rusty (final stretch, deep checks failed) – not checked yet
+- SMALLFLY (final stretch, deep checks failed) – not checked yet
+- SANDWICH (final stretch, deep checks failed) – not checked yet
+- RADARSWAP (final stretch, deep checks failed) – not checked yet
+- TOYS (final stretch, deep checks failed) – not checked yet
