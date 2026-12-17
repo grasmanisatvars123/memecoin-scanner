@@ -2,12 +2,12 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 15:33 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 16:01 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
 | **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 5.95** (0.092 SOL) | 265 | 71/265 = 27% | 0 |
-| **T Trending outside crypto** | 5% per trade, , basic checks only | **EUR 99.93** (1.540 SOL) | 0 | – | 1 |
+| **T Trending outside crypto** | 5% per trade, , basic checks only | **EUR 104.59** (1.612 SOL) | 1 | 1/1 = 100% | 0 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -287,7 +287,7 @@ Lessons: none yet
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| 15:25 | [Netaninu](https://trade.padre.gg/trade/solana/9L7GLpQvCAMPk5sYnoSiQmrTzxQLCqzpXcKSgbCmpump) | LIVE +15s | failed: 13 top wallets first used in the same 10 min (wall | $10.9k | – | open |
+| 15:25 | [Netaninu](https://trade.padre.gg/trade/solana/9L7GLpQvCAMPk5sYnoSiQmrTzxQLCqzpXcKSgbCmpump) | LIVE +15s | failed: 13 top wallets first used in the same 10 min (wall | $10.9k | 15:49:58 target +100% (live) @ $21.8k | +92% (+0.0707 SOL) |
 
 Lessons: none yet
 
@@ -312,12 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- DCat (final stretch, deep checks failed) – not checked yet
-- walter (final stretch, deep checks failed) – not checked yet
-- Lab (migrated, deep checks failed) – not checked yet
-- HOS (final stretch, deep checks failed) – not checked yet
-- 61435 (migrated, deep checks failed) – not checked yet
-- NVIDIA (migrated, deep checks failed) – not checked yet
 - ANT (migrated, deep checks failed) – not checked yet
 - fomo (migrated, deep checks failed) – not checked yet
 - Samsung (final stretch, deep checks failed) – not checked yet
@@ -331,3 +325,4 @@ Lessons: none yet
 - SATOSHI (final stretch, deep checks failed) – not checked yet
 - Netaninu (final stretch, deep checks failed) – not checked yet
 - Animeslop (migrated, deep checks failed) – not checked yet
+- Cheeks (migrated, deep checks failed) – not checked yet

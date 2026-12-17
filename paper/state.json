@@ -2,95 +2,6 @@
  "sol_eur": 64.9,
  "start_sol": 1.5408320493066254,
  "watch": {
-  "8v5czDVGazC52z83LZSpUddAUot3feZ3nAcUCsz7pump": {
-   "name": "DCat",
-   "stage": "final stretch",
-   "since": 1797516346.2693841,
-   "mc0": 5087.58,
-   "deep_ok": false,
-   "deep_fails": [
-    "11 wallets bought in the launch block (bundle)",
-    "only 49 holders",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "5cSS85E5udN4RpmN8vV8u4JFwDFpLotqCzcVJDX5rJuJ": {
-   "name": "walter",
-   "stage": "final stretch",
-   "since": 1797516866.8198674,
-   "mc0": 9272.59,
-   "deep_ok": false,
-   "deep_fails": [
-    "5 top wallets first used in the same 10 min (wallet farm)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump": {
-   "name": "Lab",
-   "stage": "migrated",
-   "since": 1797517265.419169,
-   "mc0": 47991.0,
-   "deep_ok": false,
-   "deep_fails": [
-    "a holder has 8.5%",
-    "top 10 hold 74%",
-    "11 insider-network wallets"
-   ],
-   "pool": "EoMb8ut394b3LzRXcsxK36Wwrm7PhuUgAp1WEMtRzC63",
-   "rug_ok": false,
-   "dex": "pumpswap",
-   "pool_t": 1797517265.4191792
-  },
-  "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump": {
-   "name": "HOS",
-   "stage": "final stretch",
-   "since": 1797517297.4334805,
-   "mc0": 6717.01,
-   "deep_ok": false,
-   "deep_fails": [
-    "only 57 holders",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": null,
-   "rug_ok": true,
-   "dex": "pump-fun"
-  },
-  "b9eVWu6mM9E2FuH1Gcu5HDmQJbJBLaByR6vzrsmpump": {
-   "name": "61435",
-   "stage": "migrated",
-   "since": 1797517688.3183181,
-   "mc0": 28409.0,
-   "deep_ok": false,
-   "deep_fails": [
-    "a holder has 11.8%",
-    "top 10 hold 64%"
-   ],
-   "pool": "67rnYYZ5K8YJ9PputH5c4CebGqJ7jVh5sPtzscaZVLMW",
-   "rug_ok": false,
-   "dex": "pumpswap",
-   "pool_t": 1797517688.3183265
-  },
-  "DHutUWm1aSgbNBSJSNoyZkqhV8M2PbTD267hvGGsuFcQ": {
-   "name": "NVIDIA",
-   "stage": "migrated",
-   "since": 1797517908.641125,
-   "mc0": 40267.0,
-   "deep_ok": false,
-   "deep_fails": [
-    "RugCheck danger: Single holder ownership",
-    "dev holds 42.9%",
-    "only 28 holders"
-   ],
-   "pool": "Axo2xZqp2wYYonqpxACWS43J5MfHV9h8Tdf848yXWqbP",
-   "rug_ok": false,
-   "dex": "pumpswap",
-   "pool_t": 1797517908.6411338
-  },
   "7KdGTB3PkcABVoTZgE6286caRAhuQQuc1mTQHhhzpump": {
    "name": "ANT",
    "stage": "migrated",
@@ -281,6 +192,20 @@
    "rug_ok": false,
    "dex": "pumpswap",
    "pool_t": 1797521329.1805246
+  },
+  "GLvPKtdpomqJZWVuzEXWTnDMa1V894QY5zrBS8TVpump": {
+   "name": "Cheeks",
+   "stage": "migrated",
+   "since": 1797522488.5598834,
+   "mc0": 18388.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "bonded in 1 min (one-candle bundle launch)"
+   ],
+   "pool": "9G8wCU3TxZdQ9kWqxcydaY4QGEWqLDAQQc16NXfRy6Js",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797522488.5598907
   }
  },
  "accounts": {
@@ -11277,50 +11202,6 @@
    ],
    "equity_log": [
     [
-     "23:16",
-     0.0917
-    ],
-    [
-     "23:19",
-     0.0917
-    ],
-    [
-     "23:22",
-     0.0917
-    ],
-    [
-     "23:24",
-     0.0917
-    ],
-    [
-     "23:25",
-     0.0917
-    ],
-    [
-     "23:28",
-     0.0917
-    ],
-    [
-     "23:31",
-     0.0917
-    ],
-    [
-     "23:34",
-     0.0917
-    ],
-    [
-     "23:37",
-     0.0917
-    ],
-    [
-     "23:39",
-     0.0917
-    ],
-    [
-     "23:42",
-     0.0917
-    ],
-    [
      "23:45",
      0.0917
     ],
@@ -12875,6 +12756,50 @@
     [
      "15:33",
      0.0917
+    ],
+    [
+     "15:34",
+     0.0917
+    ],
+    [
+     "15:37",
+     0.0917
+    ],
+    [
+     "15:40",
+     0.0917
+    ],
+    [
+     "15:43",
+     0.0917
+    ],
+    [
+     "15:46",
+     0.0917
+    ],
+    [
+     "15:49",
+     0.0917
+    ],
+    [
+     "15:52",
+     0.0917
+    ],
+    [
+     "15:54",
+     0.0917
+    ],
+    [
+     "15:57",
+     0.0917
+    ],
+    [
+     "16:00",
+     0.0917
+    ],
+    [
+     "16:01",
+     0.0917
     ]
    ],
    "learn": {
@@ -12886,8 +12811,9 @@
    }
   },
   "T Trending outside crypto": {
-   "cash_sol": 1.4636904468412941,
-   "open": [
+   "cash_sol": 1.6115632896764251,
+   "open": [],
+   "closed": [
     {
      "ca": "9L7GLpQvCAMPk5sYnoSiQmrTzxQLCqzpXcKSgbCmpump",
      "name": "Netaninu",
@@ -12898,7 +12824,7 @@
       "13 of top 15 wallets are < 24h old"
      ],
      "entry_ts": 1797521149,
-     "last_ts": 1797521580,
+     "last_ts": 1797522540,
      "entry_mc": 10915.567922849545,
      "entry_t": "15:25",
      "qty": 0.07607858243451464,
@@ -12906,16 +12832,17 @@
      "dex": "pump-fun",
      "stop_mc": 5457.783961424772,
      "tp1_done": false,
-     "left": 1.0,
-     "proceeds": 0.0,
-     "exits": [],
-     "w": {
-      "name": "Netaninu",
-      "pool": "FsGqWtusMuGZ3Le2sY7iNqAq3JrFE4PU15PfTHCKph8z",
-      "dex": "pump-fun",
-      "pool_t": 1797521304.7898881
-     },
-     "live_ts": 1797521608,
+     "left": 0.0,
+     "proceeds": 0.147872842835131,
+     "exits": [
+      {
+       "t": "15:49:58",
+       "mc": 21831.13584569909,
+       "why": "target +100% (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1797522598,
      "flow15": {
       "net_sol": 0.989,
       "buyers": 8,
@@ -12923,56 +12850,13 @@
       "trend": 1.026,
       "smart": 0
      },
-     "now_mc": 11741.277291953029,
-     "live": true
+     "now_mc": 22511.130176480616,
+     "live": true,
+     "pnl_sol": 0.07073124036979972,
+     "pnl_pct": 0.9169013620320827
     }
    ],
-   "closed": [],
    "equity_log": [
-    [
-     "23:16",
-     1.5408
-    ],
-    [
-     "23:19",
-     1.5408
-    ],
-    [
-     "23:22",
-     1.5408
-    ],
-    [
-     "23:24",
-     1.5408
-    ],
-    [
-     "23:25",
-     1.5408
-    ],
-    [
-     "23:28",
-     1.5408
-    ],
-    [
-     "23:31",
-     1.5408
-    ],
-    [
-     "23:34",
-     1.5408
-    ],
-    [
-     "23:37",
-     1.5408
-    ],
-    [
-     "23:39",
-     1.5408
-    ],
-    [
-     "23:42",
-     1.5408
-    ],
     [
      "23:45",
      1.5408
@@ -14528,6 +14412,50 @@
     [
      "15:33",
      1.5455
+    ],
+    [
+     "15:34",
+     1.5519
+    ],
+    [
+     "15:37",
+     1.5551
+    ],
+    [
+     "15:40",
+     1.5597
+    ],
+    [
+     "15:43",
+     1.5696
+    ],
+    [
+     "15:46",
+     1.5772
+    ],
+    [
+     "15:49",
+     1.5925
+    ],
+    [
+     "15:52",
+     1.6116
+    ],
+    [
+     "15:54",
+     1.6116
+    ],
+    [
+     "15:57",
+     1.6116
+    ],
+    [
+     "16:00",
+     1.6116
+    ],
+    [
+     "16:01",
+     1.6116
     ]
    ],
    "learn": {
