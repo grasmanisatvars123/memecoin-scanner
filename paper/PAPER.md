@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 14:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 14:36 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,15 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- MVG (final stretch, deep checks failed) – not checked yet
-- BROK (migrated, deep checks failed) – not checked yet
-- ETCHSCAN (final stretch, deep checks failed) – not checked yet
-- Finger (final stretch, deep checks failed) – not checked yet
-- Raissa (final stretch, deep checks failed) – not checked yet
-- Penguin (final stretch, deep checks failed) – not checked yet
-- MVG (final stretch, deep checks failed) – not checked yet
-- PENGUINS (migrated, deep checks failed) – not checked yet
-- Anthropic (migrated, deep checks failed) – not checked yet
 - Crinch (final stretch, deep checks failed) – not checked yet
 - Binu (migrated, deep checks failed) – not checked yet
 - PAWN (final stretch, deep checks failed) – not checked yet
@@ -343,3 +334,10 @@ Lessons: none yet
 - ALIVE (final stretch, deep checks failed) – not checked yet
 - King (final stretch, deep checks failed) – not checked yet
 - DCat (final stretch, deep checks failed) – not checked yet
+- walter (final stretch, deep checks failed) – not checked yet
+- Lab (migrated, deep checks failed) – not checked yet
+- HOS (final stretch, deep checks failed) – not checked yet
+- 61435 (migrated, deep checks failed) – not checked yet
+- NVIDIA (migrated, deep checks failed) – not checked yet
+- ANT (migrated, deep checks failed) – not checked yet
+- fomo (migrated, deep checks failed) – not checked yet

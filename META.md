@@ -1,9 +1,12 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-17 14:07 UTC · from 19 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-17 14:35 UTC · from 20 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
+| **management** | 61435 |
+| **middle** | 61435 |
+| **usqr** | USQR |
 | **agenc** | AgenC |
 | **pino** | PINO |
 | **claudia** | CLAUDIA |
@@ -12,18 +15,18 @@ Updated 2026-12-17 14:07 UTC · from 19 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CLAUDIA | CLAUDIA | $10.08M |
+| USQR | USQR | $215.52M |
+| Lab | Lab | $113.54M |
+| 61435 | Middle Management | $113.26M |
+| CLAUDIA | CLAUDIA | $10.05M |
 | PINO | PINO | $3.71M |
-| AgenC | AgenC | $3.23M |
-| TWO | TWO | $2.40M |
-| JOB | JOB | $2.11M |
-| Punch | Punch | $972.9k |
-| BROK | BROK | $885.0k |
-| LAURA | LAURA | $721.9k |
-| PENGUIN | PENGUIN | $682.6k |
-| DMR | DMR | $338.1k |
-| Achi | Achi | $193.2k |
-| JIMMY | JIMMY | $167.4k |
-| X Money | X Money | $107.8k |
-| BROK | BROK | $106.2k |
-| DRKT | DRKT | $56.8k |
+| AgenC | AgenC | $3.04M |
+| TWO | TWO | $2.39M |
+| JOB | JOB | $2.04M |
+| Punch | Punch | $953.1k |
+| BROK | BROK | $800.3k |
+| LAURA | LAURA | $689.2k |
+| DMR | DMR | $320.5k |
+| Achi | Achi | $197.0k |
+| JIMMY | JIMMY | $164.4k |
+| X Money | X Money | $117.6k |
