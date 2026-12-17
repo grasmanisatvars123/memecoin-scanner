@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 00:50 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 01:18 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,30 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- UNEMPLOYED (final stretch, deep checks failed) – not checked yet
-- Signet (final stretch, deep checks failed) – not checked yet
-- SPACEX GIFT (migrated, deep checks failed) – not checked yet
-- stonks (migrated, deep checks failed) – not checked yet
-- TWTR (final stretch, deep checks failed) – not checked yet
-- fuck (final stretch, deep checks failed) – not checked yet
-- twtr (migrated, deep checks failed) – not checked yet
-- pretend (final stretch, deep checks failed) – not checked yet
-- SatPad (final stretch, deep checks failed) – not checked yet
-- PGC (final stretch, deep checks failed) – not checked yet
-- JARED (final stretch, deep checks failed) – not checked yet
-- VASYA (migrated, deep checks failed) – not checked yet
-- ?? (final stretch, deep checks failed) – not checked yet
-- HOLDMAS (final stretch, deep checks failed) – not checked yet
-- Mikol (final stretch, deep checks failed) – not checked yet
-- TikTok US (final stretch, deep checks failed) – not checked yet
-- ANGEL (final stretch, deep checks failed) – not checked yet
-- if (migrated, deep checks failed) – not checked yet
-- WIN (final stretch, deep checks failed) – not checked yet
-- Beginner (migrated, deep checks failed) – not checked yet
-- higher (final stretch, deep checks failed) – not checked yet
-- XRAY (final stretch, deep checks failed) – not checked yet
-- illegals (migrated, deep checks failed) – not checked yet
-- SOMEONE (final stretch, deep checks failed) – not checked yet
 - meme (migrated, deep checks failed) – not checked yet
 - JARED (final stretch, deep checks failed) – not checked yet
 - bonsai (final stretch, deep checks failed) – not checked yet
@@ -373,3 +349,29 @@ Lessons: none yet
 - VLT (migrated, deep checks failed) – not checked yet
 - ORBIT (final stretch, deep checks failed) – not checked yet
 - Orbit (final stretch, deep checks failed) – not checked yet
+- PQC (final stretch, deep checks failed) – not checked yet
+- Anthropug (migrated, deep checks failed) – not checked yet
+- ElonCoin (migrated, deep checks failed) – not checked yet
+- BI (migrated, deep checks failed) – not checked yet
+- MADNESS (migrated, deep checks failed) – not checked yet
+- OpenDive (final stretch, deep checks failed) – not checked yet
+- NOF (migrated, deep checks failed) – not checked yet
+- RIKO (final stretch, deep checks failed) – not checked yet
+- NVIDIA (migrated, deep checks failed) – not checked yet
+- POPSUZY (migrated, deep checks failed) – not checked yet
+- WIF (final stretch, deep checks failed) – not checked yet
+- Nvidia Crash (migrated, deep checks failed) – not checked yet
+- BTC (final stretch, deep checks failed) – not checked yet
+- TRUCAST (final stretch, deep checks failed) – not checked yet
+- Joyride (migrated, deep checks failed) – not checked yet
+- Token (final stretch, deep checks failed) – not checked yet
+- coin (final stretch, deep checks failed) – not checked yet
+- FAKE (final stretch, deep checks failed) – not checked yet
+- Beenz (final stretch, deep checks failed) – not checked yet
+- Anthropug (migrated, deep checks failed) – not checked yet
+- BongoCat (final stretch, deep checks failed) – not checked yet
+- PQO (migrated, deep checks failed) – not checked yet
+- INUFLATION (migrated, deep checks failed) – not checked yet
+- Fed Hike (migrated, deep checks failed) – not checked yet
+- Anthropic (migrated, deep checks failed) – not checked yet
+- CrackTheEgg (migrated, deep checks failed) – not checked yet
