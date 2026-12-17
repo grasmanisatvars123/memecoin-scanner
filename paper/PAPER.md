@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 08:25 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 08:54 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,21 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- SAT (final stretch, deep checks failed) – not checked yet
-- Haikuddle (final stretch, deep checks failed) – not checked yet
-- CallCash (final stretch, deep checks failed) – not checked yet
-- 1nu (final stretch, deep checks ok) – not checked yet
-- KEYCHIP (final stretch, deep checks failed) – not checked yet
-- qBTC (final stretch, deep checks failed) – not checked yet
-- SHARIA (final stretch, deep checks failed) – not checked yet
-- 2HEARTS (migrated, deep checks failed) – not checked yet
-- swarmed (final stretch, deep checks failed) – not checked yet
-- RidgePrint (final stretch, deep checks failed) – not checked yet
-- KV4RL (final stretch, deep checks failed) – not checked yet
-- Grokmas (migrated, deep checks failed) – not checked yet
-- ACT:S (final stretch, deep checks failed) – not checked yet
-- APPCASH (final stretch, deep checks failed) – not checked yet
-- guthib (final stretch, deep checks failed) – not checked yet
 - BROK (migrated, deep checks failed) – not checked yet
 - FORTMAS (final stretch, deep checks failed) – not checked yet
 - Tutu (final stretch, deep checks failed) – not checked yet
@@ -360,3 +345,18 @@ Lessons: none yet
 - Qualts (final stretch, deep checks ok) – not checked yet
 - 宮百萬 (final stretch, deep checks failed) – not checked yet
 - ON1 (migrated, deep checks failed) – not checked yet
+- ӾCOIN (final stretch, deep checks failed) – not checked yet
+- FOLIO (migrated, deep checks failed) – not checked yet
+- TIP (final stretch, deep checks failed) – not checked yet
+- SWARM (final stretch, deep checks failed) – not checked yet
+- LOSS (final stretch, deep checks ok) – not checked yet
+- Anime (final stretch, deep checks failed) – not checked yet
+- fibonacci (final stretch, deep checks failed) – not checked yet
+- XPAY (migrated, deep checks failed) – not checked yet
+- TENEO (migrated, deep checks failed) – not checked yet
+- AI (migrated, deep checks failed) – not checked yet
+- SI (migrated, deep checks failed) – not checked yet
+- VAR (migrated, deep checks failed) – not checked yet
+- qSWARM (final stretch, deep checks failed) – not checked yet
+- SEND (final stretch, deep checks failed) – not checked yet
+- НISSWIRE (final stretch, deep checks failed) – not checked yet
