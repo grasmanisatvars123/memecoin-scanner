@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 02:15 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 02:44 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,34 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- VIRUS (final stretch, deep checks failed) – not checked yet
-- ORBIT (final stretch, deep checks failed) – not checked yet
-- 40K WAR (migrated, deep checks failed) – not checked yet
-- VLT (migrated, deep checks failed) – not checked yet
-- ORBIT (final stretch, deep checks failed) – not checked yet
-- Orbit (final stretch, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- Anthropug (migrated, deep checks failed) – not checked yet
-- ElonCoin (migrated, deep checks failed) – not checked yet
-- BI (migrated, deep checks failed) – not checked yet
-- MADNESS (migrated, deep checks failed) – not checked yet
-- OpenDive (final stretch, deep checks failed) – not checked yet
-- NOF (migrated, deep checks failed) – not checked yet
-- RIKO (final stretch, deep checks failed) – not checked yet
-- NVIDIA (migrated, deep checks failed) – not checked yet
-- POPSUZY (migrated, deep checks failed) – not checked yet
-- WIF (final stretch, deep checks failed) – not checked yet
-- Nvidia Crash (migrated, deep checks failed) – not checked yet
-- BTC (final stretch, deep checks failed) – not checked yet
-- TRUCAST (final stretch, deep checks failed) – not checked yet
-- Joyride (migrated, deep checks failed) – not checked yet
-- Token (final stretch, deep checks failed) – not checked yet
-- coin (final stretch, deep checks failed) – not checked yet
-- FAKE (final stretch, deep checks failed) – not checked yet
-- Beenz (final stretch, deep checks failed) – not checked yet
-- Anthropug (migrated, deep checks failed) – not checked yet
-- BongoCat (final stretch, deep checks failed) – not checked yet
-- PQO (migrated, deep checks failed) – not checked yet
 - INUFLATION (migrated, deep checks failed) – not checked yet
 - Fed Hike (migrated, deep checks failed) – not checked yet
 - Anthropic (migrated, deep checks failed) – not checked yet
@@ -373,3 +345,23 @@ Lessons: none yet
 - PAIN (final stretch, deep checks failed) – not checked yet
 - PROBATION (final stretch, deep checks failed) – not checked yet
 - Coin (migrated, deep checks failed) – not checked yet
+- IU Jieun (final stretch, deep checks failed) – not checked yet
+- FLEX (final stretch, deep checks failed) – not checked yet
+- ThorDead (migrated, deep checks failed) – not checked yet
+- HURRI (final stretch, deep checks failed) – not checked yet
+- MMGA (final stretch, deep checks failed) – not checked yet
+- ROUTR (final stretch, deep checks failed) – not checked yet
+- Horse (migrated, deep checks failed) – not checked yet
+- bottom (final stretch, deep checks failed) – not checked yet
+- BatMiaw (migrated, deep checks failed) – not checked yet
+- m/451 (final stretch, deep checks failed) – not checked yet
+- IU Jieun (final stretch, deep checks failed) – not checked yet
+- Humanoit (final stretch, deep checks ok) – not checked yet
+- CORVIN (final stretch, deep checks failed) – not checked yet
+- BERRY (final stretch, deep checks failed) – not checked yet
+- WIKI (final stretch, deep checks failed) – not checked yet
+- CALDER (final stretch, deep checks failed) – not checked yet
+- ORDYNALS (migrated, deep checks failed) – not checked yet
+- Raxer (final stretch, deep checks failed) – not checked yet
+- NVIDIA (migrated, deep checks failed) – not checked yet
+- WRLD (final stretch, deep checks failed) – not checked yet

@@ -1,33 +1,36 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-17 02:15 UTC · from 32 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-17 02:43 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **fomo** | 招财猫, 财运猫 |
+| **club** | CAT, HAT |
 | **vault** | VLT |
-| **fund** | NOF |
-| **national** | NOF |
+| **enter** | MCU |
+| **marvel** | MCU |
 | **agenc** | AgenC |
+| **brok** | BROK |
 | **punch** | Punch |
 | **claudia** | CLAUDIA |
+| **fund** |  |
+| **national** |  |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| NBC | NBC | $329.18M |
-| NOF | National Oil Fund | $82.57M |
-| NOF | NOF | $80.20M |
-| CLAUDIA | CLAUDIA | $9.68M |
+| NBC | NBC | $333.85M |
+| NOF | National Oil Fund | $82.80M |
+| NOF | NOF | $80.61M |
+| MCU | MARVEL ENTER | $80.48M |
+| NOF | NOF | $79.62M |
+| CLAUDIA | CLAUDIA | $9.73M |
 | UCR | UCR | $4.23M |
-| AgenC | AgenC | $4.02M |
-| VLT | The Vault | $3.65M |
-| TWO | TWO | $3.02M |
-| JOB | JOB | $2.51M |
-| Punch | Punch | $1.03M |
-| BROK | BROK | $914.5k |
-| PENGUIN | PENGUIN | $731.4k |
-| DMR | DMR | $367.4k |
-| AgenTWO | AgenTWO | $317.2k |
-| Achi | Achi | $207.8k |
+| AgenC | AgenC | $4.21M |
+| VLT | The Vault | $3.67M |
+| TWO | TWO | $3.01M |
+| JOB | JOB | $2.47M |
+| BROK | BROK | $1.13M |
+| Punch | Punch | $1.04M |
+| PENGUIN | PENGUIN | $722.1k |
+| DMR | DMR | $388.8k |
