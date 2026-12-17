@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 11:16 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 11:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,18 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- RUNEFI (migrated, deep checks failed) – not checked yet
-- DMR (migrated, deep checks failed) – not checked yet
-- YouArt (final stretch, deep checks failed) – not checked yet
-- 2HEARTS (final stretch, deep checks failed) – not checked yet
-- SEEDS (migrated, deep checks failed) – not checked yet
-- GREENHAT (final stretch, deep checks failed) – not checked yet
-- GTFS (migrated, deep checks failed) – not checked yet
-- Albert (final stretch, deep checks failed) – not checked yet
-- BCAT (migrated, deep checks failed) – not checked yet
-- GOAT (final stretch, deep checks failed) – not checked yet
-- BOOMER (final stretch, deep checks failed) – not checked yet
-- BOOMER (final stretch, deep checks failed) – not checked yet
 - Rizzmas (migrated, deep checks failed) – not checked yet
 - RINGPASS (final stretch, deep checks failed) – not checked yet
 - Binu (final stretch, deep checks ok) – not checked yet
@@ -351,3 +339,7 @@ Lessons: none yet
 - Gemini (final stretch, deep checks failed) – not checked yet
 - POB (final stretch, deep checks failed) – not checked yet
 - Snowball (final stretch, deep checks failed) – not checked yet
+- Crinch (final stretch, deep checks failed) – not checked yet
+- DMR (migrated, deep checks failed) – not checked yet
+- X Money (migrated, deep checks failed) – not checked yet
+- DOPPIO (final stretch, deep checks ok) – not checked yet
