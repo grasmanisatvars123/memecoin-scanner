@@ -69,7 +69,7 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           RUN_MINUTES: ${{ inputs.minutes || '28' }}
           PAPER: "1"                         # overnight paper trading (fake EUR 100), see paper.py
-          PAPER_END: "2026-12-14T00:00:00"   # learning mode: trade around the clock (owner, 2026-11-30)
+          PAPER_END: "2027-06-01T00:00:00"   # trade around the clock. After this date paper.py opens NO trades (it silently blocked account T 2026-12-14..17)
         run: python scanner.py
 
       # Every trade (with wallet) of every checked coin for 60 min after its check (scanner.py record_ticks).

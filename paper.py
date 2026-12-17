@@ -239,6 +239,8 @@ def load():
             s.setdefault("archive", {})[name] = old
     for name in ACCOUNTS:
         s["accounts"].setdefault(name, new_account())
+    if night_over_ts():
+        print(f"paper: WARNING, PAPER_END {P['night_end_utc']} has passed: no account can open a trade", flush=True)
     for a in s["accounts"].values():  # trades saved by the first version
         for t in a["open"] + a["closed"]:
             t.setdefault("qty", t.get("qty_sol_at_entry", 0))
