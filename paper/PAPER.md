@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 13:39 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 14:07 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,15 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- MEH (final stretch, deep checks failed) – not checked yet
-- eepy (final stretch, deep checks failed) – not checked yet
-- GREEN (final stretch, deep checks failed) – not checked yet
-- X Money (migrated, deep checks failed) – not checked yet
-- AMC (migrated, deep checks failed) – not checked yet
-- TAC (migrated, deep checks failed) – not checked yet
-- TAC (migrated, deep checks failed) – not checked yet
-- TBC (final stretch, deep checks failed) – not checked yet
-- VETOED (final stretch, deep checks ok) – not checked yet
 - MVG (final stretch, deep checks failed) – not checked yet
 - BROK (migrated, deep checks failed) – not checked yet
 - ETCHSCAN (final stretch, deep checks failed) – not checked yet
@@ -344,3 +335,11 @@ Lessons: none yet
 - fungus (final stretch, deep checks failed) – not checked yet
 - NVIDIA (final stretch, deep checks failed) – not checked yet
 - X Money (migrated, deep checks failed) – not checked yet
+- BOMB (final stretch, deep checks failed) – not checked yet
+- ALIVE (final stretch, deep checks failed) – not checked yet
+- 035HP! (final stretch, deep checks failed) – not checked yet
+- CALLOUTSBET (final stretch, deep checks failed) – not checked yet
+- Whim (final stretch, deep checks failed) – not checked yet
+- ALIVE (final stretch, deep checks failed) – not checked yet
+- King (final stretch, deep checks failed) – not checked yet
+- DCat (final stretch, deep checks failed) – not checked yet
