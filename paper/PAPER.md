@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 06:03 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 06:31 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,23 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- TWO (migrated, deep checks failed) – not checked yet
-- INK (final stretch, deep checks failed) – not checked yet
-- XCALL (final stretch, deep checks failed) – not checked yet
-- NEMOCHONK (final stretch, deep checks ok) – not checked yet
-- Samsung (final stretch, deep checks failed) – not checked yet
-- WIRE (final stretch, deep checks failed) – not checked yet
-- DICE (final stretch, deep checks failed) – not checked yet
-- wifsanta (final stretch, deep checks failed) – not checked yet
-- Chonky (final stretch, deep checks failed) – not checked yet
-- FREAK (final stretch, deep checks failed) – not checked yet
-- NOLIMIT (final stretch, deep checks failed) – not checked yet
-- Kaiyi (final stretch, deep checks failed) – not checked yet
-- TRUMPEDO (final stretch, deep checks failed) – not checked yet
-- FREAK (final stretch, deep checks failed) – not checked yet
-- DUH (final stretch, deep checks failed) – not checked yet
-- RE:MACHINES (final stretch, deep checks failed) – not checked yet
-- DUH (migrated, deep checks failed) – not checked yet
 - PDF (final stretch, deep checks failed) – not checked yet
 - ORDYNALS (migrated, deep checks failed) – not checked yet
 - MCU (final stretch, deep checks failed) – not checked yet
@@ -353,3 +336,12 @@ Lessons: none yet
 - GENOME (migrated, deep checks failed) – not checked yet
 - SCAV (final stretch, deep checks failed) – not checked yet
 - Claude AI (final stretch, deep checks failed) – not checked yet
+- ACTII (final stretch, deep checks failed) – not checked yet
+- Worse (final stretch, deep checks failed) – not checked yet
+- TWO (migrated, deep checks failed) – not checked yet
+- HORSEDAY (migrated, deep checks failed) – not checked yet
+- elf (final stretch, deep checks ok) – not checked yet
+- UNSEALR (final stretch, deep checks failed) – not checked yet
+- TRUMPEDO (migrated, deep checks failed) – not checked yet
+- HODL (final stretch, deep checks failed) – not checked yet
+- Greg (final stretch, deep checks failed) – not checked yet
