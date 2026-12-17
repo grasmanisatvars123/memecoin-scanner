@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 11:45 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 12:13 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,22 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Rizzmas (migrated, deep checks failed) – not checked yet
-- RINGPASS (final stretch, deep checks failed) – not checked yet
-- Binu (final stretch, deep checks ok) – not checked yet
-- Doomer (final stretch, deep checks failed) – not checked yet
-- PNUT (migrated, deep checks failed) – not checked yet
-- SAMAYA (migrated, deep checks failed) – not checked yet
-- NVIDIA (final stretch, deep checks failed) – not checked yet
-- X Money (final stretch, deep checks failed) – not checked yet
-- PQC (final stretch, deep checks failed) – not checked yet
-- PQS (final stretch, deep checks failed) – not checked yet
-- BITPE (migrated, deep checks failed) – not checked yet
-- MEH (final stretch, deep checks failed) – not checked yet
-- FOLIO (migrated, deep checks failed) – not checked yet
-- USQR (final stretch, deep checks failed) – not checked yet
-- Class (final stretch, deep checks failed) – not checked yet
-- sol (migrated, deep checks failed) – not checked yet
 - Orca (final stretch, deep checks ok) – not checked yet
 - Samsung (final stretch, deep checks failed) – not checked yet
 - Mando (final stretch, deep checks failed) – not checked yet
@@ -343,3 +327,10 @@ Lessons: none yet
 - DMR (migrated, deep checks failed) – not checked yet
 - X Money (migrated, deep checks failed) – not checked yet
 - DOPPIO (final stretch, deep checks ok) – not checked yet
+- KOLWHEEL (final stretch, deep checks failed) – not checked yet
+- NVIDIA (final stretch, deep checks failed) – not checked yet
+- PUMPCOBAR (final stretch, deep checks failed) – not checked yet
+- CHAPPY (final stretch, deep checks failed) – not checked yet
+- Veyryn (final stretch, deep checks failed) – not checked yet
+- PYRE (migrated, deep checks failed) – not checked yet
+- KEENABLE (final stretch, deep checks failed) – not checked yet
