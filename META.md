@@ -1,11 +1,11 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-17 22:41 UTC · from 40 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-17 23:11 UTC · from 34 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **agenc** | AgenC, AgenX |
-| **justice** | ARIANNA, Andrew |
+| **katakana** | KATAKANA, katakana |
+| **agenc** | AgenC |
 | **pino** | PINO |
 | **claudia** | CLAUDIA |
 | **laura** | LAURA |
@@ -14,18 +14,18 @@ Updated 2026-12-17 22:41 UTC · from 40 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CLAUDIA | CLAUDIA | $12.28M |
+| CLAUDIA | CLAUDIA | $13.82M |
 | PINO | PINO | $3.17M |
-| AgenC | AgenC | $2.82M |
-| TWO | TWO | $2.19M |
-| LAURA | LAURA | $1.07M |
-| Punch | Punch | $811.4k |
-| BROK | BROK | $594.4k |
-| DMR | DMR | $248.6k |
-| AgenX | AgenC Xmas | $167.6k |
-| JIMMY | JIMMY | $139.1k |
-| CHRISTMASS | ChristmASS | $121.7k |
-| troll | troll | $113.9k |
-| Achi | Achi | $112.5k |
-| Lone | Loneliness | $111.6k |
+| AgenC | AgenC | $2.90M |
+| TWO | TWO | $2.08M |
+| LAURA | LAURA | $1.11M |
+| Punch | Punch | $799.9k |
+| BROK | BROK | $652.4k |
+| DMR | DMR | $255.1k |
+| JIMMY | JIMMY | $140.3k |
+| E/OPT | Effective Optimism | $129.6k |
+| katakana | Air Katakana | $117.0k |
+| who | who | $112.2k |
 | BETO46 | Betonblak Stenks | $108.2k |
+| Achi | Achi | $104.8k |
+| OTTER | OTTERPRENEUR | $87.2k |
