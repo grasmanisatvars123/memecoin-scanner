@@ -2,12 +2,12 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 15:04 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 15:33 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
 | **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 5.95** (0.092 SOL) | 265 | 71/265 = 27% | 0 |
-| **T Trending outside crypto** | 5% per trade, , basic checks only | **EUR 100.00** (1.541 SOL) | 0 | – | 0 |
+| **T Trending outside crypto** | 5% per trade, , basic checks only | **EUR 99.93** (1.540 SOL) | 0 | – | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -287,7 +287,7 @@ Lessons: none yet
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
-| – | no trades yet | | | | | |
+| 15:25 | [Netaninu](https://trade.padre.gg/trade/solana/9L7GLpQvCAMPk5sYnoSiQmrTzxQLCqzpXcKSgbCmpump) | LIVE +15s | failed: 13 top wallets first used in the same 10 min (wall | $10.9k | – | open |
 
 Lessons: none yet
 
@@ -312,17 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- PUMPCOBAR (final stretch, deep checks failed) – not checked yet
-- fungus (final stretch, deep checks failed) – not checked yet
-- NVIDIA (final stretch, deep checks failed) – not checked yet
-- X Money (migrated, deep checks failed) – not checked yet
-- BOMB (final stretch, deep checks failed) – not checked yet
-- ALIVE (final stretch, deep checks failed) – not checked yet
-- 035HP! (final stretch, deep checks failed) – not checked yet
-- CALLOUTSBET (final stretch, deep checks failed) – not checked yet
-- Whim (final stretch, deep checks failed) – not checked yet
-- ALIVE (final stretch, deep checks failed) – not checked yet
-- King (final stretch, deep checks failed) – not checked yet
 - DCat (final stretch, deep checks failed) – not checked yet
 - walter (final stretch, deep checks failed) – not checked yet
 - Lab (migrated, deep checks failed) – not checked yet
@@ -338,3 +327,7 @@ Lessons: none yet
 - CSM (migrated, deep checks failed) – not checked yet
 - HOLDMAS (final stretch, deep checks failed) – not checked yet
 - Vorils (migrated, deep checks failed) – not checked yet
+- DKR (final stretch, deep checks failed) – not checked yet
+- SATOSHI (final stretch, deep checks failed) – not checked yet
+- Netaninu (final stretch, deep checks failed) – not checked yet
+- Animeslop (migrated, deep checks failed) – not checked yet
