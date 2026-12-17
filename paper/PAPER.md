@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 09:23 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 09:51 UTC · paper test runs until 2026-12-14 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -312,24 +312,6 @@ Lessons: none yet
 
 ## Watching for entries
 
-- Claude AI (final stretch, deep checks failed) – not checked yet
-- WEE (final stretch, deep checks failed) – not checked yet
-- qBTC (final stretch, deep checks failed) – not checked yet
-- ORDYNALS (migrated, deep checks failed) – not checked yet
-- PS2FEEL (final stretch, deep checks ok) – not checked yet
-- GUESS (final stretch, deep checks failed) – not checked yet
-- SI (migrated, deep checks failed) – not checked yet
-- PIVOTDOT (final stretch, deep checks failed) – not checked yet
-- MEGA (final stretch, deep checks failed) – not checked yet
-- KURO (final stretch, deep checks failed) – not checked yet
-- Ordtag (final stretch, deep checks failed) – not checked yet
-- AI (final stretch, deep checks ok) – not checked yet
-- QPANIC (final stretch, deep checks failed) – not checked yet
-- CHEEKS (final stretch, deep checks failed) – not checked yet
-- Horse (final stretch, deep checks failed) – not checked yet
-- NEURA (final stretch, deep checks ok) – not checked yet
-- KlingAI (final stretch, deep checks ok) – not checked yet
-- chick (final stretch, deep checks ok) – not checked yet
 - Qualts (final stretch, deep checks ok) – not checked yet
 - 宮百萬 (final stretch, deep checks failed) – not checked yet
 - ON1 (migrated, deep checks failed) – not checked yet
@@ -363,3 +345,11 @@ Lessons: none yet
 - 0X (final stretch, deep checks ok) – not checked yet
 - SWARM (final stretch, deep checks failed) – not checked yet
 - AI (migrated, deep checks failed) – not checked yet
+- Imakku (final stretch, deep checks failed) – not checked yet
+- POB (final stretch, deep checks failed) – not checked yet
+- donkey (final stretch, deep checks failed) – not checked yet
+- Noob (migrated, deep checks failed) – not checked yet
+- SI (migrated, deep checks failed) – not checked yet
+- ORDYNALS (migrated, deep checks failed) – not checked yet
+- Potato (final stretch, deep checks failed) – not checked yet
+- 宮百萬 (final stretch, deep checks failed) – not checked yet
