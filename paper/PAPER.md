@@ -2,12 +2,12 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-17 20:47 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-17 21:16 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
 | **S Smart wallet bought** | 5% per trade, , basic checks only | **EUR 5.95** (0.092 SOL) | 265 | 71/265 = 27% | 0 |
-| **T Trending outside crypto** | 5% per trade, , basic checks only | **EUR 104.59** (1.612 SOL) | 1 | 1/1 = 100% | 0 |
+| **T Trending outside crypto** | 5% per trade, , basic checks only | **EUR 100.64** (1.551 SOL) | 2 | 1/2 = 50% | 1 |
 
 A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade, up to 3 open (the fixed 0.5 SOL version is archived below). Hard flag = bundle / insiders / dumped / rug signs. Soft flag = serial dev, ticker rerun, DEX paid, same SOL balance, KOL wallets, few holders. Fees + slippage included. C's entries: DIP40 (35-55% pullback, green candle) and FLOOR (floor after a 55-80% nuke).
 
@@ -287,6 +287,8 @@ Lessons: none yet
 
 | Entry | Coin | Setup | Deep checks | Entry MC | Exits | Result |
 |---|---|---|---|---|---|---|
+| 21:05 | [SBLXI](https://trade.padre.gg/trade/solana/FtfLkdCLxKSUwKtJFw22DwvY8yfkJWbqxMQ51YLCpump) | LIVE +15s | failed: 27 wallets bought in the launch block (bundle); fi | $15.5k | – | open |
+| 20:50 | [AVENGERS](https://trade.padre.gg/trade/solana/5MuecYUsxhX3TcvNCc6UBGVZwjFRYuBMHNmNwiNnpump) | LIVE +15s | failed: RugCheck danger: Top 10 holders high ownership; Ru | $19.0k | 20:55:12 gap through stop (live) @ $4.9k | -75% (-0.0605 SOL) |
 | 15:25 | [Netaninu](https://trade.padre.gg/trade/solana/9L7GLpQvCAMPk5sYnoSiQmrTzxQLCqzpXcKSgbCmpump) | LIVE +15s | failed: 13 top wallets first used in the same 10 min (wall | $10.9k | 15:49:58 target +100% (live) @ $21.8k | +92% (+0.0707 SOL) |
 
 Lessons: none yet
@@ -314,3 +316,7 @@ Lessons: none yet
 
 - Nikumaru (migrated, deep checks failed) – not checked yet
 - POB (migrated, deep checks failed) – not checked yet
+- AVENGERS (migrated, deep checks failed) – not checked yet
+- SBLXI (migrated, deep checks failed) – not checked yet
+- eepy (migrated, deep checks failed) – not checked yet
+- MOUSE (migrated, deep checks failed) – not checked yet

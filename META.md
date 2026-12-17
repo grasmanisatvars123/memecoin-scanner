@@ -1,17 +1,18 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-17 20:47 UTC · from 41 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-17 21:16 UTC · from 41 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **mega** | MEGACOOK, OWL |
-| **spcx** | SPCX, SPCX25T |
-| **space** | QSD, SPACEXSHARES |
-| **share** | SPACEXSHARES, SPCX |
-| **retriever** | Claude |
-| **claude** | Claude |
+| **christmas** | CHRISTMASS, X-Miss$ |
+| **xmas** | AgenX, XMAS |
+| **line** | Lone, line |
+| **agenc** | AgenC, AgenX |
+| **spcx** | SPCX25T |
 | **golden** | Claude |
-| **agenc** | AgenC |
+| **claude** | Claude |
+| **retriever** | Claude |
 | **pino** | PINO |
 | **claudia** | CLAUDIA |
 | **laura** | LAURA |
@@ -20,18 +21,18 @@ Updated 2026-12-17 20:47 UTC · from 41 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| MCU | MCU | $83.66M |
-| CLAUDIA | CLAUDIA | $13.09M |
+| MCU | MCU | $83.73M |
+| CLAUDIA | CLAUDIA | $13.02M |
 | SPCX25T | SPCX25T | $3.70M |
-| PINO | PINO | $3.31M |
-| AgenC | AgenC | $2.79M |
+| PINO | PINO | $3.45M |
+| AgenC | AgenC | $2.88M |
 | TWO | TWO | $2.31M |
-| Claude | Claude the Golden Retriever | $1.28M |
-| LAURA | LAURA | $1.04M |
-| Punch | Punch | $844.9k |
-| BROK | BROK | $634.5k |
-| DMR | DMR | $340.2k |
-| DOOM | Doctor Doom | $268.9k |
-| JIMMY | JIMMY | $155.8k |
-| XMAS | XMAS | $150.5k |
-| BROK | BROK | $146.2k |
+| Claude | Claude the Golden Retriever | $1.71M |
+| LAURA | LAURA | $1.08M |
+| Punch | Punch | $822.1k |
+| BROK | BROK | $649.4k |
+| DMR | DMR | $311.0k |
+| DOOM | Doctor Doom | $226.9k |
+| XMAS | XMAS | $149.9k |
+| JIMMY | JIMMY | $147.2k |
+| AssCoin | AssCoin | $132.3k |

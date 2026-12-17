@@ -29,6 +29,67 @@
    "rug_ok": false,
    "dex": "pumpswap",
    "pool_t": 1797537254.1611218
+  },
+  "5MuecYUsxhX3TcvNCc6UBGVZwjFRYuBMHNmNwiNnpump": {
+   "name": "AVENGERS",
+   "stage": "migrated",
+   "since": 1797540573.2891717,
+   "mc0": 26617.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "RugCheck danger: Top 10 holders high ownership",
+    "RugCheck danger: Single holder ownership",
+    "a holder has 63.5%",
+    "top 10 hold 75%",
+    "only 45 holders"
+   ],
+   "pool": "4EaLhbVYFNRbsoNBE3UwyMdMtuahiFk6FF8uJyhMGRQT",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797540573.2891796
+  },
+  "FtfLkdCLxKSUwKtJFw22DwvY8yfkJWbqxMQ51YLCpump": {
+   "name": "SBLXI",
+   "stage": "migrated",
+   "since": 1797541485.5086899,
+   "mc0": 20656.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "27 wallets bought in the launch block (bundle)",
+    "first buyers took 34% of supply (snipe/bundle)"
+   ],
+   "pool": "88Hv6T2g9zWcWvu6qWujgrcjv1SLroECQ8fgmGu6Z6A1",
+   "rug_ok": true,
+   "dex": "pumpswap",
+   "pool_t": 1797541485.5086982
+  },
+  "3GpMLv5hQv71QB4MvKq3tG67tvLKAGY49mNZDvtspump": {
+   "name": "eepy",
+   "stage": "migrated",
+   "since": 1797541499.5448732,
+   "mc0": 27279.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "bonded in 0 min (one-candle bundle launch)"
+   ],
+   "pool": "AjWNRyS1f7eYjxDiMQckZy8k3MTbJhfFj4a7mhp6Ywjj",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797541499.5448809
+  },
+  "ERNjroUijM8GBfJThTzxX9Fqhe9j62EuHJXhZRiGpz3i": {
+   "name": "MOUSE",
+   "stage": "migrated",
+   "since": 1797541676.402032,
+   "mc0": 22496.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "bonded in 0 min (one-candle bundle launch)"
+   ],
+   "pool": "92JEM6JN1KB6mtUW6zLLBnpeQLgjVJZExpfSyE94H4nC",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797541676.4020395
   }
  },
  "accounts": {
@@ -11025,50 +11086,6 @@
    ],
    "equity_log": [
     [
-     "04:27",
-     0.0917
-    ],
-    [
-     "04:30",
-     0.0917
-    ],
-    [
-     "04:32",
-     0.0917
-    ],
-    [
-     "04:35",
-     0.0917
-    ],
-    [
-     "04:38",
-     0.0917
-    ],
-    [
-     "04:38",
-     0.0917
-    ],
-    [
-     "04:39",
-     0.0917
-    ],
-    [
-     "04:41",
-     0.0917
-    ],
-    [
-     "04:44",
-     0.0917
-    ],
-    [
-     "04:47",
-     0.0917
-    ],
-    [
-     "04:49",
-     0.0917
-    ],
-    [
      "04:52",
      0.0917
     ],
@@ -12623,6 +12640,50 @@
     [
      "20:47",
      0.0917
+    ],
+    [
+     "20:48",
+     0.0917
+    ],
+    [
+     "20:51",
+     0.0917
+    ],
+    [
+     "20:54",
+     0.0917
+    ],
+    [
+     "20:57",
+     0.0917
+    ],
+    [
+     "21:00",
+     0.0917
+    ],
+    [
+     "21:03",
+     0.0917
+    ],
+    [
+     "21:06",
+     0.0917
+    ],
+    [
+     "21:09",
+     0.0917
+    ],
+    [
+     "21:12",
+     0.0917
+    ],
+    [
+     "21:16",
+     0.0917
+    ],
+    [
+     "21:16",
+     0.0917
     ]
    ],
    "learn": {
@@ -12634,8 +12695,47 @@
    }
   },
   "T Trending outside crypto": {
-   "cash_sol": 1.6115632896764251,
-   "open": [],
+   "cash_sol": 1.4734072097317408,
+   "open": [
+    {
+     "ca": "FtfLkdCLxKSUwKtJFw22DwvY8yfkJWbqxMQ51YLCpump",
+     "name": "SBLXI",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "27 wallets bought in the launch block (bundle)",
+      "first buyers took 34% of supply (snipe/bundle)"
+     ],
+     "entry_ts": 1797541508,
+     "last_ts": 1797542160,
+     "entry_mc": 15482.351834335972,
+     "entry_t": "21:05",
+     "qty": 0.07732035200539715,
+     "cost": 0.07765301103851269,
+     "dex": "pumpswap",
+     "stop_mc": 7741.175917167986,
+     "tp1_done": false,
+     "left": 1.0,
+     "proceeds": 0.0,
+     "exits": [],
+     "w": {
+      "name": "SBLXI",
+      "pool": "88Hv6T2g9zWcWvu6qWujgrcjv1SLroECQ8fgmGu6Z6A1",
+      "dex": "pumpswap",
+      "pool_t": 1797542165.4623983
+     },
+     "live_ts": 1797542163,
+     "flow15": {
+      "net_sol": 0.925,
+      "buyers": 3,
+      "trades": 9,
+      "trend": 1.028,
+      "smart": 0
+     },
+     "now_mc": 21887.021509228063,
+     "live": true
+    }
+   ],
    "closed": [
     {
      "ca": "9L7GLpQvCAMPk5sYnoSiQmrTzxQLCqzpXcKSgbCmpump",
@@ -12677,53 +12777,53 @@
      "live": true,
      "pnl_sol": 0.07073124036979972,
      "pnl_pct": 0.9169013620320827
+    },
+    {
+     "ca": "5MuecYUsxhX3TcvNCc6UBGVZwjFRYuBMHNmNwiNnpump",
+     "name": "AVENGERS",
+     "setup": "LIVE +15s",
+     "deep_ok": false,
+     "deep_fails": [
+      "RugCheck danger: Top 10 holders high ownership",
+      "RugCheck danger: Single holder ownership",
+      "a holder has 63.5%",
+      "top 10 hold 75%",
+      "only 45 holders"
+     ],
+     "entry_ts": 1797540589,
+     "last_ts": 1797540840,
+     "entry_mc": 19010.240174071896,
+     "entry_t": "20:50",
+     "qty": 0.0803364299903698,
+     "cost": 0.08067816448382127,
+     "dex": "pumpswap",
+     "stop_mc": 9505.120087035948,
+     "tp1_done": false,
+     "left": 0.0,
+     "proceeds": 0.02017509557764959,
+     "exits": [
+      {
+       "t": "20:55:12",
+       "mc": 4885.696641003424,
+       "why": "gap through stop (live)",
+       "part": 1.0
+      }
+     ],
+     "live_ts": 1797540912,
+     "flow15": {
+      "net_sol": -1.623,
+      "buyers": 22,
+      "trades": 44,
+      "trend": 0.958,
+      "smart": 2
+     },
+     "now_mc": 4885.696641003424,
+     "live": true,
+     "pnl_sol": -0.060503068906171686,
+     "pnl_pct": -0.7499311529119458
     }
    ],
    "equity_log": [
-    [
-     "04:27",
-     1.5408
-    ],
-    [
-     "04:30",
-     1.5408
-    ],
-    [
-     "04:32",
-     1.5408
-    ],
-    [
-     "04:35",
-     1.5408
-    ],
-    [
-     "04:38",
-     1.5408
-    ],
-    [
-     "04:38",
-     1.5408
-    ],
-    [
-     "04:39",
-     1.5408
-    ],
-    [
-     "04:41",
-     1.5408
-    ],
-    [
-     "04:44",
-     1.5408
-    ],
-    [
-     "04:47",
-     1.5408
-    ],
-    [
-     "04:49",
-     1.5408
-    ],
     [
      "04:52",
      1.5408
@@ -14279,6 +14379,50 @@
     [
      "20:47",
      1.6116
+    ],
+    [
+     "20:48",
+     1.6116
+    ],
+    [
+     "20:51",
+     1.5954
+    ],
+    [
+     "20:54",
+     1.6396
+    ],
+    [
+     "20:57",
+     1.5511
+    ],
+    [
+     "21:00",
+     1.5511
+    ],
+    [
+     "21:03",
+     1.5511
+    ],
+    [
+     "21:06",
+     1.5713
+    ],
+    [
+     "21:09",
+     1.5852
+    ],
+    [
+     "21:12",
+     1.5606
+    ],
+    [
+     "21:16",
+     1.5827
+    ],
+    [
+     "21:16",
+     1.5827
     ]
    ],
    "learn": {
