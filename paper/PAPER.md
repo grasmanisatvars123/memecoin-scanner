@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-18 12:02 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-18 12:30 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -32,16 +32,6 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 ## Watching for entries
 
-- Stable (final stretch, deep checks failed) – not checked yet
-- ASTRA 6.3 (migrated, deep checks failed) – not checked yet
-- DOOMSDAY (migrated, deep checks failed) – not checked yet
-- SOLO (migrated, deep checks failed) – not checked yet
-- cok (migrated, deep checks failed) – not checked yet
-- EARTH (migrated, deep checks failed) – not checked yet
-- Shimajiro (final stretch, deep checks failed) – not checked yet
-- SAKURA (migrated, deep checks failed) – not checked yet
-- CatFi (final stretch, deep checks failed) – not checked yet
-- gitworth (final stretch, deep checks failed) – not checked yet
 - BULLTRA (migrated, deep checks failed) – not checked yet
 - Edgeball (migrated, deep checks failed) – not checked yet
 - Mangify (final stretch, deep checks failed) – not checked yet
@@ -65,3 +55,17 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 - SiriLLM (final stretch, deep checks failed) – not checked yet
 - PURRFECT (final stretch, deep checks failed) – not checked yet
 - Feetish (final stretch, deep checks failed) – not checked yet
+- DOOMSDAY (migrated, deep checks failed) – not checked yet
+- GTA (migrated, deep checks failed) – not checked yet
+- JEPA (final stretch, deep checks failed) – not checked yet
+- Ino (migrated, deep checks failed) – not checked yet
+- Quinn (final stretch, deep checks failed) – not checked yet
+- Braincraft (final stretch, deep checks failed) – not checked yet
+- Edged (final stretch, deep checks ok) – not checked yet
+- Tinsel (final stretch, deep checks failed) – not checked yet
+- DOOMSDAY (migrated, deep checks failed) – not checked yet
+- ASS (final stretch, deep checks failed) – not checked yet
+- GRINCH (final stretch, deep checks failed) – not checked yet
+- 2SAKURAS (migrated, deep checks failed) – not checked yet
+- Archie (final stretch, deep checks failed) – not checked yet
+- ChatGPT (migrated, deep checks failed) – not checked yet
