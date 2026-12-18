@@ -1,10 +1,12 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-18 13:55 UTC · from 23 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-18 14:11 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
+| **pixel** | Pix78, pixel |
 | **katakana** | KATAKANA, katakana |
+| **usff** | USFF |
 | **agenc** | AgenC |
 | **pino** | PINO |
 | **claudia** | CLAUDIA |
@@ -14,18 +16,18 @@ Updated 2026-12-18 13:55 UTC · from 23 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CLAUDIA | CLAUDIA | $10.51M |
-| AgenC | AgenC | $2.77M |
-| PINO | PINO | $2.64M |
+| USFF | USFF | $113.60M |
+| CLAUDIA | CLAUDIA | $10.58M |
+| AgenC | AgenC | $2.85M |
+| PINO | PINO | $2.57M |
 | TWO | TWO | $2.46M |
-| JOB | JOB | $1.94M |
-| LAURA | LAURA | $1.59M |
-| Punch | Punch | $978.0k |
-| SAKURA | SAKURA | $621.1k |
-| DMR | DMR | $216.8k |
-| BALL | Bounded Adaptive Liquidity Loop | $140.3k |
-| Achi | Achi | $124.1k |
-| 🚀 | 🚀 | $106.1k |
-| BITCAT | BITCAT | $103.8k |
-| $ZIMSH | ZIMSH | $86.9k |
-| Pix78 | Pixel 261 | $71.8k |
+| JOB | JOB | $2.01M |
+| LAURA | LAURA | $1.56M |
+| Punch | Punch | $953.9k |
+| SAKURA | SAKURA | $598.4k |
+| pixel | pixel | $275.3k |
+| DMR | DMR | $220.9k |
+| Achi | Achi | $121.4k |
+| BITCAT | BITCAT | $109.2k |
+| fg | falling guy | $108.3k |
+| 🚀 | 🚀 | $105.8k |

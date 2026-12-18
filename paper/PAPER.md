@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-18 13:55 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-18 14:10 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -32,11 +32,6 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 ## Watching for entries
 
-- ChatGPT (migrated, deep checks failed) – not checked yet
-- Haaland (migrated, deep checks failed) – not checked yet
-- SPIRAL (final stretch, deep checks failed) – not checked yet
-- Arlo (final stretch, deep checks ok) – not checked yet
-- BROK (migrated, deep checks failed) – not checked yet
 - Arlo (final stretch, deep checks failed) – not checked yet
 - Gemini (migrated, deep checks failed) – not checked yet
 - BALL (final stretch, deep checks ok) – not checked yet
@@ -75,3 +70,8 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 - HUMAN (final stretch, deep checks failed) – not checked yet
 - SLOP (final stretch, deep checks failed) – not checked yet
 - USFF (migrated, deep checks failed) – not checked yet
+- MONA (final stretch, deep checks failed) – not checked yet
+- ASTRA 6.3 (migrated, deep checks failed) – not checked yet
+- AMC (migrated, deep checks failed) – not checked yet
+- 2HEARTS (migrated, deep checks failed) – not checked yet
+- CAT347 (final stretch, deep checks failed) – not checked yet
