@@ -206,6 +206,131 @@
    "rug_ok": false,
    "dex": "pumpswap",
    "pool_t": 1797590147.0503926
+  },
+  "WgVm7HWxj8c5d24xPQsrGADLqH2wJfXKDdqX627pump": {
+   "name": "SOLO",
+   "stage": "migrated",
+   "since": 1797590571.9433932,
+   "mc0": 135150.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "RugCheck danger: Low Liquidity",
+    "a holder has 8.6%",
+    "only 23 holders"
+   ],
+   "pool": "J4ZSoLndNcmq9eP45z98TC2Ziguhvdt3XNxZWMHn2SoJ",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797590571.9434032
+  },
+  "22YE1fTAEsiE5PhWnQBXXH3zr6zLqiTABGY7NE4ypump": {
+   "name": "cok",
+   "stage": "migrated",
+   "since": 1797590696.4942515,
+   "mc0": 27227.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "RugCheck danger: Top 10 holders high ownership",
+    "RugCheck danger: Low Liquidity",
+    "RugCheck danger: High ownership",
+    "a holder has 28.7%",
+    "top 10 hold 99%",
+    "only 53 holders"
+   ],
+   "pool": "663pdAg8LSVXLcHfdLAhVzPJuiwh1J8SBoaaXtxC9qDU",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797590696.4942586
+  },
+  "8xGHcGsegProg3ZLGJFCFkf1ijUdQMdHmC3cpjGSpump": {
+   "name": "EARTH",
+   "stage": "migrated",
+   "since": 1797590876.308631,
+   "mc0": 23971.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "a holder has 11.6%",
+    "top 10 hold 36%"
+   ],
+   "pool": "2nC3iiNJ54JmApBKPZ6EBdkamqGYiq37XkU1h3WjnWFc",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797590876.3086371
+  },
+  "2U5Jgn52Y9KJBiyFFrESpQBBgBAvEznrfL1itHVDpump": {
+   "name": "Shimajiro",
+   "stage": "final stretch",
+   "since": 1797590931.801079,
+   "mc0": 7625.01,
+   "deep_ok": false,
+   "deep_fails": [
+    "4 wallets bought in the launch block (bundle)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "B9XBKMLMvThP2MbhPvieEjZxRVWvPGTigC7EWWKYpump": {
+   "name": "SAKURA",
+   "stage": "migrated",
+   "since": 1797590933.8357866,
+   "mc0": 25588.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "dev holds 6.1%",
+    "a holder has 7.5%",
+    "top 10 hold 36%"
+   ],
+   "pool": "8M8A2dWrys3Qfd8fJVM18e7yhrLbHXQFRg2jxdeDpfDV",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797590933.8357947
+  },
+  "39E3HWkFhSS8FT6V6wiGmwbS3bnMaV9NP6DapSrWpump": {
+   "name": "CatFi",
+   "stage": "final stretch",
+   "since": 1797591249.0355182,
+   "mc0": 9695.83,
+   "deep_ok": false,
+   "deep_fails": [
+    "4 wallets bought in the launch block (bundle)",
+    "first buyers took 22% of supply (snipe/bundle)",
+    "ticker already ran 2x before (not OG)",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump": {
+   "name": "gitworth",
+   "stage": "final stretch",
+   "since": 1797591345.3763494,
+   "mc0": 6175.6,
+   "deep_ok": false,
+   "deep_fails": [
+    "only 38 holders",
+    "dev wallet has 1000+ transactions (serial launcher)"
+   ],
+   "pool": null,
+   "rug_ok": true,
+   "dex": "pump-fun"
+  },
+  "9NHVGktpZjmgtpDmM8nQUWqL5xF5tWuNShVm9M1rpump": {
+   "name": "BULLTRA",
+   "stage": "migrated",
+   "since": 1797591694.6657703,
+   "mc0": 23122.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "a holder has 15.0%",
+    "top 10 hold 69%",
+    "only 66 holders"
+   ],
+   "pool": "7UcaFz4Hc8EyGEQykbg8yTpUdGzj5LWuW5hahDfyfJ4T",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797591694.6657755
   }
  },
  "accounts": {},
