@@ -1,6 +1,6 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-18 11:04 UTC · from 26 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-18 11:33 UTC · from 25 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
@@ -14,18 +14,18 @@ Updated 2026-12-18 11:04 UTC · from 26 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
-| CLAUDIA | CLAUDIA | $11.26M |
-| AgenC | AgenC | $2.89M |
-| PINO | PINO | $2.62M |
-| TWO | TWO | $2.01M |
-| JOB | JOB | $1.92M |
-| LAURA | LAURA | $1.38M |
-| Punch | Punch | $786.4k |
-| SAKURA | SAKURA | $640.1k |
-| DMR | DMR | $227.5k |
-| SOLO | Just Me Then | $133.7k |
-| Achi | Achi | $126.0k |
+| CLAUDIA | CLAUDIA | $11.23M |
+| AgenC | AgenC | $2.79M |
+| PINO | PINO | $2.55M |
+| TWO | TWO | $2.19M |
+| JOB | JOB | $2.00M |
+| LAURA | LAURA | $1.55M |
+| Punch | Punch | $809.4k |
+| SAKURA | SAKURA | $543.7k |
+| DMR | DMR | $208.1k |
+| SOLO | Just Me Then | $175.9k |
+| Achi | Achi | $119.7k |
 | MCH | MoonChacha | $109.1k |
-| SIGNAL | GRUNOBAUX BANSHEE SIGNAL | $108.8k |
+| DOOM | DOOM | $96.4k |
 | $BRHB | BRUH BACKPACK | $95.6k |
-| DOOM | DOOM | $91.2k |
+| wApe | wrappedape | $92.1k |

@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-18 11:05 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-18 11:33 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -53,3 +53,14 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 - CatFi (final stretch, deep checks failed) – not checked yet
 - gitworth (final stretch, deep checks failed) – not checked yet
 - BULLTRA (migrated, deep checks failed) – not checked yet
+- Edgeball (migrated, deep checks failed) – not checked yet
+- Mangify (final stretch, deep checks failed) – not checked yet
+- CatFi (migrated, deep checks failed) – not checked yet
+- X Money (migrated, deep checks failed) – not checked yet
+- Gigabart (final stretch, deep checks failed) – not checked yet
+- ticket (final stretch, deep checks failed) – not checked yet
+- RoboClaw (final stretch, deep checks failed) – not checked yet
+- LIPREADER (final stretch, deep checks failed) – not checked yet
+- Pig (final stretch, deep checks failed) – not checked yet
+- Otig (final stretch, deep checks failed) – not checked yet
+- TESLA SI (migrated, deep checks failed) – not checked yet
