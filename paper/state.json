@@ -31,6 +31,32 @@
    "rug_ok": true,
    "dex": "pumpswap",
    "pool_t": 1797577631.6128302
+  },
+  "85LmoUosRmQ9gvhSv8hgxhPRD686Zf8sGczT28zbpump": {
+   "name": "Arrow",
+   "stage": "migrated",
+   "since": 1797579630.6459074,
+   "mc0": 22352.0,
+   "deep_ok": true,
+   "deep_fails": [],
+   "pool": "HfrjqFVj6pt3o8j9E6KqduigbRirYMfh95jsrruZ4W2X",
+   "rug_ok": true,
+   "dex": "pumpswap",
+   "pool_t": 1797579630.6459146
+  },
+  "AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump": {
+   "name": "LOVEBENCH",
+   "stage": "migrated",
+   "since": 1797579634.9146266,
+   "mc0": 18084.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "18 insider-network wallets"
+   ],
+   "pool": "EhfWB8JPSuRqHTxZEAxRRvAtxntKrBfu81JRvZxqk23k",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797579634.9146357
   }
  },
  "accounts": {},
