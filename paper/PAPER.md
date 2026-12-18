@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-18 01:34 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-18 02:03 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -34,3 +34,4 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 - PQC (migrated, deep checks failed) – not checked yet
 - Scat (migrated, deep checks failed) – not checked yet
+- Polsia (migrated, deep checks failed) – not checked yet
