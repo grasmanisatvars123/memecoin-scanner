@@ -2,20 +2,6 @@
  "sol_eur": 64.9,
  "start_sol": 1.5408320493066254,
  "watch": {
-  "BpqKHfAiqGPvXtaib6gTtxi6CzVA1xdrz8oWArvCpump": {
-   "name": "kit",
-   "stage": "migrated",
-   "since": 1797571600.6677115,
-   "mc0": 26550.0,
-   "deep_ok": false,
-   "deep_fails": [
-    "bonded in 1 min (one-candle bundle launch)"
-   ],
-   "pool": "2a3qfLQBRy5rV8thJZzRwZab3Y9APao4V46q5RVB4wtz",
-   "rug_ok": false,
-   "dex": "pumpswap",
-   "pool_t": 1797571600.667718
-  },
   "2bvFCU5tejGzpLSrSZBgKgmJZ5AGC3FnhJj4rZHsejot": {
    "name": "COPE",
    "stage": "migrated",
@@ -31,6 +17,20 @@
    "rug_ok": true,
    "dex": "pumpswap",
    "pool_t": 1797574676.2485826
+  },
+  "8a9Uc9QbpeBGjLmaSz6nFtwXLVk9HDruSYyvnrhppump": {
+   "name": "SOMETHING",
+   "stage": "migrated",
+   "since": 1797577631.6128216,
+   "mc0": 23259.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "11 wallets bought in the launch block (bundle)"
+   ],
+   "pool": "Cjdo1989cyrPkWyihfhGqMvXBsjrrmo1R6dCJi4fzY4E",
+   "rug_ok": true,
+   "dex": "pumpswap",
+   "pool_t": 1797577631.6128302
   }
  },
  "accounts": {},
