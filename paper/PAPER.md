@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-18 12:59 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-18 13:27 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -32,18 +32,6 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 ## Watching for entries
 
-- LIPREADER (final stretch, deep checks failed) – not checked yet
-- Pig (final stretch, deep checks failed) – not checked yet
-- Otig (final stretch, deep checks failed) – not checked yet
-- TESLA SI (migrated, deep checks failed) – not checked yet
-- X Money (migrated, deep checks failed) – not checked yet
-- RoboClaw (final stretch, deep checks ok) – not checked yet
-- Claude AI (migrated, deep checks failed) – not checked yet
-- Chico (final stretch, deep checks failed) – not checked yet
-- Ino (migrated, deep checks failed) – not checked yet
-- Godot (final stretch, deep checks ok) – not checked yet
-- Candle (final stretch, deep checks failed) – not checked yet
-- CHARLOTTE (final stretch, deep checks failed) – not checked yet
 - SiriLLM (final stretch, deep checks failed) – not checked yet
 - PURRFECT (final stretch, deep checks failed) – not checked yet
 - Feetish (final stretch, deep checks failed) – not checked yet
@@ -71,3 +59,19 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 - NFT (final stretch, deep checks failed) – not checked yet
 - COLIBRI (migrated, deep checks failed) – not checked yet
 - XPAY (migrated, deep checks failed) – not checked yet
+- Haaland (migrated, deep checks failed) – not checked yet
+- X Money (migrated, deep checks failed) – not checked yet
+- Ponta (migrated, deep checks failed) – not checked yet
+- TESLA SI (migrated, deep checks failed) – not checked yet
+- STAMPO (final stretch, deep checks failed) – not checked yet
+- RIKO (final stretch, deep checks ok) – not checked yet
+- stizzy (final stretch, deep checks failed) – not checked yet
+- GIGABART  (migrated, deep checks failed) – not checked yet
+- RIKO (final stretch, deep checks failed) – not checked yet
+- 2HEARTS (migrated, deep checks failed) – not checked yet
+- Liek (final stretch, deep checks failed) – not checked yet
+- FOX (final stretch, deep checks failed) – not checked yet
+- MrBeast (migrated, deep checks failed) – not checked yet
+- QPANIC (migrated, deep checks failed) – not checked yet
+- FOX (final stretch, deep checks failed) – not checked yet
+- KUMAMON (migrated, deep checks failed) – not checked yet
