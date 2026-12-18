@@ -1,34 +1,34 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-18 02:32 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-18 03:00 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **space** | QSD, SPCHOL |
-| **achi** | Achi, HAMI |
+| **team** | Anthropic, TikTok US |
+| **claudia** | CLAUDIA, Santadia |
 | **project** | P27 |
 | **gorf** | GORF |
 | **agenc** | AgenC |
 | **pino** | PINO |
-| **claudia** | CLAUDIA |
 | **laura** | LAURA |
 
 ## Biggest runners
 
 | Coin | Name | MC |
 |---|---|---|
-| GORF | GORF | $18.07M |
-| CLAUDIA | CLAUDIA | $12.65M |
+| GORF | GORF | $17.83M |
 | P27 | PROJECT 2027 | $12.04M |
+| CLAUDIA | CLAUDIA | $11.93M |
 | P27 | PROJECT 2027 | $3.11M |
-| PINO | PINO | $2.90M |
-| AgenC | AgenC | $2.83M |
-| TWO | TWO | $1.86M |
-| LAURA | LAURA | $1.20M |
-| Punch | Punch | $775.0k |
-| BROK | BROK | $586.6k |
-| DMR | DMR | $183.7k |
-| JIMMY | JIMMY | $133.2k |
-| BTC | Big Titty Christmas | $129.0k |
-| DOOM | DOOM | $123.5k |
-| SPCHOL | SPACEHOLE | $107.2k |
+| PINO | PINO | $2.78M |
+| AgenC | AgenC | $2.77M |
+| TWO | TWO | $1.89M |
+| LAURA | LAURA | $1.51M |
+| Punch | Punch | $776.2k |
+| BROK | BROK | $556.2k |
+| Santadia | Santa Claudia | $192.5k |
+| DMR | DMR | $183.4k |
+| JIMMY | JIMMY | $130.9k |
+| DOOM | DOOM | $108.0k |
+| BTC | Big Titty Christmas | $107.3k |
