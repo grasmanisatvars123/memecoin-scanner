@@ -1,15 +1,16 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-18 05:50 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-18 06:19 UTC · from 30 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **states** | USFF |
+| **doom** | DOOM, DOOMSDAY |
+| **project** | P27 |
 | **federal** | USFF |
+| **states** | USFF |
+| **usff** | USFF |
 | **united** | USFF |
 | **fund** | USFF |
-| **usff** | USFF |
-| **project** | P27 |
 | **agenc** | AgenC |
 | **pino** | PINO |
 | **claudia** | CLAUDIA |
@@ -19,18 +20,18 @@ Updated 2026-12-18 05:50 UTC · from 28 coins running at $30k+ in the last 2 hou
 
 | Coin | Name | MC |
 |---|---|---|
+| USFF | United States Federal Fund | $86.17M |
 | NOF | NOF | $80.13M |
-| CLAUDIA | CLAUDIA | $12.58M |
-| USFF | United States Federal Fund | $8.90M |
+| CLAUDIA | CLAUDIA | $12.59M |
 | P27 | PROJECT 2027 | $5.99M |
-| AgenC | AgenC | $3.05M |
-| PINO | PINO | $2.92M |
-| TWO | TWO | $1.92M |
-| LAURA | LAURA | $1.60M |
-| Punch | Punch | $765.2k |
-| BROK | BROK | $591.3k |
-| SAKURA | SAKURA | $568.9k |
-| DMR | DMR | $213.0k |
-| JIMMY | JIMMY | $141.1k |
+| AgenC | AgenC | $2.91M |
+| PINO | PINO | $2.77M |
+| TWO | TWO | $2.00M |
+| LAURA | LAURA | $1.55M |
+| Punch | Punch | $755.1k |
+| SAKURA | SAKURA | $694.2k |
+| BROK | BROK | $561.8k |
+| DMR | DMR | $225.3k |
+| WILDER | Even Wilder | $150.1k |
+| JIMMY | JIMMY | $140.7k |
 | PEPEGROW | ROBTHEMAYHEMBOT | $125.3k |
-| DOOM | DOOM | $97.3k |
