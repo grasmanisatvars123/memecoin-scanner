@@ -1,15 +1,16 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-18 03:29 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-18 03:57 UTC · from 31 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
-| **christmas** | BTC, X-Miss$ |
 | **claudia** | CLAUDIA, Santadia |
-| **team** | Gemini, TikTok US |
-| **money** | X Money, X-Miss$ |
-| **project** | P27 |
 | **gorf** | GORF |
+| **united** | USFF |
+| **federal** | USFF |
+| **fund** | USFF |
+| **usff** | USFF |
+| **states** | USFF |
 | **agenc** | AgenC |
 | **pino** | PINO |
 | **laura** | LAURA |
@@ -19,17 +20,17 @@ Updated 2026-12-18 03:29 UTC · from 28 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | GORF | GORF | $17.83M |
-| CLAUDIA | CLAUDIA | $11.97M |
-| P27 | PROJECT 2027 | $3.11M |
-| AgenC | AgenC | $2.96M |
-| PINO | PINO | $2.83M |
-| TWO | TWO | $2.04M |
-| LAURA | LAURA | $1.77M |
-| Punch | Punch | $744.0k |
-| BROK | BROK | $637.2k |
-| SAKURA | SAKURA | $616.2k |
-| Santadia | Santa Claudia | $212.5k |
-| DMR | DMR | $186.5k |
-| JIMMY | JIMMY | $125.4k |
-| DOOM | DOOM | $112.0k |
-| $INCN | Incentzz | $94.2k |
+| CLAUDIA | CLAUDIA | $11.63M |
+| USFF | United States Federal Fund | $8.70M |
+| AgenC | AgenC | $3.16M |
+| PINO | PINO | $2.81M |
+| TWO | TWO | $2.10M |
+| LAURA | LAURA | $1.99M |
+| Punch | Punch | $769.4k |
+| BROK | BROK | $695.3k |
+| SAKURA | SAKURA | $651.4k |
+| Santadia | Santa Claudia | $236.0k |
+| DMR | DMR | $216.6k |
+| JIMMY | JIMMY | $128.1k |
+| X Money | X Money | $126.4k |
+| ARUNIKA | ARUNIKA | $97.1k |
