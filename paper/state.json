@@ -2,42 +2,6 @@
  "sol_eur": 64.9,
  "start_sol": 1.5408320493066254,
  "watch": {
-  "uf4AeNgqY83kvVtEREMEBzcZqVd8DC5PDSAQ5dYpump": {
-   "name": "DEVILCAT",
-   "stage": "migrated",
-   "since": 1797545574.3256829,
-   "mc0": 15013.0,
-   "deep_ok": false,
-   "deep_fails": [
-    "15 wallets bought in the launch block (bundle)",
-    "first buyers took 30% of supply (snipe/bundle)",
-    "DEX paid early / at a low market cap",
-    "dev wallet has 1000+ transactions (serial launcher)"
-   ],
-   "pool": "9gC8umCvHfcJcHnyGWsdKD6hLx7dZ5BpFpgohpU7yfEx",
-   "rug_ok": true,
-   "dex": "pumpswap",
-   "pool_t": 1797545574.32569
-  },
-  "EBYNbkWiQTADh4cMS56SNy9FUN98Kfnd6NLJKdUtpump": {
-   "name": "FAK",
-   "stage": "migrated",
-   "since": 1797546222.0501585,
-   "mc0": 24301.0,
-   "deep_ok": false,
-   "deep_fails": [
-    "RugCheck danger: Top 10 holders high ownership",
-    "RugCheck danger: Single holder ownership",
-    "RugCheck danger: Low Liquidity",
-    "RugCheck danger: High ownership",
-    "a holder has 98.4%",
-    "top 10 hold 100%"
-   ],
-   "pool": "GwA5q7u4JXUVbeVz13KDkahttwig75j3dWrvwnASBopp",
-   "rug_ok": false,
-   "dex": "pumpswap",
-   "pool_t": 1797546222.0501666
-  },
   "3AuX7VPuTeZC22bRgCBApoTgh9cMHJdgmo1uEE9oshE6": {
    "name": "Famelack",
    "stage": "migrated",
