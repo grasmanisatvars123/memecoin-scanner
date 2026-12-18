@@ -1,17 +1,16 @@
 # Meta right now (pump.fun)
 
-Updated 2026-12-18 08:13 UTC · from 28 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
+Updated 2026-12-18 08:42 UTC · from 29 coins running at $30k+ in the last 2 hours. A meta word = inside the names of 2+ of those coins, or the name of a $1M+ runner. New coins whose name contains a meta word get the META tag.
 
 | Meta word | Running coins |
 |---|---|
 | **ccow** | $CCOW, CCOW |
 | **claudia** | CLAUDIA, claudia |
-| **doom** | DOOM, DOOMSDAY |
 | **katakana** | KATAKANA, katakana |
+| **quantum** | USQR |
+| **reserve** | USQR |
 | **united** | USQR |
 | **states** | USQR |
-| **reserve** | USQR |
-| **quantum** | USQR |
 | **usqr** | USQR |
 | **agenc** | AgenC |
 | **pino** | PINO |
@@ -22,17 +21,17 @@ Updated 2026-12-18 08:13 UTC · from 28 coins running at $30k+ in the last 2 hou
 | Coin | Name | MC |
 |---|---|---|
 | USQR | United States Quantum Reserve | $80.05M |
-| CLAUDIA | CLAUDIA | $12.36M |
-| AgenC | AgenC | $2.93M |
-| PINO | PINO | $2.73M |
-| TWO | TWO | $2.17M |
-| LAURA | LAURA | $1.57M |
-| SAKURA | SAKURA | $842.6k |
-| Punch | Punch | $821.3k |
-| BROK | BROK | $625.0k |
-| DMR | DMR | $206.3k |
-| Achi | Achi | $108.3k |
-| PEERSWAP | PeerSwap | $106.3k |
-| IBTA | i blame the asscoin | $105.0k |
-| DOOM | DOOM | $101.2k |
-| katakana | katakana | $83.0k |
+| CLAUDIA | CLAUDIA | $11.90M |
+| AgenC | AgenC | $2.92M |
+| PINO | PINO | $2.75M |
+| TWO | TWO | $2.04M |
+| LAURA | LAURA | $1.76M |
+| Punch | Punch | $863.6k |
+| SAKURA | SAKURA | $774.2k |
+| BROK | BROK | $616.6k |
+| DMR | DMR | $238.0k |
+| Achi | Achi | $140.0k |
+| Jrlp | Jorilipo 838 | $105.8k |
+| DOOM | DOOM | $102.6k |
+| katakana | katakana | $82.9k |
+| DTH | DONT TOUCH  | $79.6k |
