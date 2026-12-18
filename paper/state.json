@@ -1,7 +1,36 @@
 {
  "sol_eur": 64.9,
  "start_sol": 1.5408320493066254,
- "watch": {},
+ "watch": {
+  "8Xow5hspHSHM6nugjbpN89zMyoVWzMaxYwzHKVvBpump": {
+   "name": "PQC",
+   "stage": "migrated",
+   "since": 1797554368.7893748,
+   "mc0": 27142.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "bonded in 0 min (one-candle bundle launch)"
+   ],
+   "pool": "FvrrrCwtgZQViBPXZW4HPZaUac5rHVKGc26CBey7Fyp1",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797554368.7893827
+  },
+  "6ARcLJiSsDbjfEWFyJx74JaEfAo5DRztfHMjGmYrpump": {
+   "name": "Scat",
+   "stage": "migrated",
+   "since": 1797554549.6265442,
+   "mc0": 27429.0,
+   "deep_ok": false,
+   "deep_fails": [
+    "bonded in 0 min (one-candle bundle launch)"
+   ],
+   "pool": "PPTwLaYsFxgyyhA9KZ1zqKu26RY8gFsey19akbjRLCi",
+   "rug_ok": false,
+   "dex": "pumpswap",
+   "pool_t": 1797554549.6265514
+  }
+ },
  "accounts": {},
  "summary_sent": true,
  "started_msg": true,
