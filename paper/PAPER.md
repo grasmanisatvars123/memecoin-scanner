@@ -2,7 +2,7 @@
 
 Goal (2026-11-30): take as many trades as possible to learn which coins are NOT rugs. Each account: 5% per trade, up to 10 open. Exits: stop -20% (moved to break-even after +10%), half at +50%, rest at 2x, 60-min time stop.
 
-Updated 2026-12-18 13:27 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
+Updated 2026-12-18 13:55 UTC · paper test runs until 2027-06-01 00:00 UTC · start EUR 100 = 1.541 SOL each
 
 | Account | Rules | Balance | Trades | Win rate | Open |
 |---|---|---|---|---|---|
@@ -32,22 +32,6 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 
 ## Watching for entries
 
-- SiriLLM (final stretch, deep checks failed) – not checked yet
-- PURRFECT (final stretch, deep checks failed) – not checked yet
-- Feetish (final stretch, deep checks failed) – not checked yet
-- DOOMSDAY (migrated, deep checks failed) – not checked yet
-- GTA (migrated, deep checks failed) – not checked yet
-- JEPA (final stretch, deep checks failed) – not checked yet
-- Ino (migrated, deep checks failed) – not checked yet
-- Quinn (final stretch, deep checks failed) – not checked yet
-- Braincraft (final stretch, deep checks failed) – not checked yet
-- Edged (final stretch, deep checks ok) – not checked yet
-- Tinsel (final stretch, deep checks failed) – not checked yet
-- DOOMSDAY (migrated, deep checks failed) – not checked yet
-- ASS (final stretch, deep checks failed) – not checked yet
-- GRINCH (final stretch, deep checks failed) – not checked yet
-- 2SAKURAS (migrated, deep checks failed) – not checked yet
-- Archie (final stretch, deep checks failed) – not checked yet
 - ChatGPT (migrated, deep checks failed) – not checked yet
 - Haaland (migrated, deep checks failed) – not checked yet
 - SPIRAL (final stretch, deep checks failed) – not checked yet
@@ -75,3 +59,19 @@ A, B, C, E: 5% of balance per trade, up to 10 open. D: 15% of balance per trade,
 - QPANIC (migrated, deep checks failed) – not checked yet
 - FOX (final stretch, deep checks failed) – not checked yet
 - KUMAMON (migrated, deep checks failed) – not checked yet
+- AKKUMA (final stretch, deep checks failed) – not checked yet
+- Yurerun (final stretch, deep checks failed) – not checked yet
+- RELAY (final stretch, deep checks failed) – not checked yet
+- SpaceX (migrated, deep checks failed) – not checked yet
+- RCAT (final stretch, deep checks failed) – not checked yet
+- ASTRA 6.3 (migrated, deep checks failed) – not checked yet
+- JAPAN (final stretch, deep checks failed) – not checked yet
+- VAR (migrated, deep checks failed) – not checked yet
+- AgenC (migrated, deep checks failed) – not checked yet
+- DOC (migrated, deep checks failed) – not checked yet
+- DOCHI (migrated, deep checks failed) – not checked yet
+- Batman (migrated, deep checks failed) – not checked yet
+- KUMAMON (migrated, deep checks failed) – not checked yet
+- HUMAN (final stretch, deep checks failed) – not checked yet
+- SLOP (final stretch, deep checks failed) – not checked yet
+- USFF (migrated, deep checks failed) – not checked yet
